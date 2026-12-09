@@ -159,8 +159,8 @@ weak week's median project from being called "loud" or "genuine".
 
 | | low substance | high substance |
 |---|---|---|
-| **high attention** | Inflated | Genuine momentum |
-| **low attention** | Noise | Quiet builder |
+| **high attention** | Big launch, little outside use | Big launch, used by outsiders |
+| **low attention** | Small launch, no outside use | Small launch, used by outsiders |
 
 **`code_label`** maps those to the brief's words: genuine / inflated / neither.
 

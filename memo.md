@@ -1,50 +1,52 @@
 # Memo: Show HN launches, 23–29 November 2026
 
-**Scope.** 1,028 Show HN posts in the window; 341 unique GitHub repos. I assessed the 180 whose
-post reached at least 2 HN points (a 1-point post is only the submitter's own vote). Data pulled
-9 December; every repo is measured over the same 9 days after its launch. Result: 1 genuine
-momentum, 6 inflated, 13 quiet builders, 159 noise, 1 deleted.
+There were 1,028 Show HN posts that week, linking to 341 different GitHub projects. I assessed the
+180 whose post got at least 2 points (a post with 1 point only has the submitter's own vote, so
+nobody else noticed it). Data was pulled on 9 December, and every project is measured over the
+same 9 days after its launch.
 
-## (a) Most misleading launch: Peat (`zabaca/peat`)
+Only 1 project had a big launch and was then used by many people outside its team. 6 had a big
+launch but almost no outside use afterwards. 13 got little attention but were still used by
+several outside people. 159 got little attention and no outside use. 1 was deleted.
 
-Peat is a copy of Neon's open-source serverless Postgres, updated to Postgres 18/19 with a
-Kubernetes operator added. On launch it looked like a clear winner: **92 HN points and 137 GitHub
-stars in its first two days**, the third-largest launch burst of the week.
+## (a) The most misleading launch: Peat (zabaca/peat)
 
-Nine days later, almost no one outside the project has used it:
+Peat is a copy of Neon, a well-known open-source database, updated to newer Postgres versions and
+with a tool added for running it on Kubernetes. At launch it looked like a winner, with 92 HN
+points and 137 GitHub stars in its first two days, the third-biggest launch of the week.
 
-- **2 outside people** opened anything (1 issue, 2 PRs); **no outside PR was merged**.
-- Stars fell to **13% of their launch pace** (64 over the next 7 days).
-- The repo was created 10 days before the post with 0 stars: there was no existing user base.
+Nine days later, almost nobody outside the project had used it. Only 2 outside people opened a bug
+report or offered code, and none of their code was accepted. New stars slowed to 13% of their
+launch-day pace. The project was created 10 days before the post with 0 stars, so there were no
+existing users.
 
-The attention was largely borrowed. People upvoted Neon's design and the idea of self-hosting it,
-not evidence that Peat works for anyone. The HN comments confirm this: one person said they would
-use it to stop paying Neon, while others called it AI-generated and asked the author to write the
-README in their own words. A debate inflates the comment count; it does not indicate usage.
+No one can know why people upvoted, but the evidence suggests the attention was for Neon, not
+Peat. The title led with Neon's name. Most of the HN discussion debated Neon's core design, not
+Peat. The only two people interested in using it were Neon users who wanted Neon self-hosted or
+cheaper. The rest was skepticism. Commenters called it AI slop, and an HN moderator removed some of
+the author's replies as AI-generated. No one in the thread said they used Peat, and the follow-up
+data agrees.
 
-Why Peat rather than a smaller collapse (e.g. `clanker-rkqemu`, whose stars fell to 2% of launch
-pace)? Because the size of the gap matters: Peat is the loudest inflated launch whose activity lives on GitHub (`vibe-japanese` had more points
-but was a web app; see Limits), so it is the one most likely to mislead someone reading launch numbers. It is also misleading *inside* a naive model: the author shipped 63 commits and 4
-releases, so activity-based scores look healthy. What is missing is other people.
+It is also misleading if you only check whether a project is active. The author made 63 code
+changes and released 4 versions, so the project looks healthy. What is missing is other people.
 
-## (b) How the approach separates signal from noise
+## (b) How the approach separates real use from noise
 
-1. **Attention and substance are scored separately.** Attention = HN points, comments and launch
-   stars. Substance = adoption (what *other people* did: distinct outsiders opening issues/PRs,
-   outsiders with merged PRs, new forks), weighted 2× over maintenance (the author's active days
-   and releases). Others' actions are much harder to fake than your own commits.
-2. **"Outside" means outside the team.** GitHub labels anyone who has committed before as a
-   "contributor", which made core developers look external (one "outsider" had 527 PRs). The team
-   is the owner plus everyone who committed before launch.
-3. **Fair and absolute comparisons.** Every repo gets the same 9-day horizon. Scores are
-   within-week percentiles, but labels also need absolute floors (≥ 50 HN points to count as loud,
-   ≥ 3 outside people to count as adopted), so a weak week's median project isn't called genuine.
-4. **The LLM judges independently.** It reads raw signals, the titles of outsiders' issues and PRs,
-   the README (told to treat it as marketing) and HN comments, but never the code's scores. Code
-   flags disagreements for review and rejects any number it writes that is not in its input. This
-   caught `firstcontributions`: 396 "outsiders" who were beginners adding their name in a tutorial,
-   activity that looks like adoption but isn't.
+1. Launch attention and real use are measured separately. Attention is HN points, comments and
+   stars in the first two days. Real use is what outside people did: report bugs, get code
+   accepted, copy the project to use it. This counts twice as much as the author's own activity,
+   because it is much harder to fake.
+2. Only people outside the team count. GitHub marks anyone who has contributed before as a
+   "contributor", which made the projects' own developers look like outsiders (one "outsider" had
+   opened 527 pull requests). Anyone who worked on the project before launch counts as team.
+3. Every project gets the same 9 days, and there are fixed bars. A launch only counts as big with
+   at least 50 HN points, and a project only counts as used with at least 3 different outside
+   people. Without these bars, a weak week's average project would look like a success.
+4. The AI judges on its own. It reads the numbers, the titles of outside people's bug reports and
+   code changes, the README (which it is told to treat as advertising) and the HN comments, but
+   never sees my scores. Where it disagrees with the scores, a person checks. This caught
+   firstcontributions, which seems to have 396 outside contributors but is a tutorial where
+   beginners practise by adding their name to a list.
 
-**Limits.** Nine days is a forecast, not proof of durability; the natural next step is a backtest
-on an older Show HN week. Usage that never touches GitHub is invisible: `vibe-japanese` (216 points)
-linked to a web app, so few GitHub stars says little about its real users.
+Limits: nine days only allows a prediction, not proof that a project will last. The next step would
+be to run the same method on an older week and check which projects actually lasted.

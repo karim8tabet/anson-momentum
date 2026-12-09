@@ -87,7 +87,7 @@ def score_rows(rows: list[dict[str, Any]]) -> None:
 
 def quadrant(row: dict[str, Any]) -> str:
     if row.get("status") == "unavailable":
-        return "Unavailable"
+        return "Deleted or private"
     high_att = (
         row.get("attention", 0) >= 50
         and row.get("hn_points", 0) >= MIN_HN_POINTS_HIGH_ATTENTION
@@ -97,23 +97,23 @@ def quadrant(row: dict[str, Any]) -> str:
         and row.get("outside_people", 0) >= MIN_OUTSIDE_PEOPLE_HIGH_SUBSTANCE
     )
     return (
-        "Genuine momentum"
+        "Big launch, used by outsiders"
         if high_att and high_sub
-        else "Inflated"
+        else "Big launch, little outside use"
         if high_att
-        else "Quiet builder"
+        else "Small launch, used by outsiders"
         if high_sub
-        else "Noise"
+        else "Small launch, no outside use"
     )
 
 
 def code_label(value: str) -> str:
     return {
-        "Genuine momentum": "genuine",
-        "Quiet builder": "genuine",
-        "Inflated": "inflated",
-        "Noise": "neither",
-        "Unavailable": "unavailable",
+        "Big launch, used by outsiders": "genuine",
+        "Small launch, used by outsiders": "genuine",
+        "Big launch, little outside use": "inflated",
+        "Small launch, no outside use": "neither",
+        "Deleted or private": "unavailable",
     }[value]
 
 
@@ -195,7 +195,7 @@ def write_outputs(
         )
     lines += [
         "",
-        "| Rank | Repo | HN | Cohort | Quadrant | LLM verdict | Confidence | Review | Attention | Substance | Pts | ★ first 2d | ★ decay | Outside people | Outside contributors |",
+        "| Rank | Repo | HN | Cohort | Category | LLM verdict | Confidence | Review | Attention | Substance | Pts | ★ first 2d | ★ decay | Outside people | Outside contributors |",
         "|---:|---|---|---|---|---|---|---|---:|---:|---:|---:|---:|---:|---:|",
     ]
     for r in rows:

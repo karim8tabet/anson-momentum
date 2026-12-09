@@ -73,8 +73,8 @@ called loud or genuine:
 
 | | substance < 50 or < 3 outside people | substance ≥ 50 and ≥ 3 outside people |
 |---|---|---|
-| **attention ≥ 50 and ≥ 50 HN points** | Inflated | Genuine momentum |
-| **otherwise** | Noise | Quiet builder |
+| **attention ≥ 50 and ≥ 50 HN points** | Big launch, little outside use | Big launch, used by outsiders |
+| **otherwise** | Small launch, no outside use | Small launch, used by outsiders |
 
 Also reported: **star decay** (daily star rate after the first 2 days as a fraction of
 the launch rate), cohort (repo < 30 days old at launch = "new"), and a
@@ -101,7 +101,7 @@ Guardrails on the LLM (`src/judge.py`, the only file that calls it):
 - Output is validated in code: valid JSON, exact keys, allowed values, and **every number
   in its text must appear in its input** (otherwise retried, then marked "unclear").
 - Its confidence is capped by a code rule based on how much evidence exists.
-- Its verdict is limited to genuine / inflated / unclear. For repos in the "Noise" quadrant
+- Its verdict is limited to genuine / inflated / unclear. For repos in the "Small launch, no outside use" category
   (little attention, little adoption), "inflated" just means the small attention they got was not
   backed by use; the quadrant is the more precise label there.
 - The check is deliberately strict: `cerulion-inc/cerulion` stays "unclear" because the model

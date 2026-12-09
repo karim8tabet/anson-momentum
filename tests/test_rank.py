@@ -31,10 +31,10 @@ def test_scoring_and_rules():
     assert rows[0]["substance"] == round(
         (2 * rows[0]["adoption"] + rows[0]["maintenance"]) / 3, 1
     )
-    assert quadrant({"status": "unavailable"}) == "Unavailable"
+    assert quadrant({"status": "unavailable"}) == "Deleted or private"
     loud = {"attention": 90, "hn_points": 60, "substance": 80}
-    assert quadrant({**loud, "outside_people": 2}) == "Inflated"
-    assert quadrant({**loud, "outside_people": 3}) == "Genuine momentum"
+    assert quadrant({**loud, "outside_people": 2}) == "Big launch, little outside use"
+    assert quadrant({**loud, "outside_people": 3}) == "Big launch, used by outsiders"
     assert final_confidence("high", "medium") == "medium"
     assert needs_review("genuine", "inflated") and not needs_review(
         "genuine", "skipped"
@@ -52,7 +52,7 @@ def test_write_outputs(tmp_path):
             "status": "ok",
             "topics": [],
             "description": "d",
-            "quadrant": "Noise",
+            "quadrant": "Small launch, no outside use",
             "code_label": "neither",
             "llm_verdict": "unclear",
             "confidence": "low",
@@ -63,7 +63,7 @@ def test_write_outputs(tmp_path):
             "repo": "z/b",
             "status": "unavailable",
             "topics": [],
-            "quadrant": "Unavailable",
+            "quadrant": "Deleted or private",
             "code_label": "unavailable",
             "llm_verdict": "unavailable",
             "confidence": "low",

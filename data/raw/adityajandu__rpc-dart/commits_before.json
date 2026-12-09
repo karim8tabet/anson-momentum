@@ -1,0 +1,2152 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/169387974?v=4",
+        "events_url": "https://api.github.com/users/AdityaJandu/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AdityaJandu/followers",
+        "following_url": "https://api.github.com/users/AdityaJandu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AdityaJandu/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AdityaJandu",
+        "id": 169387974,
+        "login": "AdityaJandu",
+        "node_id": "U_kgDOChinxg",
+        "organizations_url": "https://api.github.com/users/AdityaJandu/orgs",
+        "received_events_url": "https://api.github.com/users/AdityaJandu/received_events",
+        "repos_url": "https://api.github.com/users/AdityaJandu/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AdityaJandu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AdityaJandu/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AdityaJandu",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/ef8bb2774f36e792b0139e800e8aff72f21061a5/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-19T09:45:02Z",
+          "email": "janduaditay@gmail.com",
+          "name": "Aditya"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-19T09:45:02Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "feat(release): v0.3.0 oRPC adapter, facades, and binary transfers (#10)\n\n## Summary\n\nv0.3.0 makes `rpc-dart` multi-protocol: a new oRPC extraction adapter\nand `OrpcLink` runtime join the existing tRPC support, plus\nbinary/multipart file transfers with progress, real cancellation, and\ntyped defined errors. Two new Dart facades (`orpc_dart`, `orpc_flutter`)\ngive oRPC developers a protocol-agnostic import surface. **Nine packages\nrelease in lockstep at 0.3.0.**\n\n## v0.3.0 changelog\n\n### oRPC adapter & runtime\n- New `@rpc-dart/orpc-adapter`: dependency-free runtime probe (contract\n+ implemented routers, lazy routers, `.errors()` maps, event iterators)\nand a type-level inference harness. Zero `any` in adapter source, zero\n`@orpc/*` runtime/peer deps.\n- New `OrpcLink`: slash-routed RPC, `{json, meta}` envelopes (oRPC 1.x\nnumeric + 2.x string tags), indexed multipart file maps,\nraw/octet-stream downloads, SSE event iterators with `last-event-id`\nresume and idle reconnect.\n- CLI `adapter: 'trpc' | 'orpc' | 'auto'` (+ `--adapter` flag) across\ngenerate/watch/check/diff/doctor; `auto` probes `_def` vs `~orpc`.\n- Shared classifier + compiler host lifted into `@rpc-dart/core`; the\n`trpc-adapter` shim was removed.\n\n### Dart facades (Option B)\n- New `orpc_dart` and `orpc_flutter` thinly re-export the shared\nruntime, hiding tRPC-only transports (`HttpBatchLink`, SuperJSON,\nWebSocket). Export tests prove `HttpBatchLink` is not visible.\n- Generator emits `package:orpc_dart/orpc_dart.dart` for oRPC contracts,\nkeeps `package:trpc_dart/trpc_dart.dart` for tRPC.\n`trpc_dart`/`trpc_flutter` remain 100% backwards-compatible.\n\n### Binary & multipart transfers\n- `RpcFile` (buffered + streaming), `RpcByteStream`, send/receive\nprogress callbacks preserved through `RpcCallContext.withProgress` and\n`RpcRequest.withAddedHeader`.\n- tRPC superjson binary convention (`Uint8Array` base64, `File`) and\noRPC multipart both supported.\n\n### Runtime hardening (audit fixes)\n- Real transport abort: cancel/timeout cancels response subscriptions\nand stops reading upload streams; stream establishment timeout +\ncancel-before-connect disposal.\n- GET preserves endpoint query parameters (root-caused in `_url`).\n- Multipart: anchored `name`/`filename` params, RFC 5987 `filename*`,\nLF-only framing, line-anchored boundary delimiters.\n- oRPC codec: non-string-keyed map entry meta paths fixed (`[...path, i,\n0|1]`); CVE-2026-28794-class path walkers reject missing\nkeys/indices/type mismatches uniformly.\n- `FormatException` from RegExp/Uri/MediaType/UTF-8 wrapped as\n`RpcDecodeException` so `safeQuery`/`safeMutate` catch them.\n- `LoggingLink` no longer emits a spurious `response` after a stream\n`error`; text payload summaries capped.\n\n### Typed defined errors\n- Generated `.errors({...})` sealed unions expose zero-cast `static\nXError? fromException(RpcException)`: `null` for non-defined errors,\nmatching variant (or `Unknown`) for defined errors, nullable `data`\ntolerating missing payloads and unwrapping non-map `{'value': ...}`\ndata.\n\n### Governance & docs\n- `prepare-publish.mjs` manages all four Dart packages (clean\nprepare/restore round-trip).\n- `audit-release.mjs`: 9-package lockstep, zero-cast scan covers\n`orpc_api`, `rpc-dart check` on both examples, package README link\nintegrity.\n- CI: serial TS tests (`--workspace-concurrency=1`),\nformat/analyze/test/doc gates on all four Dart packages.\n- Release: pub.dev publishes in dependency DAG order (trpc_dart →\ntrpc_flutter + orpc_dart → orpc_flutter), idempotent with CDN waits.\n- New guides (oRPC quickstart, file transfers); fixed stale README API\nsnippets, install versions, CHANGELOG package names.\n\n## Package verification (all 9 @ 0.3.0)\n\n| Package | Version | Registry | Gate |\n|---|---|---|---|\n| `@rpc-dart/core` | 0.3.0 | npm | typecheck + 7 tests |\n| `@rpc-dart/trpc-adapter` | 0.3.0 | npm | typecheck + 47 tests |\n| `@rpc-dart/orpc-adapter` (new) | 0.3.0 | npm | typecheck + 25 tests |\n| `@rpc-dart/dart-generator` | 0.3.0 | npm | typecheck + 36 tests |\n| `rpc-dart` (CLI) | 0.3.0 | npm | typecheck + e2e |\n| `trpc_dart` | 0.3.0 | pub.dev | analyze clean, 221 tests, doc 0\nwarnings, **pana 160/160** |\n| `trpc_flutter` | 0.3.0 | pub.dev | analyze clean, 9 tests, doc 0\nwarnings |\n| `orpc_dart` (new) | 0.3.0 | pub.dev | analyze clean, 2 export tests,\ndoc 0 warnings |\n| `orpc_flutter` (new) | 0.3.0 | pub.dev | analyze clean, 2 export\ntests, doc 0 warnings |\n\n## Test & gate results\n\n| Gate | Result |\n|---|---|\n| `pnpm -r build` / `typecheck` | 6/6 clean |\n| `pnpm -r --workspace-concurrency=1 test` | core 7, orpc-adapter 25,\ntrpc-adapter 47, dart-generator 36, **e2e 43** |\n| Dart format + `analyze --fatal-infos --fatal-warnings` + test + `dart\ndoc` (4 packages) | all clean (221 / 9 / 2 / 2 tests) |\n| `examples/flutter-app` format + analyze + test | clean, 11 tests\n(incl. live `fromException`) |\n| `pnpm run audit:release` | **7/7 PASS, all 9 packages @ 0.3.0** |\n| pana `trpc_dart` | **160/160** |\n\n## Release notes / follow-ups (before tagging)\n\n- **npm first publish:** `@rpc-dart/orpc-adapter` is brand-new (404 on\nnpm). Configure its Trusted Publisher on npmjs.com (repo\n`AdityaJandu/rpc-dart`, workflow `release.yml`, **explicitly allow `npm\npublish`** — configs created after Sep 2026 default to stage-only) and\ncomplete the first publish within 2 days, or the OIDC release job fails\nat that package.\n- **pana facades:** full pana scores for\n`trpc_flutter`/`orpc_dart`/`orpc_flutter` resolve once `trpc_dart 0.3.0`\nis published (the release DAG publishes the engine first). Their\nanalyze/doc/format gates already pass clean.\n- **No `v0.3.0` tag created yet** — merge after CI passes, then tag to\ntrigger the release workflow.\n\n## Test plan\n\n- [x] TS build + typecheck (6 packages)\n- [x] TS unit suites serial (115 tests) + e2e (43 tests, live oRPC wire)\n- [x] Dart format/analyze/test/doc on all four packages\n- [x] Example analyze + tests (tRPC + oRPC showcases)\n- [x] `audit:release` 7/7 at 9-package lockstep\n- [x] pana `trpc_dart` 160/160\n- [ ] CI green on this PR\n- [ ] npm Trusted Publisher configured for `@rpc-dart/orpc-adapter`\n- [ ] Tag `v0.3.0` after merge to trigger release",
+        "tree": {
+          "sha": "0985b4a1810cc5296678e8372d93396163b035e1",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/trees/0985b4a1810cc5296678e8372d93396163b035e1"
+        },
+        "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/commits/ef8bb2774f36e792b0139e800e8aff72f21061a5",
+        "verification": {
+          "payload": "tree 0985b4a1810cc5296678e8372d93396163b035e1\nparent 5c9778f74e1e69a3dcae640cefc106a7e4f77490\nauthor Aditya <janduaditay@gmail.com> 1795081502 +0530\ncommitter GitHub <noreply@github.com> 1795081502 +0530\n\nfeat(release): v0.3.0 oRPC adapter, facades, and binary transfers (#10)\n\n## Summary\n\nv0.3.0 makes `rpc-dart` multi-protocol: a new oRPC extraction adapter\nand `OrpcLink` runtime join the existing tRPC support, plus\nbinary/multipart file transfers with progress, real cancellation, and\ntyped defined errors. Two new Dart facades (`orpc_dart`, `orpc_flutter`)\ngive oRPC developers a protocol-agnostic import surface. **Nine packages\nrelease in lockstep at 0.3.0.**\n\n## v0.3.0 changelog\n\n### oRPC adapter & runtime\n- New `@rpc-dart/orpc-adapter`: dependency-free runtime probe (contract\n+ implemented routers, lazy routers, `.errors()` maps, event iterators)\nand a type-level inference harness. Zero `any` in adapter source, zero\n`@orpc/*` runtime/peer deps.\n- New `OrpcLink`: slash-routed RPC, `{json, meta}` envelopes (oRPC 1.x\nnumeric + 2.x string tags), indexed multipart file maps,\nraw/octet-stream downloads, SSE event iterators with `last-event-id`\nresume and idle reconnect.\n- CLI `adapter: 'trpc' | 'orpc' | 'auto'` (+ `--adapter` flag) across\ngenerate/watch/check/diff/doctor; `auto` probes `_def` vs `~orpc`.\n- Shared classifier + compiler host lifted into `@rpc-dart/core`; the\n`trpc-adapter` shim was removed.\n\n### Dart facades (Option B)\n- New `orpc_dart` and `orpc_flutter` thinly re-export the shared\nruntime, hiding tRPC-only transports (`HttpBatchLink`, SuperJSON,\nWebSocket). Export tests prove `HttpBatchLink` is not visible.\n- Generator emits `package:orpc_dart/orpc_dart.dart` for oRPC contracts,\nkeeps `package:trpc_dart/trpc_dart.dart` for tRPC.\n`trpc_dart`/`trpc_flutter` remain 100% backwards-compatible.\n\n### Binary & multipart transfers\n- `RpcFile` (buffered + streaming), `RpcByteStream`, send/receive\nprogress callbacks preserved through `RpcCallContext.withProgress` and\n`RpcRequest.withAddedHeader`.\n- tRPC superjson binary convention (`Uint8Array` base64, `File`) and\noRPC multipart both supported.\n\n### Runtime hardening (audit fixes)\n- Real transport abort: cancel/timeout cancels response subscriptions\nand stops reading upload streams; stream establishment timeout +\ncancel-before-connect disposal.\n- GET preserves endpoint query parameters (root-caused in `_url`).\n- Multipart: anchored `name`/`filename` params, RFC 5987 `filename*`,\nLF-only framing, line-anchored boundary delimiters.\n- oRPC codec: non-string-keyed map entry meta paths fixed (`[...path, i,\n0|1]`); CVE-2026-28794-class path walkers reject missing\nkeys/indices/type mismatches uniformly.\n- `FormatException` from RegExp/Uri/MediaType/UTF-8 wrapped as\n`RpcDecodeException` so `safeQuery`/`safeMutate` catch them.\n- `LoggingLink` no longer emits a spurious `response` after a stream\n`error`; text payload summaries capped.\n\n### Typed defined errors\n- Generated `.errors({...})` sealed unions expose zero-cast `static\nXError? fromException(RpcException)`: `null` for non-defined errors,\nmatching variant (or `Unknown`) for defined errors, nullable `data`\ntolerating missing payloads and unwrapping non-map `{'value': ...}`\ndata.\n\n### Governance & docs\n- `prepare-publish.mjs` manages all four Dart packages (clean\nprepare/restore round-trip).\n- `audit-release.mjs`: 9-package lockstep, zero-cast scan covers\n`orpc_api`, `rpc-dart check` on both examples, package README link\nintegrity.\n- CI: serial TS tests (`--workspace-concurrency=1`),\nformat/analyze/test/doc gates on all four Dart packages.\n- Release: pub.dev publishes in dependency DAG order (trpc_dart →\ntrpc_flutter + orpc_dart → orpc_flutter), idempotent with CDN waits.\n- New guides (oRPC quickstart, file transfers); fixed stale README API\nsnippets, install versions, CHANGELOG package names.\n\n## Package verification (all 9 @ 0.3.0)\n\n| Package | Version | Registry | Gate |\n|---|---|---|---|\n| `@rpc-dart/core` | 0.3.0 | npm | typecheck + 7 tests |\n| `@rpc-dart/trpc-adapter` | 0.3.0 | npm | typecheck + 47 tests |\n| `@rpc-dart/orpc-adapter` (new) | 0.3.0 | npm | typecheck + 25 tests |\n| `@rpc-dart/dart-generator` | 0.3.0 | npm | typecheck + 36 tests |\n| `rpc-dart` (CLI) | 0.3.0 | npm | typecheck + e2e |\n| `trpc_dart` | 0.3.0 | pub.dev | analyze clean, 221 tests, doc 0\nwarnings, **pana 160/160** |\n| `trpc_flutter` | 0.3.0 | pub.dev | analyze clean, 9 tests, doc 0\nwarnings |\n| `orpc_dart` (new) | 0.3.0 | pub.dev | analyze clean, 2 export tests,\ndoc 0 warnings |\n| `orpc_flutter` (new) | 0.3.0 | pub.dev | analyze clean, 2 export\ntests, doc 0 warnings |\n\n## Test & gate results\n\n| Gate | Result |\n|---|---|\n| `pnpm -r build` / `typecheck` | 6/6 clean |\n| `pnpm -r --workspace-concurrency=1 test` | core 7, orpc-adapter 25,\ntrpc-adapter 47, dart-generator 36, **e2e 43** |\n| Dart format + `analyze --fatal-infos --fatal-warnings` + test + `dart\ndoc` (4 packages) | all clean (221 / 9 / 2 / 2 tests) |\n| `examples/flutter-app` format + analyze + test | clean, 11 tests\n(incl. live `fromException`) |\n| `pnpm run audit:release` | **7/7 PASS, all 9 packages @ 0.3.0** |\n| pana `trpc_dart` | **160/160** |\n\n## Release notes / follow-ups (before tagging)\n\n- **npm first publish:** `@rpc-dart/orpc-adapter` is brand-new (404 on\nnpm). Configure its Trusted Publisher on npmjs.com (repo\n`AdityaJandu/rpc-dart`, workflow `release.yml`, **explicitly allow `npm\npublish`** — configs created after Sep 2026 default to stage-only) and\ncomplete the first publish within 2 days, or the OIDC release job fails\nat that package.\n- **pana facades:** full pana scores for\n`trpc_flutter`/`orpc_dart`/`orpc_flutter` resolve once `trpc_dart 0.3.0`\nis published (the release DAG publishes the engine first). Their\nanalyze/doc/format gates already pass clean.\n- **No `v0.3.0` tag created yet** — merge after CI passes, then tag to\ntrigger the release workflow.\n\n## Test plan\n\n- [x] TS build + typecheck (6 packages)\n- [x] TS unit suites serial (115 tests) + e2e (43 tests, live oRPC wire)\n- [x] Dart format/analyze/test/doc on all four packages\n- [x] Example analyze + tests (tRPC + oRPC showcases)\n- [x] `audit:release` 7/7 at 9-package lockstep\n- [x] pana `trpc_dart` 160/160\n- [ ] CI green on this PR\n- [ ] npm Trusted Publisher configured for `@rpc-dart/orpc-adapter`\n- [ ] Tag `v0.3.0` after merge to trigger release",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq/sUeCRC1aQ7uu5UhlAAAshcQAJRmDQVH6krxFB49qvrTgJPy\nb5ta5U5zYy1aaH5pE5MQtC8Y15l+uTKuyBK0LoPzqz1Wf1sSkNSs8tA2StOiyTMq\nYLTzKxw5GPsfajIwMGDDYsWcj3Gt3P4FAgOqoyv0Bn87gxe7lCoxPOQP3Y58PSG1\nDhNnMb9VFZHHkIAq/uekLSz9A1kOT8TMPTqHaesmFeaoIqlGRIXN2N34Tgvz7SS9\nnt0KTQ/+A9F/zB2hApcX0kQNghPd6CC4aPo/NhCUJu6nHaY9WD+Jg8cSzeUMaPhU\nZHRlA6VwhChHDPcKCnbJZy9YA8GZjKfDL6uTc/BsmJ/L/sEMdXeXetluOOAN3ND1\n4IKakhjR20c7w7bL8vGqbLDqCMsu7PdvHX3QR1rK3O90pubLeBpFvlN2qkTdyEPI\nfQXoGenfc10iQOG+3jwTSwsyV30fjd2aCT7uss6ZESt+BapSmHU6LkGXWqcRqn7v\nLA2kia0Fi5RW9/8IUO1yhneErjDt5OV0OAnm00ej/QEFhsgUjm8x99W4f0J7qEBq\nNEAGyDSOYo1/bYWlsXysgyzIN9dz09KovyX9i8aaeg5a2X1jZlibltQ4MhTrClbQ\nrg1uZqHd1YlZGxrHH6VFCsPyNrwjCCoAKfGS8xsgm/ls3uMjE0YH2M2T95TiCa3U\njOCFAfTkLMOl7ugw4kSw\n=+660\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-19T09:45:02Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/ef8bb2774f36e792b0139e800e8aff72f21061a5",
+      "node_id": "C_kwDOVvA33NoAKGVmOGJiMjc3NGYzNmU3OTJiMDEzOWU4MDBlOGFmZjcyZjIxMDYxYTU",
+      "parents": [
+        {
+          "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/5c9778f74e1e69a3dcae640cefc106a7e4f77490",
+          "sha": "5c9778f74e1e69a3dcae640cefc106a7e4f77490",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/5c9778f74e1e69a3dcae640cefc106a7e4f77490"
+        }
+      ],
+      "sha": "ef8bb2774f36e792b0139e800e8aff72f21061a5",
+      "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/ef8bb2774f36e792b0139e800e8aff72f21061a5"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/169387974?v=4",
+        "events_url": "https://api.github.com/users/AdityaJandu/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AdityaJandu/followers",
+        "following_url": "https://api.github.com/users/AdityaJandu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AdityaJandu/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AdityaJandu",
+        "id": 169387974,
+        "login": "AdityaJandu",
+        "node_id": "U_kgDOChinxg",
+        "organizations_url": "https://api.github.com/users/AdityaJandu/orgs",
+        "received_events_url": "https://api.github.com/users/AdityaJandu/received_events",
+        "repos_url": "https://api.github.com/users/AdityaJandu/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AdityaJandu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AdityaJandu/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AdityaJandu",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/5c9778f74e1e69a3dcae640cefc106a7e4f77490/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-18T18:24:40Z",
+          "email": "janduaditay@gmail.com",
+          "name": "Aditya"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-18T18:24:40Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "ci(release): remove unused pnpm cache from pub.dev release job (#9)\n\n## Summary\nFixes a post-job cache validation failure in the `publish-pub` (`Publish\nDart packages to pub.dev (OIDC)`) workflow job so future tag-triggered\nreleases complete cleanly with a green status.\n\n## Root Cause\nDuring the `v0.2.0` release, both `trpc_dart` and `trpc_flutter`\nuploaded to `pub.dev` successfully, but `Post Setup Node.js` failed\nwith:\n`Error: Path Validation Error: Path(s) specified in the action for\ncaching do(es) not exist, hence no cache is being saved.`\n\n`publish-pub` only uses Node.js to execute `scripts/prepare-publish.mjs`\n(zero `pnpm install` runs in that job), so enabling `cache: pnpm` caused\n`actions/setup-node` to fail at cleanup when no pnpm store directory\nexisted.\n\n## Changes\n- **`.github/workflows/release.yml` (`publish-pub`):**\n- Removed the unused `pnpm/action-setup@v4` step and `cache: pnpm`\noption under `actions/setup-node@v4`.\n- Added `git checkout -- analysis_options.yaml 2>/dev/null || true`\nafter `flutter pub get` so Flutter 3.50+'s automatic\n`analysis_options.yaml` update does not trigger a dirty-working-tree\nwarning during `dart pub publish --force`.\n\n## Verification\n- [x] Verified `v0.2.0` packages are already published on both npm and\n`pub.dev` (no re-tag needed).\n- [x] CI `verify` workflow passes on this PR.",
+        "tree": {
+          "sha": "6db2a778a12bc8e82a3773bec73b2cbd08cc5a84",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/trees/6db2a778a12bc8e82a3773bec73b2cbd08cc5a84"
+        },
+        "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/commits/5c9778f74e1e69a3dcae640cefc106a7e4f77490",
+        "verification": {
+          "payload": "tree 6db2a778a12bc8e82a3773bec73b2cbd08cc5a84\nparent d65e6c223e268b23392c9a09e3f0a3a60faff8bf\nauthor Aditya <janduaditay@gmail.com> 1795026280 +0530\ncommitter GitHub <noreply@github.com> 1795026280 +0530\n\nci(release): remove unused pnpm cache from pub.dev release job (#9)\n\n## Summary\nFixes a post-job cache validation failure in the `publish-pub` (`Publish\nDart packages to pub.dev (OIDC)`) workflow job so future tag-triggered\nreleases complete cleanly with a green status.\n\n## Root Cause\nDuring the `v0.2.0` release, both `trpc_dart` and `trpc_flutter`\nuploaded to `pub.dev` successfully, but `Post Setup Node.js` failed\nwith:\n`Error: Path Validation Error: Path(s) specified in the action for\ncaching do(es) not exist, hence no cache is being saved.`\n\n`publish-pub` only uses Node.js to execute `scripts/prepare-publish.mjs`\n(zero `pnpm install` runs in that job), so enabling `cache: pnpm` caused\n`actions/setup-node` to fail at cleanup when no pnpm store directory\nexisted.\n\n## Changes\n- **`.github/workflows/release.yml` (`publish-pub`):**\n- Removed the unused `pnpm/action-setup@v4` step and `cache: pnpm`\noption under `actions/setup-node@v4`.\n- Added `git checkout -- analysis_options.yaml 2>/dev/null || true`\nafter `flutter pub get` so Flutter 3.50+'s automatic\n`analysis_options.yaml` update does not trigger a dirty-working-tree\nwarning during `dart pub publish --force`.\n\n## Verification\n- [x] Verified `v0.2.0` packages are already published on both npm and\n`pub.dev` (no re-tag needed).\n- [x] CI `verify` workflow passes on this PR.",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq/e1oCRC1aQ7uu5UhlAAAgnwQAJM3jVboEOw25KVPiXAHSK3T\nt5GQ2hnpkBgX42Bu1oLLThxvbuJ/g1dOorJuSszqENirkOvkEImHOYwFP0GoOZXp\nMhG2GPVE2PGgbxRc4y+ftUzDFDVXWQhXu4l10R6lNZ2yQsE5pTSa/KlMJYAQ197P\n5izhskCtyOJq43sB1iwRNpACf4yX4bQ/sbIzdFCh+mnHkV0DGOL/+HK801inTUED\nIO4RH9XugbmbVcqcu6U9psqccxWMx007ieNC+TL5PH81iZpZWGLf4KjSxA6+BK+M\nQ6Sb+bAVPpiIRZJWlYFMlI2SwY5XO1sjUwOfAcGGGdIJcp10/9mAeuFKjcqwkTTk\njRxrinZHCmfT8qdwdGfzS6kVH6o2bsxZcpA/Oxqseg1HvCfCBVs8eweQObITFP01\n6xh/WMg3fvpfDe5fWln5Ss2jUm5RX4hjzzOPrDQaBrex3B39brtGylzbMM0RakDb\nMlARHAYs1BHrdIt/bKmJsq9sgTElUFZv53Ocfoxh+nu8xLg1Av+mZXQ+klwnb5Jq\nY6ip5M+Loi02elSCQ9+20G91Hm3Apw26rfq1oN1ZaDz3QZNeuEBWs3nKhI+nrg5J\nlW8UiB26i6XXzu4FDGr/PU41ul8nOHnh9G9Yg6FI5Krs72mzxPouzV3D6g9byNHq\nH21uIcyLcGU/hoE5HqIY\n=Z1v3\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-18T18:24:40Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/5c9778f74e1e69a3dcae640cefc106a7e4f77490",
+      "node_id": "C_kwDOVvA33NoAKDVjOTc3OGY3NGUxZTY5YTNkY2FlNjQwY2VmYzEwNmE3ZTRmNzc0OTA",
+      "parents": [
+        {
+          "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/d65e6c223e268b23392c9a09e3f0a3a60faff8bf",
+          "sha": "d65e6c223e268b23392c9a09e3f0a3a60faff8bf",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/d65e6c223e268b23392c9a09e3f0a3a60faff8bf"
+        }
+      ],
+      "sha": "5c9778f74e1e69a3dcae640cefc106a7e4f77490",
+      "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/5c9778f74e1e69a3dcae640cefc106a7e4f77490"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/169387974?v=4",
+        "events_url": "https://api.github.com/users/AdityaJandu/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AdityaJandu/followers",
+        "following_url": "https://api.github.com/users/AdityaJandu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AdityaJandu/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AdityaJandu",
+        "id": 169387974,
+        "login": "AdityaJandu",
+        "node_id": "U_kgDOChinxg",
+        "organizations_url": "https://api.github.com/users/AdityaJandu/orgs",
+        "received_events_url": "https://api.github.com/users/AdityaJandu/received_events",
+        "repos_url": "https://api.github.com/users/AdityaJandu/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AdityaJandu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AdityaJandu/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AdityaJandu",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/d65e6c223e268b23392c9a09e3f0a3a60faff8bf/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-18T18:10:24Z",
+          "email": "janduaditay@gmail.com",
+          "name": "Aditya"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-18T18:10:24Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "feat(release): v0.2.0 real-time SSE and WebSocket subscriptions (#8)\n\n## Summary\n\nMilestone **v0.2.0 — Real-time subscriptions & streaming**. Adds\nwire-compatible tRPC v11 subscription transports (SSE + WebSocket), a\nreconnecting link pipeline with `tracked()` resume, generated\n`.subscribe()` bindings, and a Flutter reactive bridge. All six packages\nmove to `0.2.0` in lockstep.\n\nThis PR also closes the four gaps left by the initial implementation and\nfixes every defect surfaced in a full release audit (details below).\n\n## What's new\n\n- **`HttpSubscriptionLink`** — SSE transport compatible with tRPC\n`httpSubscriptionLink`: `connected`/`ping`/`restore-id` keep-alives,\n`serialized-error` → typed `RpcException`, clean `return` completion,\n`Last-Event-ID` resume. New: `idleTimeout` aborts and reconnects a\nsilent (half-open) stream, resetting on every frame/comment/`:ping`; the\nserver `retry:` hint floors the next reconnect delay.\n- **`WsSubscriptionLink`** — multiplexes N subscriptions over one socket\n(`applyWSSHandler`-compatible): `subscription`/`subscription.stop`,\n`reconnect` notifications, dynamic `connectionParams`. Unwraps\n`tracked()` envelopes by the authoritative `result.id`, leaving domain\n`{id, data}` objects intact.\n- **`SplitLink`** — routes query/mutation to the unary link and\nsubscriptions to a stream link (custom predicate override).\n- **Reconnect engine** (`RpcLinkChain.invokeStream`) — retryable\nfailures re-run the whole chain after exponential backoff + jitter\n(fresh headers, single-flight auth refresh, latest tracked id resume);\nnon-retryable 4xx terminate; `onReconnect(attempt, error)` fires before\neach scheduled reconnect.\n- **Generator** — emits `Stream<T> subscribe(...)` with zero-cast\n`RpcJson` decoding; extractor unwraps async generators, `tracked()`, and\nobservables, and records `supportsLastEventId` IR metadata.\n- **`trpc_flutter`** — `RpcSubscriptionController<T>` /\n`RpcSubscriptionState<T>` `ValueListenable` with bounded history,\n`connecting → active → reconnecting → active` lifecycle (preserving\n`data`/`history`/`lastEventId`), and query-cache prefix invalidation on\nincoming events.\n- **Showcase** — Fastify example serves live SSE + WebSocket streams;\nFlutter app renders them with reconnect status.\n\n## Audit fixes included\n\n- **Gap 1:** SSE idle/heartbeat timeout + `retry:` delay hint (plus a\nlatent crash where comment-only `:ping` frames hit `RpcJson.parse('')`).\n- **Gap 2:** `reconnecting` status wired end-to-end via\n`RpcSubscriptionOptions.onReconnect`.\n- **Gap 3:** WS `tracked()` unwrapping no longer corrupts domain objects\nthat happen to carry `{id, data}` fields (verified against\n`@trpc/server@11.28.0` wire shape).\n- **Gap 4:** all 11 v0.2.0 tracker checkboxes checked.\n- Formatting regressions (`emit.ts`, example `server.ts`), dead\n`activityChannel`, stale IR generator stamp `0.1.0 → 0.2.0`, dangling\nlibrary doc comment in `ws_transport.dart` (pana 150 → 160), doc\nsnippet/signature corrections, and two `dart doc` reference warnings.\n\n## Verification\n\n| Gate | Result |\n| --- | --- |\n| `pnpm -r typecheck` | PASS — 5 packages, 0 errors |\n| `pnpm -r build` | PASS — 4 packages |\n| `pnpm -r test` | PASS — core 4, adapter 42, generator 24 (70 unit) |\n| `pnpm run test:e2e` | PASS — 24 tests (live SSE ticks, `tracked()`\nresume, multiplexed WS) |\n| trpc_dart format / analyze / test / doc | PASS — 0 fmt, 0 issues,\n**120 tests**, doc 0/0 |\n| trpc_flutter format / analyze / test / doc | PASS — 0 fmt, 0 issues,\n**9 tests**, doc 0/0 |\n| flutter-app format / analyze / test | PASS — 0 fmt, 0 issues, **8\ntests** |\n| `rpc-dart check` (example) | PASS — zero byte drift, stamped 0.2.0 |\n| `pnpm run audit:release` | PASS — **7/7**, clean prepare/restore\nround-trip |\n| pana | trpc_dart **160/160** verified; trpc_flutter code lint-free\n(see note) |\n\n**231 tests passing** (94 TS + 137 Dart); 12 new TDD tests + 1 extended\nwidget test. Invariants hold: zero `any` in TypeScript, zero `as` casts\nin generated Dart, tsconfig-independent extraction.\n\n**pana note:** trpc_dart scored 160/160 locally. trpc_flutter's code is\nlint-free (`dart analyze --fatal-infos --fatal-warnings` 0 issues, `dart\ndoc` 0 warnings) with conventions 30/30, documentation 20/20, platform\n20/20, dependencies 40/40; its only local deduction is the pre-publish\n\"path dependencies\" warning, since hosted `trpc_dart: ^0.2.0` resolves\nonly after trpc_dart publishes. The release workflow publishes trpc_dart\nfirst, so trpc_flutter reaches 160/160 on pub.dev post-publish.\n\n## Release notes\n\n- All six manifests at `0.2.0`; `GENERATOR_VERSION = '0.2.0'`; no stale\n`^0.1.x` install snippets; every package README uses absolute GitHub\nURLs.\n- **No `v0.2.0` tag yet** — merge this PR into `main` first, then tag to\ntrigger the release workflow (publishes trpc_dart → waits for CDN →\ntrpc_flutter).\n- Known benign third-party warning: Fastify `FSTDEP022` originates\ninside `@trpc/server`'s plugin (the example already uses the correct\n`routerOptions` form); fails no gate.\n\n## Test plan\n\n- [x] `pnpm -r typecheck && pnpm -r build && pnpm -r test`\n- [x] `pnpm run test:e2e` (live SSE + WebSocket conformance)\n- [x] Dart format / analyze / test / doc for trpc_dart, trpc_flutter,\nand the Flutter example\n- [x] `rpc-dart check` zero byte drift; `pnpm run audit:release` 7/7\n- [x] pana trpc_dart 160/160\n- [x] After merge + tag: confirm trpc_flutter pana 160/160 on pub.dev\nonce trpc_dart 0.2.0 propagates",
+        "tree": {
+          "sha": "8becfa646367cd38bcc3ba9c7b3298327bfa5dd6",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/trees/8becfa646367cd38bcc3ba9c7b3298327bfa5dd6"
+        },
+        "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/commits/d65e6c223e268b23392c9a09e3f0a3a60faff8bf",
+        "verification": {
+          "payload": "tree 8becfa646367cd38bcc3ba9c7b3298327bfa5dd6\nparent 70c3fab3417b58e2db8df77eea9dcb0d37a7afa0\nauthor Aditya <janduaditay@gmail.com> 1795025424 +0530\ncommitter GitHub <noreply@github.com> 1795025424 +0530\n\nfeat(release): v0.2.0 real-time SSE and WebSocket subscriptions (#8)\n\n## Summary\n\nMilestone **v0.2.0 — Real-time subscriptions & streaming**. Adds\nwire-compatible tRPC v11 subscription transports (SSE + WebSocket), a\nreconnecting link pipeline with `tracked()` resume, generated\n`.subscribe()` bindings, and a Flutter reactive bridge. All six packages\nmove to `0.2.0` in lockstep.\n\nThis PR also closes the four gaps left by the initial implementation and\nfixes every defect surfaced in a full release audit (details below).\n\n## What's new\n\n- **`HttpSubscriptionLink`** — SSE transport compatible with tRPC\n`httpSubscriptionLink`: `connected`/`ping`/`restore-id` keep-alives,\n`serialized-error` → typed `RpcException`, clean `return` completion,\n`Last-Event-ID` resume. New: `idleTimeout` aborts and reconnects a\nsilent (half-open) stream, resetting on every frame/comment/`:ping`; the\nserver `retry:` hint floors the next reconnect delay.\n- **`WsSubscriptionLink`** — multiplexes N subscriptions over one socket\n(`applyWSSHandler`-compatible): `subscription`/`subscription.stop`,\n`reconnect` notifications, dynamic `connectionParams`. Unwraps\n`tracked()` envelopes by the authoritative `result.id`, leaving domain\n`{id, data}` objects intact.\n- **`SplitLink`** — routes query/mutation to the unary link and\nsubscriptions to a stream link (custom predicate override).\n- **Reconnect engine** (`RpcLinkChain.invokeStream`) — retryable\nfailures re-run the whole chain after exponential backoff + jitter\n(fresh headers, single-flight auth refresh, latest tracked id resume);\nnon-retryable 4xx terminate; `onReconnect(attempt, error)` fires before\neach scheduled reconnect.\n- **Generator** — emits `Stream<T> subscribe(...)` with zero-cast\n`RpcJson` decoding; extractor unwraps async generators, `tracked()`, and\nobservables, and records `supportsLastEventId` IR metadata.\n- **`trpc_flutter`** — `RpcSubscriptionController<T>` /\n`RpcSubscriptionState<T>` `ValueListenable` with bounded history,\n`connecting → active → reconnecting → active` lifecycle (preserving\n`data`/`history`/`lastEventId`), and query-cache prefix invalidation on\nincoming events.\n- **Showcase** — Fastify example serves live SSE + WebSocket streams;\nFlutter app renders them with reconnect status.\n\n## Audit fixes included\n\n- **Gap 1:** SSE idle/heartbeat timeout + `retry:` delay hint (plus a\nlatent crash where comment-only `:ping` frames hit `RpcJson.parse('')`).\n- **Gap 2:** `reconnecting` status wired end-to-end via\n`RpcSubscriptionOptions.onReconnect`.\n- **Gap 3:** WS `tracked()` unwrapping no longer corrupts domain objects\nthat happen to carry `{id, data}` fields (verified against\n`@trpc/server@11.28.0` wire shape).\n- **Gap 4:** all 11 v0.2.0 tracker checkboxes checked.\n- Formatting regressions (`emit.ts`, example `server.ts`), dead\n`activityChannel`, stale IR generator stamp `0.1.0 → 0.2.0`, dangling\nlibrary doc comment in `ws_transport.dart` (pana 150 → 160), doc\nsnippet/signature corrections, and two `dart doc` reference warnings.\n\n## Verification\n\n| Gate | Result |\n| --- | --- |\n| `pnpm -r typecheck` | PASS — 5 packages, 0 errors |\n| `pnpm -r build` | PASS — 4 packages |\n| `pnpm -r test` | PASS — core 4, adapter 42, generator 24 (70 unit) |\n| `pnpm run test:e2e` | PASS — 24 tests (live SSE ticks, `tracked()`\nresume, multiplexed WS) |\n| trpc_dart format / analyze / test / doc | PASS — 0 fmt, 0 issues,\n**120 tests**, doc 0/0 |\n| trpc_flutter format / analyze / test / doc | PASS — 0 fmt, 0 issues,\n**9 tests**, doc 0/0 |\n| flutter-app format / analyze / test | PASS — 0 fmt, 0 issues, **8\ntests** |\n| `rpc-dart check` (example) | PASS — zero byte drift, stamped 0.2.0 |\n| `pnpm run audit:release` | PASS — **7/7**, clean prepare/restore\nround-trip |\n| pana | trpc_dart **160/160** verified; trpc_flutter code lint-free\n(see note) |\n\n**231 tests passing** (94 TS + 137 Dart); 12 new TDD tests + 1 extended\nwidget test. Invariants hold: zero `any` in TypeScript, zero `as` casts\nin generated Dart, tsconfig-independent extraction.\n\n**pana note:** trpc_dart scored 160/160 locally. trpc_flutter's code is\nlint-free (`dart analyze --fatal-infos --fatal-warnings` 0 issues, `dart\ndoc` 0 warnings) with conventions 30/30, documentation 20/20, platform\n20/20, dependencies 40/40; its only local deduction is the pre-publish\n\"path dependencies\" warning, since hosted `trpc_dart: ^0.2.0` resolves\nonly after trpc_dart publishes. The release workflow publishes trpc_dart\nfirst, so trpc_flutter reaches 160/160 on pub.dev post-publish.\n\n## Release notes\n\n- All six manifests at `0.2.0`; `GENERATOR_VERSION = '0.2.0'`; no stale\n`^0.1.x` install snippets; every package README uses absolute GitHub\nURLs.\n- **No `v0.2.0` tag yet** — merge this PR into `main` first, then tag to\ntrigger the release workflow (publishes trpc_dart → waits for CDN →\ntrpc_flutter).\n- Known benign third-party warning: Fastify `FSTDEP022` originates\ninside `@trpc/server`'s plugin (the example already uses the correct\n`routerOptions` form); fails no gate.\n\n## Test plan\n\n- [x] `pnpm -r typecheck && pnpm -r build && pnpm -r test`\n- [x] `pnpm run test:e2e` (live SSE + WebSocket conformance)\n- [x] Dart format / analyze / test / doc for trpc_dart, trpc_flutter,\nand the Flutter example\n- [x] `rpc-dart check` zero byte drift; `pnpm run audit:release` 7/7\n- [x] pana trpc_dart 160/160\n- [x] After merge + tag: confirm trpc_flutter pana 160/160 on pub.dev\nonce trpc_dart 0.2.0 propagates",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq/eoQCRC1aQ7uu5UhlAAAstAQAJ8y9mWmGiYKZuBPbExs34xe\nfH1hLQYc7tfTzoL0cDUEnntwF2+XVPU+aM4bfjuHmWq/+5NjCWP/M5LPbvkR3iti\nuWpTpybn32XJn/KiG7t7QolniRrdiKsV8NBSaEISWHzvpD0iuwVPWO69Y0VhwR+f\n5qB9pDniFw77VtO7+zGqrZWoklHnmjNHNS3xOgN3PI4qSblHFcWREUp78Tn5e8WF\n1JgsCsllyUeJjOnmExDHJbiVtvCdihiGxN6Q0SU5UvpazW2XNBHHLJmFTnaQiL70\nhALiRf9emxw8TnM5a30XNSfj3UmMTvS4KGvmeCtddh7r6qpsNwOnpBYkAM6Lhc/q\n/I5USlwQk7MYb12RBdkOA9q1n+0vfJmuPlMVzMvSDgGdJZaM7rGL18Sbu+5Zg+Ei\nhIPWftCL86cp5DAjw1ZQA4UfGYrc2MVC0QARunUVFYWVs97TymgZaN6s+XgZrxBn\n4t/qlv+1w50koWM80TLSvK/1pp92Ru1dDlZq+YZ5en7jQ21FDFSf4Tygwe7K7D0G\nW+JR+yHrCErafC+iWJdwBZ/HOlcELFRzuyrVSf/IQYqDYViZbBUltRnAkjsKA6zN\nS7trT8xk6BmB09aYAK4iYqL2v0d5UYSAFpcYpKgzqiNt+AWLW/6uMK8A+/tHEGp8\nQExFc1otkNe9fq3dEsE/\n=AfC5\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-18T18:10:25Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/d65e6c223e268b23392c9a09e3f0a3a60faff8bf",
+      "node_id": "C_kwDOVvA33NoAKGQ2NWU2YzIyM2UyNjhiMjMzOTJjOWEwOWUzZjBhM2E2MGZhZmY4YmY",
+      "parents": [
+        {
+          "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/70c3fab3417b58e2db8df77eea9dcb0d37a7afa0",
+          "sha": "70c3fab3417b58e2db8df77eea9dcb0d37a7afa0",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/70c3fab3417b58e2db8df77eea9dcb0d37a7afa0"
+        }
+      ],
+      "sha": "d65e6c223e268b23392c9a09e3f0a3a60faff8bf",
+      "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/d65e6c223e268b23392c9a09e3f0a3a60faff8bf"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/169387974?v=4",
+        "events_url": "https://api.github.com/users/AdityaJandu/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AdityaJandu/followers",
+        "following_url": "https://api.github.com/users/AdityaJandu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AdityaJandu/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AdityaJandu",
+        "id": 169387974,
+        "login": "AdityaJandu",
+        "node_id": "U_kgDOChinxg",
+        "organizations_url": "https://api.github.com/users/AdityaJandu/orgs",
+        "received_events_url": "https://api.github.com/users/AdityaJandu/received_events",
+        "repos_url": "https://api.github.com/users/AdityaJandu/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AdityaJandu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AdityaJandu/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AdityaJandu",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/70c3fab3417b58e2db8df77eea9dcb0d37a7afa0/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-15T20:47:43Z",
+          "email": "janduaditay@gmail.com",
+          "name": "Aditya"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-15T20:47:43Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "chore(release): v0.1.4 with tsconfig-independent NodeNext extraction (#7)\n\n## Summary\n\nLockstep release of all 6 packages to **0.1.4** so npm/pub users\nimmediately get the `tsconfig`-independence and `NodeNext` extractor\nfixes from PR #6. Bumps every `package.json` / `pubspec.yaml`\n(`trpc_dart: ^0.1.4` constraint in `trpc_flutter`), the\n`GENERATOR_VERSION` stamp in `emit.ts`, install constraints in the root\nREADME / docs / dart package READMEs (`^0.1.3` → `^0.1.4`), and adds a\n`## 0.1.4` section to all six CHANGELOGs.\n\nTwo release-infrastructure fixes were required to make this release's\nown gates satisfiable (RED→GREEN, shipped in this PR):\n\n1. **`rpc-dart generate` is now dart-format-aware** — it runs `dart\nformat` over the emitted tree when a Dart SDK is available and records\npost-format content hashes. Previously `check`'s byte-level manifest\nverification and a `dart format --set-exit-if-changed` gate were\nmutually unsatisfiable on generated trees (formatting after generate =\nhash drift). Best-effort by design: with no Dart SDK the raw emitter\nbytes stay, still self-consistent. Two new e2e tests pin this.\n2. **Release tooling is version-agnostic** — `audit-release.mjs` and\n`prepare-publish.mjs` now derive the release version from the lockstep\nsource of truth (`core/package.json` / `trpc_flutter/pubspec.yaml`)\ninstead of hardcoded `0.1.3` strings, so future version bumps don't\nrequire editing release scripts.\n\n## Test evidence\n\n- [x] Failing test written first and watched failing (RED) — both new\n`generate output is dart-format stable` e2e tests failed pre-fix (format\ndrift + invalid `--quiet` flag caught in the process)\n- [x] Minimal implementation (GREEN) — format-after-write in\n`generate.ts` with post-format hash recomputation; manifest written last\n- [x] Refactor pass done (REFACTOR) — write loop split into code-files →\nformat → manifest-last ordering\n- [x] `pnpm -r typecheck && pnpm -r build && pnpm -r test` green (4 core\n+ 37 adapter + 20 generator + 23 cli)\n- [x] Dart suites + `dart analyze --fatal-infos --fatal-warnings` green\n— trpc_dart 83 + trpc_flutter 2 tests, `dart doc` clean, `dart format\n--set-exit-if-changed` clean on both packages AND `examples/flutter-app`\n(19 files, 0 changed)\n- [x] `pnpm run audit:release` green — 7/7 PASS at 0.1.4, example\nbindings regenerated + stamped 0.1.4, `rpc-dart check` exact\n\n## Docs\n\n- [x] `docs/` updated when behavior changed — install constraints bumped\nin `docs/getting-started/installation.md`; no behavioral doc claims\nchanged\n- [x] Generated-code consumers considered (goldens refreshed via `-u`\nwhen emission changed) — generator goldens refreshed via `vitest run\n-u`; example client regenerated via `generate --force` (contract hash\nunchanged, stamps now 0.1.4)",
+        "tree": {
+          "sha": "686bee2e942ccc2fe1073f193f1a375b553dac0b",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/trees/686bee2e942ccc2fe1073f193f1a375b553dac0b"
+        },
+        "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/commits/70c3fab3417b58e2db8df77eea9dcb0d37a7afa0",
+        "verification": {
+          "payload": "tree 686bee2e942ccc2fe1073f193f1a375b553dac0b\nparent a37f32e17eada5122aa47375f72ed0eeabee51a6\nauthor Aditya <janduaditay@gmail.com> 1794775663 +0530\ncommitter GitHub <noreply@github.com> 1794775663 +0530\n\nchore(release): v0.1.4 with tsconfig-independent NodeNext extraction (#7)\n\n## Summary\n\nLockstep release of all 6 packages to **0.1.4** so npm/pub users\nimmediately get the `tsconfig`-independence and `NodeNext` extractor\nfixes from PR #6. Bumps every `package.json` / `pubspec.yaml`\n(`trpc_dart: ^0.1.4` constraint in `trpc_flutter`), the\n`GENERATOR_VERSION` stamp in `emit.ts`, install constraints in the root\nREADME / docs / dart package READMEs (`^0.1.3` → `^0.1.4`), and adds a\n`## 0.1.4` section to all six CHANGELOGs.\n\nTwo release-infrastructure fixes were required to make this release's\nown gates satisfiable (RED→GREEN, shipped in this PR):\n\n1. **`rpc-dart generate` is now dart-format-aware** — it runs `dart\nformat` over the emitted tree when a Dart SDK is available and records\npost-format content hashes. Previously `check`'s byte-level manifest\nverification and a `dart format --set-exit-if-changed` gate were\nmutually unsatisfiable on generated trees (formatting after generate =\nhash drift). Best-effort by design: with no Dart SDK the raw emitter\nbytes stay, still self-consistent. Two new e2e tests pin this.\n2. **Release tooling is version-agnostic** — `audit-release.mjs` and\n`prepare-publish.mjs` now derive the release version from the lockstep\nsource of truth (`core/package.json` / `trpc_flutter/pubspec.yaml`)\ninstead of hardcoded `0.1.3` strings, so future version bumps don't\nrequire editing release scripts.\n\n## Test evidence\n\n- [x] Failing test written first and watched failing (RED) — both new\n`generate output is dart-format stable` e2e tests failed pre-fix (format\ndrift + invalid `--quiet` flag caught in the process)\n- [x] Minimal implementation (GREEN) — format-after-write in\n`generate.ts` with post-format hash recomputation; manifest written last\n- [x] Refactor pass done (REFACTOR) — write loop split into code-files →\nformat → manifest-last ordering\n- [x] `pnpm -r typecheck && pnpm -r build && pnpm -r test` green (4 core\n+ 37 adapter + 20 generator + 23 cli)\n- [x] Dart suites + `dart analyze --fatal-infos --fatal-warnings` green\n— trpc_dart 83 + trpc_flutter 2 tests, `dart doc` clean, `dart format\n--set-exit-if-changed` clean on both packages AND `examples/flutter-app`\n(19 files, 0 changed)\n- [x] `pnpm run audit:release` green — 7/7 PASS at 0.1.4, example\nbindings regenerated + stamped 0.1.4, `rpc-dart check` exact\n\n## Docs\n\n- [x] `docs/` updated when behavior changed — install constraints bumped\nin `docs/getting-started/installation.md`; no behavioral doc claims\nchanged\n- [x] Generated-code consumers considered (goldens refreshed via `-u`\nwhen emission changed) — generator goldens refreshed via `vitest run\n-u`; example client regenerated via `generate --force` (contract hash\nunchanged, stamps now 0.1.4)",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq+hpvCRC1aQ7uu5UhlAAAyf4QAF0dx1RL6AphJ9BU+ytPggFY\n60uwRQ9OdW1BhZmZYuXbSayKkVHHu/ag1hkMeo0R9iaDF2DmBB+pOoJchDiV5df0\nI2POYk6DCmeAH3ySf7aOjKneGYdhhrEfjk6clifAshJE9GIaE+WCBJks/K5ogJlX\n8O13mZmanmGXuPUG0ZXd5JwUx4fMjVal8hrlRxlJmulKQ3zmUPEPAQCerm2TRqsw\nCun+6B+UsyRyN5lvZz06ER3yIDtg3PB5MXN+EEhqJTH/fxdx0WCaxH9RHi+B2kjF\naesWJLzdPzaiqLVZER0h7cLxdanlPmD/5z7bVsnRC41U4aiydabcsgX55r2uiy6A\nQOrU39HP3MIlMOZ3/DRCUpJY9E4Ivu7AxeCDoKG1EFgqqiC+dMBgZhsUhMJVOCrP\nYh8gLsg5YYiYwU2sczAbP/3CwGdDoseo0gvFuGYX4r5vcncREY7Q4JJtItL3O+DC\naA5nK90LnK9feKnvd7IWBNAMy1AWKlwxeaBhHte0skkZdw5qA7YfoBNFv3BxT7mp\n0TSXuWUQfMe10oePiEICjzptgqpYBDfwkSZo5j62O5774ipz8E8dnZCLYP9yErKJ\n11OfRvJk2ST6t/sqANRWIAjaGtq/N75sEr9tJPYIPoaqSS3TatPOCI5JsLSInOkd\ntdNzxW6IAdKoCxATejmY\n=JCe+\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-15T20:47:43Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/70c3fab3417b58e2db8df77eea9dcb0d37a7afa0",
+      "node_id": "C_kwDOVvA33NoAKDcwYzNmYWIzNDE3YjU4ZTJkYjhkZjc3ZWVhOWRjYjBkMzdhN2FmYTA",
+      "parents": [
+        {
+          "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/a37f32e17eada5122aa47375f72ed0eeabee51a6",
+          "sha": "a37f32e17eada5122aa47375f72ed0eeabee51a6",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/a37f32e17eada5122aa47375f72ed0eeabee51a6"
+        }
+      ],
+      "sha": "70c3fab3417b58e2db8df77eea9dcb0d37a7afa0",
+      "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/70c3fab3417b58e2db8df77eea9dcb0d37a7afa0"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/169387974?v=4",
+        "events_url": "https://api.github.com/users/AdityaJandu/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AdityaJandu/followers",
+        "following_url": "https://api.github.com/users/AdityaJandu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AdityaJandu/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AdityaJandu",
+        "id": 169387974,
+        "login": "AdityaJandu",
+        "node_id": "U_kgDOChinxg",
+        "organizations_url": "https://api.github.com/users/AdityaJandu/orgs",
+        "received_events_url": "https://api.github.com/users/AdityaJandu/received_events",
+        "repos_url": "https://api.github.com/users/AdityaJandu/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AdityaJandu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AdityaJandu/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AdityaJandu",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/a37f32e17eada5122aa47375f72ed0eeabee51a6/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-15T20:30:36Z",
+          "email": "janduaditay@gmail.com",
+          "name": "Aditya"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-15T20:30:36Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "feat(examples): full-stack showcase UI, plain-node TS server, NodeNext extractor support (#6)\n\n## Summary\n\nUpgrades the two examples to a fuller, real-world showcase and fixes the\nextractor gap they exposed. `examples/flutter-app` gets a monochrome\nshowcase UI (cache-backed `ValueListenable` queries, cursor pagination,\nPATCH semantics via `RpcNull`/`RpcPresent`, sealed-union rendering) plus\nits committed `flutter create` scaffolding so it runs out of the box\nwith real README instructions. `examples/trpc-fastify` now runs with\nplain `node src/server.ts` (built-in type stripping, Node >= 23.6):\n`.ts` import extensions, `NodeNext` tsconfig, hardened startup (port\nvalidation, Fastify 5 `routerOptions`, `import.meta.url`\ndirect-execution detection). `UPCOMING_TASKS.md` reflects v0.1.0–v0.1.3\nas shipped and expands the v0.2.0 subscription plan.\n\nThe `NodeNext` tsconfig exposed a genuine extractor bug: the harness\nimported the entry extensionless, which is TS5097-illegal under\nnode16/nodenext — so `rpc-dart check`/`generate` failed on any NodeNext\nproject. Fixed in the second commit (`entryImportPath` now emits the\nTS-standard `.js` specifier for node16/nodenext, driven by the parsed\ntsconfig) with RED→GREEN tests including a new `nodenext` e2e fixture\nreproducing the exact failure.\n\n## Test evidence\n\n- [x] Failing test written first and watched failing (RED) —\n`harness.test.ts` integration test reproduced the exact `RPCDART0105` /\nTS5097 failure before the fix\n- [x] Minimal implementation (GREEN) — `entryImportPath`\nresolution-aware specifier; all 3 harness tests pass\n- [x] Refactor pass done (REFACTOR) — `extract.ts` reordered so the\ntsconfig is parsed before harness construction; no further\nsimplification needed\n- [x] `pnpm -r typecheck && pnpm -r build && pnpm -r test` green (21/21\nCLI+adapter tests)\n- [x] Dart suites + `dart analyze --fatal-infos --fatal-warnings` green\n(`test:dart` all pass; `flutter analyze` clean on the example, 6/6\n`showcase_test.dart`)\n- [x] `pnpm run audit:release` green — all 7 gates PASS (it caught the\nNodeNext failure pre-fix)\n\nAlso verified directly on the example: `tsc --noEmit` clean, `rpc-dart\ncheck` reports up-to-date bindings via the real `bin/rpc-dart.js` CLI,\n`flutter test` 6/6.\n\n## Docs\n\n- [ ] `docs/` updated when behavior changed — no doc changes needed:\nnothing documented a `bundler` resolution requirement, and generated\noutput is unchanged\n- [x] Generated-code consumers considered (goldens refreshed via `-u`\nwhen emission changed) — emission unchanged (same entry file, same\ncontract hash); `rpc-dart check` confirms bindings are up to date",
+        "tree": {
+          "sha": "daef9c3c408432d2ef22cbff30b339bb8b394588",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/trees/daef9c3c408432d2ef22cbff30b339bb8b394588"
+        },
+        "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/commits/a37f32e17eada5122aa47375f72ed0eeabee51a6",
+        "verification": {
+          "payload": "tree daef9c3c408432d2ef22cbff30b339bb8b394588\nparent 622b13c544923e48b2fb49f8fc7950e9ebe553ad\nauthor Aditya <janduaditay@gmail.com> 1794774636 +0530\ncommitter GitHub <noreply@github.com> 1794774636 +0530\n\nfeat(examples): full-stack showcase UI, plain-node TS server, NodeNext extractor support (#6)\n\n## Summary\n\nUpgrades the two examples to a fuller, real-world showcase and fixes the\nextractor gap they exposed. `examples/flutter-app` gets a monochrome\nshowcase UI (cache-backed `ValueListenable` queries, cursor pagination,\nPATCH semantics via `RpcNull`/`RpcPresent`, sealed-union rendering) plus\nits committed `flutter create` scaffolding so it runs out of the box\nwith real README instructions. `examples/trpc-fastify` now runs with\nplain `node src/server.ts` (built-in type stripping, Node >= 23.6):\n`.ts` import extensions, `NodeNext` tsconfig, hardened startup (port\nvalidation, Fastify 5 `routerOptions`, `import.meta.url`\ndirect-execution detection). `UPCOMING_TASKS.md` reflects v0.1.0–v0.1.3\nas shipped and expands the v0.2.0 subscription plan.\n\nThe `NodeNext` tsconfig exposed a genuine extractor bug: the harness\nimported the entry extensionless, which is TS5097-illegal under\nnode16/nodenext — so `rpc-dart check`/`generate` failed on any NodeNext\nproject. Fixed in the second commit (`entryImportPath` now emits the\nTS-standard `.js` specifier for node16/nodenext, driven by the parsed\ntsconfig) with RED→GREEN tests including a new `nodenext` e2e fixture\nreproducing the exact failure.\n\n## Test evidence\n\n- [x] Failing test written first and watched failing (RED) —\n`harness.test.ts` integration test reproduced the exact `RPCDART0105` /\nTS5097 failure before the fix\n- [x] Minimal implementation (GREEN) — `entryImportPath`\nresolution-aware specifier; all 3 harness tests pass\n- [x] Refactor pass done (REFACTOR) — `extract.ts` reordered so the\ntsconfig is parsed before harness construction; no further\nsimplification needed\n- [x] `pnpm -r typecheck && pnpm -r build && pnpm -r test` green (21/21\nCLI+adapter tests)\n- [x] Dart suites + `dart analyze --fatal-infos --fatal-warnings` green\n(`test:dart` all pass; `flutter analyze` clean on the example, 6/6\n`showcase_test.dart`)\n- [x] `pnpm run audit:release` green — all 7 gates PASS (it caught the\nNodeNext failure pre-fix)\n\nAlso verified directly on the example: `tsc --noEmit` clean, `rpc-dart\ncheck` reports up-to-date bindings via the real `bin/rpc-dart.js` CLI,\n`flutter test` 6/6.\n\n## Docs\n\n- [ ] `docs/` updated when behavior changed — no doc changes needed:\nnothing documented a `bundler` resolution requirement, and generated\noutput is unchanged\n- [x] Generated-code consumers considered (goldens refreshed via `-u`\nwhen emission changed) — emission unchanged (same entry file, same\ncontract hash); `rpc-dart check` confirms bindings are up to date",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq+hZsCRC1aQ7uu5UhlAAAtWwQAELH3OgBtawFpYEcc/lb5jzO\n6oi7ndMcSN6RC1NK1GbbJZ0PBJgzvg7/wmDkaP38rTGldEMNg7afy+GEPtClAm3p\nigQT0ZAScFh+16sivQ2Y6lNn5WPQEkvZVGCWiXf5T+6Qv8fOQAlrhwcKx8hWPs/T\nryxTog/KUQCm6pfzHL1gkO37Uo3r4CyBK98Geb1OhNI88A88/TcG+Xn6d53BNuTz\nfo1N9UX2XOIxDWxvIPsnQnc2gkPTnrJmnY69UXsL5iO//duZesYMkq0z1o1W72o7\nN9FVnHJh/BYSBzuH3hsB3j7nvj1ixVjqqmbvEdj8PXngNkHuFGoxx8s/LtQBdJrB\n2KEZ7tcxu1FfJWTJHV/UzUC/W9YOfSo8CoyelxUUyTDEwk1/fDrrCDcXZ85LNph0\nmMvExLjhgTpqW+enbaPKr2CT1KdT+oV9YkAog2/KX6/eZp22OPh4PTxlM6cJcKu/\n6mPlgwDP/60bvSrclOFHGUkvD4SQr2sngwp0X72SWgIaV4eYxvx6nklPMCJ5nFlT\nbTU0ldRMGpIr7PVsPDdh9aABNirYfCv0qfZnmxC81cRCIbfUdf6WgzD1kB2A9sqV\nuSE6pc1gatzPdhPL4AlR6YZNIFrdg5LFegGiqA54rB+Ulo8kqi+rtN/287GE4zIO\nc5rVMEmPugPyrgO8eDqg\n=snhq\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-15T20:30:37Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/a37f32e17eada5122aa47375f72ed0eeabee51a6",
+      "node_id": "C_kwDOVvA33NoAKGEzN2YzMmUxN2VhZGE1MTIyYWE0NzM3NWY3MmVkMGVlYWJlZTUxYTY",
+      "parents": [
+        {
+          "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/622b13c544923e48b2fb49f8fc7950e9ebe553ad",
+          "sha": "622b13c544923e48b2fb49f8fc7950e9ebe553ad",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/622b13c544923e48b2fb49f8fc7950e9ebe553ad"
+        }
+      ],
+      "sha": "a37f32e17eada5122aa47375f72ed0eeabee51a6",
+      "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/a37f32e17eada5122aa47375f72ed0eeabee51a6"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/169387974?v=4",
+        "events_url": "https://api.github.com/users/AdityaJandu/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AdityaJandu/followers",
+        "following_url": "https://api.github.com/users/AdityaJandu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AdityaJandu/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AdityaJandu",
+        "id": 169387974,
+        "login": "AdityaJandu",
+        "node_id": "U_kgDOChinxg",
+        "organizations_url": "https://api.github.com/users/AdityaJandu/orgs",
+        "received_events_url": "https://api.github.com/users/AdityaJandu/received_events",
+        "repos_url": "https://api.github.com/users/AdityaJandu/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AdityaJandu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AdityaJandu/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AdityaJandu",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/622b13c544923e48b2fb49f8fc7950e9ebe553ad/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-15T17:49:58Z",
+          "email": "janduaditay@gmail.com",
+          "name": "Aditya"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-15T17:49:58Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "fix(ci): target explicit package directory for rpc-dart CLI npm publish (#5)\n\n## Summary\n\nSwitches the npm publish step in `.github/workflows/release.yml` from\niterating over package names to explicit package directories\n(`packages/typescript/core`, `packages/typescript/trpc-adapter`,\n`packages/typescript/dart-generator`, `packages/typescript/cli`) using\n`pnpm --filter \"./${dir}\"`. This ensures `pnpm publish` resolves\nstrictly to the CLI package directory without ambiguous workspace name\ncollisions.\n\n## Test evidence\n\n- [x] Verified `pnpm --filter \"./packages/typescript/cli\" exec pwd`\nresolves strictly to `packages/typescript/cli`\n- [x] Verified idempotent dry run loop detects already-published\npackages and targets pending ones\n- [x] `pnpm -r typecheck && pnpm -r build && pnpm -r test` green\n- [x] Dart suites + `dart analyze --fatal-infos --fatal-warnings` green\n- [x] `pnpm run audit:release` green\n\n## Docs\n\n- [x] Workflow configuration updated in `.github/workflows/release.yml`\n- [x] No code generation or API changes",
+        "tree": {
+          "sha": "cef7ebe557187ff8b6fb2771402f03e50d803c89",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/trees/cef7ebe557187ff8b6fb2771402f03e50d803c89"
+        },
+        "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/commits/622b13c544923e48b2fb49f8fc7950e9ebe553ad",
+        "verification": {
+          "payload": "tree cef7ebe557187ff8b6fb2771402f03e50d803c89\nparent 2c936d06e11d828d0180814759a46161d2144a54\nauthor Aditya <janduaditay@gmail.com> 1794764998 +0530\ncommitter GitHub <noreply@github.com> 1794764998 +0530\n\nfix(ci): target explicit package directory for rpc-dart CLI npm publish (#5)\n\n## Summary\n\nSwitches the npm publish step in `.github/workflows/release.yml` from\niterating over package names to explicit package directories\n(`packages/typescript/core`, `packages/typescript/trpc-adapter`,\n`packages/typescript/dart-generator`, `packages/typescript/cli`) using\n`pnpm --filter \"./${dir}\"`. This ensures `pnpm publish` resolves\nstrictly to the CLI package directory without ambiguous workspace name\ncollisions.\n\n## Test evidence\n\n- [x] Verified `pnpm --filter \"./packages/typescript/cli\" exec pwd`\nresolves strictly to `packages/typescript/cli`\n- [x] Verified idempotent dry run loop detects already-published\npackages and targets pending ones\n- [x] `pnpm -r typecheck && pnpm -r build && pnpm -r test` green\n- [x] Dart suites + `dart analyze --fatal-infos --fatal-warnings` green\n- [x] `pnpm run audit:release` green\n\n## Docs\n\n- [x] Workflow configuration updated in `.github/workflows/release.yml`\n- [x] No code generation or API changes",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq+fDGCRC1aQ7uu5UhlAAA2nYQAFNi+lYyVAsIJUuW2ae1tqre\nT1/vXTZ2R2JoYvSNvorV3ruGHC3gI3ODOko0CkCRwzPloRIZjG2mMEgHogHUi/2H\nI91MUOh1txqclqYse5dkusUoVtuKkmpgTF6vTg5tovejEmOlX56xB00DXKNjdCEe\nkq7B01NDXJPT99j2BrxteYNWY6SV+07cFd7hTABSRkAlB77RIdkyElWKh0Jk6MxZ\nrA5EO2ZuzIX8CGCFQNxmvlCz2uBtPBGNIr+tWQQrkM9jy1uS4VD4oiRc6J+eI5aT\nbwBjePGdNUHHh/Fua+6rqppVt7Lanbh0AmBgYHkWhyppvaKbaInAp+cc3VUiTNIT\n+geDXh2SG5gnwCJ7UdOs2yYwc5kBT3j01R3Sei1mDFRS4wBdZAJPgu8axEIEmpJ5\nMkUaFQFX7mP1afjU1upNBHzFIfYKP1v2Wljsy2O7iPT4H98AhV59oVDoeV9lHVFj\n2gapsOlxDSr32OtCk9pPAHK8hGL8lqLMtgPN6zYRdg9wZcCPj+qzJdFmLXYj9+wR\nDrV+oB7XhgHeaCRRY6Egw1SyQnAPs71bwMCJA4I18xjpQPd1yoCG7OTG38YTRR7E\nTSlAQyX/p67VzISJf/u1JZLQJ1kfF9DKx3oM/+p2/4NfG/AltvWGlSm6xSH7bnNb\nKOJ2rDh87TICGpnNEJLG\n=IlpS\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-15T17:49:59Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/622b13c544923e48b2fb49f8fc7950e9ebe553ad",
+      "node_id": "C_kwDOVvA33NoAKDYyMmIxM2M1NDQ5MjNlNDhiMmZiNDlmOGZjNzk1MGU5ZWJlNTUzYWQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/2c936d06e11d828d0180814759a46161d2144a54",
+          "sha": "2c936d06e11d828d0180814759a46161d2144a54",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/2c936d06e11d828d0180814759a46161d2144a54"
+        }
+      ],
+      "sha": "622b13c544923e48b2fb49f8fc7950e9ebe553ad",
+      "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/622b13c544923e48b2fb49f8fc7950e9ebe553ad"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/169387974?v=4",
+        "events_url": "https://api.github.com/users/AdityaJandu/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AdityaJandu/followers",
+        "following_url": "https://api.github.com/users/AdityaJandu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AdityaJandu/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AdityaJandu",
+        "id": 169387974,
+        "login": "AdityaJandu",
+        "node_id": "U_kgDOChinxg",
+        "organizations_url": "https://api.github.com/users/AdityaJandu/orgs",
+        "received_events_url": "https://api.github.com/users/AdityaJandu/received_events",
+        "repos_url": "https://api.github.com/users/AdityaJandu/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AdityaJandu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AdityaJandu/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AdityaJandu",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/2c936d06e11d828d0180814759a46161d2144a54/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-15T17:24:57Z",
+          "email": "janduaditay@gmail.com",
+          "name": "Aditya"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-15T17:24:57Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Merge pull request #4 from AdityaJandu/chore/release-0.1.3\n\nchore(release): v0.1.3 with registry docs, pubspec_overrides, and 160/160 pana fixes",
+        "tree": {
+          "sha": "b8125492718b43767d7fc9ed2515c7c9cffc4b2e",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/trees/b8125492718b43767d7fc9ed2515c7c9cffc4b2e"
+        },
+        "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/commits/2c936d06e11d828d0180814759a46161d2144a54",
+        "verification": {
+          "payload": "tree b8125492718b43767d7fc9ed2515c7c9cffc4b2e\nparent 4f86426504f2e58a96fd922834fad98def591065\nparent 30f6cd1c5e64f68f0095ba87cae7ab37197d9eda\nauthor Aditya <janduaditay@gmail.com> 1794763497 +0530\ncommitter GitHub <noreply@github.com> 1794763497 +0530\n\nMerge pull request #4 from AdityaJandu/chore/release-0.1.3\n\nchore(release): v0.1.3 with registry docs, pubspec_overrides, and 160/160 pana fixes",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq+erqCRC1aQ7uu5UhlAAAwesQAI43H9xJi6BirMr4cfocawqV\nIlZcFJrCY1YNAVvhbdZNeNGPOxvwCUkX35zH63TA7ngQKBQVlVFopKQFqqTmEf/Y\nIGK931mRId6m6csNFk6Cms1S88Cso+is96SNA1BrmVes20g4t9rT4CLUhJFS1CcO\nB+tqgQ/NvalvI+c+RbzVELgf1mJ7kOkTObv5zdyD34w9mstWyG4ufpFu6LVGB2ir\n6Xyj2lB0xHra2eAMmjTsc8Vn91QW4ISMMmh04V6cqy4Si89sQOQyXYWNb4XbYf1M\nRja3tEnKX833QuFhvtbOvCOyGsNuLAMyzrThRfS/XX7Q90dSegTESu2v/TjGx9kG\nnb8frcuU/meBa7iQCwiWhWd0V3zr0aYj5qAqxEW7P4ikarSIyCLKS+7/0cc5peIK\nf6ay779g5rLdX6nvI8r902CxvTrtFnYE4vDoujj/6bADjWJGkIJ6M8mwmA523/Os\nSaIZk5tAbwV/XCv19Qbb1hARGkic6b/EnmaKcEGjAoD4Plm1BWXhOE9GhkIckC0k\n5eEXnOPfGUY10EUiws8gzW5r72KOkHiq2QXee1gLapRFnXB9EFN7x7ZUJ5Zy+HTH\nHPB6RsfKJPU+8vSFKcW2zUXGSftcj8Vl31t5AHKo4bkjLT3I11fy6mEoY3ZuzhrT\nHlXM8ToCxgHNF0kmsTdi\n=nI60\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-15T17:24:58Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/2c936d06e11d828d0180814759a46161d2144a54",
+      "node_id": "C_kwDOVvA33NoAKDJjOTM2ZDA2ZTExZDgyOGQwMTgwODE0NzU5YTQ2MTYxZDIxNDRhNTQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/4f86426504f2e58a96fd922834fad98def591065",
+          "sha": "4f86426504f2e58a96fd922834fad98def591065",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/4f86426504f2e58a96fd922834fad98def591065"
+        },
+        {
+          "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/30f6cd1c5e64f68f0095ba87cae7ab37197d9eda",
+          "sha": "30f6cd1c5e64f68f0095ba87cae7ab37197d9eda",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/30f6cd1c5e64f68f0095ba87cae7ab37197d9eda"
+        }
+      ],
+      "sha": "2c936d06e11d828d0180814759a46161d2144a54",
+      "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/2c936d06e11d828d0180814759a46161d2144a54"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/169387974?v=4",
+        "events_url": "https://api.github.com/users/AdityaJandu/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AdityaJandu/followers",
+        "following_url": "https://api.github.com/users/AdityaJandu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AdityaJandu/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AdityaJandu",
+        "id": 169387974,
+        "login": "AdityaJandu",
+        "node_id": "U_kgDOChinxg",
+        "organizations_url": "https://api.github.com/users/AdityaJandu/orgs",
+        "received_events_url": "https://api.github.com/users/AdityaJandu/received_events",
+        "repos_url": "https://api.github.com/users/AdityaJandu/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AdityaJandu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AdityaJandu/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AdityaJandu",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/30f6cd1c5e64f68f0095ba87cae7ab37197d9eda/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-15T17:22:09Z",
+          "email": "janduaditay@gmail.com",
+          "name": "AdityaJandu"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-15T17:22:09Z",
+          "email": "janduaditay@gmail.com",
+          "name": "AdityaJandu"
+        },
+        "message": "chore(release): v0.1.3 with registry docs, pubspec_overrides, and 160/160 pana fixes",
+        "tree": {
+          "sha": "b8125492718b43767d7fc9ed2515c7c9cffc4b2e",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/trees/b8125492718b43767d7fc9ed2515c7c9cffc4b2e"
+        },
+        "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/commits/30f6cd1c5e64f68f0095ba87cae7ab37197d9eda",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/169387974?v=4",
+        "events_url": "https://api.github.com/users/AdityaJandu/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AdityaJandu/followers",
+        "following_url": "https://api.github.com/users/AdityaJandu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AdityaJandu/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AdityaJandu",
+        "id": 169387974,
+        "login": "AdityaJandu",
+        "node_id": "U_kgDOChinxg",
+        "organizations_url": "https://api.github.com/users/AdityaJandu/orgs",
+        "received_events_url": "https://api.github.com/users/AdityaJandu/received_events",
+        "repos_url": "https://api.github.com/users/AdityaJandu/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AdityaJandu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AdityaJandu/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AdityaJandu",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/30f6cd1c5e64f68f0095ba87cae7ab37197d9eda",
+      "node_id": "C_kwDOVvA33NoAKDMwZjZjZDFjNWU2NGY2OGYwMDk1YmE4N2NhZTdhYjM3MTk3ZDllZGE",
+      "parents": [
+        {
+          "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/4f86426504f2e58a96fd922834fad98def591065",
+          "sha": "4f86426504f2e58a96fd922834fad98def591065",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/4f86426504f2e58a96fd922834fad98def591065"
+        }
+      ],
+      "sha": "30f6cd1c5e64f68f0095ba87cae7ab37197d9eda",
+      "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/30f6cd1c5e64f68f0095ba87cae7ab37197d9eda"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/169387974?v=4",
+        "events_url": "https://api.github.com/users/AdityaJandu/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AdityaJandu/followers",
+        "following_url": "https://api.github.com/users/AdityaJandu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AdityaJandu/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AdityaJandu",
+        "id": 169387974,
+        "login": "AdityaJandu",
+        "node_id": "U_kgDOChinxg",
+        "organizations_url": "https://api.github.com/users/AdityaJandu/orgs",
+        "received_events_url": "https://api.github.com/users/AdityaJandu/received_events",
+        "repos_url": "https://api.github.com/users/AdityaJandu/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AdityaJandu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AdityaJandu/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AdityaJandu",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/4f86426504f2e58a96fd922834fad98def591065/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-15T09:37:37Z",
+          "email": "janduaditay@gmail.com",
+          "name": "Aditya"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-15T09:37:37Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Merge pull request #3 from AdityaJandu/fix/release-workflow\n\nfix(ci): fix bash substitution and poll pub.dev CDN in release workflow",
+        "tree": {
+          "sha": "7d0ccdeed9d5dbf17aa93dfe21b256f83de4ee2e",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/trees/7d0ccdeed9d5dbf17aa93dfe21b256f83de4ee2e"
+        },
+        "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/commits/4f86426504f2e58a96fd922834fad98def591065",
+        "verification": {
+          "payload": "tree 7d0ccdeed9d5dbf17aa93dfe21b256f83de4ee2e\nparent 284a3de54e094b15a683efaba211d2d97c6731cd\nparent 04db8c20018bb7838940d933adc178756a11676d\nauthor Aditya <janduaditay@gmail.com> 1794735457 +0530\ncommitter GitHub <noreply@github.com> 1794735457 +0530\n\nMerge pull request #3 from AdityaJandu/fix/release-workflow\n\nfix(ci): fix bash substitution and poll pub.dev CDN in release workflow",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq+X1iCRC1aQ7uu5UhlAAAq4IQAK1LuGKXwLfowiBu+OaxDas/\nGWXKPqNnrBGnv7gD5wREEyLkmSOhWBuNHMm/APBfMz6/eXXCQDtpkRXdNhIEgC9d\nJH2QZ66nu7UNWTce8C7ef7yCA3BoIhL1HSi2nOMX0hrosRBHb/waU8+OHAweMSuC\nRlwWE/9CXVvLquQAZIVZunQtMw8i4MfMgZ5Ga7CvOzeBoxi1D30i6StW9mrJyDRY\nq0lANwgGJuSCssIvrqioVb/fOMq+NrhxGdnNx8PYeq1gJLrST2NCQZilmqMTxZjY\nyCEt4H+f8HRCDQpMarwR9vH7q8n9DHx0Kw//CD5WfYVRDM+OuzF8JLpfKG1k+zsp\nX1SJcFhq0VLbDCZ8lPNhXaNUPdTixvPA+1ertCZFoxs/BDMUZU+wE46hZ7wDozi6\nDIoANeJI+qDsshgVUSdzbKkhmPUXJ3aXQBo5zXvLSslweVyAeTEKwyVg141VHLVW\nETsnld6ku5KhEgoEmZ6kI1aMoZNKITo+AFcBnXxhNNeZyfDUBmwBTrF1vxRiyif7\neBoyclLQqa4mM+dodj+4XEEPCr7FF9a/bB5/IL+9CgkdavMhK+SVms1HOZb4IqYD\n2mNBxaDg0MmCKhkdVfAAPyOcpAtVrl6G9NusydOhl41emxicJlZIWQsvp4w8jY/7\n8mUJRZU/VrJwt+QOWx9v\n=9jMa\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-15T09:37:38Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/4f86426504f2e58a96fd922834fad98def591065",
+      "node_id": "C_kwDOVvA33NoAKDRmODY0MjY1MDRmMmU1OGE5NmZkOTIyODM0ZmFkOThkZWY1OTEwNjU",
+      "parents": [
+        {
+          "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/284a3de54e094b15a683efaba211d2d97c6731cd",
+          "sha": "284a3de54e094b15a683efaba211d2d97c6731cd",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/284a3de54e094b15a683efaba211d2d97c6731cd"
+        },
+        {
+          "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/04db8c20018bb7838940d933adc178756a11676d",
+          "sha": "04db8c20018bb7838940d933adc178756a11676d",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/04db8c20018bb7838940d933adc178756a11676d"
+        }
+      ],
+      "sha": "4f86426504f2e58a96fd922834fad98def591065",
+      "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/4f86426504f2e58a96fd922834fad98def591065"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/169387974?v=4",
+        "events_url": "https://api.github.com/users/AdityaJandu/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AdityaJandu/followers",
+        "following_url": "https://api.github.com/users/AdityaJandu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AdityaJandu/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AdityaJandu",
+        "id": 169387974,
+        "login": "AdityaJandu",
+        "node_id": "U_kgDOChinxg",
+        "organizations_url": "https://api.github.com/users/AdityaJandu/orgs",
+        "received_events_url": "https://api.github.com/users/AdityaJandu/received_events",
+        "repos_url": "https://api.github.com/users/AdityaJandu/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AdityaJandu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AdityaJandu/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AdityaJandu",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/04db8c20018bb7838940d933adc178756a11676d/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-15T09:35:01Z",
+          "email": "janduaditay@gmail.com",
+          "name": "AdityaJandu"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-15T09:35:01Z",
+          "email": "janduaditay@gmail.com",
+          "name": "AdityaJandu"
+        },
+        "message": "fix(ci): fix bash substitution and poll pub.dev CDN in release workflow",
+        "tree": {
+          "sha": "7d0ccdeed9d5dbf17aa93dfe21b256f83de4ee2e",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/trees/7d0ccdeed9d5dbf17aa93dfe21b256f83de4ee2e"
+        },
+        "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/commits/04db8c20018bb7838940d933adc178756a11676d",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/169387974?v=4",
+        "events_url": "https://api.github.com/users/AdityaJandu/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AdityaJandu/followers",
+        "following_url": "https://api.github.com/users/AdityaJandu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AdityaJandu/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AdityaJandu",
+        "id": 169387974,
+        "login": "AdityaJandu",
+        "node_id": "U_kgDOChinxg",
+        "organizations_url": "https://api.github.com/users/AdityaJandu/orgs",
+        "received_events_url": "https://api.github.com/users/AdityaJandu/received_events",
+        "repos_url": "https://api.github.com/users/AdityaJandu/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AdityaJandu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AdityaJandu/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AdityaJandu",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/04db8c20018bb7838940d933adc178756a11676d",
+      "node_id": "C_kwDOVvA33NoAKDA0ZGI4YzIwMDE4YmI3ODM4OTQwZDkzM2FkYzE3ODc1NmExMTY3NmQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/284a3de54e094b15a683efaba211d2d97c6731cd",
+          "sha": "284a3de54e094b15a683efaba211d2d97c6731cd",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/284a3de54e094b15a683efaba211d2d97c6731cd"
+        }
+      ],
+      "sha": "04db8c20018bb7838940d933adc178756a11676d",
+      "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/04db8c20018bb7838940d933adc178756a11676d"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/169387974?v=4",
+        "events_url": "https://api.github.com/users/AdityaJandu/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AdityaJandu/followers",
+        "following_url": "https://api.github.com/users/AdityaJandu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AdityaJandu/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AdityaJandu",
+        "id": 169387974,
+        "login": "AdityaJandu",
+        "node_id": "U_kgDOChinxg",
+        "organizations_url": "https://api.github.com/users/AdityaJandu/orgs",
+        "received_events_url": "https://api.github.com/users/AdityaJandu/received_events",
+        "repos_url": "https://api.github.com/users/AdityaJandu/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AdityaJandu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AdityaJandu/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AdityaJandu",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/284a3de54e094b15a683efaba211d2d97c6731cd/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-15T09:30:46Z",
+          "email": "janduaditay@gmail.com",
+          "name": "Aditya"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-15T09:30:46Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Merge pull request #2 from AdityaJandu/chore/release-0.1.2\n\nchore(release): v0.1.2 with idempotent OIDC release pipeline",
+        "tree": {
+          "sha": "e8368e5502ae2c4a26ec306058ae4a763713cd9b",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/trees/e8368e5502ae2c4a26ec306058ae4a763713cd9b"
+        },
+        "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/commits/284a3de54e094b15a683efaba211d2d97c6731cd",
+        "verification": {
+          "payload": "tree e8368e5502ae2c4a26ec306058ae4a763713cd9b\nparent 92c834c801430ab86542872e825e4f55dc03b1b8\nparent e5d6d6934b41a4e5a165219d096ac3713654245f\nauthor Aditya <janduaditay@gmail.com> 1794735046 +0530\ncommitter GitHub <noreply@github.com> 1794735046 +0530\n\nMerge pull request #2 from AdityaJandu/chore/release-0.1.2\n\nchore(release): v0.1.2 with idempotent OIDC release pipeline",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq+XvGCRC1aQ7uu5UhlAAA9cIQAF3OBVas2vTAATLoRA7b1hXB\njpyS63t3ZZQEhyNbFR4+1mCJjfTVZouNV+F1tMsci/BLDJLPOHHxssF0JZp/9rvX\nEx++3vZYhAqr66o92fEP4Tjio2tCLNcxJZLdXX39aqcLE5Vfn9cw7L01b6sCJwfq\njwDuRJzxy8Z0ljLN5s3DzknqALW9G4XBdLZNEUk9/Xw+3+RMYm7GLS8HfF25Ui7g\nB4rVpNn3zXLZIeR4/2ZyDyhFfyRs/95NLJ3gIihPw8KFD7meyG5FzDjazIXGXUVx\nsnAt0fCKv7p8zcagZZG7+i7+6CKuxvXrmtgA4IqUkkdqjwjyMTiAqYiTpR/YyYu6\nPpP3GEshXWk7f5VRaZ8JexOsJgruiJIjIERWzA3CGUaRiIJOtPaEBdfocO4kgoXj\n5IOm0pxc2siZbHa4fjxEWZ0PQaPYSNBF0b7cXYqL/nFBQle32OdV5u6XNdeRYSDd\nnOjq+IXspF49AOxtp0fro5EZMwTiMANOvQ6PMkanfKtTB/I6eepX0KB8XCQ089x9\na7l7vR+pFJ7505pGOhLrT/7/5pILfAfVXlCkvQcdaAtloDseofMZ34+yFq0q5SmZ\nfG/4SAK1pWpfMv/abbvYEnySt+YuQ9gWHLsq80Yk+jhu7YGDTRmcmOeDf3BLgcgh\nzYoN+Yru5Qrp85+jlWE2\n=V0z0\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-15T09:30:47Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/284a3de54e094b15a683efaba211d2d97c6731cd",
+      "node_id": "C_kwDOVvA33NoAKDI4NGEzZGU1NGUwOTRiMTVhNjgzZWZhYmEyMTFkMmQ5N2M2NzMxY2Q",
+      "parents": [
+        {
+          "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/92c834c801430ab86542872e825e4f55dc03b1b8",
+          "sha": "92c834c801430ab86542872e825e4f55dc03b1b8",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/92c834c801430ab86542872e825e4f55dc03b1b8"
+        },
+        {
+          "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/e5d6d6934b41a4e5a165219d096ac3713654245f",
+          "sha": "e5d6d6934b41a4e5a165219d096ac3713654245f",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/e5d6d6934b41a4e5a165219d096ac3713654245f"
+        }
+      ],
+      "sha": "284a3de54e094b15a683efaba211d2d97c6731cd",
+      "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/284a3de54e094b15a683efaba211d2d97c6731cd"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/169387974?v=4",
+        "events_url": "https://api.github.com/users/AdityaJandu/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AdityaJandu/followers",
+        "following_url": "https://api.github.com/users/AdityaJandu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AdityaJandu/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AdityaJandu",
+        "id": 169387974,
+        "login": "AdityaJandu",
+        "node_id": "U_kgDOChinxg",
+        "organizations_url": "https://api.github.com/users/AdityaJandu/orgs",
+        "received_events_url": "https://api.github.com/users/AdityaJandu/received_events",
+        "repos_url": "https://api.github.com/users/AdityaJandu/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AdityaJandu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AdityaJandu/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AdityaJandu",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/e5d6d6934b41a4e5a165219d096ac3713654245f/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-15T09:27:43Z",
+          "email": "janduaditay@gmail.com",
+          "name": "AdityaJandu"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-15T09:27:43Z",
+          "email": "janduaditay@gmail.com",
+          "name": "AdityaJandu"
+        },
+        "message": "test(dart-generator): read generatorVersion dynamically and update v0.1.2 snapshots",
+        "tree": {
+          "sha": "e8368e5502ae2c4a26ec306058ae4a763713cd9b",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/trees/e8368e5502ae2c4a26ec306058ae4a763713cd9b"
+        },
+        "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/commits/e5d6d6934b41a4e5a165219d096ac3713654245f",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/169387974?v=4",
+        "events_url": "https://api.github.com/users/AdityaJandu/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AdityaJandu/followers",
+        "following_url": "https://api.github.com/users/AdityaJandu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AdityaJandu/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AdityaJandu",
+        "id": 169387974,
+        "login": "AdityaJandu",
+        "node_id": "U_kgDOChinxg",
+        "organizations_url": "https://api.github.com/users/AdityaJandu/orgs",
+        "received_events_url": "https://api.github.com/users/AdityaJandu/received_events",
+        "repos_url": "https://api.github.com/users/AdityaJandu/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AdityaJandu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AdityaJandu/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AdityaJandu",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/e5d6d6934b41a4e5a165219d096ac3713654245f",
+      "node_id": "C_kwDOVvA33NoAKGU1ZDZkNjkzNGI0MWE0ZTVhMTY1MjE5ZDA5NmFjMzcxMzY1NDI0NWY",
+      "parents": [
+        {
+          "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/d0858adb3a73c9a494045da94176489f7cb9e1d0",
+          "sha": "d0858adb3a73c9a494045da94176489f7cb9e1d0",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/d0858adb3a73c9a494045da94176489f7cb9e1d0"
+        }
+      ],
+      "sha": "e5d6d6934b41a4e5a165219d096ac3713654245f",
+      "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/e5d6d6934b41a4e5a165219d096ac3713654245f"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/169387974?v=4",
+        "events_url": "https://api.github.com/users/AdityaJandu/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AdityaJandu/followers",
+        "following_url": "https://api.github.com/users/AdityaJandu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AdityaJandu/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AdityaJandu",
+        "id": 169387974,
+        "login": "AdityaJandu",
+        "node_id": "U_kgDOChinxg",
+        "organizations_url": "https://api.github.com/users/AdityaJandu/orgs",
+        "received_events_url": "https://api.github.com/users/AdityaJandu/received_events",
+        "repos_url": "https://api.github.com/users/AdityaJandu/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AdityaJandu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AdityaJandu/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AdityaJandu",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/d0858adb3a73c9a494045da94176489f7cb9e1d0/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-15T09:23:10Z",
+          "email": "janduaditay@gmail.com",
+          "name": "AdityaJandu"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-15T09:23:10Z",
+          "email": "janduaditay@gmail.com",
+          "name": "AdityaJandu"
+        },
+        "message": "chore(release): v0.1.2 with idempotent OIDC release pipeline",
+        "tree": {
+          "sha": "69d7a63dffaab7012c5c92d97b2a7670c949f32d",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/trees/69d7a63dffaab7012c5c92d97b2a7670c949f32d"
+        },
+        "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/commits/d0858adb3a73c9a494045da94176489f7cb9e1d0",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/169387974?v=4",
+        "events_url": "https://api.github.com/users/AdityaJandu/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AdityaJandu/followers",
+        "following_url": "https://api.github.com/users/AdityaJandu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AdityaJandu/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AdityaJandu",
+        "id": 169387974,
+        "login": "AdityaJandu",
+        "node_id": "U_kgDOChinxg",
+        "organizations_url": "https://api.github.com/users/AdityaJandu/orgs",
+        "received_events_url": "https://api.github.com/users/AdityaJandu/received_events",
+        "repos_url": "https://api.github.com/users/AdityaJandu/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AdityaJandu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AdityaJandu/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AdityaJandu",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/d0858adb3a73c9a494045da94176489f7cb9e1d0",
+      "node_id": "C_kwDOVvA33NoAKGQwODU4YWRiM2E3M2M5YTQ5NDA0NWRhOTQxNzY0ODlmN2NiOWUxZDA",
+      "parents": [
+        {
+          "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/92c834c801430ab86542872e825e4f55dc03b1b8",
+          "sha": "92c834c801430ab86542872e825e4f55dc03b1b8",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/92c834c801430ab86542872e825e4f55dc03b1b8"
+        }
+      ],
+      "sha": "d0858adb3a73c9a494045da94176489f7cb9e1d0",
+      "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/d0858adb3a73c9a494045da94176489f7cb9e1d0"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/169387974?v=4",
+        "events_url": "https://api.github.com/users/AdityaJandu/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AdityaJandu/followers",
+        "following_url": "https://api.github.com/users/AdityaJandu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AdityaJandu/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AdityaJandu",
+        "id": 169387974,
+        "login": "AdityaJandu",
+        "node_id": "U_kgDOChinxg",
+        "organizations_url": "https://api.github.com/users/AdityaJandu/orgs",
+        "received_events_url": "https://api.github.com/users/AdityaJandu/received_events",
+        "repos_url": "https://api.github.com/users/AdityaJandu/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AdityaJandu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AdityaJandu/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AdityaJandu",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/92c834c801430ab86542872e825e4f55dc03b1b8/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-15T09:19:43Z",
+          "email": "janduaditay@gmail.com",
+          "name": "AdityaJandu"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-15T09:19:43Z",
+          "email": "janduaditay@gmail.com",
+          "name": "AdityaJandu"
+        },
+        "message": "fix(release): align repository.url with AdityaJandu/rpc-dart for sigstore provenance",
+        "tree": {
+          "sha": "b2320ada98fe076904ba7926689606942fa35880",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/trees/b2320ada98fe076904ba7926689606942fa35880"
+        },
+        "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/commits/92c834c801430ab86542872e825e4f55dc03b1b8",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/169387974?v=4",
+        "events_url": "https://api.github.com/users/AdityaJandu/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AdityaJandu/followers",
+        "following_url": "https://api.github.com/users/AdityaJandu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AdityaJandu/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AdityaJandu",
+        "id": 169387974,
+        "login": "AdityaJandu",
+        "node_id": "U_kgDOChinxg",
+        "organizations_url": "https://api.github.com/users/AdityaJandu/orgs",
+        "received_events_url": "https://api.github.com/users/AdityaJandu/received_events",
+        "repos_url": "https://api.github.com/users/AdityaJandu/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AdityaJandu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AdityaJandu/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AdityaJandu",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/92c834c801430ab86542872e825e4f55dc03b1b8",
+      "node_id": "C_kwDOVvA33NoAKDkyYzgzNGM4MDE0MzBhYjg2NTQyODcyZTgyNWU0ZjU1ZGMwM2IxYjg",
+      "parents": [
+        {
+          "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/bd961b80fbb7b81374c51ab7cfd6f99dde729052",
+          "sha": "bd961b80fbb7b81374c51ab7cfd6f99dde729052",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/bd961b80fbb7b81374c51ab7cfd6f99dde729052"
+        }
+      ],
+      "sha": "92c834c801430ab86542872e825e4f55dc03b1b8",
+      "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/92c834c801430ab86542872e825e4f55dc03b1b8"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/169387974?v=4",
+        "events_url": "https://api.github.com/users/AdityaJandu/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AdityaJandu/followers",
+        "following_url": "https://api.github.com/users/AdityaJandu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AdityaJandu/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AdityaJandu",
+        "id": 169387974,
+        "login": "AdityaJandu",
+        "node_id": "U_kgDOChinxg",
+        "organizations_url": "https://api.github.com/users/AdityaJandu/orgs",
+        "received_events_url": "https://api.github.com/users/AdityaJandu/received_events",
+        "repos_url": "https://api.github.com/users/AdityaJandu/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AdityaJandu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AdityaJandu/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AdityaJandu",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/bd961b80fbb7b81374c51ab7cfd6f99dde729052/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-15T09:16:53Z",
+          "email": "janduaditay@gmail.com",
+          "name": "AdityaJandu"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-15T09:16:53Z",
+          "email": "janduaditay@gmail.com",
+          "name": "AdityaJandu"
+        },
+        "message": "chore(release): v0.1.1",
+        "tree": {
+          "sha": "93732b6cc23ff9e225ab8f5a62d1fd7f42826f47",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/trees/93732b6cc23ff9e225ab8f5a62d1fd7f42826f47"
+        },
+        "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/commits/bd961b80fbb7b81374c51ab7cfd6f99dde729052",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/169387974?v=4",
+        "events_url": "https://api.github.com/users/AdityaJandu/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AdityaJandu/followers",
+        "following_url": "https://api.github.com/users/AdityaJandu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AdityaJandu/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AdityaJandu",
+        "id": 169387974,
+        "login": "AdityaJandu",
+        "node_id": "U_kgDOChinxg",
+        "organizations_url": "https://api.github.com/users/AdityaJandu/orgs",
+        "received_events_url": "https://api.github.com/users/AdityaJandu/received_events",
+        "repos_url": "https://api.github.com/users/AdityaJandu/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AdityaJandu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AdityaJandu/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AdityaJandu",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/bd961b80fbb7b81374c51ab7cfd6f99dde729052",
+      "node_id": "C_kwDOVvA33NoAKGJkOTYxYjgwZmJiN2I4MTM3NGM1MWFiN2NmZDZmOTlkZGU3MjkwNTI",
+      "parents": [
+        {
+          "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/e76f75fe9e1aa46b3c8133f3631b458c71924db3",
+          "sha": "e76f75fe9e1aa46b3c8133f3631b458c71924db3",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/e76f75fe9e1aa46b3c8133f3631b458c71924db3"
+        }
+      ],
+      "sha": "bd961b80fbb7b81374c51ab7cfd6f99dde729052",
+      "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/bd961b80fbb7b81374c51ab7cfd6f99dde729052"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/169387974?v=4",
+        "events_url": "https://api.github.com/users/AdityaJandu/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AdityaJandu/followers",
+        "following_url": "https://api.github.com/users/AdityaJandu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AdityaJandu/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AdityaJandu",
+        "id": 169387974,
+        "login": "AdityaJandu",
+        "node_id": "U_kgDOChinxg",
+        "organizations_url": "https://api.github.com/users/AdityaJandu/orgs",
+        "received_events_url": "https://api.github.com/users/AdityaJandu/received_events",
+        "repos_url": "https://api.github.com/users/AdityaJandu/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AdityaJandu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AdityaJandu/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AdityaJandu",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/e76f75fe9e1aa46b3c8133f3631b458c71924db3/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-15T09:15:47Z",
+          "email": "janduaditay@gmail.com",
+          "name": "Aditya"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-15T09:15:47Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Merge pull request #1 from AdityaJandu/release/v0.1.0\n\nfeat: initial v0.1.0 release of rpc-dart and trpc_flutter",
+        "tree": {
+          "sha": "4c093da630e15c99034f11b2fd9ebe94f62ae0c5",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/trees/4c093da630e15c99034f11b2fd9ebe94f62ae0c5"
+        },
+        "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/commits/e76f75fe9e1aa46b3c8133f3631b458c71924db3",
+        "verification": {
+          "payload": "tree 4c093da630e15c99034f11b2fd9ebe94f62ae0c5\nparent 43e857c203eb48b20b8e9053017529441038f715\nparent 9da30c2edf610d03eaefa1e302eb414d7c31f2f4\nauthor Aditya <janduaditay@gmail.com> 1794734147 +0530\ncommitter GitHub <noreply@github.com> 1794734147 +0530\n\nMerge pull request #1 from AdityaJandu/release/v0.1.0\n\nfeat: initial v0.1.0 release of rpc-dart and trpc_flutter",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq+XhDCRC1aQ7uu5UhlAAABa4QADMozzt5XFOgQeXJS29rfqlh\naMZwvDHbLKhd0VLA2AGucPfeKmIF9LZsBjQCyZcAUey39JOLf+MA8+aIDasV8z1U\nYdHlmrc+/x0oXqP9cCcDiSUOO0LeZJLg1d28WHBhoSd4AiJgetc0ylatXCvaeN7J\nWTg6Z7OL/4V5Gp3Y9NOUz4QHogxllnnu1qpPFiiP5X/q+m5jGkorwnVu8jeTUYSs\nJ3AEGdOF60jBW2zmpc720nhUQZF3ybzpaSPj4b1iYNjUPc0XPnAUpJsDGkz1Jsve\nt6QC1SwOqO/LWIgvXEIAHB1ww1IBP/vV7A/DLoEFFKQF7kCkxOLyMxU/s4l+TNFZ\n6LnxmlvTs+zMyt5E73/ndEEro1A2yH1RTKW4fxfjqXCSVLXWn41EVOeAyNNjYvIM\nlDip4t1yf//x0Tz57D4MQfzFlMrk9LqFCv+G87/+oK11KySwIUpsIJypMxErAHxj\nGP1RGxmxkyGrqb0od8VnAbpVR9NTXcNfwNSttXVcW5wT9lmxomJ6vlpZWdzGN0AR\n1TfxnC+cpNGvBKW2V0wqs3wdI0lJQNKN5CDJBhVlpHR5E5x4LZ8DQz5Z/oJChiqM\nQCd4/PgRkjiZeYd+xD0EFsywekDTfopY6361WxiXn7uw3EyVSYjVul2HdoyRMNOA\nJXJ3lyiPOT/3wm/oopXU\n=JvaD\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-15T09:15:48Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/e76f75fe9e1aa46b3c8133f3631b458c71924db3",
+      "node_id": "C_kwDOVvA33NoAKGU3NmY3NWZlOWUxYWE0NmIzYzgxMzNmMzYzMWI0NThjNzE5MjRkYjM",
+      "parents": [
+        {
+          "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/43e857c203eb48b20b8e9053017529441038f715",
+          "sha": "43e857c203eb48b20b8e9053017529441038f715",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/43e857c203eb48b20b8e9053017529441038f715"
+        },
+        {
+          "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/9da30c2edf610d03eaefa1e302eb414d7c31f2f4",
+          "sha": "9da30c2edf610d03eaefa1e302eb414d7c31f2f4",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/9da30c2edf610d03eaefa1e302eb414d7c31f2f4"
+        }
+      ],
+      "sha": "e76f75fe9e1aa46b3c8133f3631b458c71924db3",
+      "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/e76f75fe9e1aa46b3c8133f3631b458c71924db3"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/169387974?v=4",
+        "events_url": "https://api.github.com/users/AdityaJandu/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AdityaJandu/followers",
+        "following_url": "https://api.github.com/users/AdityaJandu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AdityaJandu/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AdityaJandu",
+        "id": 169387974,
+        "login": "AdityaJandu",
+        "node_id": "U_kgDOChinxg",
+        "organizations_url": "https://api.github.com/users/AdityaJandu/orgs",
+        "received_events_url": "https://api.github.com/users/AdityaJandu/received_events",
+        "repos_url": "https://api.github.com/users/AdityaJandu/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AdityaJandu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AdityaJandu/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AdityaJandu",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/9da30c2edf610d03eaefa1e302eb414d7c31f2f4/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-15T09:12:33Z",
+          "email": "janduaditay@gmail.com",
+          "name": "AdityaJandu"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-15T09:12:33Z",
+          "email": "janduaditay@gmail.com",
+          "name": "AdityaJandu"
+        },
+        "message": "fix(e2e): ensure .tmp parent directory exists before mkdtempSync on fresh runners",
+        "tree": {
+          "sha": "4c093da630e15c99034f11b2fd9ebe94f62ae0c5",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/trees/4c093da630e15c99034f11b2fd9ebe94f62ae0c5"
+        },
+        "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/commits/9da30c2edf610d03eaefa1e302eb414d7c31f2f4",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/169387974?v=4",
+        "events_url": "https://api.github.com/users/AdityaJandu/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AdityaJandu/followers",
+        "following_url": "https://api.github.com/users/AdityaJandu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AdityaJandu/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AdityaJandu",
+        "id": 169387974,
+        "login": "AdityaJandu",
+        "node_id": "U_kgDOChinxg",
+        "organizations_url": "https://api.github.com/users/AdityaJandu/orgs",
+        "received_events_url": "https://api.github.com/users/AdityaJandu/received_events",
+        "repos_url": "https://api.github.com/users/AdityaJandu/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AdityaJandu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AdityaJandu/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AdityaJandu",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/9da30c2edf610d03eaefa1e302eb414d7c31f2f4",
+      "node_id": "C_kwDOVvA33NoAKDlkYTMwYzJlZGY2MTBkMDNlYWVmYTFlMzAyZWI0MTRkN2MzMWYyZjQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/f2c32991f4a8e664f124f3d7a148cc873b960bf0",
+          "sha": "f2c32991f4a8e664f124f3d7a148cc873b960bf0",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/f2c32991f4a8e664f124f3d7a148cc873b960bf0"
+        }
+      ],
+      "sha": "9da30c2edf610d03eaefa1e302eb414d7c31f2f4",
+      "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/9da30c2edf610d03eaefa1e302eb414d7c31f2f4"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/169387974?v=4",
+        "events_url": "https://api.github.com/users/AdityaJandu/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AdityaJandu/followers",
+        "following_url": "https://api.github.com/users/AdityaJandu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AdityaJandu/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AdityaJandu",
+        "id": 169387974,
+        "login": "AdityaJandu",
+        "node_id": "U_kgDOChinxg",
+        "organizations_url": "https://api.github.com/users/AdityaJandu/orgs",
+        "received_events_url": "https://api.github.com/users/AdityaJandu/received_events",
+        "repos_url": "https://api.github.com/users/AdityaJandu/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AdityaJandu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AdityaJandu/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AdityaJandu",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/f2c32991f4a8e664f124f3d7a148cc873b960bf0/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-15T09:10:24Z",
+          "email": "janduaditay@gmail.com",
+          "name": "AdityaJandu"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-15T09:10:24Z",
+          "email": "janduaditay@gmail.com",
+          "name": "AdityaJandu"
+        },
+        "message": "fix(dart): use package:flutter/widgets.dart instead of deprecated material.dart",
+        "tree": {
+          "sha": "233d2893496dd0c524f5cc77b47b336d2739a933",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/trees/233d2893496dd0c524f5cc77b47b336d2739a933"
+        },
+        "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/commits/f2c32991f4a8e664f124f3d7a148cc873b960bf0",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/169387974?v=4",
+        "events_url": "https://api.github.com/users/AdityaJandu/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AdityaJandu/followers",
+        "following_url": "https://api.github.com/users/AdityaJandu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AdityaJandu/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AdityaJandu",
+        "id": 169387974,
+        "login": "AdityaJandu",
+        "node_id": "U_kgDOChinxg",
+        "organizations_url": "https://api.github.com/users/AdityaJandu/orgs",
+        "received_events_url": "https://api.github.com/users/AdityaJandu/received_events",
+        "repos_url": "https://api.github.com/users/AdityaJandu/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AdityaJandu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AdityaJandu/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AdityaJandu",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/f2c32991f4a8e664f124f3d7a148cc873b960bf0",
+      "node_id": "C_kwDOVvA33NoAKGYyYzMyOTkxZjRhOGU2NjRmMTI0ZjNkN2ExNDhjYzg3M2I5NjBiZjA",
+      "parents": [
+        {
+          "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/5789e14cc57685f9a97467de2191ff70e44e084d",
+          "sha": "5789e14cc57685f9a97467de2191ff70e44e084d",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/5789e14cc57685f9a97467de2191ff70e44e084d"
+        }
+      ],
+      "sha": "f2c32991f4a8e664f124f3d7a148cc873b960bf0",
+      "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/f2c32991f4a8e664f124f3d7a148cc873b960bf0"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/169387974?v=4",
+        "events_url": "https://api.github.com/users/AdityaJandu/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AdityaJandu/followers",
+        "following_url": "https://api.github.com/users/AdityaJandu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AdityaJandu/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AdityaJandu",
+        "id": 169387974,
+        "login": "AdityaJandu",
+        "node_id": "U_kgDOChinxg",
+        "organizations_url": "https://api.github.com/users/AdityaJandu/orgs",
+        "received_events_url": "https://api.github.com/users/AdityaJandu/received_events",
+        "repos_url": "https://api.github.com/users/AdityaJandu/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AdityaJandu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AdityaJandu/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AdityaJandu",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/5789e14cc57685f9a97467de2191ff70e44e084d/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-15T09:06:02Z",
+          "email": "janduaditay@gmail.com",
+          "name": "AdityaJandu"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-15T09:06:02Z",
+          "email": "janduaditay@gmail.com",
+          "name": "AdityaJandu"
+        },
+        "message": "fix(ci): replace hardcoded local paths with portable relative resolution",
+        "tree": {
+          "sha": "471c7911945c354be67fc69384248094f8f1df20",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/trees/471c7911945c354be67fc69384248094f8f1df20"
+        },
+        "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/commits/5789e14cc57685f9a97467de2191ff70e44e084d",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/169387974?v=4",
+        "events_url": "https://api.github.com/users/AdityaJandu/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AdityaJandu/followers",
+        "following_url": "https://api.github.com/users/AdityaJandu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AdityaJandu/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AdityaJandu",
+        "id": 169387974,
+        "login": "AdityaJandu",
+        "node_id": "U_kgDOChinxg",
+        "organizations_url": "https://api.github.com/users/AdityaJandu/orgs",
+        "received_events_url": "https://api.github.com/users/AdityaJandu/received_events",
+        "repos_url": "https://api.github.com/users/AdityaJandu/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AdityaJandu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AdityaJandu/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AdityaJandu",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/5789e14cc57685f9a97467de2191ff70e44e084d",
+      "node_id": "C_kwDOVvA33NoAKDU3ODllMTRjYzU3Njg1ZjlhOTc0NjdkZTIxOTFmZjcwZTQ0ZTA4NGQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/bfe7c83d0dd9b6d6480356c88fb06a349e39b485",
+          "sha": "bfe7c83d0dd9b6d6480356c88fb06a349e39b485",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/bfe7c83d0dd9b6d6480356c88fb06a349e39b485"
+        }
+      ],
+      "sha": "5789e14cc57685f9a97467de2191ff70e44e084d",
+      "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/5789e14cc57685f9a97467de2191ff70e44e084d"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/169387974?v=4",
+        "events_url": "https://api.github.com/users/AdityaJandu/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AdityaJandu/followers",
+        "following_url": "https://api.github.com/users/AdityaJandu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AdityaJandu/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AdityaJandu",
+        "id": 169387974,
+        "login": "AdityaJandu",
+        "node_id": "U_kgDOChinxg",
+        "organizations_url": "https://api.github.com/users/AdityaJandu/orgs",
+        "received_events_url": "https://api.github.com/users/AdityaJandu/received_events",
+        "repos_url": "https://api.github.com/users/AdityaJandu/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AdityaJandu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AdityaJandu/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AdityaJandu",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/bfe7c83d0dd9b6d6480356c88fb06a349e39b485/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-15T09:02:12Z",
+          "email": "janduaditay@gmail.com",
+          "name": "AdityaJandu"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-15T09:02:12Z",
+          "email": "janduaditay@gmail.com",
+          "name": "AdityaJandu"
+        },
+        "message": "fix(e2e): declare fixture runtime dependencies in tests/e2e",
+        "tree": {
+          "sha": "133b43d0c7bd051e47e64cec86ee4e801ab97837",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/trees/133b43d0c7bd051e47e64cec86ee4e801ab97837"
+        },
+        "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/commits/bfe7c83d0dd9b6d6480356c88fb06a349e39b485",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/169387974?v=4",
+        "events_url": "https://api.github.com/users/AdityaJandu/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AdityaJandu/followers",
+        "following_url": "https://api.github.com/users/AdityaJandu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AdityaJandu/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AdityaJandu",
+        "id": 169387974,
+        "login": "AdityaJandu",
+        "node_id": "U_kgDOChinxg",
+        "organizations_url": "https://api.github.com/users/AdityaJandu/orgs",
+        "received_events_url": "https://api.github.com/users/AdityaJandu/received_events",
+        "repos_url": "https://api.github.com/users/AdityaJandu/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AdityaJandu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AdityaJandu/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AdityaJandu",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/bfe7c83d0dd9b6d6480356c88fb06a349e39b485",
+      "node_id": "C_kwDOVvA33NoAKGJmZTdjODNkMGRkOWI2ZDY0ODAzNTZjODhmYjA2YTM0OWUzOWI0ODU",
+      "parents": [
+        {
+          "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/b8870b9ae563eb616840c1cbfa2235d6500e4866",
+          "sha": "b8870b9ae563eb616840c1cbfa2235d6500e4866",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/b8870b9ae563eb616840c1cbfa2235d6500e4866"
+        }
+      ],
+      "sha": "bfe7c83d0dd9b6d6480356c88fb06a349e39b485",
+      "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/bfe7c83d0dd9b6d6480356c88fb06a349e39b485"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/169387974?v=4",
+        "events_url": "https://api.github.com/users/AdityaJandu/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AdityaJandu/followers",
+        "following_url": "https://api.github.com/users/AdityaJandu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AdityaJandu/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AdityaJandu",
+        "id": 169387974,
+        "login": "AdityaJandu",
+        "node_id": "U_kgDOChinxg",
+        "organizations_url": "https://api.github.com/users/AdityaJandu/orgs",
+        "received_events_url": "https://api.github.com/users/AdityaJandu/received_events",
+        "repos_url": "https://api.github.com/users/AdityaJandu/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AdityaJandu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AdityaJandu/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AdityaJandu",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/b8870b9ae563eb616840c1cbfa2235d6500e4866/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-15T08:59:38Z",
+          "email": "janduaditay@gmail.com",
+          "name": "AdityaJandu"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-15T08:59:38Z",
+          "email": "janduaditay@gmail.com",
+          "name": "AdityaJandu"
+        },
+        "message": "fix(ci): include test fixtures in pnpm workspace so fixture deps install in CI",
+        "tree": {
+          "sha": "bedbfe17519f4cc5f5a34cd59003f2a5ed749ecc",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/trees/bedbfe17519f4cc5f5a34cd59003f2a5ed749ecc"
+        },
+        "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/commits/b8870b9ae563eb616840c1cbfa2235d6500e4866",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/169387974?v=4",
+        "events_url": "https://api.github.com/users/AdityaJandu/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AdityaJandu/followers",
+        "following_url": "https://api.github.com/users/AdityaJandu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AdityaJandu/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AdityaJandu",
+        "id": 169387974,
+        "login": "AdityaJandu",
+        "node_id": "U_kgDOChinxg",
+        "organizations_url": "https://api.github.com/users/AdityaJandu/orgs",
+        "received_events_url": "https://api.github.com/users/AdityaJandu/received_events",
+        "repos_url": "https://api.github.com/users/AdityaJandu/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AdityaJandu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AdityaJandu/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AdityaJandu",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/b8870b9ae563eb616840c1cbfa2235d6500e4866",
+      "node_id": "C_kwDOVvA33NoAKGI4ODcwYjlhZTU2M2ViNjE2ODQwYzFjYmZhMjIzNWQ2NTAwZTQ4NjY",
+      "parents": [
+        {
+          "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/ac1237545133db9be888d8db2558f639d3b3fef2",
+          "sha": "ac1237545133db9be888d8db2558f639d3b3fef2",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/ac1237545133db9be888d8db2558f639d3b3fef2"
+        }
+      ],
+      "sha": "b8870b9ae563eb616840c1cbfa2235d6500e4866",
+      "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/b8870b9ae563eb616840c1cbfa2235d6500e4866"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/169387974?v=4",
+        "events_url": "https://api.github.com/users/AdityaJandu/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AdityaJandu/followers",
+        "following_url": "https://api.github.com/users/AdityaJandu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AdityaJandu/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AdityaJandu",
+        "id": 169387974,
+        "login": "AdityaJandu",
+        "node_id": "U_kgDOChinxg",
+        "organizations_url": "https://api.github.com/users/AdityaJandu/orgs",
+        "received_events_url": "https://api.github.com/users/AdityaJandu/received_events",
+        "repos_url": "https://api.github.com/users/AdityaJandu/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AdityaJandu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AdityaJandu/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AdityaJandu",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/ac1237545133db9be888d8db2558f639d3b3fef2/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-15T08:57:32Z",
+          "email": "janduaditay@gmail.com",
+          "name": "AdityaJandu"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-15T08:57:32Z",
+          "email": "janduaditay@gmail.com",
+          "name": "AdityaJandu"
+        },
+        "message": "ci: build workspace packages before running typecheck",
+        "tree": {
+          "sha": "c1fcf37adc8805b3ca2a928de105b9f804773cdb",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/trees/c1fcf37adc8805b3ca2a928de105b9f804773cdb"
+        },
+        "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/commits/ac1237545133db9be888d8db2558f639d3b3fef2",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/169387974?v=4",
+        "events_url": "https://api.github.com/users/AdityaJandu/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AdityaJandu/followers",
+        "following_url": "https://api.github.com/users/AdityaJandu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AdityaJandu/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AdityaJandu",
+        "id": 169387974,
+        "login": "AdityaJandu",
+        "node_id": "U_kgDOChinxg",
+        "organizations_url": "https://api.github.com/users/AdityaJandu/orgs",
+        "received_events_url": "https://api.github.com/users/AdityaJandu/received_events",
+        "repos_url": "https://api.github.com/users/AdityaJandu/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AdityaJandu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AdityaJandu/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AdityaJandu",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/ac1237545133db9be888d8db2558f639d3b3fef2",
+      "node_id": "C_kwDOVvA33NoAKGFjMTIzNzU0NTEzM2RiOWJlODg4ZDhkYjI1NThmNjM5ZDNiM2ZlZjI",
+      "parents": [
+        {
+          "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/1169ac19f91ab16969027fc8fce0fc378784fd12",
+          "sha": "1169ac19f91ab16969027fc8fce0fc378784fd12",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/1169ac19f91ab16969027fc8fce0fc378784fd12"
+        }
+      ],
+      "sha": "ac1237545133db9be888d8db2558f639d3b3fef2",
+      "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/ac1237545133db9be888d8db2558f639d3b3fef2"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/169387974?v=4",
+        "events_url": "https://api.github.com/users/AdityaJandu/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AdityaJandu/followers",
+        "following_url": "https://api.github.com/users/AdityaJandu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AdityaJandu/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AdityaJandu",
+        "id": 169387974,
+        "login": "AdityaJandu",
+        "node_id": "U_kgDOChinxg",
+        "organizations_url": "https://api.github.com/users/AdityaJandu/orgs",
+        "received_events_url": "https://api.github.com/users/AdityaJandu/received_events",
+        "repos_url": "https://api.github.com/users/AdityaJandu/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AdityaJandu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AdityaJandu/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AdityaJandu",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/1169ac19f91ab16969027fc8fce0fc378784fd12/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-15T08:55:51Z",
+          "email": "janduaditay@gmail.com",
+          "name": "AdityaJandu"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-15T08:55:51Z",
+          "email": "janduaditay@gmail.com",
+          "name": "AdityaJandu"
+        },
+        "message": "ci: let pnpm/action-setup read version from packageManager",
+        "tree": {
+          "sha": "877dd084c6041db3be26f5c6a428f1919f2856b7",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/trees/877dd084c6041db3be26f5c6a428f1919f2856b7"
+        },
+        "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/commits/1169ac19f91ab16969027fc8fce0fc378784fd12",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/169387974?v=4",
+        "events_url": "https://api.github.com/users/AdityaJandu/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AdityaJandu/followers",
+        "following_url": "https://api.github.com/users/AdityaJandu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AdityaJandu/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AdityaJandu",
+        "id": 169387974,
+        "login": "AdityaJandu",
+        "node_id": "U_kgDOChinxg",
+        "organizations_url": "https://api.github.com/users/AdityaJandu/orgs",
+        "received_events_url": "https://api.github.com/users/AdityaJandu/received_events",
+        "repos_url": "https://api.github.com/users/AdityaJandu/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AdityaJandu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AdityaJandu/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AdityaJandu",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/1169ac19f91ab16969027fc8fce0fc378784fd12",
+      "node_id": "C_kwDOVvA33NoAKDExNjlhYzE5ZjkxYWIxNjk2OTAyN2ZjOGZjZTBmYzM3ODc4NGZkMTI",
+      "parents": [
+        {
+          "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/838568648fd7787a84d0bb28723e4f6da2bbd0ae",
+          "sha": "838568648fd7787a84d0bb28723e4f6da2bbd0ae",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/838568648fd7787a84d0bb28723e4f6da2bbd0ae"
+        }
+      ],
+      "sha": "1169ac19f91ab16969027fc8fce0fc378784fd12",
+      "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/1169ac19f91ab16969027fc8fce0fc378784fd12"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/169387974?v=4",
+        "events_url": "https://api.github.com/users/AdityaJandu/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AdityaJandu/followers",
+        "following_url": "https://api.github.com/users/AdityaJandu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AdityaJandu/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AdityaJandu",
+        "id": 169387974,
+        "login": "AdityaJandu",
+        "node_id": "U_kgDOChinxg",
+        "organizations_url": "https://api.github.com/users/AdityaJandu/orgs",
+        "received_events_url": "https://api.github.com/users/AdityaJandu/received_events",
+        "repos_url": "https://api.github.com/users/AdityaJandu/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AdityaJandu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AdityaJandu/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AdityaJandu",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/838568648fd7787a84d0bb28723e4f6da2bbd0ae/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-15T08:53:42Z",
+          "email": "janduaditay@gmail.com",
+          "name": "AdityaJandu"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-15T08:53:42Z",
+          "email": "janduaditay@gmail.com",
+          "name": "AdityaJandu"
+        },
+        "message": "feat: initial v0.1.0 release of rpc-dart and trpc_flutter",
+        "tree": {
+          "sha": "872d4c34527196694706c21dbe7e2e4c57c88a0d",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/trees/872d4c34527196694706c21dbe7e2e4c57c88a0d"
+        },
+        "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/commits/838568648fd7787a84d0bb28723e4f6da2bbd0ae",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/169387974?v=4",
+        "events_url": "https://api.github.com/users/AdityaJandu/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AdityaJandu/followers",
+        "following_url": "https://api.github.com/users/AdityaJandu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AdityaJandu/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AdityaJandu",
+        "id": 169387974,
+        "login": "AdityaJandu",
+        "node_id": "U_kgDOChinxg",
+        "organizations_url": "https://api.github.com/users/AdityaJandu/orgs",
+        "received_events_url": "https://api.github.com/users/AdityaJandu/received_events",
+        "repos_url": "https://api.github.com/users/AdityaJandu/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AdityaJandu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AdityaJandu/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AdityaJandu",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/838568648fd7787a84d0bb28723e4f6da2bbd0ae",
+      "node_id": "C_kwDOVvA33NoAKDgzODU2ODY0OGZkNzc4N2E4NGQwYmIyODcyM2U0ZjZkYTJiYmQwYWU",
+      "parents": [
+        {
+          "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/43e857c203eb48b20b8e9053017529441038f715",
+          "sha": "43e857c203eb48b20b8e9053017529441038f715",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/43e857c203eb48b20b8e9053017529441038f715"
+        }
+      ],
+      "sha": "838568648fd7787a84d0bb28723e4f6da2bbd0ae",
+      "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/838568648fd7787a84d0bb28723e4f6da2bbd0ae"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/169387974?v=4",
+        "events_url": "https://api.github.com/users/AdityaJandu/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AdityaJandu/followers",
+        "following_url": "https://api.github.com/users/AdityaJandu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AdityaJandu/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AdityaJandu",
+        "id": 169387974,
+        "login": "AdityaJandu",
+        "node_id": "U_kgDOChinxg",
+        "organizations_url": "https://api.github.com/users/AdityaJandu/orgs",
+        "received_events_url": "https://api.github.com/users/AdityaJandu/received_events",
+        "repos_url": "https://api.github.com/users/AdityaJandu/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AdityaJandu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AdityaJandu/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AdityaJandu",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/43e857c203eb48b20b8e9053017529441038f715/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-15T08:47:47Z",
+          "email": "janduaditay@gmail.com",
+          "name": "AdityaJandu"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-15T08:47:47Z",
+          "email": "janduaditay@gmail.com",
+          "name": "AdityaJandu"
+        },
+        "message": "chore: initialize repository",
+        "tree": {
+          "sha": "fa719e465771b704151d1b38b4af608d2cad5669",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/trees/fa719e465771b704151d1b38b4af608d2cad5669"
+        },
+        "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/commits/43e857c203eb48b20b8e9053017529441038f715",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/169387974?v=4",
+        "events_url": "https://api.github.com/users/AdityaJandu/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AdityaJandu/followers",
+        "following_url": "https://api.github.com/users/AdityaJandu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AdityaJandu/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AdityaJandu",
+        "id": 169387974,
+        "login": "AdityaJandu",
+        "node_id": "U_kgDOChinxg",
+        "organizations_url": "https://api.github.com/users/AdityaJandu/orgs",
+        "received_events_url": "https://api.github.com/users/AdityaJandu/received_events",
+        "repos_url": "https://api.github.com/users/AdityaJandu/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AdityaJandu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AdityaJandu/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AdityaJandu",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/43e857c203eb48b20b8e9053017529441038f715",
+      "node_id": "C_kwDOVvA33NoAKDQzZTg1N2MyMDNlYjQ4YjIwYjhlOTA1MzAxNzUyOTQ0MTAzOGY3MTU",
+      "parents": [
+        {
+          "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/3f4516f0d60cde06e4c999dc10383d49cecd2937",
+          "sha": "3f4516f0d60cde06e4c999dc10383d49cecd2937",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/3f4516f0d60cde06e4c999dc10383d49cecd2937"
+        }
+      ],
+      "sha": "43e857c203eb48b20b8e9053017529441038f715",
+      "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/43e857c203eb48b20b8e9053017529441038f715"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/169387974?v=4",
+        "events_url": "https://api.github.com/users/AdityaJandu/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AdityaJandu/followers",
+        "following_url": "https://api.github.com/users/AdityaJandu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AdityaJandu/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AdityaJandu",
+        "id": 169387974,
+        "login": "AdityaJandu",
+        "node_id": "U_kgDOChinxg",
+        "organizations_url": "https://api.github.com/users/AdityaJandu/orgs",
+        "received_events_url": "https://api.github.com/users/AdityaJandu/received_events",
+        "repos_url": "https://api.github.com/users/AdityaJandu/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AdityaJandu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AdityaJandu/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AdityaJandu",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/3f4516f0d60cde06e4c999dc10383d49cecd2937/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-14T18:07:56Z",
+          "email": "janduaditay@gmail.com",
+          "name": "AdityaJandu"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-14T18:07:56Z",
+          "email": "janduaditay@gmail.com",
+          "name": "AdityaJandu"
+        },
+        "message": "started and added some skills",
+        "tree": {
+          "sha": "3fb99598748c67d1da3c57406841bb4bc09dd6bd",
+          "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/trees/3fb99598748c67d1da3c57406841bb4bc09dd6bd"
+        },
+        "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/git/commits/3f4516f0d60cde06e4c999dc10383d49cecd2937",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/169387974?v=4",
+        "events_url": "https://api.github.com/users/AdityaJandu/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AdityaJandu/followers",
+        "following_url": "https://api.github.com/users/AdityaJandu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AdityaJandu/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AdityaJandu",
+        "id": 169387974,
+        "login": "AdityaJandu",
+        "node_id": "U_kgDOChinxg",
+        "organizations_url": "https://api.github.com/users/AdityaJandu/orgs",
+        "received_events_url": "https://api.github.com/users/AdityaJandu/received_events",
+        "repos_url": "https://api.github.com/users/AdityaJandu/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AdityaJandu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AdityaJandu/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AdityaJandu",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/AdityaJandu/rpc-dart/commit/3f4516f0d60cde06e4c999dc10383d49cecd2937",
+      "node_id": "C_kwDOVvA33NoAKDNmNDUxNmYwZDYwY2RlMDZlNGM5OTlkYzEwMzgzZDQ5Y2VjZDI5Mzc",
+      "parents": [],
+      "sha": "3f4516f0d60cde06e4c999dc10383d49cecd2937",
+      "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/commits/3f4516f0d60cde06e4c999dc10383d49cecd2937"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

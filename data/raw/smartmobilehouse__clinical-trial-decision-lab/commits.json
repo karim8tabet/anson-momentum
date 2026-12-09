@@ -1,0 +1,498 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/131519?v=4",
+        "events_url": "https://api.github.com/users/jpietruszewski/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jpietruszewski/followers",
+        "following_url": "https://api.github.com/users/jpietruszewski/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jpietruszewski/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jpietruszewski",
+        "id": 131519,
+        "login": "jpietruszewski",
+        "node_id": "MDQ6VXNlcjEzMTUxOQ==",
+        "organizations_url": "https://api.github.com/users/jpietruszewski/orgs",
+        "received_events_url": "https://api.github.com/users/jpietruszewski/received_events",
+        "repos_url": "https://api.github.com/users/jpietruszewski/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jpietruszewski/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jpietruszewski/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jpietruszewski",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/SmartMobileHouse/clinical-trial-decision-lab/commits/847ee9b3d77586f9deb7c86117e9fbfb8accfc58/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-02T08:19:45Z",
+          "email": "j.pietruszewski@smartmobilehouse.com",
+          "name": "jpietruszewski"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-02T08:19:45Z",
+          "email": "j.pietruszewski@smartmobilehouse.com",
+          "name": "jpietruszewski"
+        },
+        "message": "feat(study): add where the changed answers sit in the same-day repeat (report v1.2)\n\nA reader asked whether the answers that changed between two identical requests were close calls or\nconfident answers. This adds an exploratory analysis of the two saved passes of 28 November 2026:\nscript, results, section 10 of the correction note and a README bullet. Independent recalculation\nagreed on every figure. No earlier result changed.\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "05e8df20e26d79eaf5b866226d4da1b5e0cfae98",
+          "url": "https://api.github.com/repos/SmartMobileHouse/clinical-trial-decision-lab/git/trees/05e8df20e26d79eaf5b866226d4da1b5e0cfae98"
+        },
+        "url": "https://api.github.com/repos/SmartMobileHouse/clinical-trial-decision-lab/git/commits/847ee9b3d77586f9deb7c86117e9fbfb8accfc58",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/131519?v=4",
+        "events_url": "https://api.github.com/users/jpietruszewski/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jpietruszewski/followers",
+        "following_url": "https://api.github.com/users/jpietruszewski/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jpietruszewski/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jpietruszewski",
+        "id": 131519,
+        "login": "jpietruszewski",
+        "node_id": "MDQ6VXNlcjEzMTUxOQ==",
+        "organizations_url": "https://api.github.com/users/jpietruszewski/orgs",
+        "received_events_url": "https://api.github.com/users/jpietruszewski/received_events",
+        "repos_url": "https://api.github.com/users/jpietruszewski/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jpietruszewski/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jpietruszewski/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jpietruszewski",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/SmartMobileHouse/clinical-trial-decision-lab/commit/847ee9b3d77586f9deb7c86117e9fbfb8accfc58",
+      "node_id": "C_kwDOV8-Do9oAKDg0N2VlOWIzZDc3NTg2ZjlkZWI3Yzg2MTE3ZTlmYmZiOGFjY2ZjNTg",
+      "parents": [
+        {
+          "html_url": "https://github.com/SmartMobileHouse/clinical-trial-decision-lab/commit/69115fb83177b8a54f4a275c428e3567b0e068bb",
+          "sha": "69115fb83177b8a54f4a275c428e3567b0e068bb",
+          "url": "https://api.github.com/repos/SmartMobileHouse/clinical-trial-decision-lab/commits/69115fb83177b8a54f4a275c428e3567b0e068bb"
+        }
+      ],
+      "sha": "847ee9b3d77586f9deb7c86117e9fbfb8accfc58",
+      "url": "https://api.github.com/repos/SmartMobileHouse/clinical-trial-decision-lab/commits/847ee9b3d77586f9deb7c86117e9fbfb8accfc58"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/131519?v=4",
+        "events_url": "https://api.github.com/users/jpietruszewski/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jpietruszewski/followers",
+        "following_url": "https://api.github.com/users/jpietruszewski/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jpietruszewski/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jpietruszewski",
+        "id": 131519,
+        "login": "jpietruszewski",
+        "node_id": "MDQ6VXNlcjEzMTUxOQ==",
+        "organizations_url": "https://api.github.com/users/jpietruszewski/orgs",
+        "received_events_url": "https://api.github.com/users/jpietruszewski/received_events",
+        "repos_url": "https://api.github.com/users/jpietruszewski/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jpietruszewski/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jpietruszewski/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jpietruszewski",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/SmartMobileHouse/clinical-trial-decision-lab/commits/69115fb83177b8a54f4a275c428e3567b0e068bb/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T16:24:57Z",
+          "email": "j.pietruszewski@smartmobilehouse.com",
+          "name": "jpietruszewski"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T16:24:57Z",
+          "email": "j.pietruszewski@smartmobilehouse.com",
+          "name": "jpietruszewski"
+        },
+        "message": "docs: cite report version 1.1 and its Zenodo archive\n\nReport 1.1 (28 November 2026) adds the same-day repeat check. README and CITATION.cff now cite it; the report's own Zenodo record is linked by its all-versions DOI.\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "99c5dd0fd3721dc8eeee6a48dfdb9a57376e8629",
+          "url": "https://api.github.com/repos/SmartMobileHouse/clinical-trial-decision-lab/git/trees/99c5dd0fd3721dc8eeee6a48dfdb9a57376e8629"
+        },
+        "url": "https://api.github.com/repos/SmartMobileHouse/clinical-trial-decision-lab/git/commits/69115fb83177b8a54f4a275c428e3567b0e068bb",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/131519?v=4",
+        "events_url": "https://api.github.com/users/jpietruszewski/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jpietruszewski/followers",
+        "following_url": "https://api.github.com/users/jpietruszewski/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jpietruszewski/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jpietruszewski",
+        "id": 131519,
+        "login": "jpietruszewski",
+        "node_id": "MDQ6VXNlcjEzMTUxOQ==",
+        "organizations_url": "https://api.github.com/users/jpietruszewski/orgs",
+        "received_events_url": "https://api.github.com/users/jpietruszewski/received_events",
+        "repos_url": "https://api.github.com/users/jpietruszewski/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jpietruszewski/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jpietruszewski/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jpietruszewski",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/SmartMobileHouse/clinical-trial-decision-lab/commit/69115fb83177b8a54f4a275c428e3567b0e068bb",
+      "node_id": "C_kwDOV8-Do9oAKDY5MTE1ZmI4MzE3N2I4YTU0ZjRhMjc1YzQyOGUzNTY3YjBlMDY4YmI",
+      "parents": [
+        {
+          "html_url": "https://github.com/SmartMobileHouse/clinical-trial-decision-lab/commit/5d8bd462e78155baf40fe7320d88f34619442a82",
+          "sha": "5d8bd462e78155baf40fe7320d88f34619442a82",
+          "url": "https://api.github.com/repos/SmartMobileHouse/clinical-trial-decision-lab/commits/5d8bd462e78155baf40fe7320d88f34619442a82"
+        }
+      ],
+      "sha": "69115fb83177b8a54f4a275c428e3567b0e068bb",
+      "url": "https://api.github.com/repos/SmartMobileHouse/clinical-trial-decision-lab/commits/69115fb83177b8a54f4a275c428e3567b0e068bb"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/131519?v=4",
+        "events_url": "https://api.github.com/users/jpietruszewski/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jpietruszewski/followers",
+        "following_url": "https://api.github.com/users/jpietruszewski/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jpietruszewski/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jpietruszewski",
+        "id": 131519,
+        "login": "jpietruszewski",
+        "node_id": "MDQ6VXNlcjEzMTUxOQ==",
+        "organizations_url": "https://api.github.com/users/jpietruszewski/orgs",
+        "received_events_url": "https://api.github.com/users/jpietruszewski/received_events",
+        "repos_url": "https://api.github.com/users/jpietruszewski/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jpietruszewski/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jpietruszewski/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jpietruszewski",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/SmartMobileHouse/clinical-trial-decision-lab/commits/5d8bd462e78155baf40fe7320d88f34619442a82/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T16:12:16Z",
+          "email": "j.pietruszewski@smartmobilehouse.com",
+          "name": "jpietruszewski"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T16:12:16Z",
+          "email": "j.pietruszewski@smartmobilehouse.com",
+          "name": "jpietruszewski"
+        },
+        "message": "fix(study): correct the reading of the same-day repeat check after independent review\n\nAn independent recalculation confirmed all 146 numbers of the check but found the reading too strong. Claude Haiku's differences between days match its within-the-hour variation. GPT-6 Luna's first across-day figure (9.3%) is unusually high: paired on the same 885 papers it shows +2.26 points more disagreement than the within-the-hour repeat (+0.35 to +4.06), so part of it is unexplained. Also separates real answer flips from invalid answers in the direction counts (25 toward, 35 away), reports paper-level accuracy, softens the README bullet, and adds addenda showing how unevenly a pooled 5% loss falls on single reviews in the exploratory work-saved calculation.\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "033232240988f5196b6763c449a293fd8cf2d8a0",
+          "url": "https://api.github.com/repos/SmartMobileHouse/clinical-trial-decision-lab/git/trees/033232240988f5196b6763c449a293fd8cf2d8a0"
+        },
+        "url": "https://api.github.com/repos/SmartMobileHouse/clinical-trial-decision-lab/git/commits/5d8bd462e78155baf40fe7320d88f34619442a82",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/131519?v=4",
+        "events_url": "https://api.github.com/users/jpietruszewski/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jpietruszewski/followers",
+        "following_url": "https://api.github.com/users/jpietruszewski/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jpietruszewski/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jpietruszewski",
+        "id": 131519,
+        "login": "jpietruszewski",
+        "node_id": "MDQ6VXNlcjEzMTUxOQ==",
+        "organizations_url": "https://api.github.com/users/jpietruszewski/orgs",
+        "received_events_url": "https://api.github.com/users/jpietruszewski/received_events",
+        "repos_url": "https://api.github.com/users/jpietruszewski/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jpietruszewski/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jpietruszewski/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jpietruszewski",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/SmartMobileHouse/clinical-trial-decision-lab/commit/5d8bd462e78155baf40fe7320d88f34619442a82",
+      "node_id": "C_kwDOV8-Do9oAKDVkOGJkNDYyZTc4MTU1YmFmNDBmZTczMjBkODhmMzQ2MTk0NDJhODI",
+      "parents": [
+        {
+          "html_url": "https://github.com/SmartMobileHouse/clinical-trial-decision-lab/commit/e608894035e688784cc280ef9b64a66cef8de7b0",
+          "sha": "e608894035e688784cc280ef9b64a66cef8de7b0",
+          "url": "https://api.github.com/repos/SmartMobileHouse/clinical-trial-decision-lab/commits/e608894035e688784cc280ef9b64a66cef8de7b0"
+        }
+      ],
+      "sha": "5d8bd462e78155baf40fe7320d88f34619442a82",
+      "url": "https://api.github.com/repos/SmartMobileHouse/clinical-trial-decision-lab/commits/5d8bd462e78155baf40fe7320d88f34619442a82"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/131519?v=4",
+        "events_url": "https://api.github.com/users/jpietruszewski/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jpietruszewski/followers",
+        "following_url": "https://api.github.com/users/jpietruszewski/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jpietruszewski/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jpietruszewski",
+        "id": 131519,
+        "login": "jpietruszewski",
+        "node_id": "MDQ6VXNlcjEzMTUxOQ==",
+        "organizations_url": "https://api.github.com/users/jpietruszewski/orgs",
+        "received_events_url": "https://api.github.com/users/jpietruszewski/received_events",
+        "repos_url": "https://api.github.com/users/jpietruszewski/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jpietruszewski/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jpietruszewski/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jpietruszewski",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/SmartMobileHouse/clinical-trial-decision-lab/commits/e608894035e688784cc280ef9b64a66cef8de7b0/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T15:53:52Z",
+          "email": "j.pietruszewski@smartmobilehouse.com",
+          "name": "jpietruszewski"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T15:53:52Z",
+          "email": "j.pietruszewski@smartmobilehouse.com",
+          "name": "jpietruszewski"
+        },
+        "message": "fix(study): add the same-day repeat check for the general models; correct the day-apart reading\n\nA reader noted that a change between two days cannot be called day-to-day change without a same-day repeat. The two general models were sent the same frozen requests twice within the hour: GPT-6 Luna changed 7.4% of its answers and Claude Haiku 5.5 4.5%, about the same as across days, with no direction toward or away from the labels. Section 9 of the correction note, the plan, the analysis script and the results are added. Also adds the exploratory work-saved calculation for the title-versus-rules test.\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "74703c257719e4b424ecc6af739d186c6166d63d",
+          "url": "https://api.github.com/repos/SmartMobileHouse/clinical-trial-decision-lab/git/trees/74703c257719e4b424ecc6af739d186c6166d63d"
+        },
+        "url": "https://api.github.com/repos/SmartMobileHouse/clinical-trial-decision-lab/git/commits/e608894035e688784cc280ef9b64a66cef8de7b0",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/131519?v=4",
+        "events_url": "https://api.github.com/users/jpietruszewski/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jpietruszewski/followers",
+        "following_url": "https://api.github.com/users/jpietruszewski/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jpietruszewski/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jpietruszewski",
+        "id": 131519,
+        "login": "jpietruszewski",
+        "node_id": "MDQ6VXNlcjEzMTUxOQ==",
+        "organizations_url": "https://api.github.com/users/jpietruszewski/orgs",
+        "received_events_url": "https://api.github.com/users/jpietruszewski/received_events",
+        "repos_url": "https://api.github.com/users/jpietruszewski/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jpietruszewski/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jpietruszewski/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jpietruszewski",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/SmartMobileHouse/clinical-trial-decision-lab/commit/e608894035e688784cc280ef9b64a66cef8de7b0",
+      "node_id": "C_kwDOV8-Do9oAKGU2MDg4OTQwMzVlNjg4Nzg0Y2MyODBlZjliNjRhNjZjZWY4ZGU3YjA",
+      "parents": [
+        {
+          "html_url": "https://github.com/SmartMobileHouse/clinical-trial-decision-lab/commit/008ca5c176de1776b78f31ce97d01a9b56c13511",
+          "sha": "008ca5c176de1776b78f31ce97d01a9b56c13511",
+          "url": "https://api.github.com/repos/SmartMobileHouse/clinical-trial-decision-lab/commits/008ca5c176de1776b78f31ce97d01a9b56c13511"
+        }
+      ],
+      "sha": "e608894035e688784cc280ef9b64a66cef8de7b0",
+      "url": "https://api.github.com/repos/SmartMobileHouse/clinical-trial-decision-lab/commits/e608894035e688784cc280ef9b64a66cef8de7b0"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/131519?v=4",
+        "events_url": "https://api.github.com/users/jpietruszewski/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jpietruszewski/followers",
+        "following_url": "https://api.github.com/users/jpietruszewski/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jpietruszewski/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jpietruszewski",
+        "id": 131519,
+        "login": "jpietruszewski",
+        "node_id": "MDQ6VXNlcjEzMTUxOQ==",
+        "organizations_url": "https://api.github.com/users/jpietruszewski/orgs",
+        "received_events_url": "https://api.github.com/users/jpietruszewski/received_events",
+        "repos_url": "https://api.github.com/users/jpietruszewski/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jpietruszewski/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jpietruszewski/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jpietruszewski",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/SmartMobileHouse/clinical-trial-decision-lab/commits/008ca5c176de1776b78f31ce97d01a9b56c13511/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T08:33:12Z",
+          "email": "j.pietruszewski@smartmobilehouse.com",
+          "name": "jpietruszewski"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T08:33:12Z",
+          "email": "j.pietruszewski@smartmobilehouse.com",
+          "name": "jpietruszewski"
+        },
+        "message": "build(zenodo): add .zenodo.json so new releases keep their links and community\n\nWithout this file Zenodo builds each new version from CITATION.cff alone, which cannot carry related links or a community. The file holds the full metadata, because Zenodo ignores CITATION.cff once it exists: title, description, creator, licence, keywords, the report (isDocumentedBy), the Hugging Face dataset (isSupplementedBy) and the smart-mobile-house community. A test keeps it in step with CITATION.cff.\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "b324bdf65bf20d3252bc60059f5387bf9f1686de",
+          "url": "https://api.github.com/repos/SmartMobileHouse/clinical-trial-decision-lab/git/trees/b324bdf65bf20d3252bc60059f5387bf9f1686de"
+        },
+        "url": "https://api.github.com/repos/SmartMobileHouse/clinical-trial-decision-lab/git/commits/008ca5c176de1776b78f31ce97d01a9b56c13511",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/131519?v=4",
+        "events_url": "https://api.github.com/users/jpietruszewski/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jpietruszewski/followers",
+        "following_url": "https://api.github.com/users/jpietruszewski/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jpietruszewski/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jpietruszewski",
+        "id": 131519,
+        "login": "jpietruszewski",
+        "node_id": "MDQ6VXNlcjEzMTUxOQ==",
+        "organizations_url": "https://api.github.com/users/jpietruszewski/orgs",
+        "received_events_url": "https://api.github.com/users/jpietruszewski/received_events",
+        "repos_url": "https://api.github.com/users/jpietruszewski/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jpietruszewski/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jpietruszewski/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jpietruszewski",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/SmartMobileHouse/clinical-trial-decision-lab/commit/008ca5c176de1776b78f31ce97d01a9b56c13511",
+      "node_id": "C_kwDOV8-Do9oAKDAwOGNhNWMxNzZkZTE3NzZiNzhmMzFjZTk3ZDAxYTliNTZjMTM1MTE",
+      "parents": [
+        {
+          "html_url": "https://github.com/SmartMobileHouse/clinical-trial-decision-lab/commit/49c40a456595d947fa47897e9c0c952e019354f3",
+          "sha": "49c40a456595d947fa47897e9c0c952e019354f3",
+          "url": "https://api.github.com/repos/SmartMobileHouse/clinical-trial-decision-lab/commits/49c40a456595d947fa47897e9c0c952e019354f3"
+        }
+      ],
+      "sha": "008ca5c176de1776b78f31ce97d01a9b56c13511",
+      "url": "https://api.github.com/repos/SmartMobileHouse/clinical-trial-decision-lab/commits/008ca5c176de1776b78f31ce97d01a9b56c13511"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/131519?v=4",
+        "events_url": "https://api.github.com/users/jpietruszewski/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jpietruszewski/followers",
+        "following_url": "https://api.github.com/users/jpietruszewski/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jpietruszewski/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jpietruszewski",
+        "id": 131519,
+        "login": "jpietruszewski",
+        "node_id": "MDQ6VXNlcjEzMTUxOQ==",
+        "organizations_url": "https://api.github.com/users/jpietruszewski/orgs",
+        "received_events_url": "https://api.github.com/users/jpietruszewski/received_events",
+        "repos_url": "https://api.github.com/users/jpietruszewski/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jpietruszewski/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jpietruszewski/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jpietruszewski",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/SmartMobileHouse/clinical-trial-decision-lab/commits/49c40a456595d947fa47897e9c0c952e019354f3/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T08:24:31Z",
+          "email": "j.pietruszewski@smartmobilehouse.com",
+          "name": "jpietruszewski"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T08:24:31Z",
+          "email": "j.pietruszewski@smartmobilehouse.com",
+          "name": "jpietruszewski"
+        },
+        "message": "docs: link the screening sample on Hugging Face\n\nBadge and one line in the README, and a pointer in the study README, to smartmobilehouse/clinical-trial-decision-lab-screening (identifiers and labels for the 1,210 papers; no abstracts).\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "ab4e5259e51380e557372f0818eb78ff473f6455",
+          "url": "https://api.github.com/repos/SmartMobileHouse/clinical-trial-decision-lab/git/trees/ab4e5259e51380e557372f0818eb78ff473f6455"
+        },
+        "url": "https://api.github.com/repos/SmartMobileHouse/clinical-trial-decision-lab/git/commits/49c40a456595d947fa47897e9c0c952e019354f3",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/131519?v=4",
+        "events_url": "https://api.github.com/users/jpietruszewski/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jpietruszewski/followers",
+        "following_url": "https://api.github.com/users/jpietruszewski/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jpietruszewski/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jpietruszewski",
+        "id": 131519,
+        "login": "jpietruszewski",
+        "node_id": "MDQ6VXNlcjEzMTUxOQ==",
+        "organizations_url": "https://api.github.com/users/jpietruszewski/orgs",
+        "received_events_url": "https://api.github.com/users/jpietruszewski/received_events",
+        "repos_url": "https://api.github.com/users/jpietruszewski/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jpietruszewski/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jpietruszewski/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jpietruszewski",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/SmartMobileHouse/clinical-trial-decision-lab/commit/49c40a456595d947fa47897e9c0c952e019354f3",
+      "node_id": "C_kwDOV8-Do9oAKDQ5YzQwYTQ1NjU5NWQ5NDdmYTQ3ODk3ZTljMGM5NTJlMDE5MzU0ZjM",
+      "parents": [
+        {
+          "html_url": "https://github.com/SmartMobileHouse/clinical-trial-decision-lab/commit/5d654912696b410e9a935a15339f0a951dbeb192",
+          "sha": "5d654912696b410e9a935a15339f0a951dbeb192",
+          "url": "https://api.github.com/repos/SmartMobileHouse/clinical-trial-decision-lab/commits/5d654912696b410e9a935a15339f0a951dbeb192"
+        }
+      ],
+      "sha": "49c40a456595d947fa47897e9c0c952e019354f3",
+      "url": "https://api.github.com/repos/SmartMobileHouse/clinical-trial-decision-lab/commits/49c40a456595d947fa47897e9c0c952e019354f3"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

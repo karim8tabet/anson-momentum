@@ -1,0 +1,595 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/112738975?v=4",
+        "events_url": "https://api.github.com/users/YusufCeng1z/events{/privacy}",
+        "followers_url": "https://api.github.com/users/YusufCeng1z/followers",
+        "following_url": "https://api.github.com/users/YusufCeng1z/following{/other_user}",
+        "gists_url": "https://api.github.com/users/YusufCeng1z/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/YusufCeng1z",
+        "id": 112738975,
+        "login": "YusufCeng1z",
+        "node_id": "U_kgDOBrhCnw",
+        "organizations_url": "https://api.github.com/users/YusufCeng1z/orgs",
+        "received_events_url": "https://api.github.com/users/YusufCeng1z/received_events",
+        "repos_url": "https://api.github.com/users/YusufCeng1z/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/YusufCeng1z/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/YusufCeng1z/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/YusufCeng1z",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/YusufCeng1z/ding/commits/b4f7b0a0f7f62d5a0d20bf723aa78b5abbf3c0e8/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-08T09:49:30Z",
+          "email": "112738975+YusufCeng1z@users.noreply.github.com",
+          "name": "Yusuf Cengiz"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-08T09:49:30Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Merge pull request #54 from YusufCeng1z/release/0.0.10\n\nRelease 0.0.10: ignore toast actions while closing",
+        "tree": {
+          "sha": "a9068ed60f9850e534608dc4397f8721c3aefe5f",
+          "url": "https://api.github.com/repos/YusufCeng1z/ding/git/trees/a9068ed60f9850e534608dc4397f8721c3aefe5f"
+        },
+        "url": "https://api.github.com/repos/YusufCeng1z/ding/git/commits/b4f7b0a0f7f62d5a0d20bf723aa78b5abbf3c0e8",
+        "verification": {
+          "payload": "tree a9068ed60f9850e534608dc4397f8721c3aefe5f\nparent 1f4bd600227515744515a81747a23bdb37b059a7\nparent 883ad3fbaab3a7957c966717af08981847b20aa0\nauthor Yusuf Cengiz <112738975+YusufCeng1z@users.noreply.github.com> 1796723370 +0300\ncommitter GitHub <noreply@github.com> 1796723370 +0300\n\nMerge pull request #54 from YusufCeng1z/release/0.0.10\n\nRelease 0.0.10: ignore toast actions while closing",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrF9KqCRC1aQ7uu5UhlAAAkC0QAGSiEmKZn9tx5YwLaQ+BjwTC\nS+c9ouCG6KXRBjTpBs0xUJ8AmsjG7nLtNsffR92izUFcc/FQGS9CSk78eiqrMHCM\nh6wMKINaOGuqtmmiJHXlYjCaHDilBNkMIC9JiEc3zhhvVahm3TB794b5aKEsqq80\ne8lM8r5T52tjAO2MWUAPMCE+tktLEYyFrOODnXmXWBeN06KoKfUyLO/ORiPnAoVX\nVWEqxJYZCjJepuEfeUJ8uAXqfKvMDAB6UGuRNvNvx6/gui1bMG8rxlwyh6OBpojK\nppzHXS2ciImbXfSB+CLALoiKJ/wMnk66yty0zkpYpQJw2qjVQOOBBz+SwgaYmTG0\nDqqv+ZFXEFb64I8QRMhUpGAXrX+2FQgD7HNjC6FZopl35DIgEbw+Ov7qvYTO8vVF\nG+1DXFkgEo3PU0mL+RkbUkJmlILOp6KKEKOWq9noVam858e23f+HUsN833aA/+ot\n6bf7L2/UjxEuwPBD4YoUV1VpG7pS0j+G6i/EgoSlKahxmRX0o8rZxotz77QChZgE\n4kQLR2Fr4DllqzsHM0TJG+JYdqKvgA2At3Pikc9+p/oOokAJL3PAoznGCO9EYX8V\nE5OZ8LOz3s+GloBy2m28aq1r81NcL3i2ATS35SQw2Jmj91woiPPHEBq8KUrJqXuw\ntcmsNTHs12JGHUkz2aFS\n=yKWu\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-12-08T09:49:31Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/YusufCeng1z/ding/commit/b4f7b0a0f7f62d5a0d20bf723aa78b5abbf3c0e8",
+      "node_id": "C_kwDOVjo8S9oAKGI0ZjdiMGEwZjdmNjJkNWEwZDIwYmY3MjNhYTc4YjVhYmJmM2MwZTg",
+      "parents": [
+        {
+          "html_url": "https://github.com/YusufCeng1z/ding/commit/1f4bd600227515744515a81747a23bdb37b059a7",
+          "sha": "1f4bd600227515744515a81747a23bdb37b059a7",
+          "url": "https://api.github.com/repos/YusufCeng1z/ding/commits/1f4bd600227515744515a81747a23bdb37b059a7"
+        },
+        {
+          "html_url": "https://github.com/YusufCeng1z/ding/commit/883ad3fbaab3a7957c966717af08981847b20aa0",
+          "sha": "883ad3fbaab3a7957c966717af08981847b20aa0",
+          "url": "https://api.github.com/repos/YusufCeng1z/ding/commits/883ad3fbaab3a7957c966717af08981847b20aa0"
+        }
+      ],
+      "sha": "b4f7b0a0f7f62d5a0d20bf723aa78b5abbf3c0e8",
+      "url": "https://api.github.com/repos/YusufCeng1z/ding/commits/b4f7b0a0f7f62d5a0d20bf723aa78b5abbf3c0e8"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/112738975?v=4",
+        "events_url": "https://api.github.com/users/YusufCeng1z/events{/privacy}",
+        "followers_url": "https://api.github.com/users/YusufCeng1z/followers",
+        "following_url": "https://api.github.com/users/YusufCeng1z/following{/other_user}",
+        "gists_url": "https://api.github.com/users/YusufCeng1z/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/YusufCeng1z",
+        "id": 112738975,
+        "login": "YusufCeng1z",
+        "node_id": "U_kgDOBrhCnw",
+        "organizations_url": "https://api.github.com/users/YusufCeng1z/orgs",
+        "received_events_url": "https://api.github.com/users/YusufCeng1z/received_events",
+        "repos_url": "https://api.github.com/users/YusufCeng1z/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/YusufCeng1z/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/YusufCeng1z/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/YusufCeng1z",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/YusufCeng1z/ding/commits/883ad3fbaab3a7957c966717af08981847b20aa0/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-08T09:28:43Z",
+          "email": "byycngz@gmail.com",
+          "name": "yusufceng1z"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-08T09:35:39Z",
+          "email": "byycngz@gmail.com",
+          "name": "yusufceng1z"
+        },
+        "message": "chore: prepare Ding 0.0.10 release",
+        "tree": {
+          "sha": "a9068ed60f9850e534608dc4397f8721c3aefe5f",
+          "url": "https://api.github.com/repos/YusufCeng1z/ding/git/trees/a9068ed60f9850e534608dc4397f8721c3aefe5f"
+        },
+        "url": "https://api.github.com/repos/YusufCeng1z/ding/git/commits/883ad3fbaab3a7957c966717af08981847b20aa0",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/112738975?v=4",
+        "events_url": "https://api.github.com/users/YusufCeng1z/events{/privacy}",
+        "followers_url": "https://api.github.com/users/YusufCeng1z/followers",
+        "following_url": "https://api.github.com/users/YusufCeng1z/following{/other_user}",
+        "gists_url": "https://api.github.com/users/YusufCeng1z/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/YusufCeng1z",
+        "id": 112738975,
+        "login": "YusufCeng1z",
+        "node_id": "U_kgDOBrhCnw",
+        "organizations_url": "https://api.github.com/users/YusufCeng1z/orgs",
+        "received_events_url": "https://api.github.com/users/YusufCeng1z/received_events",
+        "repos_url": "https://api.github.com/users/YusufCeng1z/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/YusufCeng1z/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/YusufCeng1z/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/YusufCeng1z",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/YusufCeng1z/ding/commit/883ad3fbaab3a7957c966717af08981847b20aa0",
+      "node_id": "C_kwDOVjo8S9oAKDg4M2FkM2ZiYWFiM2E3OTU3Yzk2NjcxN2FmMDg5ODE4NDdiMjBhYTA",
+      "parents": [
+        {
+          "html_url": "https://github.com/YusufCeng1z/ding/commit/6cacfc854220c79c9408a80d1d1fceb1ef32494d",
+          "sha": "6cacfc854220c79c9408a80d1d1fceb1ef32494d",
+          "url": "https://api.github.com/repos/YusufCeng1z/ding/commits/6cacfc854220c79c9408a80d1d1fceb1ef32494d"
+        }
+      ],
+      "sha": "883ad3fbaab3a7957c966717af08981847b20aa0",
+      "url": "https://api.github.com/repos/YusufCeng1z/ding/commits/883ad3fbaab3a7957c966717af08981847b20aa0"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/112738975?v=4",
+        "events_url": "https://api.github.com/users/YusufCeng1z/events{/privacy}",
+        "followers_url": "https://api.github.com/users/YusufCeng1z/followers",
+        "following_url": "https://api.github.com/users/YusufCeng1z/following{/other_user}",
+        "gists_url": "https://api.github.com/users/YusufCeng1z/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/YusufCeng1z",
+        "id": 112738975,
+        "login": "YusufCeng1z",
+        "node_id": "U_kgDOBrhCnw",
+        "organizations_url": "https://api.github.com/users/YusufCeng1z/orgs",
+        "received_events_url": "https://api.github.com/users/YusufCeng1z/received_events",
+        "repos_url": "https://api.github.com/users/YusufCeng1z/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/YusufCeng1z/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/YusufCeng1z/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/YusufCeng1z",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/YusufCeng1z/ding/commits/6cacfc854220c79c9408a80d1d1fceb1ef32494d/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-08T08:49:06Z",
+          "email": "byycngz@gmail.com",
+          "name": "yusufceng1z"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-08T08:49:06Z",
+          "email": "byycngz@gmail.com",
+          "name": "yusufceng1z"
+        },
+        "message": "fix(core): ignore actions while a toast is closing",
+        "tree": {
+          "sha": "36fc5e2be67221eb908fb018e54d192e25455f10",
+          "url": "https://api.github.com/repos/YusufCeng1z/ding/git/trees/36fc5e2be67221eb908fb018e54d192e25455f10"
+        },
+        "url": "https://api.github.com/repos/YusufCeng1z/ding/git/commits/6cacfc854220c79c9408a80d1d1fceb1ef32494d",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/112738975?v=4",
+        "events_url": "https://api.github.com/users/YusufCeng1z/events{/privacy}",
+        "followers_url": "https://api.github.com/users/YusufCeng1z/followers",
+        "following_url": "https://api.github.com/users/YusufCeng1z/following{/other_user}",
+        "gists_url": "https://api.github.com/users/YusufCeng1z/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/YusufCeng1z",
+        "id": 112738975,
+        "login": "YusufCeng1z",
+        "node_id": "U_kgDOBrhCnw",
+        "organizations_url": "https://api.github.com/users/YusufCeng1z/orgs",
+        "received_events_url": "https://api.github.com/users/YusufCeng1z/received_events",
+        "repos_url": "https://api.github.com/users/YusufCeng1z/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/YusufCeng1z/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/YusufCeng1z/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/YusufCeng1z",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/YusufCeng1z/ding/commit/6cacfc854220c79c9408a80d1d1fceb1ef32494d",
+      "node_id": "C_kwDOVjo8S9oAKDZjYWNmYzg1NDIyMGM3OWM5NDA4YTgwZDFkMWZjZWIxZWYzMjQ5NGQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/YusufCeng1z/ding/commit/1f4bd600227515744515a81747a23bdb37b059a7",
+          "sha": "1f4bd600227515744515a81747a23bdb37b059a7",
+          "url": "https://api.github.com/repos/YusufCeng1z/ding/commits/1f4bd600227515744515a81747a23bdb37b059a7"
+        }
+      ],
+      "sha": "6cacfc854220c79c9408a80d1d1fceb1ef32494d",
+      "url": "https://api.github.com/repos/YusufCeng1z/ding/commits/6cacfc854220c79c9408a80d1d1fceb1ef32494d"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/112738975?v=4",
+        "events_url": "https://api.github.com/users/YusufCeng1z/events{/privacy}",
+        "followers_url": "https://api.github.com/users/YusufCeng1z/followers",
+        "following_url": "https://api.github.com/users/YusufCeng1z/following{/other_user}",
+        "gists_url": "https://api.github.com/users/YusufCeng1z/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/YusufCeng1z",
+        "id": 112738975,
+        "login": "YusufCeng1z",
+        "node_id": "U_kgDOBrhCnw",
+        "organizations_url": "https://api.github.com/users/YusufCeng1z/orgs",
+        "received_events_url": "https://api.github.com/users/YusufCeng1z/received_events",
+        "repos_url": "https://api.github.com/users/YusufCeng1z/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/YusufCeng1z/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/YusufCeng1z/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/YusufCeng1z",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/YusufCeng1z/ding/commits/1f4bd600227515744515a81747a23bdb37b059a7/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-06T22:21:27Z",
+          "email": "112738975+YusufCeng1z@users.noreply.github.com",
+          "name": "Yusuf Cengiz"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-06T22:21:27Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Merge pull request #51 from alabeigi/chore/align-vite-configs\n\nchore: align Vite and Vitest configs",
+        "tree": {
+          "sha": "044febaa970f3f1bb3e717a82417ea139fd60efe",
+          "url": "https://api.github.com/repos/YusufCeng1z/ding/git/trees/044febaa970f3f1bb3e717a82417ea139fd60efe"
+        },
+        "url": "https://api.github.com/repos/YusufCeng1z/ding/git/commits/1f4bd600227515744515a81747a23bdb37b059a7",
+        "verification": {
+          "payload": "tree 044febaa970f3f1bb3e717a82417ea139fd60efe\nparent 6889f37445c4ef1358bbb16ec26d5509f6ace174\nparent c183d060f36cc4f1792c8ad5ce0084dbe668d01d\nauthor Yusuf Cengiz <112738975+YusufCeng1z@users.noreply.github.com> 1796595687 +0300\ncommitter GitHub <noreply@github.com> 1796595687 +0300\n\nMerge pull request #51 from alabeigi/chore/align-vite-configs\n\nchore: align Vite and Vitest configs",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrFd/nCRC1aQ7uu5UhlAAAxlEQAHNKlXJ43tVhZZo/+pd/ec41\nCCCZ3u7EH7DV0deo0SZg/zpw7HUdNXAV3FRg7QNGouT4kYs8acSExcw6OWo1OpwA\nD/E3WB8la5jCjLhab6F+7JI20ROHR6JFB+6t1xeR4twhD6cyGIQyR1A9CZjNKCPB\njQYcmGzQ6phirmeviVUydAUvsuG9XumGAH+cHuNLfNeU2fVdwOG8Z/x1qtIRas4W\nbNyVhe6lPTlcFYllNO4AiSB56wyWgsjMvfRq39SBUeN1H5c0ur6GXvdrV6FSxh8/\n2fxAJuevdUIwRPCaXSEa1Y2WJKDJh4PJbbgujfZPFRBlMk/OSFtd9F4nq4kX5cbG\nJj2je68rkpACZ1/wnak/X4V2Odl7+yuCtkt5h7CjmD6Lvgh51iHe6Igz4mmSY5lf\nY59JczpqHZoLTqnqeATuak9Mues57Gmh1Q35Z4Z1chEk9IcyivytOQLqA31bAG8d\naY1492ouPr+HwXMz24OxsoolF02O+pp6iW7hfz4CfpkjgOLB/11AA4EYYTB1uQrz\nGxs7e8VJujU78ffdSh/YR/WK0QGMoPXmRDC2UGyPomIewzNEKk1txJ31LVfEWD2/\n4x08mFbKSrLXfdkXYZd4Z/Jna0rZZHCO/dBzyyrZbGhQrpzBn2/9dUogvOjQDKHU\n7wdvNvzoc/Gspc6ZBDhR\n=46GF\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-12-06T22:21:27Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/YusufCeng1z/ding/commit/1f4bd600227515744515a81747a23bdb37b059a7",
+      "node_id": "C_kwDOVjo8S9oAKDFmNGJkNjAwMjI3NTE1NzQ0NTE1YTgxNzQ3YTIzYmRiMzdiMDU5YTc",
+      "parents": [
+        {
+          "html_url": "https://github.com/YusufCeng1z/ding/commit/6889f37445c4ef1358bbb16ec26d5509f6ace174",
+          "sha": "6889f37445c4ef1358bbb16ec26d5509f6ace174",
+          "url": "https://api.github.com/repos/YusufCeng1z/ding/commits/6889f37445c4ef1358bbb16ec26d5509f6ace174"
+        },
+        {
+          "html_url": "https://github.com/YusufCeng1z/ding/commit/c183d060f36cc4f1792c8ad5ce0084dbe668d01d",
+          "sha": "c183d060f36cc4f1792c8ad5ce0084dbe668d01d",
+          "url": "https://api.github.com/repos/YusufCeng1z/ding/commits/c183d060f36cc4f1792c8ad5ce0084dbe668d01d"
+        }
+      ],
+      "sha": "1f4bd600227515744515a81747a23bdb37b059a7",
+      "url": "https://api.github.com/repos/YusufCeng1z/ding/commits/1f4bd600227515744515a81747a23bdb37b059a7"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/90971206?v=4",
+        "events_url": "https://api.github.com/users/alabeigi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/alabeigi/followers",
+        "following_url": "https://api.github.com/users/alabeigi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/alabeigi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/alabeigi",
+        "id": 90971206,
+        "login": "alabeigi",
+        "node_id": "MDQ6VXNlcjkwOTcxMjA2",
+        "organizations_url": "https://api.github.com/users/alabeigi/orgs",
+        "received_events_url": "https://api.github.com/users/alabeigi/received_events",
+        "repos_url": "https://api.github.com/users/alabeigi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/alabeigi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/alabeigi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/alabeigi",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/YusufCeng1z/ding/commits/c183d060f36cc4f1792c8ad5ce0084dbe668d01d/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-05T13:06:31Z",
+          "email": "90971206+alabeigi@users.noreply.github.com",
+          "name": "Omid"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-05T13:06:31Z",
+          "email": "90971206+alabeigi@users.noreply.github.com",
+          "name": "Omid"
+        },
+        "message": "chore: align Vite and Vitest configs",
+        "tree": {
+          "sha": "044febaa970f3f1bb3e717a82417ea139fd60efe",
+          "url": "https://api.github.com/repos/YusufCeng1z/ding/git/trees/044febaa970f3f1bb3e717a82417ea139fd60efe"
+        },
+        "url": "https://api.github.com/repos/YusufCeng1z/ding/git/commits/c183d060f36cc4f1792c8ad5ce0084dbe668d01d",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/90971206?v=4",
+        "events_url": "https://api.github.com/users/alabeigi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/alabeigi/followers",
+        "following_url": "https://api.github.com/users/alabeigi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/alabeigi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/alabeigi",
+        "id": 90971206,
+        "login": "alabeigi",
+        "node_id": "MDQ6VXNlcjkwOTcxMjA2",
+        "organizations_url": "https://api.github.com/users/alabeigi/orgs",
+        "received_events_url": "https://api.github.com/users/alabeigi/received_events",
+        "repos_url": "https://api.github.com/users/alabeigi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/alabeigi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/alabeigi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/alabeigi",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/YusufCeng1z/ding/commit/c183d060f36cc4f1792c8ad5ce0084dbe668d01d",
+      "node_id": "C_kwDOVjo8S9oAKGMxODNkMDYwZjM2Y2M0ZjE3OTJjOGFkNWNlMDA4NGRiZTY2OGQwMWQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/YusufCeng1z/ding/commit/6889f37445c4ef1358bbb16ec26d5509f6ace174",
+          "sha": "6889f37445c4ef1358bbb16ec26d5509f6ace174",
+          "url": "https://api.github.com/repos/YusufCeng1z/ding/commits/6889f37445c4ef1358bbb16ec26d5509f6ace174"
+        }
+      ],
+      "sha": "c183d060f36cc4f1792c8ad5ce0084dbe668d01d",
+      "url": "https://api.github.com/repos/YusufCeng1z/ding/commits/c183d060f36cc4f1792c8ad5ce0084dbe668d01d"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/112738975?v=4",
+        "events_url": "https://api.github.com/users/YusufCeng1z/events{/privacy}",
+        "followers_url": "https://api.github.com/users/YusufCeng1z/followers",
+        "following_url": "https://api.github.com/users/YusufCeng1z/following{/other_user}",
+        "gists_url": "https://api.github.com/users/YusufCeng1z/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/YusufCeng1z",
+        "id": 112738975,
+        "login": "YusufCeng1z",
+        "node_id": "U_kgDOBrhCnw",
+        "organizations_url": "https://api.github.com/users/YusufCeng1z/orgs",
+        "received_events_url": "https://api.github.com/users/YusufCeng1z/received_events",
+        "repos_url": "https://api.github.com/users/YusufCeng1z/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/YusufCeng1z/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/YusufCeng1z/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/YusufCeng1z",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/YusufCeng1z/ding/commits/6889f37445c4ef1358bbb16ec26d5509f6ace174/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T22:36:58Z",
+          "email": "112738975+YusufCeng1z@users.noreply.github.com",
+          "name": "Yusuf Cengiz"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T22:36:58Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Merge pull request #50 from YusufCeng1z/docs/astro-site\n\ndocs: migrate docs site to Astro + MDX",
+        "tree": {
+          "sha": "85af5bfc8da88431119d356e5f4887d19be74b07",
+          "url": "https://api.github.com/repos/YusufCeng1z/ding/git/trees/85af5bfc8da88431119d356e5f4887d19be74b07"
+        },
+        "url": "https://api.github.com/repos/YusufCeng1z/ding/git/commits/6889f37445c4ef1358bbb16ec26d5509f6ace174",
+        "verification": {
+          "payload": "tree 85af5bfc8da88431119d356e5f4887d19be74b07\nparent 54578e476be18d1c48a1bd92ae1d48d2745f6f19\nparent bb0c991355712e2cc60c1f84200c447fe95946bb\nauthor Yusuf Cengiz <112738975+YusufCeng1z@users.noreply.github.com> 1795473418 +0300\ncommitter GitHub <noreply@github.com> 1795473418 +0300\n\nMerge pull request #50 from YusufCeng1z/docs/astro-site\n\ndocs: migrate docs site to Astro + MDX",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBMAKCRC1aQ7uu5UhlAAAJ+oQAHewi1PnFGWM4mn0XZtXp5Dz\nRBQVtlRhApf4chPuJ0laZQ9hIhkB42rtJhlRBH4DWkpuR1tqHEjHFblZ8w0GvARl\ncJMzwKOIgFyUOaQIDsdumCX2gmh9znuTr2YQubq3zjlH6aGJGQ4QCN+GEdvckcJy\nuXGrDT9aHk1W05f7WBhS0rsrwYaZKcClsQLsk7PB4pMuFRz76fUy81IkX8JwnBHO\nG6EKuAxvpUiQEQd2y82/7gZisAR2f7m68uBwLMwvdB03igE+IcL635lB5E0tZg4Y\nezRQC9ZcEJe0RZgrpq6b4O2WDZwsXbWMTYDteKiVz7j76eT06DjAeIkRBn2sMxNG\nMFj8b6XsryJsnghp4MA3CuWN7G9glsu63UqbpJyR5Nlh+jceTULjvgL80zo1klVZ\nG7uKszNxl+XtYeDqhTH9PO/jeu/ZRHPhLbygQLq8wCHCZDF4xIdZHzvY+jpe+Qo3\n8IoCKyGMWPocg0MWxM3K2uR9nRbXOwqJZCNkdEwJpjIkHxCxtEYs0770KKif82hC\nrILGzTSQQtN7msrG5fmedDzP7D3/2It7WvSkwW2Btm+DTkhYrzW6ks4uBabA4Cny\nevsC1NLqsN2dOIPaXD4UNrzoAF6Dk3qe5X4m2YnKCgsw0tJLQaP4nzyKfsa1qQ4D\nsBTr5wC7itzurwDmYDXE\n=o3P7\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-23T22:36:59Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/YusufCeng1z/ding/commit/6889f37445c4ef1358bbb16ec26d5509f6ace174",
+      "node_id": "C_kwDOVjo8S9oAKDY4ODlmMzc0NDVjNGVmMTM1OGJiYjE2ZWMyNmQ1NTA5ZjZhY2UxNzQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/YusufCeng1z/ding/commit/54578e476be18d1c48a1bd92ae1d48d2745f6f19",
+          "sha": "54578e476be18d1c48a1bd92ae1d48d2745f6f19",
+          "url": "https://api.github.com/repos/YusufCeng1z/ding/commits/54578e476be18d1c48a1bd92ae1d48d2745f6f19"
+        },
+        {
+          "html_url": "https://github.com/YusufCeng1z/ding/commit/bb0c991355712e2cc60c1f84200c447fe95946bb",
+          "sha": "bb0c991355712e2cc60c1f84200c447fe95946bb",
+          "url": "https://api.github.com/repos/YusufCeng1z/ding/commits/bb0c991355712e2cc60c1f84200c447fe95946bb"
+        }
+      ],
+      "sha": "6889f37445c4ef1358bbb16ec26d5509f6ace174",
+      "url": "https://api.github.com/repos/YusufCeng1z/ding/commits/6889f37445c4ef1358bbb16ec26d5509f6ace174"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/112738975?v=4",
+        "events_url": "https://api.github.com/users/YusufCeng1z/events{/privacy}",
+        "followers_url": "https://api.github.com/users/YusufCeng1z/followers",
+        "following_url": "https://api.github.com/users/YusufCeng1z/following{/other_user}",
+        "gists_url": "https://api.github.com/users/YusufCeng1z/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/YusufCeng1z",
+        "id": 112738975,
+        "login": "YusufCeng1z",
+        "node_id": "U_kgDOBrhCnw",
+        "organizations_url": "https://api.github.com/users/YusufCeng1z/orgs",
+        "received_events_url": "https://api.github.com/users/YusufCeng1z/received_events",
+        "repos_url": "https://api.github.com/users/YusufCeng1z/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/YusufCeng1z/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/YusufCeng1z/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/YusufCeng1z",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/YusufCeng1z/ding/commits/bb0c991355712e2cc60c1f84200c447fe95946bb/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T22:36:33Z",
+          "email": "byycngz@gmail.com",
+          "name": "yusufceng1z"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T22:36:33Z",
+          "email": "byycngz@gmail.com",
+          "name": "yusufceng1z"
+        },
+        "message": "docs: migrate docs site to Astro + MDX",
+        "tree": {
+          "sha": "85af5bfc8da88431119d356e5f4887d19be74b07",
+          "url": "https://api.github.com/repos/YusufCeng1z/ding/git/trees/85af5bfc8da88431119d356e5f4887d19be74b07"
+        },
+        "url": "https://api.github.com/repos/YusufCeng1z/ding/git/commits/bb0c991355712e2cc60c1f84200c447fe95946bb",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/112738975?v=4",
+        "events_url": "https://api.github.com/users/YusufCeng1z/events{/privacy}",
+        "followers_url": "https://api.github.com/users/YusufCeng1z/followers",
+        "following_url": "https://api.github.com/users/YusufCeng1z/following{/other_user}",
+        "gists_url": "https://api.github.com/users/YusufCeng1z/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/YusufCeng1z",
+        "id": 112738975,
+        "login": "YusufCeng1z",
+        "node_id": "U_kgDOBrhCnw",
+        "organizations_url": "https://api.github.com/users/YusufCeng1z/orgs",
+        "received_events_url": "https://api.github.com/users/YusufCeng1z/received_events",
+        "repos_url": "https://api.github.com/users/YusufCeng1z/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/YusufCeng1z/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/YusufCeng1z/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/YusufCeng1z",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/YusufCeng1z/ding/commit/bb0c991355712e2cc60c1f84200c447fe95946bb",
+      "node_id": "C_kwDOVjo8S9oAKGJiMGM5OTEzNTU3MTJlMmNjNjBjMWY4NDIwMGM0NDdmZTk1OTQ2YmI",
+      "parents": [
+        {
+          "html_url": "https://github.com/YusufCeng1z/ding/commit/54578e476be18d1c48a1bd92ae1d48d2745f6f19",
+          "sha": "54578e476be18d1c48a1bd92ae1d48d2745f6f19",
+          "url": "https://api.github.com/repos/YusufCeng1z/ding/commits/54578e476be18d1c48a1bd92ae1d48d2745f6f19"
+        }
+      ],
+      "sha": "bb0c991355712e2cc60c1f84200c447fe95946bb",
+      "url": "https://api.github.com/repos/YusufCeng1z/ding/commits/bb0c991355712e2cc60c1f84200c447fe95946bb"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

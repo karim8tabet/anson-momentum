@@ -1,0 +1,432 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/48307985?v=4",
+        "events_url": "https://api.github.com/users/dvelton/events{/privacy}",
+        "followers_url": "https://api.github.com/users/dvelton/followers",
+        "following_url": "https://api.github.com/users/dvelton/following{/other_user}",
+        "gists_url": "https://api.github.com/users/dvelton/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/dvelton",
+        "id": 48307985,
+        "login": "dvelton",
+        "node_id": "MDQ6VXNlcjQ4MzA3OTg1",
+        "organizations_url": "https://api.github.com/users/dvelton/orgs",
+        "received_events_url": "https://api.github.com/users/dvelton/received_events",
+        "repos_url": "https://api.github.com/users/dvelton/repos",
+        "site_admin": true,
+        "starred_url": "https://api.github.com/users/dvelton/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/dvelton/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/dvelton",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/dvelton/feel-wheel/commits/8b31524fb422f7e8667d09109825008bd1e3bfc3/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T00:40:32Z",
+          "email": "dvelton@users.noreply.github.com",
+          "name": "Dan Velton"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T00:40:32Z",
+          "email": "dvelton@users.noreply.github.com",
+          "name": "Dan Velton"
+        },
+        "message": "Refine responsive controls and project story\n\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>\nCopilot-Session: 96be0916-3a9a-478c-86ce-9772f3807834",
+        "pusher": {
+          "date": "2026-11-28T00:40:34Z",
+          "email": "48307985+dvelton@users.noreply.github.com",
+          "name": "Dan Velton"
+        },
+        "tree": {
+          "sha": "b0496b52a56e35281dce2093b1495048952c810c",
+          "url": "https://api.github.com/repos/dvelton/feel-wheel/git/trees/b0496b52a56e35281dce2093b1495048952c810c"
+        },
+        "url": "https://api.github.com/repos/dvelton/feel-wheel/git/commits/8b31524fb422f7e8667d09109825008bd1e3bfc3",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/48307985?v=4",
+        "events_url": "https://api.github.com/users/dvelton/events{/privacy}",
+        "followers_url": "https://api.github.com/users/dvelton/followers",
+        "following_url": "https://api.github.com/users/dvelton/following{/other_user}",
+        "gists_url": "https://api.github.com/users/dvelton/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/dvelton",
+        "id": 48307985,
+        "login": "dvelton",
+        "node_id": "MDQ6VXNlcjQ4MzA3OTg1",
+        "organizations_url": "https://api.github.com/users/dvelton/orgs",
+        "received_events_url": "https://api.github.com/users/dvelton/received_events",
+        "repos_url": "https://api.github.com/users/dvelton/repos",
+        "site_admin": true,
+        "starred_url": "https://api.github.com/users/dvelton/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/dvelton/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/dvelton",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/dvelton/feel-wheel/commit/8b31524fb422f7e8667d09109825008bd1e3bfc3",
+      "node_id": "C_kwDOV-s_h9oAKDhiMzE1MjRmYjQyMmY3ZTg2NjdkMDkxMDk4MjUwMDhiZDFlM2JmYzM",
+      "parents": [
+        {
+          "html_url": "https://github.com/dvelton/feel-wheel/commit/d9f714df83bd8e82d5f9a924168dd50a86c02167",
+          "sha": "d9f714df83bd8e82d5f9a924168dd50a86c02167",
+          "url": "https://api.github.com/repos/dvelton/feel-wheel/commits/d9f714df83bd8e82d5f9a924168dd50a86c02167"
+        }
+      ],
+      "pusher": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/48307985?v=4",
+        "events_url": "https://api.github.com/users/dvelton/events{/privacy}",
+        "followers_url": "https://api.github.com/users/dvelton/followers",
+        "following_url": "https://api.github.com/users/dvelton/following{/other_user}",
+        "gists_url": "https://api.github.com/users/dvelton/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/dvelton",
+        "id": 48307985,
+        "login": "dvelton",
+        "node_id": "MDQ6VXNlcjQ4MzA3OTg1",
+        "organizations_url": "https://api.github.com/users/dvelton/orgs",
+        "received_events_url": "https://api.github.com/users/dvelton/received_events",
+        "repos_url": "https://api.github.com/users/dvelton/repos",
+        "site_admin": true,
+        "starred_url": "https://api.github.com/users/dvelton/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/dvelton/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/dvelton",
+        "user_view_type": "public"
+      },
+      "sha": "8b31524fb422f7e8667d09109825008bd1e3bfc3",
+      "url": "https://api.github.com/repos/dvelton/feel-wheel/commits/8b31524fb422f7e8667d09109825008bd1e3bfc3"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/48307985?v=4",
+        "events_url": "https://api.github.com/users/dvelton/events{/privacy}",
+        "followers_url": "https://api.github.com/users/dvelton/followers",
+        "following_url": "https://api.github.com/users/dvelton/following{/other_user}",
+        "gists_url": "https://api.github.com/users/dvelton/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/dvelton",
+        "id": 48307985,
+        "login": "dvelton",
+        "node_id": "MDQ6VXNlcjQ4MzA3OTg1",
+        "organizations_url": "https://api.github.com/users/dvelton/orgs",
+        "received_events_url": "https://api.github.com/users/dvelton/received_events",
+        "repos_url": "https://api.github.com/users/dvelton/repos",
+        "site_admin": true,
+        "starred_url": "https://api.github.com/users/dvelton/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/dvelton/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/dvelton",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/dvelton/feel-wheel/commits/d9f714df83bd8e82d5f9a924168dd50a86c02167/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T00:28:56Z",
+          "email": "dvelton@users.noreply.github.com",
+          "name": "Dan Velton"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T00:28:56Z",
+          "email": "dvelton@users.noreply.github.com",
+          "name": "Dan Velton"
+        },
+        "message": "Stabilize hosted browser cleanup\n\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>\nCopilot-Session: 96be0916-3a9a-478c-86ce-9772f3807834",
+        "pusher": {
+          "date": "2026-11-28T00:28:58Z",
+          "email": "48307985+dvelton@users.noreply.github.com",
+          "name": "Dan Velton"
+        },
+        "tree": {
+          "sha": "311e85d7d003c52af1c5a7f1aa94da941d8db790",
+          "url": "https://api.github.com/repos/dvelton/feel-wheel/git/trees/311e85d7d003c52af1c5a7f1aa94da941d8db790"
+        },
+        "url": "https://api.github.com/repos/dvelton/feel-wheel/git/commits/d9f714df83bd8e82d5f9a924168dd50a86c02167",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/48307985?v=4",
+        "events_url": "https://api.github.com/users/dvelton/events{/privacy}",
+        "followers_url": "https://api.github.com/users/dvelton/followers",
+        "following_url": "https://api.github.com/users/dvelton/following{/other_user}",
+        "gists_url": "https://api.github.com/users/dvelton/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/dvelton",
+        "id": 48307985,
+        "login": "dvelton",
+        "node_id": "MDQ6VXNlcjQ4MzA3OTg1",
+        "organizations_url": "https://api.github.com/users/dvelton/orgs",
+        "received_events_url": "https://api.github.com/users/dvelton/received_events",
+        "repos_url": "https://api.github.com/users/dvelton/repos",
+        "site_admin": true,
+        "starred_url": "https://api.github.com/users/dvelton/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/dvelton/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/dvelton",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/dvelton/feel-wheel/commit/d9f714df83bd8e82d5f9a924168dd50a86c02167",
+      "node_id": "C_kwDOV-s_h9oAKGQ5ZjcxNGRmODNiZDhlODJkNWY5YTkyNDE2OGRkNTBhODZjMDIxNjc",
+      "parents": [
+        {
+          "html_url": "https://github.com/dvelton/feel-wheel/commit/6ec30d7eb79c177fc26b02d259897c77c33ea776",
+          "sha": "6ec30d7eb79c177fc26b02d259897c77c33ea776",
+          "url": "https://api.github.com/repos/dvelton/feel-wheel/commits/6ec30d7eb79c177fc26b02d259897c77c33ea776"
+        }
+      ],
+      "pusher": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/48307985?v=4",
+        "events_url": "https://api.github.com/users/dvelton/events{/privacy}",
+        "followers_url": "https://api.github.com/users/dvelton/followers",
+        "following_url": "https://api.github.com/users/dvelton/following{/other_user}",
+        "gists_url": "https://api.github.com/users/dvelton/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/dvelton",
+        "id": 48307985,
+        "login": "dvelton",
+        "node_id": "MDQ6VXNlcjQ4MzA3OTg1",
+        "organizations_url": "https://api.github.com/users/dvelton/orgs",
+        "received_events_url": "https://api.github.com/users/dvelton/received_events",
+        "repos_url": "https://api.github.com/users/dvelton/repos",
+        "site_admin": true,
+        "starred_url": "https://api.github.com/users/dvelton/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/dvelton/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/dvelton",
+        "user_view_type": "public"
+      },
+      "sha": "d9f714df83bd8e82d5f9a924168dd50a86c02167",
+      "url": "https://api.github.com/repos/dvelton/feel-wheel/commits/d9f714df83bd8e82d5f9a924168dd50a86c02167"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/48307985?v=4",
+        "events_url": "https://api.github.com/users/dvelton/events{/privacy}",
+        "followers_url": "https://api.github.com/users/dvelton/followers",
+        "following_url": "https://api.github.com/users/dvelton/following{/other_user}",
+        "gists_url": "https://api.github.com/users/dvelton/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/dvelton",
+        "id": 48307985,
+        "login": "dvelton",
+        "node_id": "MDQ6VXNlcjQ4MzA3OTg1",
+        "organizations_url": "https://api.github.com/users/dvelton/orgs",
+        "received_events_url": "https://api.github.com/users/dvelton/received_events",
+        "repos_url": "https://api.github.com/users/dvelton/repos",
+        "site_admin": true,
+        "starred_url": "https://api.github.com/users/dvelton/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/dvelton/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/dvelton",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/dvelton/feel-wheel/commits/6ec30d7eb79c177fc26b02d259897c77c33ea776/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T00:27:47Z",
+          "email": "dvelton@users.noreply.github.com",
+          "name": "Dan Velton"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T00:27:47Z",
+          "email": "dvelton@users.noreply.github.com",
+          "name": "Dan Velton"
+        },
+        "message": "Fix portable browser test startup\n\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>\nCopilot-Session: 96be0916-3a9a-478c-86ce-9772f3807834",
+        "pusher": {
+          "date": "2026-11-28T00:27:49Z",
+          "email": "48307985+dvelton@users.noreply.github.com",
+          "name": "Dan Velton"
+        },
+        "tree": {
+          "sha": "95e3583a19604c4796bbf0996b7f5ad7521c0119",
+          "url": "https://api.github.com/repos/dvelton/feel-wheel/git/trees/95e3583a19604c4796bbf0996b7f5ad7521c0119"
+        },
+        "url": "https://api.github.com/repos/dvelton/feel-wheel/git/commits/6ec30d7eb79c177fc26b02d259897c77c33ea776",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/48307985?v=4",
+        "events_url": "https://api.github.com/users/dvelton/events{/privacy}",
+        "followers_url": "https://api.github.com/users/dvelton/followers",
+        "following_url": "https://api.github.com/users/dvelton/following{/other_user}",
+        "gists_url": "https://api.github.com/users/dvelton/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/dvelton",
+        "id": 48307985,
+        "login": "dvelton",
+        "node_id": "MDQ6VXNlcjQ4MzA3OTg1",
+        "organizations_url": "https://api.github.com/users/dvelton/orgs",
+        "received_events_url": "https://api.github.com/users/dvelton/received_events",
+        "repos_url": "https://api.github.com/users/dvelton/repos",
+        "site_admin": true,
+        "starred_url": "https://api.github.com/users/dvelton/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/dvelton/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/dvelton",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/dvelton/feel-wheel/commit/6ec30d7eb79c177fc26b02d259897c77c33ea776",
+      "node_id": "C_kwDOV-s_h9oAKDZlYzMwZDdlYjc5YzE3N2ZjMjZiMDJkMjU5ODk3Yzc3YzMzZWE3NzY",
+      "parents": [
+        {
+          "html_url": "https://github.com/dvelton/feel-wheel/commit/5efabe89d59232cb911a582d4426758ac9af6ce5",
+          "sha": "5efabe89d59232cb911a582d4426758ac9af6ce5",
+          "url": "https://api.github.com/repos/dvelton/feel-wheel/commits/5efabe89d59232cb911a582d4426758ac9af6ce5"
+        }
+      ],
+      "pusher": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/48307985?v=4",
+        "events_url": "https://api.github.com/users/dvelton/events{/privacy}",
+        "followers_url": "https://api.github.com/users/dvelton/followers",
+        "following_url": "https://api.github.com/users/dvelton/following{/other_user}",
+        "gists_url": "https://api.github.com/users/dvelton/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/dvelton",
+        "id": 48307985,
+        "login": "dvelton",
+        "node_id": "MDQ6VXNlcjQ4MzA3OTg1",
+        "organizations_url": "https://api.github.com/users/dvelton/orgs",
+        "received_events_url": "https://api.github.com/users/dvelton/received_events",
+        "repos_url": "https://api.github.com/users/dvelton/repos",
+        "site_admin": true,
+        "starred_url": "https://api.github.com/users/dvelton/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/dvelton/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/dvelton",
+        "user_view_type": "public"
+      },
+      "sha": "6ec30d7eb79c177fc26b02d259897c77c33ea776",
+      "url": "https://api.github.com/repos/dvelton/feel-wheel/commits/6ec30d7eb79c177fc26b02d259897c77c33ea776"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/48307985?v=4",
+        "events_url": "https://api.github.com/users/dvelton/events{/privacy}",
+        "followers_url": "https://api.github.com/users/dvelton/followers",
+        "following_url": "https://api.github.com/users/dvelton/following{/other_user}",
+        "gists_url": "https://api.github.com/users/dvelton/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/dvelton",
+        "id": 48307985,
+        "login": "dvelton",
+        "node_id": "MDQ6VXNlcjQ4MzA3OTg1",
+        "organizations_url": "https://api.github.com/users/dvelton/orgs",
+        "received_events_url": "https://api.github.com/users/dvelton/received_events",
+        "repos_url": "https://api.github.com/users/dvelton/repos",
+        "site_admin": true,
+        "starred_url": "https://api.github.com/users/dvelton/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/dvelton/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/dvelton",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/dvelton/feel-wheel/commits/5efabe89d59232cb911a582d4426758ac9af6ce5/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T00:24:52Z",
+          "email": "dvelton@users.noreply.github.com",
+          "name": "Dan Velton"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T00:24:52Z",
+          "email": "dvelton@users.noreply.github.com",
+          "name": "Dan Velton"
+        },
+        "message": "Build Feel Wheel interactive vibe vocabulary\n\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>\nCopilot-Session: 96be0916-3a9a-478c-86ce-9772f3807834",
+        "pusher": {
+          "date": "2026-11-28T00:25:03Z",
+          "email": "48307985+dvelton@users.noreply.github.com",
+          "name": "Dan Velton"
+        },
+        "tree": {
+          "sha": "6c4c4f3165bc2353103e25ee62ca9101cf1c2f72",
+          "url": "https://api.github.com/repos/dvelton/feel-wheel/git/trees/6c4c4f3165bc2353103e25ee62ca9101cf1c2f72"
+        },
+        "url": "https://api.github.com/repos/dvelton/feel-wheel/git/commits/5efabe89d59232cb911a582d4426758ac9af6ce5",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/48307985?v=4",
+        "events_url": "https://api.github.com/users/dvelton/events{/privacy}",
+        "followers_url": "https://api.github.com/users/dvelton/followers",
+        "following_url": "https://api.github.com/users/dvelton/following{/other_user}",
+        "gists_url": "https://api.github.com/users/dvelton/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/dvelton",
+        "id": 48307985,
+        "login": "dvelton",
+        "node_id": "MDQ6VXNlcjQ4MzA3OTg1",
+        "organizations_url": "https://api.github.com/users/dvelton/orgs",
+        "received_events_url": "https://api.github.com/users/dvelton/received_events",
+        "repos_url": "https://api.github.com/users/dvelton/repos",
+        "site_admin": true,
+        "starred_url": "https://api.github.com/users/dvelton/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/dvelton/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/dvelton",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/dvelton/feel-wheel/commit/5efabe89d59232cb911a582d4426758ac9af6ce5",
+      "node_id": "C_kwDOV-s_h9oAKDVlZmFiZTg5ZDU5MjMyY2I5MTFhNTgyZDQ0MjY3NThhYzlhZjZjZTU",
+      "parents": [],
+      "pusher": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/48307985?v=4",
+        "events_url": "https://api.github.com/users/dvelton/events{/privacy}",
+        "followers_url": "https://api.github.com/users/dvelton/followers",
+        "following_url": "https://api.github.com/users/dvelton/following{/other_user}",
+        "gists_url": "https://api.github.com/users/dvelton/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/dvelton",
+        "id": 48307985,
+        "login": "dvelton",
+        "node_id": "MDQ6VXNlcjQ4MzA3OTg1",
+        "organizations_url": "https://api.github.com/users/dvelton/orgs",
+        "received_events_url": "https://api.github.com/users/dvelton/received_events",
+        "repos_url": "https://api.github.com/users/dvelton/repos",
+        "site_admin": true,
+        "starred_url": "https://api.github.com/users/dvelton/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/dvelton/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/dvelton",
+        "user_view_type": "public"
+      },
+      "sha": "5efabe89d59232cb911a582d4426758ac9af6ce5",
+      "url": "https://api.github.com/repos/dvelton/feel-wheel/commits/5efabe89d59232cb911a582d4426758ac9af6ce5"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

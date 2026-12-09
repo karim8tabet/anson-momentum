@@ -1,0 +1,994 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/49146608?v=4",
+        "events_url": "https://api.github.com/users/eoleedi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/eoleedi/followers",
+        "following_url": "https://api.github.com/users/eoleedi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/eoleedi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/eoleedi",
+        "id": 49146608,
+        "login": "eoleedi",
+        "node_id": "MDQ6VXNlcjQ5MTQ2NjA4",
+        "organizations_url": "https://api.github.com/users/eoleedi/orgs",
+        "received_events_url": "https://api.github.com/users/eoleedi/received_events",
+        "repos_url": "https://api.github.com/users/eoleedi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/eoleedi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/eoleedi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/eoleedi",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/eoleedi/cowl/commits/8feb21d9de57a882be274d95a7508101e6cf79f1/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T17:33:26Z",
+          "email": "eoleedimin@gmail.com",
+          "name": "蔡鳳駿"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T17:33:26Z",
+          "email": "eoleedimin@gmail.com",
+          "name": "蔡鳳駿"
+        },
+        "message": "ci(release): automate Homebrew formula update pull requests\n\nRun action-homebrew-bump-formula v11 after publishing release assets using the scoped tap token. Upgrade release-please to v5 and upload-artifact to v7; keep cask updates manual.",
+        "tree": {
+          "sha": "8fea589a54e0d61ba5efb6fa3d6731495c65c3bf",
+          "url": "https://api.github.com/repos/eoleedi/cowl/git/trees/8fea589a54e0d61ba5efb6fa3d6731495c65c3bf"
+        },
+        "url": "https://api.github.com/repos/eoleedi/cowl/git/commits/8feb21d9de57a882be274d95a7508101e6cf79f1",
+        "verification": {
+          "payload": "tree 8fea589a54e0d61ba5efb6fa3d6731495c65c3bf\nparent 4798948538402fcd0c8392127746f94adc6e41aa\nauthor 蔡鳳駿 <eoleedimin@gmail.com> 1795887206 +0800\ncommitter 蔡鳳駿 <eoleedimin@gmail.com> 1795887206 +0800\n\nci(release): automate Homebrew formula update pull requests\n\nRun action-homebrew-bump-formula v11 after publishing release assets using the scoped tap token. Upgrade release-please to v5 and upload-artifact to v7; keep cask updates manual.\n",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\niQHPBAABCAA5FiEE/DjluDDVqoo1dxx1XUjqDrO0tjkFAmsLEGYbFIAAAAAABAAO\nbWFudTIsMi41KzEuMTIsMCwzAAoJEF1I6g6ztLY5kugMAI1OjCB216ahOGwySxim\nXF11ZISN6uzXNE7WgnPOI+KBfuII2eZUKaoDP22LlDQDYQOni8XSXlER/t+TBgaw\nPM4VDt8+E7vvrJkN/6PEMYzCSRqAH2INOUagfXFBzJGS0IFqzK6k6gK65imAhWyZ\nU+aGhU0YpHvypKReRPSIk42IYRWGJZ1reYbya1v/SO1aMipmRhgRcmQKXUPP9Dnn\nbefEK91oXK0Z5KHXiG2mzOrxwvIPah3fC6x3u/DgmSwYOpRaJ4ur7T2csQwxV3QL\nOxQ5vJQtRT1GZE92vYz8gSTWdMgyYHY//MyjtprDfO6UbWnYaP6L8bictusC8IjU\n/xd9Jv7tu5KuBcYAqRRjXl1Nw/48VZsVIjrmQOOTr7Po26OI08KYIeHvrzCt3SIm\nJXpPxqg+j/oehNC9qC66LUoWDQfgVGSP4RbM7sJK6ZQlP7G2Im5U3tEZ0pPZfrbi\nsMJ5s06yqy6KVyaTjN5kpoo8y6dNUlVc5VcwK42shockSQ==\n=yI+z\n-----END PGP SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-28T17:33:30Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/49146608?v=4",
+        "events_url": "https://api.github.com/users/eoleedi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/eoleedi/followers",
+        "following_url": "https://api.github.com/users/eoleedi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/eoleedi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/eoleedi",
+        "id": 49146608,
+        "login": "eoleedi",
+        "node_id": "MDQ6VXNlcjQ5MTQ2NjA4",
+        "organizations_url": "https://api.github.com/users/eoleedi/orgs",
+        "received_events_url": "https://api.github.com/users/eoleedi/received_events",
+        "repos_url": "https://api.github.com/users/eoleedi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/eoleedi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/eoleedi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/eoleedi",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/eoleedi/cowl/commit/8feb21d9de57a882be274d95a7508101e6cf79f1",
+      "node_id": "C_kwDOV_a5edoAKDhmZWIyMWQ5ZGU1N2E4ODJiZTI3NGQ5NWE3NTA4MTAxZTZjZjc5ZjE",
+      "parents": [
+        {
+          "html_url": "https://github.com/eoleedi/cowl/commit/4798948538402fcd0c8392127746f94adc6e41aa",
+          "sha": "4798948538402fcd0c8392127746f94adc6e41aa",
+          "url": "https://api.github.com/repos/eoleedi/cowl/commits/4798948538402fcd0c8392127746f94adc6e41aa"
+        }
+      ],
+      "sha": "8feb21d9de57a882be274d95a7508101e6cf79f1",
+      "url": "https://api.github.com/repos/eoleedi/cowl/commits/8feb21d9de57a882be274d95a7508101e6cf79f1"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/49146608?v=4",
+        "events_url": "https://api.github.com/users/eoleedi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/eoleedi/followers",
+        "following_url": "https://api.github.com/users/eoleedi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/eoleedi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/eoleedi",
+        "id": 49146608,
+        "login": "eoleedi",
+        "node_id": "MDQ6VXNlcjQ5MTQ2NjA4",
+        "organizations_url": "https://api.github.com/users/eoleedi/orgs",
+        "received_events_url": "https://api.github.com/users/eoleedi/received_events",
+        "repos_url": "https://api.github.com/users/eoleedi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/eoleedi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/eoleedi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/eoleedi",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/eoleedi/cowl/commits/4798948538402fcd0c8392127746f94adc6e41aa/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T17:25:32Z",
+          "email": "eoleedimin@gmail.com",
+          "name": "蔡鳳駿"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T17:25:32Z",
+          "email": "eoleedimin@gmail.com",
+          "name": "蔡鳳駿"
+        },
+        "message": "Merge remote-tracking branch 'origin/main'\n\n# Conflicts:\n#\tCHANGELOG.md",
+        "tree": {
+          "sha": "ed21b7c5b363d577fe6a65cfcc5cbfe3e87266d5",
+          "url": "https://api.github.com/repos/eoleedi/cowl/git/trees/ed21b7c5b363d577fe6a65cfcc5cbfe3e87266d5"
+        },
+        "url": "https://api.github.com/repos/eoleedi/cowl/git/commits/4798948538402fcd0c8392127746f94adc6e41aa",
+        "verification": {
+          "payload": "tree ed21b7c5b363d577fe6a65cfcc5cbfe3e87266d5\nparent 9bd73174e4574384ee1ddaa3bb59c8cad6dc08a1\nparent 270b903ba0d2127bf8f3044a053dd39bdaf90c10\nauthor 蔡鳳駿 <eoleedimin@gmail.com> 1795886732 +0800\ncommitter 蔡鳳駿 <eoleedimin@gmail.com> 1795886732 +0800\n\nMerge remote-tracking branch 'origin/main'\n\n# Conflicts:\n#\tCHANGELOG.md\n",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\niQHPBAABCAA5FiEE/DjluDDVqoo1dxx1XUjqDrO0tjkFAmsLDowbFIAAAAAABAAO\nbWFudTIsMi41KzEuMTIsMCwzAAoJEF1I6g6ztLY5+KEL/3+r83IEyorGmu3drQXU\nwLi81j3DZpM9BSA6/ACbkcrNy2fAvDb0iRu0TgibUFF6ZyEMPLOnrSqr+E66jQGX\n020Feda2UPNgcI2qxZ5c1K6ywILEM7pmHWuXcHKRj7j6aLG2Ll7lw0CAYJfTa/eS\nQzs5/xkfUPERwzS2NBVr2IswS2ect4zziuvcdhAqxgvmCeE7qeawuj+KgnvyI9w6\nZ3YXIuEp+Lk6XylmPW6iEtRaAAf6+ZLE8UBxKZjucABAIlM7RVB4ArvVMqxQHpju\nvFCZXfYmQ4UXdQrkbs/dsGQFRpXh7IA7pheyghiZJGUle2Ycgps6V8w+LEXL3Fn0\nvkyt5rhaRRPN6dhD4SxZDRxdhP6u7IxscZFOFVeSBDHa002yOFn6oiI03gJ5w8V2\n1hbNBwnuL5QHoG32RIDloeu1cCfL6KI0v1M4FoGzukD5qkY4w8EhgSq3y+jJDGCM\neD0NJbBKTDE9MwJ6tmVr6W46AnyKXZkAa9ZwDmfiSwfiQg==\n=Am0Q\n-----END PGP SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-28T17:25:36Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/49146608?v=4",
+        "events_url": "https://api.github.com/users/eoleedi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/eoleedi/followers",
+        "following_url": "https://api.github.com/users/eoleedi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/eoleedi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/eoleedi",
+        "id": 49146608,
+        "login": "eoleedi",
+        "node_id": "MDQ6VXNlcjQ5MTQ2NjA4",
+        "organizations_url": "https://api.github.com/users/eoleedi/orgs",
+        "received_events_url": "https://api.github.com/users/eoleedi/received_events",
+        "repos_url": "https://api.github.com/users/eoleedi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/eoleedi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/eoleedi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/eoleedi",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/eoleedi/cowl/commit/4798948538402fcd0c8392127746f94adc6e41aa",
+      "node_id": "C_kwDOV_a5edoAKDQ3OTg5NDg1Mzg0MDJmY2QwYzgzOTIxMjc3NDZmOTRhZGM2ZTQxYWE",
+      "parents": [
+        {
+          "html_url": "https://github.com/eoleedi/cowl/commit/9bd73174e4574384ee1ddaa3bb59c8cad6dc08a1",
+          "sha": "9bd73174e4574384ee1ddaa3bb59c8cad6dc08a1",
+          "url": "https://api.github.com/repos/eoleedi/cowl/commits/9bd73174e4574384ee1ddaa3bb59c8cad6dc08a1"
+        },
+        {
+          "html_url": "https://github.com/eoleedi/cowl/commit/270b903ba0d2127bf8f3044a053dd39bdaf90c10",
+          "sha": "270b903ba0d2127bf8f3044a053dd39bdaf90c10",
+          "url": "https://api.github.com/repos/eoleedi/cowl/commits/270b903ba0d2127bf8f3044a053dd39bdaf90c10"
+        }
+      ],
+      "sha": "4798948538402fcd0c8392127746f94adc6e41aa",
+      "url": "https://api.github.com/repos/eoleedi/cowl/commits/4798948538402fcd0c8392127746f94adc6e41aa"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/49146608?v=4",
+        "events_url": "https://api.github.com/users/eoleedi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/eoleedi/followers",
+        "following_url": "https://api.github.com/users/eoleedi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/eoleedi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/eoleedi",
+        "id": 49146608,
+        "login": "eoleedi",
+        "node_id": "MDQ6VXNlcjQ5MTQ2NjA4",
+        "organizations_url": "https://api.github.com/users/eoleedi/orgs",
+        "received_events_url": "https://api.github.com/users/eoleedi/received_events",
+        "repos_url": "https://api.github.com/users/eoleedi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/eoleedi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/eoleedi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/eoleedi",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/eoleedi/cowl/commits/9bd73174e4574384ee1ddaa3bb59c8cad6dc08a1/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T17:24:49Z",
+          "email": "eoleedimin@gmail.com",
+          "name": "蔡鳳駿"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T17:24:49Z",
+          "email": "eoleedimin@gmail.com",
+          "name": "蔡鳳駿"
+        },
+        "message": "docs(changelog): leave unreleased entries to release-please",
+        "tree": {
+          "sha": "17e6fe75e1f352bac65a75c718cb65a670597c18",
+          "url": "https://api.github.com/repos/eoleedi/cowl/git/trees/17e6fe75e1f352bac65a75c718cb65a670597c18"
+        },
+        "url": "https://api.github.com/repos/eoleedi/cowl/git/commits/9bd73174e4574384ee1ddaa3bb59c8cad6dc08a1",
+        "verification": {
+          "payload": "tree 17e6fe75e1f352bac65a75c718cb65a670597c18\nparent 7b6f61bc68fae3f0f104e6a93c4b87a8f5239708\nauthor 蔡鳳駿 <eoleedimin@gmail.com> 1795886689 +0800\ncommitter 蔡鳳駿 <eoleedimin@gmail.com> 1795886689 +0800\n\ndocs(changelog): leave unreleased entries to release-please\n",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\niQHPBAABCAA5FiEE/DjluDDVqoo1dxx1XUjqDrO0tjkFAmsLDmEbFIAAAAAABAAO\nbWFudTIsMi41KzEuMTIsMCwzAAoJEF1I6g6ztLY5acAL/376Q+9aJPtZJ9onNVt8\ngxXrnc6J1VppqmKM3bqCnai/pu1OyaWGOLL2U/dfW2nycaC/nB9p8jSkWqWrGDqr\n7lHzhM4zdRMC4XPi4aA52+jxo86z9C3aWd84TbkLw+3jRy9rt1foYnygVlvHyh2f\n5ikmnAdHRZwAIE5pOkeBgI3TsaD3nFF9XhfGvjaG/xoE9741BP1PEFIojiKZLDFd\n8pY1W/gFKgdMlDBm09HaWHQQ7nI6rt47jWaLnt9CPuEABlO6vFjSukdMa/XgOF0V\nUwgq4T2OpYO5OmaDLwjYxVIqDZgen4m5qa9uto3fb6ryWA27Ju3BIqmmYMZ49soc\npcKH/N0OMDb/kCLeyoKhnalGAJQZdf19+7BHRue5o15lv8defQ/SXIZhJxxIqftT\nBnxLF9+zqJcET9w8EfAXmAZmn1v+WK/vo5qbwDMfwxtUCtryfTni8WRCqtZ1kCOK\nCP6xXAcrR9VXF1GPCkRIiu+TMsoGt7drxiymTU9Z+ea8jQ==\n=dUih\n-----END PGP SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-28T17:25:36Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/49146608?v=4",
+        "events_url": "https://api.github.com/users/eoleedi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/eoleedi/followers",
+        "following_url": "https://api.github.com/users/eoleedi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/eoleedi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/eoleedi",
+        "id": 49146608,
+        "login": "eoleedi",
+        "node_id": "MDQ6VXNlcjQ5MTQ2NjA4",
+        "organizations_url": "https://api.github.com/users/eoleedi/orgs",
+        "received_events_url": "https://api.github.com/users/eoleedi/received_events",
+        "repos_url": "https://api.github.com/users/eoleedi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/eoleedi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/eoleedi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/eoleedi",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/eoleedi/cowl/commit/9bd73174e4574384ee1ddaa3bb59c8cad6dc08a1",
+      "node_id": "C_kwDOV_a5edoAKDliZDczMTc0ZTQ1NzQzODRlZTFkZGFhM2JiNTljOGNhZDZkYzA4YTE",
+      "parents": [
+        {
+          "html_url": "https://github.com/eoleedi/cowl/commit/7b6f61bc68fae3f0f104e6a93c4b87a8f5239708",
+          "sha": "7b6f61bc68fae3f0f104e6a93c4b87a8f5239708",
+          "url": "https://api.github.com/repos/eoleedi/cowl/commits/7b6f61bc68fae3f0f104e6a93c4b87a8f5239708"
+        }
+      ],
+      "sha": "9bd73174e4574384ee1ddaa3bb59c8cad6dc08a1",
+      "url": "https://api.github.com/repos/eoleedi/cowl/commits/9bd73174e4574384ee1ddaa3bb59c8cad6dc08a1"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/49146608?v=4",
+        "events_url": "https://api.github.com/users/eoleedi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/eoleedi/followers",
+        "following_url": "https://api.github.com/users/eoleedi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/eoleedi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/eoleedi",
+        "id": 49146608,
+        "login": "eoleedi",
+        "node_id": "MDQ6VXNlcjQ5MTQ2NjA4",
+        "organizations_url": "https://api.github.com/users/eoleedi/orgs",
+        "received_events_url": "https://api.github.com/users/eoleedi/received_events",
+        "repos_url": "https://api.github.com/users/eoleedi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/eoleedi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/eoleedi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/eoleedi",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/eoleedi/cowl/commits/270b903ba0d2127bf8f3044a053dd39bdaf90c10/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T17:23:27Z",
+          "email": "eoleedimin@gmail.com",
+          "name": "蔡鳳駿"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T17:23:27Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Merge pull request #2 from eoleedi/release-please--branches--main\n\nchore(main): release 0.1.1",
+        "tree": {
+          "sha": "95675fc42928363b6913609385710086a950e902",
+          "url": "https://api.github.com/repos/eoleedi/cowl/git/trees/95675fc42928363b6913609385710086a950e902"
+        },
+        "url": "https://api.github.com/repos/eoleedi/cowl/git/commits/270b903ba0d2127bf8f3044a053dd39bdaf90c10",
+        "verification": {
+          "payload": "tree 95675fc42928363b6913609385710086a950e902\nparent 7b6f61bc68fae3f0f104e6a93c4b87a8f5239708\nparent 1fb20bf8f005c6d597cdeac3eb37b5cb2365a4e6\nauthor 蔡鳳駿 <eoleedimin@gmail.com> 1795886607 +0800\ncommitter GitHub <noreply@github.com> 1795886607 +0800\n\nMerge pull request #2 from eoleedi/release-please--branches--main\n\nchore(main): release 0.1.1",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCw4PCRC1aQ7uu5UhlAAAhHkQAF8D69Nok4gw7I1Lgsm3SIOm\ndh0XgW19kPryVM1s4Xpvb9Vz7B0P+0VgV7HbiMbMsRI02yfMYLv95QMAhQtzPmR+\nVCbpO4Wx8eCNzi83YjkLPSGSepoJLB+ZLRuQY83FB3OOowCRofIVd2nBWHbPyQE0\n3ev6mJ26UU9Z5QGNvzlHhvyObTaoDKd7IpaP96kR6ggAQxPtdOc3yqmR+qaCNOdn\nZQsP+trigP0gYb1wF+urBAD0tjMzKI6PwundsLeOjuKyiJFuIvznlW0yl74Rtvhb\nz+GtWGQS1lVIgHFPknT2czJGT3f9uGiz/cLGYVtcb6qVdV6QuN6B93UIiEjBai5v\n+ozfNXAN8Hr7samdUITMvPJ2ZG8DT5rDAO00Ea2uYhoR20BnMrD63B1lKjYpAkMg\nAgJCjrspwMXGLKStHxFtx/v9Oejq/6b7T4IzAbIy0oBXgtc2SFrUT02pRQe4YRY2\nSTFqnAMCjxJUitF/wv5gaE72DpeyPfC6+8K17DRaY5vMdGZZlqwnM22uXHQ1OHsk\n3drcGiY0luHx8q/Vn/OQoqBSjGFYybQaN+Hcb+z/qrSmu9kyiB5q3Jbgm+nFOpfx\nFCotRwoajTZmZwOMgjVQyM1C9ebF9koTQvrI2H5vtz1HnUmgjyeh9TO3pgoqHmZn\neib4Nk6XXHBsumLWtors\n=ZG4S\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-28T17:23:27Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/eoleedi/cowl/commit/270b903ba0d2127bf8f3044a053dd39bdaf90c10",
+      "node_id": "C_kwDOV_a5edoAKDI3MGI5MDNiYTBkMjEyN2JmOGYzMDQ0YTA1M2RkMzliZGFmOTBjMTA",
+      "parents": [
+        {
+          "html_url": "https://github.com/eoleedi/cowl/commit/7b6f61bc68fae3f0f104e6a93c4b87a8f5239708",
+          "sha": "7b6f61bc68fae3f0f104e6a93c4b87a8f5239708",
+          "url": "https://api.github.com/repos/eoleedi/cowl/commits/7b6f61bc68fae3f0f104e6a93c4b87a8f5239708"
+        },
+        {
+          "html_url": "https://github.com/eoleedi/cowl/commit/1fb20bf8f005c6d597cdeac3eb37b5cb2365a4e6",
+          "sha": "1fb20bf8f005c6d597cdeac3eb37b5cb2365a4e6",
+          "url": "https://api.github.com/repos/eoleedi/cowl/commits/1fb20bf8f005c6d597cdeac3eb37b5cb2365a4e6"
+        }
+      ],
+      "sha": "270b903ba0d2127bf8f3044a053dd39bdaf90c10",
+      "url": "https://api.github.com/repos/eoleedi/cowl/commits/270b903ba0d2127bf8f3044a053dd39bdaf90c10"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+        "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+        "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/apps/github-actions",
+        "id": 41898282,
+        "login": "github-actions[bot]",
+        "node_id": "MDM6Qm90NDE4OTgyODI=",
+        "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+        "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+        "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+        "type": "Bot",
+        "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/eoleedi/cowl/commits/1fb20bf8f005c6d597cdeac3eb37b5cb2365a4e6/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T17:19:41Z",
+          "email": "41898282+github-actions[bot]@users.noreply.github.com",
+          "name": "github-actions[bot]"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T17:19:41Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "chore(main): release 0.1.1",
+        "tree": {
+          "sha": "95675fc42928363b6913609385710086a950e902",
+          "url": "https://api.github.com/repos/eoleedi/cowl/git/trees/95675fc42928363b6913609385710086a950e902"
+        },
+        "url": "https://api.github.com/repos/eoleedi/cowl/git/commits/1fb20bf8f005c6d597cdeac3eb37b5cb2365a4e6",
+        "verification": {
+          "payload": "tree 95675fc42928363b6913609385710086a950e902\nparent 7b6f61bc68fae3f0f104e6a93c4b87a8f5239708\nauthor github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com> 1795886381 +0000\ncommitter GitHub <noreply@github.com> 1795886381 +0000\n\nchore(main): release 0.1.1",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCw0tCRC1aQ7uu5UhlAAAL4IQADyfBIpsfrVCp/odQP5hxgoj\nr70DGjXW6TMLdF4C5Ts7UcX19sZXG+PDESFdmOAI3MubwsTrSmjogJ/ha4X9R1fL\nG/OAeIic8SqN1GSIl/Npqpket/pT/s+jHbpqwmXIlw+og5HWUjelr01wNhti0xlE\n7h4s9F3OiMeekVWYg12BFbsEpv81PpfAs23PfrAXr+IwFvUJxRG/HuxS+j+GHuTt\ns9nApYHRiw9UZox2DUtxgtDhe1dik4zMPuKZimwavKjJhv4+6baUY/mtkwTgQ0uv\nNJNR8GQ9AAVlKPq34z1zkf327A0Yt43qhkQOl3FsQw9BjTvTBG2AoaxPZMmZ1pr4\niWKaHD+SJ2K0JncouOaS25FKZ8sngKhtXIZ/GFXKJ9Qzd8Vs8R4YJ2ChWDTIslVR\nZl7HQTnhTnUJ4yE9KaXefc0ce9rBvuSFp8EzTyNUmPkpOMeNshUgId9klm2Ne7z+\nYFWumYIx0G/TSeMUsjHVFFFJ91dN1oNS3ek4pYiZMsDVT3cgOohC6PlYlLMc/5w8\nddcKgN7SneRgCgOCKNSUt4ox9v9P5suA9jBLamem4ZQYIqOOrhZ2wTqCIALX54ZX\ntj+Y/Tc+HpssPQo9LHOA4NwOkMSIU8ybnZRkO43M+re9nmGGBtGsX60B7V10I05w\n6D+a988U3B4mnR1d+Qks\n=P3fu\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-28T17:19:41Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/eoleedi/cowl/commit/1fb20bf8f005c6d597cdeac3eb37b5cb2365a4e6",
+      "node_id": "C_kwDOV_a5edoAKDFmYjIwYmY4ZjAwNWM2ZDU5N2NkZWFjM2ViMzdiNWNiMjM2NWE0ZTY",
+      "parents": [
+        {
+          "html_url": "https://github.com/eoleedi/cowl/commit/7b6f61bc68fae3f0f104e6a93c4b87a8f5239708",
+          "sha": "7b6f61bc68fae3f0f104e6a93c4b87a8f5239708",
+          "url": "https://api.github.com/repos/eoleedi/cowl/commits/7b6f61bc68fae3f0f104e6a93c4b87a8f5239708"
+        }
+      ],
+      "sha": "1fb20bf8f005c6d597cdeac3eb37b5cb2365a4e6",
+      "url": "https://api.github.com/repos/eoleedi/cowl/commits/1fb20bf8f005c6d597cdeac3eb37b5cb2365a4e6"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/49146608?v=4",
+        "events_url": "https://api.github.com/users/eoleedi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/eoleedi/followers",
+        "following_url": "https://api.github.com/users/eoleedi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/eoleedi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/eoleedi",
+        "id": 49146608,
+        "login": "eoleedi",
+        "node_id": "MDQ6VXNlcjQ5MTQ2NjA4",
+        "organizations_url": "https://api.github.com/users/eoleedi/orgs",
+        "received_events_url": "https://api.github.com/users/eoleedi/received_events",
+        "repos_url": "https://api.github.com/users/eoleedi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/eoleedi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/eoleedi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/eoleedi",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/eoleedi/cowl/commits/7b6f61bc68fae3f0f104e6a93c4b87a8f5239708/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T17:19:18Z",
+          "email": "eoleedimin@gmail.com",
+          "name": "蔡鳳駿"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T17:19:18Z",
+          "email": "eoleedimin@gmail.com",
+          "name": "蔡鳳駿"
+        },
+        "message": "fix(menu): apply monitor hiding when selected while paused\n\nReuse the existing safety confirmation before starting a paused watcher from a monitor toggle. Preserve pause on cancellation or deselection, cover the behavior with isolated native tests, and document unreleased fixes.",
+        "tree": {
+          "sha": "acb3161daca0e4480a65506b44dea9b34f2eda54",
+          "url": "https://api.github.com/repos/eoleedi/cowl/git/trees/acb3161daca0e4480a65506b44dea9b34f2eda54"
+        },
+        "url": "https://api.github.com/repos/eoleedi/cowl/git/commits/7b6f61bc68fae3f0f104e6a93c4b87a8f5239708",
+        "verification": {
+          "payload": "tree acb3161daca0e4480a65506b44dea9b34f2eda54\nparent becc9b0fbde01a9f034db853acafa87aa167cbc1\nauthor 蔡鳳駿 <eoleedimin@gmail.com> 1795886358 +0800\ncommitter 蔡鳳駿 <eoleedimin@gmail.com> 1795886358 +0800\n\nfix(menu): apply monitor hiding when selected while paused\n\nReuse the existing safety confirmation before starting a paused watcher from a monitor toggle. Preserve pause on cancellation or deselection, cover the behavior with isolated native tests, and document unreleased fixes.\n",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\niQHPBAABCAA5FiEE/DjluDDVqoo1dxx1XUjqDrO0tjkFAmsLDRYbFIAAAAAABAAO\nbWFudTIsMi41KzEuMTIsMCwzAAoJEF1I6g6ztLY55pcL/3zI2bwhnzy+OA7wutNt\nNqvV/Htdj2BjmvG9sAwTHAfjrAzTi7vHphmP1GNAFsvGsQpZvAqcWpQFJsSI6AWd\n3/am/wM0KzSKw1EHm9u4YJfmO5Y3F6zHPb/KbfktKDBgWUEoFwzu8S9ocd84HUMr\nTNQHlhxSFysop3YZnNyrWgka2/DN00AXZQh8Aq3Rn/IQtozMQA4pfej0wxM3Ne+w\nLQh0VGw0s7My3oAx1fIAC+lT1tRqwrJu6WzMOWoqbSEY/iMGgZTZN98Cgd3Qd/CL\nBaur41bt4rYbkoYp+AXjrZNWXpEhhzc/rV7yRXcpwZBModvSBebldAEnlP/U3/1t\noZeU+ZYAe969OZWu+hcprgjdrZztDEkjyUHdAicZ1Go/PfRSWxiON5NTij/thrv7\n63nPz1Wz//NYw5AEmYSBZ0axwz5waAUnbaOrFq1lbxPwe7Kg1xt1zCXKSGQRQauj\ntj3Y6l4t4j5p2JUtMU41OlqEZYIxRXcgfiJsDP8ErB1grg==\n=Xfn5\n-----END PGP SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-28T17:19:31Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/49146608?v=4",
+        "events_url": "https://api.github.com/users/eoleedi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/eoleedi/followers",
+        "following_url": "https://api.github.com/users/eoleedi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/eoleedi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/eoleedi",
+        "id": 49146608,
+        "login": "eoleedi",
+        "node_id": "MDQ6VXNlcjQ5MTQ2NjA4",
+        "organizations_url": "https://api.github.com/users/eoleedi/orgs",
+        "received_events_url": "https://api.github.com/users/eoleedi/received_events",
+        "repos_url": "https://api.github.com/users/eoleedi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/eoleedi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/eoleedi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/eoleedi",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/eoleedi/cowl/commit/7b6f61bc68fae3f0f104e6a93c4b87a8f5239708",
+      "node_id": "C_kwDOV_a5edoAKDdiNmY2MWJjNjhmYWUzZjBmMTA0ZTZhOTNjNGI4N2E4ZjUyMzk3MDg",
+      "parents": [
+        {
+          "html_url": "https://github.com/eoleedi/cowl/commit/becc9b0fbde01a9f034db853acafa87aa167cbc1",
+          "sha": "becc9b0fbde01a9f034db853acafa87aa167cbc1",
+          "url": "https://api.github.com/repos/eoleedi/cowl/commits/becc9b0fbde01a9f034db853acafa87aa167cbc1"
+        }
+      ],
+      "sha": "7b6f61bc68fae3f0f104e6a93c4b87a8f5239708",
+      "url": "https://api.github.com/repos/eoleedi/cowl/commits/7b6f61bc68fae3f0f104e6a93c4b87a8f5239708"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/49146608?v=4",
+        "events_url": "https://api.github.com/users/eoleedi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/eoleedi/followers",
+        "following_url": "https://api.github.com/users/eoleedi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/eoleedi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/eoleedi",
+        "id": 49146608,
+        "login": "eoleedi",
+        "node_id": "MDQ6VXNlcjQ5MTQ2NjA4",
+        "organizations_url": "https://api.github.com/users/eoleedi/orgs",
+        "received_events_url": "https://api.github.com/users/eoleedi/received_events",
+        "repos_url": "https://api.github.com/users/eoleedi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/eoleedi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/eoleedi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/eoleedi",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/eoleedi/cowl/commits/becc9b0fbde01a9f034db853acafa87aa167cbc1/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T17:17:49Z",
+          "email": "eoleedimin@gmail.com",
+          "name": "蔡鳳駿"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T17:17:49Z",
+          "email": "eoleedimin@gmail.com",
+          "name": "蔡鳳駿"
+        },
+        "message": "fix(updates): configure signed Sparkle release feed\n\nEmbed the public update key and stable GitHub release feed URL. Sign final archives and appcasts in release automation and independently verify archive signatures before publication. Document the one-time upgrade needed from v0.1.0.",
+        "tree": {
+          "sha": "8239a12960af085eb906e2f999c77d742deaa4cf",
+          "url": "https://api.github.com/repos/eoleedi/cowl/git/trees/8239a12960af085eb906e2f999c77d742deaa4cf"
+        },
+        "url": "https://api.github.com/repos/eoleedi/cowl/git/commits/becc9b0fbde01a9f034db853acafa87aa167cbc1",
+        "verification": {
+          "payload": "tree 8239a12960af085eb906e2f999c77d742deaa4cf\nparent 78415bc20d1821f5296303bace987ac112996840\nauthor 蔡鳳駿 <eoleedimin@gmail.com> 1795886269 +0800\ncommitter 蔡鳳駿 <eoleedimin@gmail.com> 1795886269 +0800\n\nfix(updates): configure signed Sparkle release feed\n\nEmbed the public update key and stable GitHub release feed URL. Sign final archives and appcasts in release automation and independently verify archive signatures before publication. Document the one-time upgrade needed from v0.1.0.\n",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\niQHPBAABCAA5FiEE/DjluDDVqoo1dxx1XUjqDrO0tjkFAmsLDL0bFIAAAAAABAAO\nbWFudTIsMi41KzEuMTIsMCwzAAoJEF1I6g6ztLY58UUMALRXgk1UOqIKsw9M0icP\n7LgOU7t6AZcsGQAY/jbmUErWvqFojUVExhgL4e6HOHU90X8ZOtgcVrwXRqPXdDDz\n2f8m4GWpkkVzTlghwJpebHFDm97ziDCFC8DUUuN8fidS2Thbyq2+dHj5CM+0t6Oc\nBF4ceC9kxPM0pIvOw7XJ0Dw28kNQCEFXELwukdQI83H9SJoBPmzAQDs/jcWXlzfe\n6LDYbyi2+wjxS3b6pMbDvmlLzGZCzbCjUqHeWdXt/ePFoubnlR9J9xIHAdCFRO8F\nbqEmOUpExwqEe5ea7TFdMoZONyhnCGB3FazkHPne4DCQWhdrMBr3Ebs8vzE9RoJF\nrHs4/qJ00DKB8iICk5PFMZw5lCyjVzh76R+W15RzHfog3VYUch1CTv6ZsDcKcRXP\nz8n8SHLCPAsAnyiFHjM1IKpreQGdvwDJQVobNdAgnvBtOEFUqYl8/UaFjeAp9nIv\ntvwZqb8xw8gnXjx5bfkcbYNwFcq8XLB4sznWP7maqMOztA==\n=vHJX\n-----END PGP SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-28T17:19:31Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/49146608?v=4",
+        "events_url": "https://api.github.com/users/eoleedi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/eoleedi/followers",
+        "following_url": "https://api.github.com/users/eoleedi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/eoleedi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/eoleedi",
+        "id": 49146608,
+        "login": "eoleedi",
+        "node_id": "MDQ6VXNlcjQ5MTQ2NjA4",
+        "organizations_url": "https://api.github.com/users/eoleedi/orgs",
+        "received_events_url": "https://api.github.com/users/eoleedi/received_events",
+        "repos_url": "https://api.github.com/users/eoleedi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/eoleedi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/eoleedi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/eoleedi",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/eoleedi/cowl/commit/becc9b0fbde01a9f034db853acafa87aa167cbc1",
+      "node_id": "C_kwDOV_a5edoAKGJlY2M5YjBmYmRlMDFhOWYwMzRkYjg1M2FjYWZhODdhYTE2N2NiYzE",
+      "parents": [
+        {
+          "html_url": "https://github.com/eoleedi/cowl/commit/78415bc20d1821f5296303bace987ac112996840",
+          "sha": "78415bc20d1821f5296303bace987ac112996840",
+          "url": "https://api.github.com/repos/eoleedi/cowl/commits/78415bc20d1821f5296303bace987ac112996840"
+        }
+      ],
+      "sha": "becc9b0fbde01a9f034db853acafa87aa167cbc1",
+      "url": "https://api.github.com/repos/eoleedi/cowl/commits/becc9b0fbde01a9f034db853acafa87aa167cbc1"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/49146608?v=4",
+        "events_url": "https://api.github.com/users/eoleedi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/eoleedi/followers",
+        "following_url": "https://api.github.com/users/eoleedi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/eoleedi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/eoleedi",
+        "id": 49146608,
+        "login": "eoleedi",
+        "node_id": "MDQ6VXNlcjQ5MTQ2NjA4",
+        "organizations_url": "https://api.github.com/users/eoleedi/orgs",
+        "received_events_url": "https://api.github.com/users/eoleedi/received_events",
+        "repos_url": "https://api.github.com/users/eoleedi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/eoleedi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/eoleedi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/eoleedi",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/eoleedi/cowl/commits/78415bc20d1821f5296303bace987ac112996840/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T17:06:25Z",
+          "email": "eoleedimin@gmail.com",
+          "name": "蔡鳳駿"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T17:06:25Z",
+          "email": "eoleedimin@gmail.com",
+          "name": "蔡鳳駿"
+        },
+        "message": "docs: update README.md",
+        "tree": {
+          "sha": "bcf9692aa3f8ae5d0339234bcff55ae8446bf45f",
+          "url": "https://api.github.com/repos/eoleedi/cowl/git/trees/bcf9692aa3f8ae5d0339234bcff55ae8446bf45f"
+        },
+        "url": "https://api.github.com/repos/eoleedi/cowl/git/commits/78415bc20d1821f5296303bace987ac112996840",
+        "verification": {
+          "payload": "tree bcf9692aa3f8ae5d0339234bcff55ae8446bf45f\nparent d269029ab63148f9dcbf0aa6eaf63f40d0036cee\nauthor 蔡鳳駿 <eoleedimin@gmail.com> 1795885585 +0800\ncommitter 蔡鳳駿 <eoleedimin@gmail.com> 1795885585 +0800\n\ndocs: update README.md\n",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\niQHPBAABCAA5FiEE/DjluDDVqoo1dxx1XUjqDrO0tjkFAmsLChEbFIAAAAAABAAO\nbWFudTIsMi41KzEuMTIsMCwzAAoJEF1I6g6ztLY5ezUL/RNk3X3n8lA215SS8MAO\nw88asd+ULt+jwPzAzeRpTWrZFEFBYXvNiUBkciFVxp2MXzfdaoWY3bWJP1XGpPQg\nlw3rUrxul+VXx67xe5wPwjdUd0ULlgHdMZgFxqiR8nKnWlReIgLl40VCuODzijOe\nElrbomdaz29nQJsiyETcUPD5dHEiBEMGnYLap4AGgzlFmQzDRjFQ5AoMc4e3+vtx\nm/lzmP86JjR4vPMtcwFrPalZ+743ny+Y4SJ03k2cosXuuiOaPo7lfPh4vsBoLf7G\nM5Fc41svM8gFBDF7zNZ6/w8j0N1DvhI0SsB6wCAoR0Y+JThxrVR+IxdBNiE2nxMk\nDv9GfAEO5bRDYxQtyR4VLrzH53nEIOflH8Bafshcb64uqOFhU+CAsNCZ6CfdyPpk\nBx3N0X62847dgb0KlR0PeCPeC8ojytQKLAF1uboblvLNibSv0B86PFxX27AVQ3Ie\nIsPf5mDQoblZSalPZAkw1pFuUDfhwUmbEZQl9Cx34IdxGQ==\n=Xzq/\n-----END PGP SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-28T17:06:31Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/49146608?v=4",
+        "events_url": "https://api.github.com/users/eoleedi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/eoleedi/followers",
+        "following_url": "https://api.github.com/users/eoleedi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/eoleedi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/eoleedi",
+        "id": 49146608,
+        "login": "eoleedi",
+        "node_id": "MDQ6VXNlcjQ5MTQ2NjA4",
+        "organizations_url": "https://api.github.com/users/eoleedi/orgs",
+        "received_events_url": "https://api.github.com/users/eoleedi/received_events",
+        "repos_url": "https://api.github.com/users/eoleedi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/eoleedi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/eoleedi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/eoleedi",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/eoleedi/cowl/commit/78415bc20d1821f5296303bace987ac112996840",
+      "node_id": "C_kwDOV_a5edoAKDc4NDE1YmMyMGQxODIxZjUyOTYzMDNiYWNlOTg3YWMxMTI5OTY4NDA",
+      "parents": [
+        {
+          "html_url": "https://github.com/eoleedi/cowl/commit/d269029ab63148f9dcbf0aa6eaf63f40d0036cee",
+          "sha": "d269029ab63148f9dcbf0aa6eaf63f40d0036cee",
+          "url": "https://api.github.com/repos/eoleedi/cowl/commits/d269029ab63148f9dcbf0aa6eaf63f40d0036cee"
+        }
+      ],
+      "sha": "78415bc20d1821f5296303bace987ac112996840",
+      "url": "https://api.github.com/repos/eoleedi/cowl/commits/78415bc20d1821f5296303bace987ac112996840"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/49146608?v=4",
+        "events_url": "https://api.github.com/users/eoleedi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/eoleedi/followers",
+        "following_url": "https://api.github.com/users/eoleedi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/eoleedi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/eoleedi",
+        "id": 49146608,
+        "login": "eoleedi",
+        "node_id": "MDQ6VXNlcjQ5MTQ2NjA4",
+        "organizations_url": "https://api.github.com/users/eoleedi/orgs",
+        "received_events_url": "https://api.github.com/users/eoleedi/received_events",
+        "repos_url": "https://api.github.com/users/eoleedi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/eoleedi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/eoleedi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/eoleedi",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/eoleedi/cowl/commits/d269029ab63148f9dcbf0aa6eaf63f40d0036cee/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T17:02:33Z",
+          "email": "eoleedimin@gmail.com",
+          "name": "蔡鳳駿"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T17:02:33Z",
+          "email": "eoleedimin@gmail.com",
+          "name": "蔡鳳駿"
+        },
+        "message": "chore(release): set published version baseline to 0.1.0",
+        "tree": {
+          "sha": "104bcdb477d9ffc61e518a1ccb550c4c3182db09",
+          "url": "https://api.github.com/repos/eoleedi/cowl/git/trees/104bcdb477d9ffc61e518a1ccb550c4c3182db09"
+        },
+        "url": "https://api.github.com/repos/eoleedi/cowl/git/commits/d269029ab63148f9dcbf0aa6eaf63f40d0036cee",
+        "verification": {
+          "payload": "tree 104bcdb477d9ffc61e518a1ccb550c4c3182db09\nparent c3b1610f13a142737a79dcfbcd2fef43c15503aa\nauthor 蔡鳳駿 <eoleedimin@gmail.com> 1795885353 +0800\ncommitter 蔡鳳駿 <eoleedimin@gmail.com> 1795885353 +0800\n\nchore(release): set published version baseline to 0.1.0\n",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\niQHPBAABCAA5FiEE/DjluDDVqoo1dxx1XUjqDrO0tjkFAmsLCSkbFIAAAAAABAAO\nbWFudTIsMi41KzEuMTIsMCwzAAoJEF1I6g6ztLY5OWcL/id4NxznCfyWJJAbv5w4\noiUhi/xjwcv5OOvMwUbxG3qgwhMYi5dpu95YIyUGY5PLf82T7H4OQOI2+QmHy1wr\n9B/qG5O3t5BJ3EuAjaWfTM7TIXMnXgT7KCotelrDOemNYa6HWvgMc6ygOy+Fzo8c\nYNYRJttVcHdtGhas7sYpkdi9LGxKlvGbTAPpLEJgnt1LpphTpl+G6Fc5JJ3IJ5YP\ni3w98LjQVg6da80/rxjcAgwSSzWksDWXr4cI1mKtW1nbo2lPq4DpswxELlObd2CD\nTndgE+6vGWMBmDJEvvyO0quSIomtjH4fCfATHxxd9awt7nvYFkYMXq6fkRfpKP5t\nYTtZ0DS1rvhomcr0KQvhdBPUozJhoQhfMtd7zgE7LOdYCoERIFBFVCsuEsSQAXbp\n3NjVRinJFfnfg5QNFclWsoAK2JJMBmRWOyYopm6Z8uOoKTG5TB7HaV8iTjsokSzw\nhwqRn6gybiGXtqY9bgn2U4p9kfRzH6+052k12nWJJOYmaw==\n=Qdw0\n-----END PGP SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-28T17:02:38Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/49146608?v=4",
+        "events_url": "https://api.github.com/users/eoleedi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/eoleedi/followers",
+        "following_url": "https://api.github.com/users/eoleedi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/eoleedi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/eoleedi",
+        "id": 49146608,
+        "login": "eoleedi",
+        "node_id": "MDQ6VXNlcjQ5MTQ2NjA4",
+        "organizations_url": "https://api.github.com/users/eoleedi/orgs",
+        "received_events_url": "https://api.github.com/users/eoleedi/received_events",
+        "repos_url": "https://api.github.com/users/eoleedi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/eoleedi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/eoleedi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/eoleedi",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/eoleedi/cowl/commit/d269029ab63148f9dcbf0aa6eaf63f40d0036cee",
+      "node_id": "C_kwDOV_a5edoAKGQyNjkwMjlhYjYzMTQ4ZjlkY2JmMGFhNmVhZjYzZjQwZDAwMzZjZWU",
+      "parents": [
+        {
+          "html_url": "https://github.com/eoleedi/cowl/commit/c3b1610f13a142737a79dcfbcd2fef43c15503aa",
+          "sha": "c3b1610f13a142737a79dcfbcd2fef43c15503aa",
+          "url": "https://api.github.com/repos/eoleedi/cowl/commits/c3b1610f13a142737a79dcfbcd2fef43c15503aa"
+        }
+      ],
+      "sha": "d269029ab63148f9dcbf0aa6eaf63f40d0036cee",
+      "url": "https://api.github.com/repos/eoleedi/cowl/commits/d269029ab63148f9dcbf0aa6eaf63f40d0036cee"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/49146608?v=4",
+        "events_url": "https://api.github.com/users/eoleedi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/eoleedi/followers",
+        "following_url": "https://api.github.com/users/eoleedi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/eoleedi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/eoleedi",
+        "id": 49146608,
+        "login": "eoleedi",
+        "node_id": "MDQ6VXNlcjQ5MTQ2NjA4",
+        "organizations_url": "https://api.github.com/users/eoleedi/orgs",
+        "received_events_url": "https://api.github.com/users/eoleedi/received_events",
+        "repos_url": "https://api.github.com/users/eoleedi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/eoleedi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/eoleedi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/eoleedi",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/eoleedi/cowl/commits/c3b1610f13a142737a79dcfbcd2fef43c15503aa/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T16:59:07Z",
+          "email": "eoleedimin@gmail.com",
+          "name": "蔡鳳駿"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T16:59:07Z",
+          "email": "eoleedimin@gmail.com",
+          "name": "蔡鳳駿"
+        },
+        "message": "fix(build): support empty signing options in system Bash",
+        "tree": {
+          "sha": "58de5f8f796d3fd00ce53a09c02011533528b47c",
+          "url": "https://api.github.com/repos/eoleedi/cowl/git/trees/58de5f8f796d3fd00ce53a09c02011533528b47c"
+        },
+        "url": "https://api.github.com/repos/eoleedi/cowl/git/commits/c3b1610f13a142737a79dcfbcd2fef43c15503aa",
+        "verification": {
+          "payload": "tree 58de5f8f796d3fd00ce53a09c02011533528b47c\nparent 6ef0bc068bbde53f6c607a96af67030044e5e621\nauthor 蔡鳳駿 <eoleedimin@gmail.com> 1795885147 +0800\ncommitter 蔡鳳駿 <eoleedimin@gmail.com> 1795885147 +0800\n\nfix(build): support empty signing options in system Bash\n",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\niQHPBAABCAA5FiEE/DjluDDVqoo1dxx1XUjqDrO0tjkFAmsLCFsbFIAAAAAABAAO\nbWFudTIsMi41KzEuMTIsMCwzAAoJEF1I6g6ztLY56AAMAJSDCQt/cd+kO5A1u6dx\n0D2RTY0KjxurVaQxUPqt9Gwkn+ziGcIMm6KlwOdIZ+itZC6Zauk+83ESvIiKCd1I\n+RsjzuftCgVR4kSzSA18nG4vko0JcsNe5nK6fCSqOoE72xPmUJ58fPOvyuK/JgDx\nGfF3siuCkgC+DQVIMdvTOWzbXA6nuHL6Wi1o0FQF4zo5ibXzvNXWSniyLPpRSNK1\nMgGi9cIrY8WuB4S5Og2BcXU8qm+xDZvAStAoJgiMniQBLFvabQtGyZP0dUdSnQ8b\nGHHQInkM1cDrnvRaJBg0XG9H+ZcWwu51W1mk9EjoztzdWD2FvRWXHzelvXn5iOmQ\nBbb5RTqeQINcPVsxBu72lFJOd7I8IwOd+WQSbQ/AjwAougi8PhNeZLWyhLYcYuME\njZ5Li4VM5dAHSLFUAXiSNkx5wz7fU+5xZEAm+Hq6LkXUblw36D8qfOOh51IcyTb0\nNL7ayZzVPo8qAWqJMWk7rjFU7mqgHtZ11IfxWzGhPDasvQ==\n=IMfY\n-----END PGP SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-28T16:59:12Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/49146608?v=4",
+        "events_url": "https://api.github.com/users/eoleedi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/eoleedi/followers",
+        "following_url": "https://api.github.com/users/eoleedi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/eoleedi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/eoleedi",
+        "id": 49146608,
+        "login": "eoleedi",
+        "node_id": "MDQ6VXNlcjQ5MTQ2NjA4",
+        "organizations_url": "https://api.github.com/users/eoleedi/orgs",
+        "received_events_url": "https://api.github.com/users/eoleedi/received_events",
+        "repos_url": "https://api.github.com/users/eoleedi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/eoleedi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/eoleedi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/eoleedi",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/eoleedi/cowl/commit/c3b1610f13a142737a79dcfbcd2fef43c15503aa",
+      "node_id": "C_kwDOV_a5edoAKGMzYjE2MTBmMTNhMTQyNzM3YTc5ZGNmYmNkMmZlZjQzYzE1NTAzYWE",
+      "parents": [
+        {
+          "html_url": "https://github.com/eoleedi/cowl/commit/6ef0bc068bbde53f6c607a96af67030044e5e621",
+          "sha": "6ef0bc068bbde53f6c607a96af67030044e5e621",
+          "url": "https://api.github.com/repos/eoleedi/cowl/commits/6ef0bc068bbde53f6c607a96af67030044e5e621"
+        }
+      ],
+      "sha": "c3b1610f13a142737a79dcfbcd2fef43c15503aa",
+      "url": "https://api.github.com/repos/eoleedi/cowl/commits/c3b1610f13a142737a79dcfbcd2fef43c15503aa"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/49146608?v=4",
+        "events_url": "https://api.github.com/users/eoleedi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/eoleedi/followers",
+        "following_url": "https://api.github.com/users/eoleedi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/eoleedi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/eoleedi",
+        "id": 49146608,
+        "login": "eoleedi",
+        "node_id": "MDQ6VXNlcjQ5MTQ2NjA4",
+        "organizations_url": "https://api.github.com/users/eoleedi/orgs",
+        "received_events_url": "https://api.github.com/users/eoleedi/received_events",
+        "repos_url": "https://api.github.com/users/eoleedi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/eoleedi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/eoleedi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/eoleedi",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/eoleedi/cowl/commits/6ef0bc068bbde53f6c607a96af67030044e5e621/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T16:57:22Z",
+          "email": "eoleedimin@gmail.com",
+          "name": "蔡鳳駿"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T16:57:22Z",
+          "email": "eoleedimin@gmail.com",
+          "name": "蔡鳳駿"
+        },
+        "message": "fix(build): copy bundle assets portably across macOS runners",
+        "tree": {
+          "sha": "24e5831a077bc2935e6f2f4a0c08fba7e3fe98d3",
+          "url": "https://api.github.com/repos/eoleedi/cowl/git/trees/24e5831a077bc2935e6f2f4a0c08fba7e3fe98d3"
+        },
+        "url": "https://api.github.com/repos/eoleedi/cowl/git/commits/6ef0bc068bbde53f6c607a96af67030044e5e621",
+        "verification": {
+          "payload": "tree 24e5831a077bc2935e6f2f4a0c08fba7e3fe98d3\nparent 2c8beeec9f3720ac6c67b83a02c8a9c380df001e\nauthor 蔡鳳駿 <eoleedimin@gmail.com> 1795885042 +0800\ncommitter 蔡鳳駿 <eoleedimin@gmail.com> 1795885042 +0800\n\nfix(build): copy bundle assets portably across macOS runners\n",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\niQHPBAABCAA5FiEE/DjluDDVqoo1dxx1XUjqDrO0tjkFAmsLB/IbFIAAAAAABAAO\nbWFudTIsMi41KzEuMTIsMCwzAAoJEF1I6g6ztLY5T1oMAKxQuYp5YT3JFyBdPD7d\nvQQDwmPm2HJ2JcnmrYmphJw+ha/YiWHtzAus3HIZM0Ht8DDbea08QAon2uW5XkBH\nhtUAxghvO45WrGJP9DArBOKLktPdrwnmFlprsOlmpQiJlhcUxyDj4+PIrQESo+g7\nA1nVP5p+Fzmq9RespEKkafGSydEeNBf1gmbMQTB+R3WsCosExj/X+YDWxFsedUqH\no86mPGAvUua/ee1tK5QEQFKIfgzxNHD4AqIM7mNeQ8BA4YOGTdSoVoSEaty60ZZp\nWyY3RxlfJxWQRH3En17ZofjioSOYTf7DcFAJczru9fgJIOpsIXA6aewKu+EDnML/\nsg2BjwwjAnI93wAyGyqfb4zaQdE0c3nlk8ssRIp01cqvv1J6beQp6+U884fkBNxJ\nArqvSMsaN96M04N5rIfhUKOej7apFBqRvu+OiNSgrmpjdEAll2thEHj5l4endOM9\ntWprb3/3QyhzIuMURYFS/AfQMkSuRvNQUzDDxC9EqkHPOQ==\n=Y/NT\n-----END PGP SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-28T16:57:28Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/49146608?v=4",
+        "events_url": "https://api.github.com/users/eoleedi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/eoleedi/followers",
+        "following_url": "https://api.github.com/users/eoleedi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/eoleedi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/eoleedi",
+        "id": 49146608,
+        "login": "eoleedi",
+        "node_id": "MDQ6VXNlcjQ5MTQ2NjA4",
+        "organizations_url": "https://api.github.com/users/eoleedi/orgs",
+        "received_events_url": "https://api.github.com/users/eoleedi/received_events",
+        "repos_url": "https://api.github.com/users/eoleedi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/eoleedi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/eoleedi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/eoleedi",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/eoleedi/cowl/commit/6ef0bc068bbde53f6c607a96af67030044e5e621",
+      "node_id": "C_kwDOV_a5edoAKDZlZjBiYzA2OGJiZGU1M2Y2YzYwN2E5NmFmNjcwMzAwNDRlNWU2MjE",
+      "parents": [
+        {
+          "html_url": "https://github.com/eoleedi/cowl/commit/2c8beeec9f3720ac6c67b83a02c8a9c380df001e",
+          "sha": "2c8beeec9f3720ac6c67b83a02c8a9c380df001e",
+          "url": "https://api.github.com/repos/eoleedi/cowl/commits/2c8beeec9f3720ac6c67b83a02c8a9c380df001e"
+        }
+      ],
+      "sha": "6ef0bc068bbde53f6c607a96af67030044e5e621",
+      "url": "https://api.github.com/repos/eoleedi/cowl/commits/6ef0bc068bbde53f6c607a96af67030044e5e621"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/49146608?v=4",
+        "events_url": "https://api.github.com/users/eoleedi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/eoleedi/followers",
+        "following_url": "https://api.github.com/users/eoleedi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/eoleedi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/eoleedi",
+        "id": 49146608,
+        "login": "eoleedi",
+        "node_id": "MDQ6VXNlcjQ5MTQ2NjA4",
+        "organizations_url": "https://api.github.com/users/eoleedi/orgs",
+        "received_events_url": "https://api.github.com/users/eoleedi/received_events",
+        "repos_url": "https://api.github.com/users/eoleedi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/eoleedi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/eoleedi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/eoleedi",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/eoleedi/cowl/commits/2c8beeec9f3720ac6c67b83a02c8a9c380df001e/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T16:40:52Z",
+          "email": "eoleedimin@gmail.com",
+          "name": "蔡鳳駿"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T16:40:52Z",
+          "email": "eoleedimin@gmail.com",
+          "name": "蔡鳳駿"
+        },
+        "message": "feat: introduce Cowl 0.1.0 for hiding monitor audio outputs\n\nAdd the native Swift menu-bar app and CLI, shared monitor preferences, safe EDID watcher, verified Sparkle integration, release workflows, and regression tests.",
+        "tree": {
+          "sha": "eb6cc1621b21d0745a25b8c81e9ab99503a0f56f",
+          "url": "https://api.github.com/repos/eoleedi/cowl/git/trees/eb6cc1621b21d0745a25b8c81e9ab99503a0f56f"
+        },
+        "url": "https://api.github.com/repos/eoleedi/cowl/git/commits/2c8beeec9f3720ac6c67b83a02c8a9c380df001e",
+        "verification": {
+          "payload": "tree eb6cc1621b21d0745a25b8c81e9ab99503a0f56f\nauthor 蔡鳳駿 <eoleedimin@gmail.com> 1795884052 +0800\ncommitter 蔡鳳駿 <eoleedimin@gmail.com> 1795884052 +0800\n\nfeat: introduce Cowl 0.1.0 for hiding monitor audio outputs\n\nAdd the native Swift menu-bar app and CLI, shared monitor preferences, safe EDID watcher, verified Sparkle integration, release workflows, and regression tests.\n",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\niQHPBAABCAA5FiEE/DjluDDVqoo1dxx1XUjqDrO0tjkFAmsLBBQbFIAAAAAABAAO\nbWFudTIsMi41KzEuMTIsMCwzAAoJEF1I6g6ztLY5HEAL/15r/InhbJN8ElRU2kQT\nj1TiQ3icyicoz661M7b8RAnErL/CoFa/r+iG4DguJbjfgnqvlazxOmoOxffLMULd\nY//FLldPBEHvvaLeuT6YSaMGyR2ZQ4vuYYzv5d554M1XhgxSnl8j0Lkg6xhjXT7g\nPJ8zqAqQDcXCo/1rUKyFhcBYbtqtpds+yhphYhE5VkOcuHoOgrhgY1Okyc0/0bnC\n2OBS+/HK9qzNEWny5DUMzu3+VZeWERgNA2g/wF8hmlQ08T3HD824u4Hgj0J6q8nG\n2hFji/QuaVnO1TgqN/ektHU9157mrLvYj8M1axhkBMqGy01NYdCAeM+RR48W5bpA\nqLPQGqKWYhja21sclLRqv2VsHFICyUft0A2leCqdSrSa2phHnAnqzdUoSHG/EICF\n6dlQgfWaq52dK1BujMApFRzJwbnm/ilBhwYw3aHmpx3xv33XjzeIE4TxgoSLhY80\nQsk/VFL5iDMV68VU6ZgJr17S9YjqDXROGVQT8CbCaDT27A==\n=qdUH\n-----END PGP SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-28T16:41:06Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/49146608?v=4",
+        "events_url": "https://api.github.com/users/eoleedi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/eoleedi/followers",
+        "following_url": "https://api.github.com/users/eoleedi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/eoleedi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/eoleedi",
+        "id": 49146608,
+        "login": "eoleedi",
+        "node_id": "MDQ6VXNlcjQ5MTQ2NjA4",
+        "organizations_url": "https://api.github.com/users/eoleedi/orgs",
+        "received_events_url": "https://api.github.com/users/eoleedi/received_events",
+        "repos_url": "https://api.github.com/users/eoleedi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/eoleedi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/eoleedi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/eoleedi",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/eoleedi/cowl/commit/2c8beeec9f3720ac6c67b83a02c8a9c380df001e",
+      "node_id": "C_kwDOV_a5edoAKDJjOGJlZWVjOWYzNzIwYWM2YzY3YjgzYTAyYzhhOWMzODBkZjAwMWU",
+      "parents": [],
+      "sha": "2c8beeec9f3720ac6c67b83a02c8a9c380df001e",
+      "url": "https://api.github.com/repos/eoleedi/cowl/commits/2c8beeec9f3720ac6c67b83a02c8a9c380df001e"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

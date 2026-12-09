@@ -1,0 +1,662 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/32369330?v=4",
+        "events_url": "https://api.github.com/users/petabyt/events{/privacy}",
+        "followers_url": "https://api.github.com/users/petabyt/followers",
+        "following_url": "https://api.github.com/users/petabyt/following{/other_user}",
+        "gists_url": "https://api.github.com/users/petabyt/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/petabyt",
+        "id": 32369330,
+        "login": "petabyt",
+        "node_id": "MDQ6VXNlcjMyMzY5MzMw",
+        "organizations_url": "https://api.github.com/users/petabyt/orgs",
+        "received_events_url": "https://api.github.com/users/petabyt/received_events",
+        "repos_url": "https://api.github.com/users/petabyt/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/petabyt/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/petabyt/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/petabyt",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/petabyt/clanker-rkqemu/commits/fd08bc046c7ec1871d2928fef91aa062cef8f326/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-09T04:21:35Z",
+          "email": "brikbusters@gmail.com",
+          "name": "Daniel C"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-09T04:21:43Z",
+          "email": "brikbusters@gmail.com",
+          "name": "Daniel C"
+        },
+        "message": "Replace jinky xhci controller with usb-ip server for connecting to otg gadgets",
+        "tree": {
+          "sha": "7c51b2fdd908df2e72c384cf9f1f60cf23305083",
+          "url": "https://api.github.com/repos/petabyt/clanker-rkqemu/git/trees/7c51b2fdd908df2e72c384cf9f1f60cf23305083"
+        },
+        "url": "https://api.github.com/repos/petabyt/clanker-rkqemu/git/commits/fd08bc046c7ec1871d2928fef91aa062cef8f326",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/32369330?v=4",
+        "events_url": "https://api.github.com/users/petabyt/events{/privacy}",
+        "followers_url": "https://api.github.com/users/petabyt/followers",
+        "following_url": "https://api.github.com/users/petabyt/following{/other_user}",
+        "gists_url": "https://api.github.com/users/petabyt/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/petabyt",
+        "id": 32369330,
+        "login": "petabyt",
+        "node_id": "MDQ6VXNlcjMyMzY5MzMw",
+        "organizations_url": "https://api.github.com/users/petabyt/orgs",
+        "received_events_url": "https://api.github.com/users/petabyt/received_events",
+        "repos_url": "https://api.github.com/users/petabyt/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/petabyt/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/petabyt/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/petabyt",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/petabyt/clanker-rkqemu/commit/fd08bc046c7ec1871d2928fef91aa062cef8f326",
+      "node_id": "C_kwDOVIaCKdoAKGZkMDhiYzA0NmM3ZWMxODcxZDI5MjhmZWY5MWFhMDYyY2VmOGYzMjY",
+      "parents": [
+        {
+          "html_url": "https://github.com/petabyt/clanker-rkqemu/commit/1415abebe6250667d545e9130f3bd5c1a86a6bf9",
+          "sha": "1415abebe6250667d545e9130f3bd5c1a86a6bf9",
+          "url": "https://api.github.com/repos/petabyt/clanker-rkqemu/commits/1415abebe6250667d545e9130f3bd5c1a86a6bf9"
+        }
+      ],
+      "sha": "fd08bc046c7ec1871d2928fef91aa062cef8f326",
+      "url": "https://api.github.com/repos/petabyt/clanker-rkqemu/commits/fd08bc046c7ec1871d2928fef91aa062cef8f326"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/32369330?v=4",
+        "events_url": "https://api.github.com/users/petabyt/events{/privacy}",
+        "followers_url": "https://api.github.com/users/petabyt/followers",
+        "following_url": "https://api.github.com/users/petabyt/following{/other_user}",
+        "gists_url": "https://api.github.com/users/petabyt/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/petabyt",
+        "id": 32369330,
+        "login": "petabyt",
+        "node_id": "MDQ6VXNlcjMyMzY5MzMw",
+        "organizations_url": "https://api.github.com/users/petabyt/orgs",
+        "received_events_url": "https://api.github.com/users/petabyt/received_events",
+        "repos_url": "https://api.github.com/users/petabyt/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/petabyt/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/petabyt/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/petabyt",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/petabyt/clanker-rkqemu/commits/1415abebe6250667d545e9130f3bd5c1a86a6bf9/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-07T03:12:15Z",
+          "email": "brikbusters@gmail.com",
+          "name": "Daniel C"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-07T03:12:15Z",
+          "email": "brikbusters@gmail.com",
+          "name": "Daniel C"
+        },
+        "message": "maskrom test system, additional boot testing fixes",
+        "tree": {
+          "sha": "2cb2dbb06b030e920ac12500c5cfbbd9c5ce72af",
+          "url": "https://api.github.com/repos/petabyt/clanker-rkqemu/git/trees/2cb2dbb06b030e920ac12500c5cfbbd9c5ce72af"
+        },
+        "url": "https://api.github.com/repos/petabyt/clanker-rkqemu/git/commits/1415abebe6250667d545e9130f3bd5c1a86a6bf9",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/32369330?v=4",
+        "events_url": "https://api.github.com/users/petabyt/events{/privacy}",
+        "followers_url": "https://api.github.com/users/petabyt/followers",
+        "following_url": "https://api.github.com/users/petabyt/following{/other_user}",
+        "gists_url": "https://api.github.com/users/petabyt/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/petabyt",
+        "id": 32369330,
+        "login": "petabyt",
+        "node_id": "MDQ6VXNlcjMyMzY5MzMw",
+        "organizations_url": "https://api.github.com/users/petabyt/orgs",
+        "received_events_url": "https://api.github.com/users/petabyt/received_events",
+        "repos_url": "https://api.github.com/users/petabyt/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/petabyt/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/petabyt/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/petabyt",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/petabyt/clanker-rkqemu/commit/1415abebe6250667d545e9130f3bd5c1a86a6bf9",
+      "node_id": "C_kwDOVIaCKdoAKDE0MTVhYmViZTYyNTA2NjdkNTQ1ZTkxMzBmM2JkNWMxYTg2YTZiZjk",
+      "parents": [
+        {
+          "html_url": "https://github.com/petabyt/clanker-rkqemu/commit/587119a9e981a60adc3bf3b07730fc1ed3dae2aa",
+          "sha": "587119a9e981a60adc3bf3b07730fc1ed3dae2aa",
+          "url": "https://api.github.com/repos/petabyt/clanker-rkqemu/commits/587119a9e981a60adc3bf3b07730fc1ed3dae2aa"
+        }
+      ],
+      "sha": "1415abebe6250667d545e9130f3bd5c1a86a6bf9",
+      "url": "https://api.github.com/repos/petabyt/clanker-rkqemu/commits/1415abebe6250667d545e9130f3bd5c1a86a6bf9"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/32369330?v=4",
+        "events_url": "https://api.github.com/users/petabyt/events{/privacy}",
+        "followers_url": "https://api.github.com/users/petabyt/followers",
+        "following_url": "https://api.github.com/users/petabyt/following{/other_user}",
+        "gists_url": "https://api.github.com/users/petabyt/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/petabyt",
+        "id": 32369330,
+        "login": "petabyt",
+        "node_id": "MDQ6VXNlcjMyMzY5MzMw",
+        "organizations_url": "https://api.github.com/users/petabyt/orgs",
+        "received_events_url": "https://api.github.com/users/petabyt/received_events",
+        "repos_url": "https://api.github.com/users/petabyt/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/petabyt/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/petabyt/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/petabyt",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/petabyt/clanker-rkqemu/commits/587119a9e981a60adc3bf3b07730fc1ed3dae2aa/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T22:27:27Z",
+          "email": "brikbusters@gmail.com",
+          "name": "Daniel C"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T22:27:27Z",
+          "email": "brikbusters@gmail.com",
+          "name": "Daniel C"
+        },
+        "message": "Properly map and config 4/8/16gb ram",
+        "tree": {
+          "sha": "082a7dc9b9ddfa2d3183fd3edb205272f2060dc1",
+          "url": "https://api.github.com/repos/petabyt/clanker-rkqemu/git/trees/082a7dc9b9ddfa2d3183fd3edb205272f2060dc1"
+        },
+        "url": "https://api.github.com/repos/petabyt/clanker-rkqemu/git/commits/587119a9e981a60adc3bf3b07730fc1ed3dae2aa",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/32369330?v=4",
+        "events_url": "https://api.github.com/users/petabyt/events{/privacy}",
+        "followers_url": "https://api.github.com/users/petabyt/followers",
+        "following_url": "https://api.github.com/users/petabyt/following{/other_user}",
+        "gists_url": "https://api.github.com/users/petabyt/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/petabyt",
+        "id": 32369330,
+        "login": "petabyt",
+        "node_id": "MDQ6VXNlcjMyMzY5MzMw",
+        "organizations_url": "https://api.github.com/users/petabyt/orgs",
+        "received_events_url": "https://api.github.com/users/petabyt/received_events",
+        "repos_url": "https://api.github.com/users/petabyt/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/petabyt/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/petabyt/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/petabyt",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/petabyt/clanker-rkqemu/commit/587119a9e981a60adc3bf3b07730fc1ed3dae2aa",
+      "node_id": "C_kwDOVIaCKdoAKDU4NzExOWE5ZTk4MWE2MGFkYzNiZjNiMDc3MzBmYzFlZDNkYWUyYWE",
+      "parents": [
+        {
+          "html_url": "https://github.com/petabyt/clanker-rkqemu/commit/bb06234965d1ec55db38d329b36fe7044c13fda2",
+          "sha": "bb06234965d1ec55db38d329b36fe7044c13fda2",
+          "url": "https://api.github.com/repos/petabyt/clanker-rkqemu/commits/bb06234965d1ec55db38d329b36fe7044c13fda2"
+        }
+      ],
+      "sha": "587119a9e981a60adc3bf3b07730fc1ed3dae2aa",
+      "url": "https://api.github.com/repos/petabyt/clanker-rkqemu/commits/587119a9e981a60adc3bf3b07730fc1ed3dae2aa"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/32369330?v=4",
+        "events_url": "https://api.github.com/users/petabyt/events{/privacy}",
+        "followers_url": "https://api.github.com/users/petabyt/followers",
+        "following_url": "https://api.github.com/users/petabyt/following{/other_user}",
+        "gists_url": "https://api.github.com/users/petabyt/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/petabyt",
+        "id": 32369330,
+        "login": "petabyt",
+        "node_id": "MDQ6VXNlcjMyMzY5MzMw",
+        "organizations_url": "https://api.github.com/users/petabyt/orgs",
+        "received_events_url": "https://api.github.com/users/petabyt/received_events",
+        "repos_url": "https://api.github.com/users/petabyt/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/petabyt/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/petabyt/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/petabyt",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/petabyt/clanker-rkqemu/commits/bb06234965d1ec55db38d329b36fe7044c13fda2/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T20:13:24Z",
+          "email": "brikbusters@gmail.com",
+          "name": "Daniel C"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T20:13:24Z",
+          "email": "brikbusters@gmail.com",
+          "name": "Daniel C"
+        },
+        "message": "forgot to update qemu.patch",
+        "tree": {
+          "sha": "176697fe760f28b03263f8fe1fd8add410b4ec93",
+          "url": "https://api.github.com/repos/petabyt/clanker-rkqemu/git/trees/176697fe760f28b03263f8fe1fd8add410b4ec93"
+        },
+        "url": "https://api.github.com/repos/petabyt/clanker-rkqemu/git/commits/bb06234965d1ec55db38d329b36fe7044c13fda2",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/32369330?v=4",
+        "events_url": "https://api.github.com/users/petabyt/events{/privacy}",
+        "followers_url": "https://api.github.com/users/petabyt/followers",
+        "following_url": "https://api.github.com/users/petabyt/following{/other_user}",
+        "gists_url": "https://api.github.com/users/petabyt/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/petabyt",
+        "id": 32369330,
+        "login": "petabyt",
+        "node_id": "MDQ6VXNlcjMyMzY5MzMw",
+        "organizations_url": "https://api.github.com/users/petabyt/orgs",
+        "received_events_url": "https://api.github.com/users/petabyt/received_events",
+        "repos_url": "https://api.github.com/users/petabyt/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/petabyt/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/petabyt/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/petabyt",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/petabyt/clanker-rkqemu/commit/bb06234965d1ec55db38d329b36fe7044c13fda2",
+      "node_id": "C_kwDOVIaCKdoAKGJiMDYyMzQ5NjVkMWVjNTVkYjM4ZDMyOWIzNmZlNzA0NGMxM2ZkYTI",
+      "parents": [
+        {
+          "html_url": "https://github.com/petabyt/clanker-rkqemu/commit/cc4afe8300a31e449ea735651f70315df43d693c",
+          "sha": "cc4afe8300a31e449ea735651f70315df43d693c",
+          "url": "https://api.github.com/repos/petabyt/clanker-rkqemu/commits/cc4afe8300a31e449ea735651f70315df43d693c"
+        }
+      ],
+      "sha": "bb06234965d1ec55db38d329b36fe7044c13fda2",
+      "url": "https://api.github.com/repos/petabyt/clanker-rkqemu/commits/bb06234965d1ec55db38d329b36fe7044c13fda2"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/32369330?v=4",
+        "events_url": "https://api.github.com/users/petabyt/events{/privacy}",
+        "followers_url": "https://api.github.com/users/petabyt/followers",
+        "following_url": "https://api.github.com/users/petabyt/following{/other_user}",
+        "gists_url": "https://api.github.com/users/petabyt/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/petabyt",
+        "id": 32369330,
+        "login": "petabyt",
+        "node_id": "MDQ6VXNlcjMyMzY5MzMw",
+        "organizations_url": "https://api.github.com/users/petabyt/orgs",
+        "received_events_url": "https://api.github.com/users/petabyt/received_events",
+        "repos_url": "https://api.github.com/users/petabyt/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/petabyt/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/petabyt/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/petabyt",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/petabyt/clanker-rkqemu/commits/cc4afe8300a31e449ea735651f70315df43d693c/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T19:20:42Z",
+          "email": "brikbusters@gmail.com",
+          "name": "Daniel C"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T19:20:42Z",
+          "email": "brikbusters@gmail.com",
+          "name": "Daniel C"
+        },
+        "message": "disable werror",
+        "tree": {
+          "sha": "376f483e6dc1b0a7ef0a2ea55e4678f1727d2b43",
+          "url": "https://api.github.com/repos/petabyt/clanker-rkqemu/git/trees/376f483e6dc1b0a7ef0a2ea55e4678f1727d2b43"
+        },
+        "url": "https://api.github.com/repos/petabyt/clanker-rkqemu/git/commits/cc4afe8300a31e449ea735651f70315df43d693c",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/32369330?v=4",
+        "events_url": "https://api.github.com/users/petabyt/events{/privacy}",
+        "followers_url": "https://api.github.com/users/petabyt/followers",
+        "following_url": "https://api.github.com/users/petabyt/following{/other_user}",
+        "gists_url": "https://api.github.com/users/petabyt/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/petabyt",
+        "id": 32369330,
+        "login": "petabyt",
+        "node_id": "MDQ6VXNlcjMyMzY5MzMw",
+        "organizations_url": "https://api.github.com/users/petabyt/orgs",
+        "received_events_url": "https://api.github.com/users/petabyt/received_events",
+        "repos_url": "https://api.github.com/users/petabyt/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/petabyt/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/petabyt/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/petabyt",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/petabyt/clanker-rkqemu/commit/cc4afe8300a31e449ea735651f70315df43d693c",
+      "node_id": "C_kwDOVIaCKdoAKGNjNGFmZTgzMDBhMzFlNDQ5ZWE3MzU2NTFmNzAzMTVkZjQzZDY5M2M",
+      "parents": [
+        {
+          "html_url": "https://github.com/petabyt/clanker-rkqemu/commit/b768182f8dacf52d36750cd3df2cff64d10c3d58",
+          "sha": "b768182f8dacf52d36750cd3df2cff64d10c3d58",
+          "url": "https://api.github.com/repos/petabyt/clanker-rkqemu/commits/b768182f8dacf52d36750cd3df2cff64d10c3d58"
+        }
+      ],
+      "sha": "cc4afe8300a31e449ea735651f70315df43d693c",
+      "url": "https://api.github.com/repos/petabyt/clanker-rkqemu/commits/cc4afe8300a31e449ea735651f70315df43d693c"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/32369330?v=4",
+        "events_url": "https://api.github.com/users/petabyt/events{/privacy}",
+        "followers_url": "https://api.github.com/users/petabyt/followers",
+        "following_url": "https://api.github.com/users/petabyt/following{/other_user}",
+        "gists_url": "https://api.github.com/users/petabyt/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/petabyt",
+        "id": 32369330,
+        "login": "petabyt",
+        "node_id": "MDQ6VXNlcjMyMzY5MzMw",
+        "organizations_url": "https://api.github.com/users/petabyt/orgs",
+        "received_events_url": "https://api.github.com/users/petabyt/received_events",
+        "repos_url": "https://api.github.com/users/petabyt/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/petabyt/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/petabyt/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/petabyt",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/petabyt/clanker-rkqemu/commits/b768182f8dacf52d36750cd3df2cff64d10c3d58/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T19:03:20Z",
+          "email": "brikbusters@gmail.com",
+          "name": "Daniel C"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T19:03:20Z",
+          "email": "brikbusters@gmail.com",
+          "name": "Daniel C"
+        },
+        "message": "gh workflow",
+        "tree": {
+          "sha": "38678097fc77db3ed2e0c03544d7938c225046b9",
+          "url": "https://api.github.com/repos/petabyt/clanker-rkqemu/git/trees/38678097fc77db3ed2e0c03544d7938c225046b9"
+        },
+        "url": "https://api.github.com/repos/petabyt/clanker-rkqemu/git/commits/b768182f8dacf52d36750cd3df2cff64d10c3d58",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/32369330?v=4",
+        "events_url": "https://api.github.com/users/petabyt/events{/privacy}",
+        "followers_url": "https://api.github.com/users/petabyt/followers",
+        "following_url": "https://api.github.com/users/petabyt/following{/other_user}",
+        "gists_url": "https://api.github.com/users/petabyt/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/petabyt",
+        "id": 32369330,
+        "login": "petabyt",
+        "node_id": "MDQ6VXNlcjMyMzY5MzMw",
+        "organizations_url": "https://api.github.com/users/petabyt/orgs",
+        "received_events_url": "https://api.github.com/users/petabyt/received_events",
+        "repos_url": "https://api.github.com/users/petabyt/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/petabyt/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/petabyt/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/petabyt",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/petabyt/clanker-rkqemu/commit/b768182f8dacf52d36750cd3df2cff64d10c3d58",
+      "node_id": "C_kwDOVIaCKdoAKGI3NjgxODJmOGRhY2Y1MmQzNjc1MGNkM2RmMmNmZjY0ZDEwYzNkNTg",
+      "parents": [
+        {
+          "html_url": "https://github.com/petabyt/clanker-rkqemu/commit/0626d9bf3b263e7afd547f9fba2917dfc8e1da38",
+          "sha": "0626d9bf3b263e7afd547f9fba2917dfc8e1da38",
+          "url": "https://api.github.com/repos/petabyt/clanker-rkqemu/commits/0626d9bf3b263e7afd547f9fba2917dfc8e1da38"
+        }
+      ],
+      "sha": "b768182f8dacf52d36750cd3df2cff64d10c3d58",
+      "url": "https://api.github.com/repos/petabyt/clanker-rkqemu/commits/b768182f8dacf52d36750cd3df2cff64d10c3d58"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/32369330?v=4",
+        "events_url": "https://api.github.com/users/petabyt/events{/privacy}",
+        "followers_url": "https://api.github.com/users/petabyt/followers",
+        "following_url": "https://api.github.com/users/petabyt/following{/other_user}",
+        "gists_url": "https://api.github.com/users/petabyt/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/petabyt",
+        "id": 32369330,
+        "login": "petabyt",
+        "node_id": "MDQ6VXNlcjMyMzY5MzMw",
+        "organizations_url": "https://api.github.com/users/petabyt/orgs",
+        "received_events_url": "https://api.github.com/users/petabyt/received_events",
+        "repos_url": "https://api.github.com/users/petabyt/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/petabyt/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/petabyt/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/petabyt",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/petabyt/clanker-rkqemu/commits/0626d9bf3b263e7afd547f9fba2917dfc8e1da38/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T17:59:52Z",
+          "email": "brikbusters@gmail.com",
+          "name": "Daniel C"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T17:59:52Z",
+          "email": "brikbusters@gmail.com",
+          "name": "Daniel C"
+        },
+        "message": "Improvements for RK3539 Android\n- Add OTP values for OP-TEE\n- rk3539 crypto\n- rng, saradc\n- more watchdog stuff",
+        "tree": {
+          "sha": "f663cade005a625eedeb51fe66775ee99071a683",
+          "url": "https://api.github.com/repos/petabyt/clanker-rkqemu/git/trees/f663cade005a625eedeb51fe66775ee99071a683"
+        },
+        "url": "https://api.github.com/repos/petabyt/clanker-rkqemu/git/commits/0626d9bf3b263e7afd547f9fba2917dfc8e1da38",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/32369330?v=4",
+        "events_url": "https://api.github.com/users/petabyt/events{/privacy}",
+        "followers_url": "https://api.github.com/users/petabyt/followers",
+        "following_url": "https://api.github.com/users/petabyt/following{/other_user}",
+        "gists_url": "https://api.github.com/users/petabyt/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/petabyt",
+        "id": 32369330,
+        "login": "petabyt",
+        "node_id": "MDQ6VXNlcjMyMzY5MzMw",
+        "organizations_url": "https://api.github.com/users/petabyt/orgs",
+        "received_events_url": "https://api.github.com/users/petabyt/received_events",
+        "repos_url": "https://api.github.com/users/petabyt/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/petabyt/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/petabyt/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/petabyt",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/petabyt/clanker-rkqemu/commit/0626d9bf3b263e7afd547f9fba2917dfc8e1da38",
+      "node_id": "C_kwDOVIaCKdoAKDA2MjZkOWJmM2IyNjNlN2FmZDU0N2Y5ZmJhMjkxN2RmYzhlMWRhMzg",
+      "parents": [
+        {
+          "html_url": "https://github.com/petabyt/clanker-rkqemu/commit/63be62d20d7f3ff1d3c37ce38bf4d3995db6e200",
+          "sha": "63be62d20d7f3ff1d3c37ce38bf4d3995db6e200",
+          "url": "https://api.github.com/repos/petabyt/clanker-rkqemu/commits/63be62d20d7f3ff1d3c37ce38bf4d3995db6e200"
+        }
+      ],
+      "sha": "0626d9bf3b263e7afd547f9fba2917dfc8e1da38",
+      "url": "https://api.github.com/repos/petabyt/clanker-rkqemu/commits/0626d9bf3b263e7afd547f9fba2917dfc8e1da38"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/32369330?v=4",
+        "events_url": "https://api.github.com/users/petabyt/events{/privacy}",
+        "followers_url": "https://api.github.com/users/petabyt/followers",
+        "following_url": "https://api.github.com/users/petabyt/following{/other_user}",
+        "gists_url": "https://api.github.com/users/petabyt/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/petabyt",
+        "id": 32369330,
+        "login": "petabyt",
+        "node_id": "MDQ6VXNlcjMyMzY5MzMw",
+        "organizations_url": "https://api.github.com/users/petabyt/orgs",
+        "received_events_url": "https://api.github.com/users/petabyt/received_events",
+        "repos_url": "https://api.github.com/users/petabyt/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/petabyt/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/petabyt/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/petabyt",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/petabyt/clanker-rkqemu/commits/63be62d20d7f3ff1d3c37ce38bf4d3995db6e200/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-29T05:00:34Z",
+          "email": "brikbusters@gmail.com",
+          "name": "Daniel C"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-29T05:00:34Z",
+          "email": "brikbusters@gmail.com",
+          "name": "Daniel C"
+        },
+        "message": "add basic rk3538/rk3539 support",
+        "tree": {
+          "sha": "d7181b86f0a432dcedaa5a2a045f618f18f3d439",
+          "url": "https://api.github.com/repos/petabyt/clanker-rkqemu/git/trees/d7181b86f0a432dcedaa5a2a045f618f18f3d439"
+        },
+        "url": "https://api.github.com/repos/petabyt/clanker-rkqemu/git/commits/63be62d20d7f3ff1d3c37ce38bf4d3995db6e200",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/32369330?v=4",
+        "events_url": "https://api.github.com/users/petabyt/events{/privacy}",
+        "followers_url": "https://api.github.com/users/petabyt/followers",
+        "following_url": "https://api.github.com/users/petabyt/following{/other_user}",
+        "gists_url": "https://api.github.com/users/petabyt/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/petabyt",
+        "id": 32369330,
+        "login": "petabyt",
+        "node_id": "MDQ6VXNlcjMyMzY5MzMw",
+        "organizations_url": "https://api.github.com/users/petabyt/orgs",
+        "received_events_url": "https://api.github.com/users/petabyt/received_events",
+        "repos_url": "https://api.github.com/users/petabyt/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/petabyt/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/petabyt/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/petabyt",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/petabyt/clanker-rkqemu/commit/63be62d20d7f3ff1d3c37ce38bf4d3995db6e200",
+      "node_id": "C_kwDOVIaCKdoAKDYzYmU2MmQyMGQ3ZjNmZjFkM2MzN2NlMzhiZjRkMzk5NWRiNmUyMDA",
+      "parents": [
+        {
+          "html_url": "https://github.com/petabyt/clanker-rkqemu/commit/cd045dbfb2ccdc1cfb5fa41af9c45f3b8fabd79c",
+          "sha": "cd045dbfb2ccdc1cfb5fa41af9c45f3b8fabd79c",
+          "url": "https://api.github.com/repos/petabyt/clanker-rkqemu/commits/cd045dbfb2ccdc1cfb5fa41af9c45f3b8fabd79c"
+        }
+      ],
+      "sha": "63be62d20d7f3ff1d3c37ce38bf4d3995db6e200",
+      "url": "https://api.github.com/repos/petabyt/clanker-rkqemu/commits/63be62d20d7f3ff1d3c37ce38bf4d3995db6e200"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

@@ -1,0 +1,170 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/125282545?v=4",
+        "events_url": "https://api.github.com/users/zenkdom/events{/privacy}",
+        "followers_url": "https://api.github.com/users/zenkdom/followers",
+        "following_url": "https://api.github.com/users/zenkdom/following{/other_user}",
+        "gists_url": "https://api.github.com/users/zenkdom/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/zenkdom",
+        "id": 125282545,
+        "login": "zenkdom",
+        "node_id": "U_kgDOB3eo8Q",
+        "organizations_url": "https://api.github.com/users/zenkdom/orgs",
+        "received_events_url": "https://api.github.com/users/zenkdom/received_events",
+        "repos_url": "https://api.github.com/users/zenkdom/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/zenkdom/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/zenkdom/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/zenkdom",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/zenkdom/reverse-socks-go/commits/715c8360d144acaba1cea714274ab2c4918564e8/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-04T11:14:57Z",
+          "email": "ziqp2010@gmail.com",
+          "name": "zenkdom"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-04T11:14:57Z",
+          "email": "ziqp2010@gmail.com",
+          "name": "zenkdom"
+        },
+        "message": "fix(security): enforce outbound port/destination policy and block unauthenticated proxy/SMTP abuse",
+        "tree": {
+          "sha": "b7094c96eb747c979b45e3688ddbd8ec8bed879b",
+          "url": "https://api.github.com/repos/zenkdom/reverse-socks-go/git/trees/b7094c96eb747c979b45e3688ddbd8ec8bed879b"
+        },
+        "url": "https://api.github.com/repos/zenkdom/reverse-socks-go/git/commits/715c8360d144acaba1cea714274ab2c4918564e8",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/125282545?v=4",
+        "events_url": "https://api.github.com/users/zenkdom/events{/privacy}",
+        "followers_url": "https://api.github.com/users/zenkdom/followers",
+        "following_url": "https://api.github.com/users/zenkdom/following{/other_user}",
+        "gists_url": "https://api.github.com/users/zenkdom/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/zenkdom",
+        "id": 125282545,
+        "login": "zenkdom",
+        "node_id": "U_kgDOB3eo8Q",
+        "organizations_url": "https://api.github.com/users/zenkdom/orgs",
+        "received_events_url": "https://api.github.com/users/zenkdom/received_events",
+        "repos_url": "https://api.github.com/users/zenkdom/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/zenkdom/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/zenkdom/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/zenkdom",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/zenkdom/reverse-socks-go/commit/715c8360d144acaba1cea714274ab2c4918564e8",
+      "node_id": "C_kwDOV3obgNoAKDcxNWM4MzYwZDE0NGFjYWJhMWNlYTcxNDI3NGFiMmM0OTE4NTY0ZTg",
+      "parents": [
+        {
+          "html_url": "https://github.com/zenkdom/reverse-socks-go/commit/75279a5f020b69f7b8f5552e3a936450ce21f2ae",
+          "sha": "75279a5f020b69f7b8f5552e3a936450ce21f2ae",
+          "url": "https://api.github.com/repos/zenkdom/reverse-socks-go/commits/75279a5f020b69f7b8f5552e3a936450ce21f2ae"
+        }
+      ],
+      "sha": "715c8360d144acaba1cea714274ab2c4918564e8",
+      "url": "https://api.github.com/repos/zenkdom/reverse-socks-go/commits/715c8360d144acaba1cea714274ab2c4918564e8"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/125282545?v=4",
+        "events_url": "https://api.github.com/users/zenkdom/events{/privacy}",
+        "followers_url": "https://api.github.com/users/zenkdom/followers",
+        "following_url": "https://api.github.com/users/zenkdom/following{/other_user}",
+        "gists_url": "https://api.github.com/users/zenkdom/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/zenkdom",
+        "id": 125282545,
+        "login": "zenkdom",
+        "node_id": "U_kgDOB3eo8Q",
+        "organizations_url": "https://api.github.com/users/zenkdom/orgs",
+        "received_events_url": "https://api.github.com/users/zenkdom/received_events",
+        "repos_url": "https://api.github.com/users/zenkdom/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/zenkdom/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/zenkdom/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/zenkdom",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/zenkdom/reverse-socks-go/commits/75279a5f020b69f7b8f5552e3a936450ce21f2ae/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T13:13:14Z",
+          "email": "ziqp2010@gmail.com",
+          "name": "zenkdom"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T13:13:14Z",
+          "email": "ziqp2010@gmail.com",
+          "name": "zenkdom"
+        },
+        "message": "feat: add interactive one-line Linux installer and update README",
+        "tree": {
+          "sha": "cf5a3e0e54f5f889b292ac7280ac8fd87833edcb",
+          "url": "https://api.github.com/repos/zenkdom/reverse-socks-go/git/trees/cf5a3e0e54f5f889b292ac7280ac8fd87833edcb"
+        },
+        "url": "https://api.github.com/repos/zenkdom/reverse-socks-go/git/commits/75279a5f020b69f7b8f5552e3a936450ce21f2ae",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/125282545?v=4",
+        "events_url": "https://api.github.com/users/zenkdom/events{/privacy}",
+        "followers_url": "https://api.github.com/users/zenkdom/followers",
+        "following_url": "https://api.github.com/users/zenkdom/following{/other_user}",
+        "gists_url": "https://api.github.com/users/zenkdom/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/zenkdom",
+        "id": 125282545,
+        "login": "zenkdom",
+        "node_id": "U_kgDOB3eo8Q",
+        "organizations_url": "https://api.github.com/users/zenkdom/orgs",
+        "received_events_url": "https://api.github.com/users/zenkdom/received_events",
+        "repos_url": "https://api.github.com/users/zenkdom/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/zenkdom/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/zenkdom/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/zenkdom",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/zenkdom/reverse-socks-go/commit/75279a5f020b69f7b8f5552e3a936450ce21f2ae",
+      "node_id": "C_kwDOV3obgNoAKDc1Mjc5YTVmMDIwYjY5ZjdiOGY1NTUyZTNhOTM2NDUwY2UyMWYyYWU",
+      "parents": [
+        {
+          "html_url": "https://github.com/zenkdom/reverse-socks-go/commit/e9ae3a7e653f73c8ceb02fa41eff43c81c44a04c",
+          "sha": "e9ae3a7e653f73c8ceb02fa41eff43c81c44a04c",
+          "url": "https://api.github.com/repos/zenkdom/reverse-socks-go/commits/e9ae3a7e653f73c8ceb02fa41eff43c81c44a04c"
+        }
+      ],
+      "sha": "75279a5f020b69f7b8f5552e3a936450ce21f2ae",
+      "url": "https://api.github.com/repos/zenkdom/reverse-socks-go/commits/75279a5f020b69f7b8f5552e3a936450ce21f2ae"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

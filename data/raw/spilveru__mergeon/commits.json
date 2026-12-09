@@ -1,0 +1,2891 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Spilveru/mergeon/commits/fad50d0d77b5a94d23069f1a454f861ef1823e91/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-06T18:34:50Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-06T18:34:50Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "message": "chore(release): prepare v0.18.2",
+        "tree": {
+          "sha": "23948e3f7733e12eb88512ac0a6cb6842da438a9",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/git/trees/23948e3f7733e12eb88512ac0a6cb6842da438a9"
+        },
+        "url": "https://api.github.com/repos/Spilveru/mergeon/git/commits/fad50d0d77b5a94d23069f1a454f861ef1823e91",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Spilveru/mergeon/commit/fad50d0d77b5a94d23069f1a454f861ef1823e91",
+      "node_id": "C_kwDOV63cftoAKGZhZDUwZDBkNzdiNWE5NGQyMzA2OWYxYTQ1NGY4NjFlZjE4MjNlOTE",
+      "parents": [
+        {
+          "html_url": "https://github.com/Spilveru/mergeon/commit/42f3f8b8972ca16aca4ed90bd94757b8ba0ea546",
+          "sha": "42f3f8b8972ca16aca4ed90bd94757b8ba0ea546",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/commits/42f3f8b8972ca16aca4ed90bd94757b8ba0ea546"
+        }
+      ],
+      "sha": "fad50d0d77b5a94d23069f1a454f861ef1823e91",
+      "url": "https://api.github.com/repos/Spilveru/mergeon/commits/fad50d0d77b5a94d23069f1a454f861ef1823e91"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Spilveru/mergeon/commits/42f3f8b8972ca16aca4ed90bd94757b8ba0ea546/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-06T18:34:10Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Esteban Tapia"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-06T18:34:10Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "fix(security,remote,git-query,canvas): harden untracked diffs, worktrees, branch diff, and watchers (#21)",
+        "tree": {
+          "sha": "6933db073d11f34aaf84362081bfd28815499239",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/git/trees/6933db073d11f34aaf84362081bfd28815499239"
+        },
+        "url": "https://api.github.com/repos/Spilveru/mergeon/git/commits/42f3f8b8972ca16aca4ed90bd94757b8ba0ea546",
+        "verification": {
+          "payload": "tree 6933db073d11f34aaf84362081bfd28815499239\nparent 37dc8323ff5d31598b1134e51c1adc003adffc29\nauthor Esteban Tapia <183668881+Spilveru@users.noreply.github.com> 1796582050 -0300\ncommitter GitHub <noreply@github.com> 1796582050 -0300\n\nfix(security,remote,git-query,canvas): harden untracked diffs, worktrees, branch diff, and watchers (#21)",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrFaqiCRC1aQ7uu5UhlAAArBAQABNjtMUbA/A7uk8AJZYFj8Ys\nK/fU6HVmvpvtd+BJngIao2IZWMRvI56V0qp3QwDC5+mm7AeJjlkOen+gyFbObz10\nBytN18hVFIRAiK1vbFAf6pQjd2fcbxcYftuY+b98OOPSrfttoJSE7sVqC8xhAA8V\nk8o/MPARuoOjyy4nzhupLYw45rRGiyXtDLPZMva01ftF3K2oBQAL4+rsK3mzl61F\nyoNmZTKuw1izAJ+xmTW0TMFdKOEUJMjDeUGIdff53olkcgRi5m44QzZB+FC8Ww00\nEqfo3jXZRtCRQBuL+kS/unZWyVlqipyFMSNZ6Iiu75TArlwLj8tnw7pBKlbqJfCd\nKvIw3Yc9hoYqkFuMgrWK9U21dAOz8kEuU4CuGAjk4zVQFj9nGpC67Iw2kxJ7AVgf\nRD/c29PoiS2ansVGklTzMYtK2axb8IvaYsEkVRkL78IlRgX54KWVhenNEzLBsSW5\nFwHIoQi1h65UcUbau/QkAyjzhXBk27fSBU1HuKynWtgEjvrZ154MYAF5UctzpIWU\nuLdAO0N6DgHLhc+W6GK+FpORdLllkhxUeTkrVk+fiiWOWoI7qvy1LoLKvWRv4fg9\nAB4wgpE+7P+E82qPe54oD5x+WANLY7DyuN+RIYvagF1n0kDmka9nE3ZNoKsC3M1n\nA8I8n++lAELPwszgjH6G\n=XJnJ\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-12-06T18:34:10Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Spilveru/mergeon/commit/42f3f8b8972ca16aca4ed90bd94757b8ba0ea546",
+      "node_id": "C_kwDOV63cftoAKDQyZjNmOGI4OTcyY2ExNmFjYTRlZDkwYmQ5NDc1N2I4YmEwZWE1NDY",
+      "parents": [
+        {
+          "html_url": "https://github.com/Spilveru/mergeon/commit/37dc8323ff5d31598b1134e51c1adc003adffc29",
+          "sha": "37dc8323ff5d31598b1134e51c1adc003adffc29",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/commits/37dc8323ff5d31598b1134e51c1adc003adffc29"
+        }
+      ],
+      "sha": "42f3f8b8972ca16aca4ed90bd94757b8ba0ea546",
+      "url": "https://api.github.com/repos/Spilveru/mergeon/commits/42f3f8b8972ca16aca4ed90bd94757b8ba0ea546"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Spilveru/mergeon/commits/37dc8323ff5d31598b1134e51c1adc003adffc29/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-04T16:38:37Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-04T16:38:37Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "message": "chore(release): prepare v0.18.1",
+        "tree": {
+          "sha": "fefe74e513640474d4346f76a64f0d4bd62f093c",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/git/trees/fefe74e513640474d4346f76a64f0d4bd62f093c"
+        },
+        "url": "https://api.github.com/repos/Spilveru/mergeon/git/commits/37dc8323ff5d31598b1134e51c1adc003adffc29",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Spilveru/mergeon/commit/37dc8323ff5d31598b1134e51c1adc003adffc29",
+      "node_id": "C_kwDOV63cftoAKDM3ZGM4MzIzZmY1ZDMxNTk4YjExMzRlNTFjMWFkYzAwM2FkZmZjMjk",
+      "parents": [
+        {
+          "html_url": "https://github.com/Spilveru/mergeon/commit/19cc95d7afc116de90a90c8357e363e7d7c52fa7",
+          "sha": "19cc95d7afc116de90a90c8357e363e7d7c52fa7",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/commits/19cc95d7afc116de90a90c8357e363e7d7c52fa7"
+        }
+      ],
+      "sha": "37dc8323ff5d31598b1134e51c1adc003adffc29",
+      "url": "https://api.github.com/repos/Spilveru/mergeon/commits/37dc8323ff5d31598b1134e51c1adc003adffc29"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Spilveru/mergeon/commits/19cc95d7afc116de90a90c8357e363e7d7c52fa7/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-04T16:38:06Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Esteban Tapia"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-04T16:38:06Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "fix(git-query): exclude internal tool refs and refs/stash from commit history and search (#20)\n\n* fix(git-query): exclude internal tool refs and refs/stash from commit history and search\n\n* test(view-commits): assert saved stash is hidden from standard commit history",
+        "tree": {
+          "sha": "5767dc0f27764f85ea7c781ca8a0d2713cb6db60",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/git/trees/5767dc0f27764f85ea7c781ca8a0d2713cb6db60"
+        },
+        "url": "https://api.github.com/repos/Spilveru/mergeon/git/commits/19cc95d7afc116de90a90c8357e363e7d7c52fa7",
+        "verification": {
+          "payload": "tree 5767dc0f27764f85ea7c781ca8a0d2713cb6db60\nparent 28ae31e6237dde3715985c2165bddbc751fa2137\nauthor Esteban Tapia <183668881+Spilveru@users.noreply.github.com> 1796402286 -0300\ncommitter GitHub <noreply@github.com> 1796402286 -0300\n\nfix(git-query): exclude internal tool refs and refs/stash from commit history and search (#20)\n\n* fix(git-query): exclude internal tool refs and refs/stash from commit history and search\n\n* test(view-commits): assert saved stash is hidden from standard commit history",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrEuxuCRC1aQ7uu5UhlAAAsVAQAJugP8pKI9J1jZJAMaMJ4IPn\n7ce/P/9qUB+1A07Nwu9pbJT/ww3A2jI84sgx4Lt+4IONFwMjHftHeTKTth/QTpsi\nxMSUFa1qfUWNH2bmWrQ4+e/iYPp86XSuPuulDYrTH7Hvlf8QNKVxE4pxuEuxAKaB\nfpFUfWSs1lJGc9WHqPVDfYLsXq/U1FYG52VHWNL8ZSiRoJbbpGq2EdTX9jOXU1qU\n41PS3hFp1T/XuGuSH+DYC1qZOWIPKkaJHLqrKqBmkH5q7vMDEb8YkepBhONiJ50y\nDyxTX/gVLNb08JxXJLHi10cx/RjzsnTwrFaD3Un5VIl0mhBG2H+Je387Yz8ee1i4\n5q8zBOA3F/lRu0xaowLmItPpXSNnrIjNHVGE83IZ9X1rL9kHs6pzhQTf3Z3mQrR8\nakW+ATXBqotFRDD1OH9S+WDzSxf6d86pypAcxl7x9eEBkw7MQ2D6x6Pc9zezUSuk\nWuAfubfRM+vqnKUAfndnP8ZymVK4ymHDBGHuvAydTE7jG6jBLYpwirC8G0UNc9tz\nf2hlyYZyCWiLQF1FKbQrupVzaoEXy5SM6zqwXmHiHn0zp/7xBorny3UaxdwEBdTZ\nR6/cubPejMjdyk9kIY//fSKBxFNJBE0bVL0AdWFv7wg8zdtXXi22RGK8ePejfRGm\n7yv5SqG76lfHj5H99V/V\n=6KFf\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-12-04T16:38:06Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Spilveru/mergeon/commit/19cc95d7afc116de90a90c8357e363e7d7c52fa7",
+      "node_id": "C_kwDOV63cftoAKDE5Y2M5NWQ3YWZjMTE2ZGU5MGE5MGM4MzU3ZTM2M2U3ZDdjNTJmYTc",
+      "parents": [
+        {
+          "html_url": "https://github.com/Spilveru/mergeon/commit/28ae31e6237dde3715985c2165bddbc751fa2137",
+          "sha": "28ae31e6237dde3715985c2165bddbc751fa2137",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/commits/28ae31e6237dde3715985c2165bddbc751fa2137"
+        }
+      ],
+      "sha": "19cc95d7afc116de90a90c8357e363e7d7c52fa7",
+      "url": "https://api.github.com/repos/Spilveru/mergeon/commits/19cc95d7afc116de90a90c8357e363e7d7c52fa7"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Spilveru/mergeon/commits/28ae31e6237dde3715985c2165bddbc751fa2137/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-03T23:39:48Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-03T23:39:48Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "message": "chore(release): prepare v0.18.0",
+        "tree": {
+          "sha": "ce7aa420b8eef98e216b24879777f6127e20022c",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/git/trees/ce7aa420b8eef98e216b24879777f6127e20022c"
+        },
+        "url": "https://api.github.com/repos/Spilveru/mergeon/git/commits/28ae31e6237dde3715985c2165bddbc751fa2137",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Spilveru/mergeon/commit/28ae31e6237dde3715985c2165bddbc751fa2137",
+      "node_id": "C_kwDOV63cftoAKDI4YWUzMWU2MjM3ZGRlMzcxNTk4NWMyMTY1YmRkYmM3NTFmYTIxMzc",
+      "parents": [
+        {
+          "html_url": "https://github.com/Spilveru/mergeon/commit/ba767f89991c0fea9a889bf722ce182ef68a0c41",
+          "sha": "ba767f89991c0fea9a889bf722ce182ef68a0c41",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/commits/ba767f89991c0fea9a889bf722ce182ef68a0c41"
+        }
+      ],
+      "sha": "28ae31e6237dde3715985c2165bddbc751fa2137",
+      "url": "https://api.github.com/repos/Spilveru/mergeon/commits/28ae31e6237dde3715985c2165bddbc751fa2137"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Spilveru/mergeon/commits/ba767f89991c0fea9a889bf722ce182ef68a0c41/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-03T23:38:54Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Esteban Tapia"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-03T23:38:54Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "feat(canvas,remote): linked worktree inspection and live net branch diff (#19)",
+        "tree": {
+          "sha": "c2ee018879e7ddad33458bfd757e4529fd518f76",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/git/trees/c2ee018879e7ddad33458bfd757e4529fd518f76"
+        },
+        "url": "https://api.github.com/repos/Spilveru/mergeon/git/commits/ba767f89991c0fea9a889bf722ce182ef68a0c41",
+        "verification": {
+          "payload": "tree c2ee018879e7ddad33458bfd757e4529fd518f76\nparent b6d9487cbca9f9d8c5696528db1e76865ed03796\nauthor Esteban Tapia <183668881+Spilveru@users.noreply.github.com> 1796341134 -0300\ncommitter GitHub <noreply@github.com> 1796341134 -0300\n\nfeat(canvas,remote): linked worktree inspection and live net branch diff (#19)",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrEf2OCRC1aQ7uu5UhlAAA6n0QAE1sa85Uhraz38mRT5cuQvhw\nsVFEEVw4GdhIGnAeedhuuE31wWmwsJCcM6mCAbvExNPUVIo0/xn4ddQgyk2PT2iJ\nUaBLhERQmzSQJfdEHAnQLWTmS7P71BysJlHZI6UoOgW1zPShK6eQ5ZiZVsnuhEn0\np0fpkBitiwpCXALFHJlt6NlywaLsNFbW7pgYovbJJM49B00gDlgZiRNp8k3wNqXN\nWcfE8CPj2aXTxpiskEIvUITqJ/hZ77VFs79etEozREuPNQnopFNV9QIIta0wTGd7\ng+TnvNWyznwvsobAsGdLAHFDPqxzhShJvRqSY6o5TQzIOCBLldCTz+6io83IVwAl\n9B6s6ZdDLnSkMIl2FRvXztMI8Wyird28HH1/xvtB+ljtv5dFgN9swrVf9OTEmkNi\nK4U4MNZ3kvO0bY1hfhxVQt0mu5L/YZtereXwe1+iK4pfyk4MJu6lwoBLE7/DjkFS\npwA2BVKYg7svOq6iyQO+9fN/4KQLz++EIVoVgdtPMihh9y5pmi01xxMXi9p2oChQ\nb9iywpmJdtlGzCSp/Eo/8R4hTtH0qXT45muDT3wP9I0u5idEv4tYUzINA+cPD5GO\nNB8K530r/1b1hIE90/Lr4gJ+si7ecNeXWhkTR+8Q1ezh/kH68hLTNp+fz0z624WB\nJOLJmuAnE6xuSMnJrjib\n=J6lq\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-12-03T23:38:55Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Spilveru/mergeon/commit/ba767f89991c0fea9a889bf722ce182ef68a0c41",
+      "node_id": "C_kwDOV63cftoAKGJhNzY3Zjg5OTkxYzBmZWE5YTg4OWJmNzIyY2UxODJlZjY4YTBjNDE",
+      "parents": [
+        {
+          "html_url": "https://github.com/Spilveru/mergeon/commit/b6d9487cbca9f9d8c5696528db1e76865ed03796",
+          "sha": "b6d9487cbca9f9d8c5696528db1e76865ed03796",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/commits/b6d9487cbca9f9d8c5696528db1e76865ed03796"
+        }
+      ],
+      "sha": "ba767f89991c0fea9a889bf722ce182ef68a0c41",
+      "url": "https://api.github.com/repos/Spilveru/mergeon/commits/ba767f89991c0fea9a889bf722ce182ef68a0c41"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Spilveru/mergeon/commits/b6d9487cbca9f9d8c5696528db1e76865ed03796/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-03T12:04:53Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-03T12:04:53Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "message": "chore(release): prepare v0.17.1",
+        "tree": {
+          "sha": "6ea51de7aee1941aff76897c31cc478e608b43e2",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/git/trees/6ea51de7aee1941aff76897c31cc478e608b43e2"
+        },
+        "url": "https://api.github.com/repos/Spilveru/mergeon/git/commits/b6d9487cbca9f9d8c5696528db1e76865ed03796",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Spilveru/mergeon/commit/b6d9487cbca9f9d8c5696528db1e76865ed03796",
+      "node_id": "C_kwDOV63cftoAKGI2ZDk0ODdjYmNhOWY5ZDhjNTY5NjUyOGRiMWU3Njg2NWVkMDM3OTY",
+      "parents": [
+        {
+          "html_url": "https://github.com/Spilveru/mergeon/commit/f80d667e98d6fc5319cbe5eb51c6a47f351c75b6",
+          "sha": "f80d667e98d6fc5319cbe5eb51c6a47f351c75b6",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/commits/f80d667e98d6fc5319cbe5eb51c6a47f351c75b6"
+        }
+      ],
+      "sha": "b6d9487cbca9f9d8c5696528db1e76865ed03796",
+      "url": "https://api.github.com/repos/Spilveru/mergeon/commits/b6d9487cbca9f9d8c5696528db1e76865ed03796"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Spilveru/mergeon/commits/f80d667e98d6fc5319cbe5eb51c6a47f351c75b6/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-03T12:00:36Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Esteban Tapia"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-03T12:00:36Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Merge pull request #18 from Spilveru/fix/audit-v0.17.0-hardening\n\nSecurity, lifecycle, concurrency, and UX hardening from v0.17.0 audit",
+        "tree": {
+          "sha": "030dfb6aacd98d7e183dfe6e3679890b0f39d915",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/git/trees/030dfb6aacd98d7e183dfe6e3679890b0f39d915"
+        },
+        "url": "https://api.github.com/repos/Spilveru/mergeon/git/commits/f80d667e98d6fc5319cbe5eb51c6a47f351c75b6",
+        "verification": {
+          "payload": "tree 030dfb6aacd98d7e183dfe6e3679890b0f39d915\nparent 976adeca77f914276571f33813eb94b0fe10b3c3\nparent 386bac2c669da8a49568dead97d95087743fdbf3\nauthor Esteban Tapia <183668881+Spilveru@users.noreply.github.com> 1796299236 -0300\ncommitter GitHub <noreply@github.com> 1796299236 -0300\n\nMerge pull request #18 from Spilveru/fix/audit-v0.17.0-hardening\n\nSecurity, lifecycle, concurrency, and UX hardening from v0.17.0 audit",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrEVnkCRC1aQ7uu5UhlAAAk+gQAFRLv2qHG/t9iC8jvQn2YOb2\nZEyf13n6yMFrqQlmTLfXtpMITls87C7YwcKfH4Kh+Kb7X7bdC7PcRkHBqmHaDpxw\nnnNqochtMM3mpwEWguLywFoD3DvimJv5bBm49gJVfAEjLiZ+wqiJlH+zFoquOU5A\nAig5yfUCdbpMrMVxUD9KMX2JSxtRVwJRP+klQPVrJ+fmdIWLcVn0YjWkwevgmbMq\ned6N7F5RXUSmbKyRNhFXqp5yvO7dXevvitba+s6kTStCFP6utINMzi5x2anoowEt\nir/FhThrTsCmWuz89PN4EpilFj9KaMt0kanSGrggrGLeluY/Y/O9trgyYthFid8t\nnUPVGvuhua/V8Vej1nd+sPppvp4GiBynraHAbBJuBPCUtxFQQKAbICZRpRZyjmxN\nE5RkkVQ1dtViIW52H9GJoWvBeiK+/QVRClvr3n4Hs8U1VIph6BtLEQBWoRDjCEF4\ndjfwN9NDX7PrhzgxyvgBdsVrv98EgSjKu5NwieYbbjX4NcUd5oktm3BV8rEeauBw\nemL6ygqTAWVM4g4ZMP3GH0KDp2r0413+ijtyFNRe288iDm3IXJlIlmBqzeOLXfV7\nRbLpgxeI6fjTDH5d+Uk4DZoVOKZiPlhkE45jDe7c2Vmh8O1up2EDQW7Ywn8OfsL8\nd8IoEY8vWGx9Fz28OI5B\n=xwC4\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-12-03T12:00:36Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Spilveru/mergeon/commit/f80d667e98d6fc5319cbe5eb51c6a47f351c75b6",
+      "node_id": "C_kwDOV63cftoAKGY4MGQ2NjdlOThkNmZjNTMxOWNiZTVlYjUxYzZhNDdmMzUxYzc1YjY",
+      "parents": [
+        {
+          "html_url": "https://github.com/Spilveru/mergeon/commit/976adeca77f914276571f33813eb94b0fe10b3c3",
+          "sha": "976adeca77f914276571f33813eb94b0fe10b3c3",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/commits/976adeca77f914276571f33813eb94b0fe10b3c3"
+        },
+        {
+          "html_url": "https://github.com/Spilveru/mergeon/commit/386bac2c669da8a49568dead97d95087743fdbf3",
+          "sha": "386bac2c669da8a49568dead97d95087743fdbf3",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/commits/386bac2c669da8a49568dead97d95087743fdbf3"
+        }
+      ],
+      "sha": "f80d667e98d6fc5319cbe5eb51c6a47f351c75b6",
+      "url": "https://api.github.com/repos/Spilveru/mergeon/commits/f80d667e98d6fc5319cbe5eb51c6a47f351c75b6"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Spilveru/mergeon/commits/386bac2c669da8a49568dead97d95087743fdbf3/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-03T02:19:15Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-03T02:19:15Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "message": "style: satisfy clippy::question_mark in remote_watch refresh",
+        "tree": {
+          "sha": "030dfb6aacd98d7e183dfe6e3679890b0f39d915",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/git/trees/030dfb6aacd98d7e183dfe6e3679890b0f39d915"
+        },
+        "url": "https://api.github.com/repos/Spilveru/mergeon/git/commits/386bac2c669da8a49568dead97d95087743fdbf3",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Spilveru/mergeon/commit/386bac2c669da8a49568dead97d95087743fdbf3",
+      "node_id": "C_kwDOV63cftoAKDM4NmJhYzJjNjY5ZGE4YTQ5NTY4ZGVhZDk3ZDk1MDg3NzQzZmRiZjM",
+      "parents": [
+        {
+          "html_url": "https://github.com/Spilveru/mergeon/commit/d490051591b10e2d26f2443a5d443ff200bbf313",
+          "sha": "d490051591b10e2d26f2443a5d443ff200bbf313",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/commits/d490051591b10e2d26f2443a5d443ff200bbf313"
+        }
+      ],
+      "sha": "386bac2c669da8a49568dead97d95087743fdbf3",
+      "url": "https://api.github.com/repos/Spilveru/mergeon/commits/386bac2c669da8a49568dead97d95087743fdbf3"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Spilveru/mergeon/commits/d490051591b10e2d26f2443a5d443ff200bbf313/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-03T00:45:53Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-03T00:45:53Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "message": "fix: avoid checkout --end-of-options on Git <=2.43 and scope MutationGate dedup per worktree",
+        "tree": {
+          "sha": "72e97e769d8c39b9a89d851baa68929036ea41af",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/git/trees/72e97e769d8c39b9a89d851baa68929036ea41af"
+        },
+        "url": "https://api.github.com/repos/Spilveru/mergeon/git/commits/d490051591b10e2d26f2443a5d443ff200bbf313",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Spilveru/mergeon/commit/d490051591b10e2d26f2443a5d443ff200bbf313",
+      "node_id": "C_kwDOV63cftoAKGQ0OTAwNTE1OTFiMTBlMmQyNmYyNDQzYTVkNDQzZmYyMDBiYmYzMTM",
+      "parents": [
+        {
+          "html_url": "https://github.com/Spilveru/mergeon/commit/877a98120e4329cbab8c0d8f84bcd9209d490151",
+          "sha": "877a98120e4329cbab8c0d8f84bcd9209d490151",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/commits/877a98120e4329cbab8c0d8f84bcd9209d490151"
+        }
+      ],
+      "sha": "d490051591b10e2d26f2443a5d443ff200bbf313",
+      "url": "https://api.github.com/repos/Spilveru/mergeon/commits/d490051591b10e2d26f2443a5d443ff200bbf313"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Spilveru/mergeon/commits/877a98120e4329cbab8c0d8f84bcd9209d490151/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-03T00:29:28Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-03T00:32:30Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "message": "fix: harden app lifecycle, mutation gate, remote watch, store, and UI flows (#21 #22 #23)",
+        "tree": {
+          "sha": "abdde4ed763e9f3a861102f56ee110ed6812a4d5",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/git/trees/abdde4ed763e9f3a861102f56ee110ed6812a4d5"
+        },
+        "url": "https://api.github.com/repos/Spilveru/mergeon/git/commits/877a98120e4329cbab8c0d8f84bcd9209d490151",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Spilveru/mergeon/commit/877a98120e4329cbab8c0d8f84bcd9209d490151",
+      "node_id": "C_kwDOV63cftoAKDg3N2E5ODEyMGU0MzI5Y2JhYjhjMGQ4Zjg0YmNkOTIwOWQ0OTAxNTE",
+      "parents": [
+        {
+          "html_url": "https://github.com/Spilveru/mergeon/commit/2bac761b714958b1fb6300e667d078772f7153a3",
+          "sha": "2bac761b714958b1fb6300e667d078772f7153a3",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/commits/2bac761b714958b1fb6300e667d078772f7153a3"
+        }
+      ],
+      "sha": "877a98120e4329cbab8c0d8f84bcd9209d490151",
+      "url": "https://api.github.com/repos/Spilveru/mergeon/commits/877a98120e4329cbab8c0d8f84bcd9209d490151"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Spilveru/mergeon/commits/2bac761b714958b1fb6300e667d078772f7153a3/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-03T00:28:41Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-03T00:30:04Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "message": "security: harden git commands, remote watch host, and release pipeline (#18 #19 #20)\n\n- Git command security (#18 — C1, H1, H2, H3):\n  - Block --exec and -x options on git rebase in guard.rs.\n  - Validate base_commit and pass --end-of-options / -- before refs, tags,\n    branches, remotes, and revisions across sequence, rebase_edit, branches,\n    tags, remotes, and compare queries.\n  - Insert -- before paths in git add (stage_operation, stage_all_operation).\n  - Clear inherited GIT_DIR/GIT_WORK_TREE/GIT_INDEX_FILE/GIT_PREFIX/\n    GIT_COMMON_DIR/GIT_OBJECT_DIRECTORY/GIT_ALTERNATE_OBJECT_DIRECTORIES in\n    Git::command before applying explicit per-command env vars.\n- Remote Watch Host security (#19 — H6, H7, H8):\n  - Enforce 4..=64 ASCII hex commit SHA validation (400 INVALID_COMMIT_SHA)\n    in handle_commit_files and handle_diff (ObserveDiffTarget::CommitFile).\n  - Pass --end-of-options and reject leading '-' commit hashes in diff.rs.\n  - Add in-memory sliding-window rate limiter on /v1/auth/pair returning\n    429 RATE_LIMITED with Retry-After.\n- Release, editor & test_mode hardening (#20 — H4, H5, H9, .env CWD):\n  - Expand EXECUTABLE_EXTENSIONS in shell.rs without blocking JS/TS sources.\n  - Require MERGEON_UPDATE_SIGNING_KEY and .sig verification/upload in\n    release.yml whenever MERGEON_UPDATE_PUBLIC_KEY is configured.\n  - Load CWD .env in mergeon-backend only under #[cfg(debug_assertions)].\n  - Gate MERGEON_TEST_* hooks in test_mode.rs behind debug_assertions or\n    the optional mergeon/test-mode Cargo feature.",
+        "tree": {
+          "sha": "6ddcfe1f5481e74f8883f2d657edfde785d9487c",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/git/trees/6ddcfe1f5481e74f8883f2d657edfde785d9487c"
+        },
+        "url": "https://api.github.com/repos/Spilveru/mergeon/git/commits/2bac761b714958b1fb6300e667d078772f7153a3",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Spilveru/mergeon/commit/2bac761b714958b1fb6300e667d078772f7153a3",
+      "node_id": "C_kwDOV63cftoAKDJiYWM3NjFiNzE0OTU4YjFmYjYzMDBlNjY3ZDA3ODc3MmY3MTUzYTM",
+      "parents": [
+        {
+          "html_url": "https://github.com/Spilveru/mergeon/commit/976adeca77f914276571f33813eb94b0fe10b3c3",
+          "sha": "976adeca77f914276571f33813eb94b0fe10b3c3",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/commits/976adeca77f914276571f33813eb94b0fe10b3c3"
+        }
+      ],
+      "sha": "2bac761b714958b1fb6300e667d078772f7153a3",
+      "url": "https://api.github.com/repos/Spilveru/mergeon/commits/2bac761b714958b1fb6300e667d078772f7153a3"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Spilveru/mergeon/commits/976adeca77f914276571f33813eb94b0fe10b3c3/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-01T12:01:45Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-01T12:01:45Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "message": "docs(readme): fix mergeon-watch quickstart commands\n\n- Use `service install` (there is no `install-service` subcommand)\n- Add the required `--mode roots` when passing `--root`\n- Pin the download URL to a version, verify the .sha256 and create ~/.local/bin\n- Describe the real pairing flow (mergeon://pair link → Home → Pair machine…)\n- Document exposure modes, desktop-as-host, daemon management and security model\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "67f2ec4d9eca69e68af13764b24cf9cdac8cd1c0",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/git/trees/67f2ec4d9eca69e68af13764b24cf9cdac8cd1c0"
+        },
+        "url": "https://api.github.com/repos/Spilveru/mergeon/git/commits/976adeca77f914276571f33813eb94b0fe10b3c3",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Spilveru/mergeon/commit/976adeca77f914276571f33813eb94b0fe10b3c3",
+      "node_id": "C_kwDOV63cftoAKDk3NmFkZWNhNzdmOTE0Mjc2NTcxZjMzODEzZWI5NGIwZmUxMGIzYzM",
+      "parents": [
+        {
+          "html_url": "https://github.com/Spilveru/mergeon/commit/4a76190686e5495dffa59e2e55c7f0a6bfb653b0",
+          "sha": "4a76190686e5495dffa59e2e55c7f0a6bfb653b0",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/commits/4a76190686e5495dffa59e2e55c7f0a6bfb653b0"
+        }
+      ],
+      "sha": "976adeca77f914276571f33813eb94b0fe10b3c3",
+      "url": "https://api.github.com/repos/Spilveru/mergeon/commits/976adeca77f914276571f33813eb94b0fe10b3c3"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Spilveru/mergeon/commits/4a76190686e5495dffa59e2e55c7f0a6bfb653b0/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T21:26:08Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T21:26:08Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "message": "Merge feature/live-canvas: Live Canvas & Tailscale Remote Watch (v0.17.0)",
+        "tree": {
+          "sha": "f636143837b1ddaf86ce6a8382f8e1731ec24465",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/git/trees/f636143837b1ddaf86ce6a8382f8e1731ec24465"
+        },
+        "url": "https://api.github.com/repos/Spilveru/mergeon/git/commits/4a76190686e5495dffa59e2e55c7f0a6bfb653b0",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Spilveru/mergeon/commit/4a76190686e5495dffa59e2e55c7f0a6bfb653b0",
+      "node_id": "C_kwDOV63cftoAKDRhNzYxOTA2ODZlNTQ5NWRmZmE1OWUyZTU1YzdmMGE2YmZiNjUzYjA",
+      "parents": [
+        {
+          "html_url": "https://github.com/Spilveru/mergeon/commit/e235fbe5fc8454933441a0718fef3aedfe875113",
+          "sha": "e235fbe5fc8454933441a0718fef3aedfe875113",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/commits/e235fbe5fc8454933441a0718fef3aedfe875113"
+        },
+        {
+          "html_url": "https://github.com/Spilveru/mergeon/commit/7c74abfb1fdf7b16a2175dee30838f6e1af5bedf",
+          "sha": "7c74abfb1fdf7b16a2175dee30838f6e1af5bedf",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/commits/7c74abfb1fdf7b16a2175dee30838f6e1af5bedf"
+        }
+      ],
+      "sha": "4a76190686e5495dffa59e2e55c7f0a6bfb653b0",
+      "url": "https://api.github.com/repos/Spilveru/mergeon/commits/4a76190686e5495dffa59e2e55c7f0a6bfb653b0"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Spilveru/mergeon/commits/7c74abfb1fdf7b16a2175dee30838f6e1af5bedf/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T20:57:29Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T20:57:29Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "message": "chore(release): prepare v0.17.0 with Live Canvas & Remote Watch docs and mergeon-watch binary packaging",
+        "tree": {
+          "sha": "f636143837b1ddaf86ce6a8382f8e1731ec24465",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/git/trees/f636143837b1ddaf86ce6a8382f8e1731ec24465"
+        },
+        "url": "https://api.github.com/repos/Spilveru/mergeon/git/commits/7c74abfb1fdf7b16a2175dee30838f6e1af5bedf",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Spilveru/mergeon/commit/7c74abfb1fdf7b16a2175dee30838f6e1af5bedf",
+      "node_id": "C_kwDOV63cftoAKDdjNzRhYmZiMWZkZjdiMTZhMjE3NWRlZTMwODM4ZjZlMWFmNWJlZGY",
+      "parents": [
+        {
+          "html_url": "https://github.com/Spilveru/mergeon/commit/80ce6632d1d29b110a84034d77cb2a12427105af",
+          "sha": "80ce6632d1d29b110a84034d77cb2a12427105af",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/commits/80ce6632d1d29b110a84034d77cb2a12427105af"
+        }
+      ],
+      "sha": "7c74abfb1fdf7b16a2175dee30838f6e1af5bedf",
+      "url": "https://api.github.com/repos/Spilveru/mergeon/commits/7c74abfb1fdf7b16a2175dee30838f6e1af5bedf"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Spilveru/mergeon/commits/80ce6632d1d29b110a84034d77cb2a12427105af/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T16:35:09Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T16:35:09Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "message": "feat(canvas): zoom-safe satellites, draggable Changed Files & worktree cards, and 504-case overlap stress suite",
+        "tree": {
+          "sha": "a8b84aee10bb3821e4243963c6953071622621f6",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/git/trees/a8b84aee10bb3821e4243963c6953071622621f6"
+        },
+        "url": "https://api.github.com/repos/Spilveru/mergeon/git/commits/80ce6632d1d29b110a84034d77cb2a12427105af",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Spilveru/mergeon/commit/80ce6632d1d29b110a84034d77cb2a12427105af",
+      "node_id": "C_kwDOV63cftoAKDgwY2U2NjMyZDFkMjliMTEwYTg0MDM0ZDc3Y2IyYTEyNDI3MTA1YWY",
+      "parents": [
+        {
+          "html_url": "https://github.com/Spilveru/mergeon/commit/8fc6c857513abba9f4ad9f49509b43fb5e0ae0c7",
+          "sha": "8fc6c857513abba9f4ad9f49509b43fb5e0ae0c7",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/commits/8fc6c857513abba9f4ad9f49509b43fb5e0ae0c7"
+        }
+      ],
+      "sha": "80ce6632d1d29b110a84034d77cb2a12427105af",
+      "url": "https://api.github.com/repos/Spilveru/mergeon/commits/80ce6632d1d29b110a84034d77cb2a12427105af"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Spilveru/mergeon/commits/8fc6c857513abba9f4ad9f49509b43fb5e0ae0c7/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T16:06:52Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T16:06:52Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "message": "feat(canvas): compact commit cards by default, optional details toggle, and zero-overlap zoom-out pills",
+        "tree": {
+          "sha": "43be537cfd5af512f27e62345a16cd52974615fb",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/git/trees/43be537cfd5af512f27e62345a16cd52974615fb"
+        },
+        "url": "https://api.github.com/repos/Spilveru/mergeon/git/commits/8fc6c857513abba9f4ad9f49509b43fb5e0ae0c7",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Spilveru/mergeon/commit/8fc6c857513abba9f4ad9f49509b43fb5e0ae0c7",
+      "node_id": "C_kwDOV63cftoAKDhmYzZjODU3NTEzYWJiYTlmNGFkOWY0OTUwOWI0M2ZiNWUwYWUwYzc",
+      "parents": [
+        {
+          "html_url": "https://github.com/Spilveru/mergeon/commit/04de14ae55389e4a4dd1921b5facccf64b1d7ac8",
+          "sha": "04de14ae55389e4a4dd1921b5facccf64b1d7ac8",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/commits/04de14ae55389e4a4dd1921b5facccf64b1d7ac8"
+        }
+      ],
+      "sha": "8fc6c857513abba9f4ad9f49509b43fb5e0ae0c7",
+      "url": "https://api.github.com/repos/Spilveru/mergeon/commits/8fc6c857513abba9f4ad9f49509b43fb5e0ae0c7"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Spilveru/mergeon/commits/04de14ae55389e4a4dd1921b5facccf64b1d7ac8/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T15:07:11Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T15:07:11Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "message": "feat(canvas): corridor-route edges, auto-scroll 6+ changed files, and refine labels",
+        "tree": {
+          "sha": "283cae35c764215c87759f257e9b5d6183af12f0",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/git/trees/283cae35c764215c87759f257e9b5d6183af12f0"
+        },
+        "url": "https://api.github.com/repos/Spilveru/mergeon/git/commits/04de14ae55389e4a4dd1921b5facccf64b1d7ac8",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Spilveru/mergeon/commit/04de14ae55389e4a4dd1921b5facccf64b1d7ac8",
+      "node_id": "C_kwDOV63cftoAKDA0ZGUxNGFlNTUzODllNGE0ZGQxOTIxYjVmYWNjY2Y2NGIxZDdhYzg",
+      "parents": [
+        {
+          "html_url": "https://github.com/Spilveru/mergeon/commit/8e6b85adb3f32403fdf8fe744482ac5fccd5950b",
+          "sha": "8e6b85adb3f32403fdf8fe744482ac5fccd5950b",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/commits/8e6b85adb3f32403fdf8fe744482ac5fccd5950b"
+        }
+      ],
+      "sha": "04de14ae55389e4a4dd1921b5facccf64b1d7ac8",
+      "url": "https://api.github.com/repos/Spilveru/mergeon/commits/04de14ae55389e4a4dd1921b5facccf64b1d7ac8"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Spilveru/mergeon/commits/8e6b85adb3f32403fdf8fe744482ac5fccd5950b/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T14:17:58Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T14:17:58Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "message": "fix(canvas): fix stuck drag release, wire Zen Mode for remote tabs, refine Branch+derived filter, and add GPUI interaction tests",
+        "tree": {
+          "sha": "fe317602a891971fd16ef50274b35a91c50f3107",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/git/trees/fe317602a891971fd16ef50274b35a91c50f3107"
+        },
+        "url": "https://api.github.com/repos/Spilveru/mergeon/git/commits/8e6b85adb3f32403fdf8fe744482ac5fccd5950b",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Spilveru/mergeon/commit/8e6b85adb3f32403fdf8fe744482ac5fccd5950b",
+      "node_id": "C_kwDOV63cftoAKDhlNmI4NWFkYjNmMzI0MDNmZGY4ZmU3NDQ0ODJhYzVmY2NkNTk1MGI",
+      "parents": [
+        {
+          "html_url": "https://github.com/Spilveru/mergeon/commit/b53623b898889da37ab511918926bd672b54fbd5",
+          "sha": "b53623b898889da37ab511918926bd672b54fbd5",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/commits/b53623b898889da37ab511918926bd672b54fbd5"
+        }
+      ],
+      "sha": "8e6b85adb3f32403fdf8fe744482ac5fccd5950b",
+      "url": "https://api.github.com/repos/Spilveru/mergeon/commits/8e6b85adb3f32403fdf8fe744482ac5fccd5950b"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Spilveru/mergeon/commits/b53623b898889da37ab511918926bd672b54fbd5/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T12:53:07Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T12:53:07Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "message": "chore: sync Cargo.lock after removing unused mergeon-runtime dep from mergeon-observe",
+        "tree": {
+          "sha": "14986f4539d3a351c0d8a1f5473a780d3af21dcb",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/git/trees/14986f4539d3a351c0d8a1f5473a780d3af21dcb"
+        },
+        "url": "https://api.github.com/repos/Spilveru/mergeon/git/commits/b53623b898889da37ab511918926bd672b54fbd5",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Spilveru/mergeon/commit/b53623b898889da37ab511918926bd672b54fbd5",
+      "node_id": "C_kwDOV63cftoAKGI1MzYyM2I4OTg4ODlkYTM3YWI1MTE5MTg5MjZiZDY3MmI1NGZiZDU",
+      "parents": [
+        {
+          "html_url": "https://github.com/Spilveru/mergeon/commit/e673d3805ba25356ebe6db35201173fa635c57b3",
+          "sha": "e673d3805ba25356ebe6db35201173fa635c57b3",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/commits/e673d3805ba25356ebe6db35201173fa635c57b3"
+        }
+      ],
+      "sha": "b53623b898889da37ab511918926bd672b54fbd5",
+      "url": "https://api.github.com/repos/Spilveru/mergeon/commits/b53623b898889da37ab511918926bd672b54fbd5"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Spilveru/mergeon/commits/e673d3805ba25356ebe6db35201173fa635c57b3/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T12:51:41Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T12:51:41Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "message": "feat(canvas): add branch scope/depth filter popover, collapsible satellites, and live linked worktree mini-hubs",
+        "tree": {
+          "sha": "fce886794a43c0d8b8f98e2a8689e09eec2fdf90",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/git/trees/fce886794a43c0d8b8f98e2a8689e09eec2fdf90"
+        },
+        "url": "https://api.github.com/repos/Spilveru/mergeon/git/commits/e673d3805ba25356ebe6db35201173fa635c57b3",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Spilveru/mergeon/commit/e673d3805ba25356ebe6db35201173fa635c57b3",
+      "node_id": "C_kwDOV63cftoAKGU2NzNkMzgwNWJhMjUzNTZlYmU2ZGIzNTIwMTE3M2ZhNjM1YzU3YjM",
+      "parents": [
+        {
+          "html_url": "https://github.com/Spilveru/mergeon/commit/dccefae8a516d9e8dec14c93134e7255bb74f857",
+          "sha": "dccefae8a516d9e8dec14c93134e7255bb74f857",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/commits/dccefae8a516d9e8dec14c93134e7255bb74f857"
+        }
+      ],
+      "sha": "e673d3805ba25356ebe6db35201173fa635c57b3",
+      "url": "https://api.github.com/repos/Spilveru/mergeon/commits/e673d3805ba25356ebe6db35201173fa635c57b3"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Spilveru/mergeon/commits/dccefae8a516d9e8dec14c93134e7255bb74f857/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T04:39:45Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T04:39:45Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "message": "feat(canvas): eliminate layout overlaps, filter internal refs, and add draggable nodes with Tidy reset",
+        "tree": {
+          "sha": "02335bda2e9fb9e5f73d4dc6e5b5d0688a6b9f97",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/git/trees/02335bda2e9fb9e5f73d4dc6e5b5d0688a6b9f97"
+        },
+        "url": "https://api.github.com/repos/Spilveru/mergeon/git/commits/dccefae8a516d9e8dec14c93134e7255bb74f857",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Spilveru/mergeon/commit/dccefae8a516d9e8dec14c93134e7255bb74f857",
+      "node_id": "C_kwDOV63cftoAKGRjY2VmYWU4YTUxNmQ5ZThkZWMxNGM5MzEzNGU3MjU1YmI3NGY4NTc",
+      "parents": [
+        {
+          "html_url": "https://github.com/Spilveru/mergeon/commit/4e790ddc33adc91e77380ae7093133b562945dfd",
+          "sha": "4e790ddc33adc91e77380ae7093133b562945dfd",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/commits/4e790ddc33adc91e77380ae7093133b562945dfd"
+        }
+      ],
+      "sha": "dccefae8a516d9e8dec14c93134e7255bb74f857",
+      "url": "https://api.github.com/repos/Spilveru/mergeon/commits/dccefae8a516d9e8dec14c93134e7255bb74f857"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Spilveru/mergeon/commits/4e790ddc33adc91e77380ae7093133b562945dfd/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T04:01:24Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T04:01:24Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "message": "feat(home): add Local/Remote sidebar switch with collapsible compact VPS repo list and filters",
+        "tree": {
+          "sha": "9fe01d8fe23de9a5794ec7e0f3f3b7b5bb432795",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/git/trees/9fe01d8fe23de9a5794ec7e0f3f3b7b5bb432795"
+        },
+        "url": "https://api.github.com/repos/Spilveru/mergeon/git/commits/4e790ddc33adc91e77380ae7093133b562945dfd",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Spilveru/mergeon/commit/4e790ddc33adc91e77380ae7093133b562945dfd",
+      "node_id": "C_kwDOV63cftoAKDRlNzkwZGRjMzNhZGM5MWU3NzM4MGFlNzA5MzEzM2I1NjI5NDVkZmQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/Spilveru/mergeon/commit/8e8e1e6d602a03fb3dbd834bed459756e8502dc5",
+          "sha": "8e8e1e6d602a03fb3dbd834bed459756e8502dc5",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/commits/8e8e1e6d602a03fb3dbd834bed459756e8502dc5"
+        }
+      ],
+      "sha": "4e790ddc33adc91e77380ae7093133b562945dfd",
+      "url": "https://api.github.com/repos/Spilveru/mergeon/commits/4e790ddc33adc91e77380ae7093133b562945dfd"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Spilveru/mergeon/commits/8e8e1e6d602a03fb3dbd834bed459756e8502dc5/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T03:23:46Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T03:23:46Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "message": "feat(remote-host): add pair, status, sessions, revoke, and systemd service subcommands to mergeon-watch",
+        "tree": {
+          "sha": "8b51fa8b3855d66419e06dd956d7d52afa33c37f",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/git/trees/8b51fa8b3855d66419e06dd956d7d52afa33c37f"
+        },
+        "url": "https://api.github.com/repos/Spilveru/mergeon/git/commits/8e8e1e6d602a03fb3dbd834bed459756e8502dc5",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Spilveru/mergeon/commit/8e8e1e6d602a03fb3dbd834bed459756e8502dc5",
+      "node_id": "C_kwDOV63cftoAKDhlOGUxZTZkNjAyYTAzZmIzZGJkODM0YmVkNDU5NzU2ZTg1MDJkYzU",
+      "parents": [
+        {
+          "html_url": "https://github.com/Spilveru/mergeon/commit/d4dd96389de5ba8e16a8e64f054edec119a684e5",
+          "sha": "d4dd96389de5ba8e16a8e64f054edec119a684e5",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/commits/d4dd96389de5ba8e16a8e64f054edec119a684e5"
+        }
+      ],
+      "sha": "8e8e1e6d602a03fb3dbd834bed459756e8502dc5",
+      "url": "https://api.github.com/repos/Spilveru/mergeon/commits/8e8e1e6d602a03fb3dbd834bed459756e8502dc5"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Spilveru/mergeon/commits/d4dd96389de5ba8e16a8e64f054edec119a684e5/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T03:06:16Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T03:06:16Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "message": "ci: support unlisted Windows preview artifact on workflow_dispatch (test_args=package)",
+        "tree": {
+          "sha": "e3244927e33df5e2815413cc52171f4b203f81f9",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/git/trees/e3244927e33df5e2815413cc52171f4b203f81f9"
+        },
+        "url": "https://api.github.com/repos/Spilveru/mergeon/git/commits/d4dd96389de5ba8e16a8e64f054edec119a684e5",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Spilveru/mergeon/commit/d4dd96389de5ba8e16a8e64f054edec119a684e5",
+      "node_id": "C_kwDOV63cftoAKGQ0ZGQ5NjM4OWRlNWJhOGUxNmE4ZTY0ZjA1NGVkZWMxMTlhNjg0ZTU",
+      "parents": [
+        {
+          "html_url": "https://github.com/Spilveru/mergeon/commit/6c8f562ade199acb7997a52cdf717d04fc4b4c2d",
+          "sha": "6c8f562ade199acb7997a52cdf717d04fc4b4c2d",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/commits/6c8f562ade199acb7997a52cdf717d04fc4b4c2d"
+        }
+      ],
+      "sha": "d4dd96389de5ba8e16a8e64f054edec119a684e5",
+      "url": "https://api.github.com/repos/Spilveru/mergeon/commits/d4dd96389de5ba8e16a8e64f054edec119a684e5"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Spilveru/mergeon/commits/6c8f562ade199acb7997a52cdf717d04fc4b4c2d/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T03:02:47Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T03:02:47Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "message": "feat(canvas): upgrade diff viewer to centered Diff Spotlight with smart floating Dock and live refresh",
+        "tree": {
+          "sha": "208a685ba42c2f18137b9fd45b51734612633d43",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/git/trees/208a685ba42c2f18137b9fd45b51734612633d43"
+        },
+        "url": "https://api.github.com/repos/Spilveru/mergeon/git/commits/6c8f562ade199acb7997a52cdf717d04fc4b4c2d",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Spilveru/mergeon/commit/6c8f562ade199acb7997a52cdf717d04fc4b4c2d",
+      "node_id": "C_kwDOV63cftoAKDZjOGY1NjJhZGUxOTlhY2I3OTk3YTUyY2RmNzE3ZDA0ZmM0YjRjMmQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/Spilveru/mergeon/commit/fed0f37f2b477f5bdb1c95872b0e2da60e81e237",
+          "sha": "fed0f37f2b477f5bdb1c95872b0e2da60e81e237",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/commits/fed0f37f2b477f5bdb1c95872b0e2da60e81e237"
+        }
+      ],
+      "sha": "6c8f562ade199acb7997a52cdf717d04fc4b4c2d",
+      "url": "https://api.github.com/repos/Spilveru/mergeon/commits/6c8f562ade199acb7997a52cdf717d04fc4b4c2d"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Spilveru/mergeon/commits/fed0f37f2b477f5bdb1c95872b0e2da60e81e237/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T02:15:23Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T02:15:23Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "message": "feat: add read-only Live Canvas view and Tailscale Remote Watch",
+        "tree": {
+          "sha": "fd28d45164a7400779d9a6de3dee2a2d91efc39f",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/git/trees/fd28d45164a7400779d9a6de3dee2a2d91efc39f"
+        },
+        "url": "https://api.github.com/repos/Spilveru/mergeon/git/commits/fed0f37f2b477f5bdb1c95872b0e2da60e81e237",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Spilveru/mergeon/commit/fed0f37f2b477f5bdb1c95872b0e2da60e81e237",
+      "node_id": "C_kwDOV63cftoAKGZlZDBmMzdmMmI0NzdmNWJkYjFjOTU4NzJiMGUyZGE2MGU4MWUyMzc",
+      "parents": [
+        {
+          "html_url": "https://github.com/Spilveru/mergeon/commit/e235fbe5fc8454933441a0718fef3aedfe875113",
+          "sha": "e235fbe5fc8454933441a0718fef3aedfe875113",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/commits/e235fbe5fc8454933441a0718fef3aedfe875113"
+        }
+      ],
+      "sha": "fed0f37f2b477f5bdb1c95872b0e2da60e81e237",
+      "url": "https://api.github.com/repos/Spilveru/mergeon/commits/fed0f37f2b477f5bdb1c95872b0e2da60e81e237"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Spilveru/mergeon/commits/e235fbe5fc8454933441a0718fef3aedfe875113/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T01:39:58Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T01:39:58Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "message": "Release v0.16.0: workspace switcher shortcut (#16), branch subfolders (#17), per-action dialogs, and focus/UI fixes",
+        "tree": {
+          "sha": "a180c0f4496e71dd2b86d7c6b7d1d7d03ad613c5",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/git/trees/a180c0f4496e71dd2b86d7c6b7d1d7d03ad613c5"
+        },
+        "url": "https://api.github.com/repos/Spilveru/mergeon/git/commits/e235fbe5fc8454933441a0718fef3aedfe875113",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Spilveru/mergeon/commit/e235fbe5fc8454933441a0718fef3aedfe875113",
+      "node_id": "C_kwDOV63cftoAKGUyMzVmYmU1ZmM4NDU0OTMzNDQxYTA3MThmZWYzYWVkZmU4NzUxMTM",
+      "parents": [
+        {
+          "html_url": "https://github.com/Spilveru/mergeon/commit/b23c9c8d900303b511e759b130074529cf8f1ab6",
+          "sha": "b23c9c8d900303b511e759b130074529cf8f1ab6",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/commits/b23c9c8d900303b511e759b130074529cf8f1ab6"
+        }
+      ],
+      "sha": "e235fbe5fc8454933441a0718fef3aedfe875113",
+      "url": "https://api.github.com/repos/Spilveru/mergeon/commits/e235fbe5fc8454933441a0718fef3aedfe875113"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Spilveru/mergeon/commits/b23c9c8d900303b511e759b130074529cf8f1ab6/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T21:13:55Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T21:13:55Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "message": "Fix #15: direct Fetch/Pull/Push shortcuts with remembered options and dialog Enter handling (v0.15.1)",
+        "tree": {
+          "sha": "a4a38cc1271ce3877a99def4e870deba55b006e0",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/git/trees/a4a38cc1271ce3877a99def4e870deba55b006e0"
+        },
+        "url": "https://api.github.com/repos/Spilveru/mergeon/git/commits/b23c9c8d900303b511e759b130074529cf8f1ab6",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Spilveru/mergeon/commit/b23c9c8d900303b511e759b130074529cf8f1ab6",
+      "node_id": "C_kwDOV63cftoAKGIyM2M5YzhkOTAwMzAzYjUxMWU3NTliMTMwMDc0NTI5Y2Y4ZjFhYjY",
+      "parents": [
+        {
+          "html_url": "https://github.com/Spilveru/mergeon/commit/a8f79f49361c44c206188903f5be9b862e584d1e",
+          "sha": "a8f79f49361c44c206188903f5be9b862e584d1e",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/commits/a8f79f49361c44c206188903f5be9b862e584d1e"
+        }
+      ],
+      "sha": "b23c9c8d900303b511e759b130074529cf8f1ab6",
+      "url": "https://api.github.com/repos/Spilveru/mergeon/commits/b23c9c8d900303b511e759b130074529cf8f1ab6"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Spilveru/mergeon/commits/a8f79f49361c44c206188903f5be9b862e584d1e/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T01:03:13Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T01:03:13Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "message": "chore: release v0.15.0",
+        "tree": {
+          "sha": "2de7b6107aa556c74a08ee7ec809436903074c92",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/git/trees/2de7b6107aa556c74a08ee7ec809436903074c92"
+        },
+        "url": "https://api.github.com/repos/Spilveru/mergeon/git/commits/a8f79f49361c44c206188903f5be9b862e584d1e",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Spilveru/mergeon/commit/a8f79f49361c44c206188903f5be9b862e584d1e",
+      "node_id": "C_kwDOV63cftoAKGE4Zjc5ZjQ5MzYxYzQ0YzIwNjE4ODkwM2Y1YmU5Yjg2MmU1ODRkMWU",
+      "parents": [
+        {
+          "html_url": "https://github.com/Spilveru/mergeon/commit/995cf1f76a0a756138b658b9dbb8d2f36fdb09f5",
+          "sha": "995cf1f76a0a756138b658b9dbb8d2f36fdb09f5",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/commits/995cf1f76a0a756138b658b9dbb8d2f36fdb09f5"
+        }
+      ],
+      "sha": "a8f79f49361c44c206188903f5be9b862e584d1e",
+      "url": "https://api.github.com/repos/Spilveru/mergeon/commits/a8f79f49361c44c206188903f5be9b862e584d1e"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Spilveru/mergeon/commits/995cf1f76a0a756138b658b9dbb8d2f36fdb09f5/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T00:55:55Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T00:55:55Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "message": "feat: allow assigning workspaces from repository context menu in Home",
+        "tree": {
+          "sha": "c46419e6330d71c335661ecd3d16313bc2765471",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/git/trees/c46419e6330d71c335661ecd3d16313bc2765471"
+        },
+        "url": "https://api.github.com/repos/Spilveru/mergeon/git/commits/995cf1f76a0a756138b658b9dbb8d2f36fdb09f5",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Spilveru/mergeon/commit/995cf1f76a0a756138b658b9dbb8d2f36fdb09f5",
+      "node_id": "C_kwDOV63cftoAKDk5NWNmMWY3NmEwYTc1NjEzOGI2NThiOWRiYjhkMmYzNmZkYjA5ZjU",
+      "parents": [
+        {
+          "html_url": "https://github.com/Spilveru/mergeon/commit/447be0308dec58428f8a9949da65e878420487dd",
+          "sha": "447be0308dec58428f8a9949da65e878420487dd",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/commits/447be0308dec58428f8a9949da65e878420487dd"
+        }
+      ],
+      "sha": "995cf1f76a0a756138b658b9dbb8d2f36fdb09f5",
+      "url": "https://api.github.com/repos/Spilveru/mergeon/commits/995cf1f76a0a756138b658b9dbb8d2f36fdb09f5"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Spilveru/mergeon/commits/447be0308dec58428f8a9949da65e878420487dd/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T00:14:12Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T00:14:12Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "message": "fix: intercept global keybindings while recording shortcuts and scope recorder context",
+        "tree": {
+          "sha": "6788e835c2642049e3ba291cd6230989a7efccca",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/git/trees/6788e835c2642049e3ba291cd6230989a7efccca"
+        },
+        "url": "https://api.github.com/repos/Spilveru/mergeon/git/commits/447be0308dec58428f8a9949da65e878420487dd",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Spilveru/mergeon/commit/447be0308dec58428f8a9949da65e878420487dd",
+      "node_id": "C_kwDOV63cftoAKDQ0N2JlMDMwOGRlYzU4NDI4ZjhhOTk0OWRhNjVlODc4NDIwNDg3ZGQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/Spilveru/mergeon/commit/725e2ad1ac01ba04b706fd6d5823998950033827",
+          "sha": "725e2ad1ac01ba04b706fd6d5823998950033827",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/commits/725e2ad1ac01ba04b706fd6d5823998950033827"
+        }
+      ],
+      "sha": "447be0308dec58428f8a9949da65e878420487dd",
+      "url": "https://api.github.com/repos/Spilveru/mergeon/commits/447be0308dec58428f8a9949da65e878420487dd"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Spilveru/mergeon/commits/725e2ad1ac01ba04b706fd6d5823998950033827/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-25T23:26:48Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-25T23:26:48Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "message": "Merge branch 't3/repo-workspace-groups'\n\n# Conflicts:\n#\tnative/crates/mergeon/src/palette_tests.rs\n#\tnative/crates/mergeon/src/shell.rs",
+        "tree": {
+          "sha": "4699d1b0714585498ed238f2e3c601c8f088454f",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/git/trees/4699d1b0714585498ed238f2e3c601c8f088454f"
+        },
+        "url": "https://api.github.com/repos/Spilveru/mergeon/git/commits/725e2ad1ac01ba04b706fd6d5823998950033827",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Spilveru/mergeon/commit/725e2ad1ac01ba04b706fd6d5823998950033827",
+      "node_id": "C_kwDOV63cftoAKDcyNWUyYWQxYWMwMWJhMDRiNzA2ZmQ2ZDU4MjM5OTg5NTAwMzM4Mjc",
+      "parents": [
+        {
+          "html_url": "https://github.com/Spilveru/mergeon/commit/9270196f174f3198dad4253892a4ff4ac9006a24",
+          "sha": "9270196f174f3198dad4253892a4ff4ac9006a24",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/commits/9270196f174f3198dad4253892a4ff4ac9006a24"
+        },
+        {
+          "html_url": "https://github.com/Spilveru/mergeon/commit/c9e8b828818f4be025aa60e52e737a09715cea5d",
+          "sha": "c9e8b828818f4be025aa60e52e737a09715cea5d",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/commits/c9e8b828818f4be025aa60e52e737a09715cea5d"
+        }
+      ],
+      "sha": "725e2ad1ac01ba04b706fd6d5823998950033827",
+      "url": "https://api.github.com/repos/Spilveru/mergeon/commits/725e2ad1ac01ba04b706fd6d5823998950033827"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Spilveru/mergeon/commits/c9e8b828818f4be025aa60e52e737a09715cea5d/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-25T23:24:27Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-25T23:24:27Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "message": "Add named workspaces (repository groups) with tab filtering",
+        "tree": {
+          "sha": "79e591a2486f1592a594ebd26da612ee0fc9cf02",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/git/trees/79e591a2486f1592a594ebd26da612ee0fc9cf02"
+        },
+        "url": "https://api.github.com/repos/Spilveru/mergeon/git/commits/c9e8b828818f4be025aa60e52e737a09715cea5d",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Spilveru/mergeon/commit/c9e8b828818f4be025aa60e52e737a09715cea5d",
+      "node_id": "C_kwDOV63cftoAKGM5ZThiODI4ODE4ZjRiZTAyNWFhNjBlNTJlNzM3YTA5NzE1Y2VhNWQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/Spilveru/mergeon/commit/21705f1f174b48eae6969ac405048bc629c605f4",
+          "sha": "21705f1f174b48eae6969ac405048bc629c605f4",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/commits/21705f1f174b48eae6969ac405048bc629c605f4"
+        }
+      ],
+      "sha": "c9e8b828818f4be025aa60e52e737a09715cea5d",
+      "url": "https://api.github.com/repos/Spilveru/mergeon/commits/c9e8b828818f4be025aa60e52e737a09715cea5d"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Spilveru/mergeon/commits/9270196f174f3198dad4253892a4ff4ac9006a24/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-25T23:19:29Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-25T23:19:29Z",
+          "email": "183668881+Spilveru@users.noreply.github.com",
+          "name": "Spilveru"
+        },
+        "message": "feat: add direct Fetch/Pull/Push mode and customizable keyboard shortcuts (#13)",
+        "tree": {
+          "sha": "efadfc2321a440606eeb6c7dd017a756db9bfb79",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/git/trees/efadfc2321a440606eeb6c7dd017a756db9bfb79"
+        },
+        "url": "https://api.github.com/repos/Spilveru/mergeon/git/commits/9270196f174f3198dad4253892a4ff4ac9006a24",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/183668881?v=4",
+        "events_url": "https://api.github.com/users/Spilveru/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Spilveru/followers",
+        "following_url": "https://api.github.com/users/Spilveru/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Spilveru/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Spilveru",
+        "id": 183668881,
+        "login": "Spilveru",
+        "node_id": "U_kgDOCvKQkQ",
+        "organizations_url": "https://api.github.com/users/Spilveru/orgs",
+        "received_events_url": "https://api.github.com/users/Spilveru/received_events",
+        "repos_url": "https://api.github.com/users/Spilveru/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Spilveru/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Spilveru/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Spilveru",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Spilveru/mergeon/commit/9270196f174f3198dad4253892a4ff4ac9006a24",
+      "node_id": "C_kwDOV63cftoAKDkyNzAxOTZmMTc0ZjMxOThkYWQ0MjUzODkyYTRmZjRhYzkwMDZhMjQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/Spilveru/mergeon/commit/21705f1f174b48eae6969ac405048bc629c605f4",
+          "sha": "21705f1f174b48eae6969ac405048bc629c605f4",
+          "url": "https://api.github.com/repos/Spilveru/mergeon/commits/21705f1f174b48eae6969ac405048bc629c605f4"
+        }
+      ],
+      "sha": "9270196f174f3198dad4253892a4ff4ac9006a24",
+      "url": "https://api.github.com/repos/Spilveru/mergeon/commits/9270196f174f3198dad4253892a4ff4ac9006a24"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

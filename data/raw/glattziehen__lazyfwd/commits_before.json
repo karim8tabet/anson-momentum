@@ -1,0 +1,3198 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/in/801323?v=4",
+        "events_url": "https://api.github.com/users/octo-sts%5Bbot%5D/events{/privacy}",
+        "followers_url": "https://api.github.com/users/octo-sts%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/octo-sts%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/octo-sts%5Bbot%5D/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/apps/octo-sts",
+        "id": 157150467,
+        "login": "octo-sts[bot]",
+        "node_id": "BOT_kgDOCV3tAw",
+        "organizations_url": "https://api.github.com/users/octo-sts%5Bbot%5D/orgs",
+        "received_events_url": "https://api.github.com/users/octo-sts%5Bbot%5D/received_events",
+        "repos_url": "https://api.github.com/users/octo-sts%5Bbot%5D/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/octo-sts%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/octo-sts%5Bbot%5D/subscriptions",
+        "type": "Bot",
+        "url": "https://api.github.com/users/octo-sts%5Bbot%5D",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/b4820083a4862553775ac0c800c09a87b3880e3e/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T14:58:50Z",
+          "email": "157150467+octo-sts[bot]@users.noreply.github.com",
+          "name": "octo-sts[bot]"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T14:58:50Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "chore: release 0.1.3 (#42)\n\nCo-authored-by: octo-sts[bot] <157150467+octo-sts[bot]@users.noreply.github.com>",
+        "tree": {
+          "sha": "98b0d749a5dc5f62f61e91e7e11f1a72edf7d91b",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/trees/98b0d749a5dc5f62f61e91e7e11f1a72edf7d91b"
+        },
+        "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/commits/b4820083a4862553775ac0c800c09a87b3880e3e",
+        "verification": {
+          "payload": "tree 98b0d749a5dc5f62f61e91e7e11f1a72edf7d91b\nparent 4f2db8bfec184cd373131a636ece2f0e05ee3119\nauthor octo-sts[bot] <157150467+octo-sts[bot]@users.noreply.github.com> 1795705130 +0100\ncommitter GitHub <noreply@github.com> 1795705130 +0100\n\nchore: release 0.1.3 (#42)\n\nCo-authored-by: octo-sts[bot] <157150467+octo-sts[bot]@users.noreply.github.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCEkqCRC1aQ7uu5UhlAAAhmUQABUh081Hat/Bmt3WO5gndN9s\n3IuXj025ZyaXkC5o6H1NGJ2cEmjLZyzl960PyZaScrh54ejt7VPkT8IH+EXz3hzN\njRq6wqMDsAsLhwzzvCtWO6xc1SzZRMDdyDaqSRq6RFf+nswZbCGcJEUkNVKGLgvQ\ndlTfru9S4rtEcYSUSUHFRIB4yzB21Lx1e41cxklwN3uH82XhJnDXUN3xqymTZkPD\nxf+R5qX7tU7YC3jagIp9Mp+91hPG0rVDLcHn+cqXy9WxjByRjbbRRRoh0Om3Qjp1\nNfRz/zhRrwhSChzQIOKMZClT78IUzsptccS7n5Czn2GQ4HoLc8pFWZm7UkAcq4y4\ndCDn9v8DaPyve9YiXDObfXN2IBuWNMZWrcTQLUvVmOMpnPtJ9RP4A5tlUP3AD2cO\ndN93yh3DyTOWdE34Mi5p+z+qgSVTYdvTUnPtGvKm8fSF7dh5W6mdg492PBXj2JsW\nQdX8+hU8ejAew0qH+ahSqWlrJaWKWG9YA175k0CcB4n7eiP//Xmgzj+48Y9sgAeo\nqLE0KxnRNrVOm/VrWeKRZUNwB+A/7f9K6tOnrBG6d+qkc2qHBti7G8zis6gGG9af\nmMOsnLNQDMi9OWUBMkUjXRc8E0+foZg98ta+tKYruC2NAQ+i3CWXrWQh0ZDorp6z\n7kCIW3ylbsgzqympGMiQ\n=L0u2\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-26T14:58:50Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/glattziehen/lazyfwd/commit/b4820083a4862553775ac0c800c09a87b3880e3e",
+      "node_id": "C_kwDOVwZiudoAKGI0ODIwMDgzYTQ4NjI1NTM3NzVhYzBjODAwYzA5YTg3YjM4ODBlM2U",
+      "parents": [
+        {
+          "html_url": "https://github.com/glattziehen/lazyfwd/commit/4f2db8bfec184cd373131a636ece2f0e05ee3119",
+          "sha": "4f2db8bfec184cd373131a636ece2f0e05ee3119",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/4f2db8bfec184cd373131a636ece2f0e05ee3119"
+        }
+      ],
+      "sha": "b4820083a4862553775ac0c800c09a87b3880e3e",
+      "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/b4820083a4862553775ac0c800c09a87b3880e3e"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58488209?v=4",
+        "events_url": "https://api.github.com/users/moritzwilksch/events{/privacy}",
+        "followers_url": "https://api.github.com/users/moritzwilksch/followers",
+        "following_url": "https://api.github.com/users/moritzwilksch/following{/other_user}",
+        "gists_url": "https://api.github.com/users/moritzwilksch/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/moritzwilksch",
+        "id": 58488209,
+        "login": "moritzwilksch",
+        "node_id": "MDQ6VXNlcjU4NDg4MjA5",
+        "organizations_url": "https://api.github.com/users/moritzwilksch/orgs",
+        "received_events_url": "https://api.github.com/users/moritzwilksch/received_events",
+        "repos_url": "https://api.github.com/users/moritzwilksch/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/moritzwilksch/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/moritzwilksch/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/moritzwilksch",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/4f2db8bfec184cd373131a636ece2f0e05ee3119/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T07:58:58Z",
+          "email": "58488209+moritzwilksch@users.noreply.github.com",
+          "name": "Moritz Wilksch"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T07:58:58Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "fix: name the running lazyfwd's PID when refusing a second one (#41)",
+        "tree": {
+          "sha": "00fdf06ffe3adb12cafbe4d01ac2f55daefeb2b3",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/trees/00fdf06ffe3adb12cafbe4d01ac2f55daefeb2b3"
+        },
+        "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/commits/4f2db8bfec184cd373131a636ece2f0e05ee3119",
+        "verification": {
+          "payload": "tree 00fdf06ffe3adb12cafbe4d01ac2f55daefeb2b3\nparent 94ae16617984ad6c3b63283910044836ac82048d\nauthor Moritz Wilksch <58488209+moritzwilksch@users.noreply.github.com> 1795679938 +0100\ncommitter GitHub <noreply@github.com> 1795679938 +0100\n\nfix: name the running lazyfwd's PID when refusing a second one (#41)",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrB+bCCRC1aQ7uu5UhlAAARK0QAElGWv8NxCuq6N9ulS7R3CZ6\nLMAiqzSj6r9ZndQSgLgh4Re8pJYo3JLODtvxQtAz9PbOWPOT/PCJQzIeIgg7v/+B\n+vl4WQFwyBN87g2sS3+0yCWhSS+o8biFb9YfmCBZkrWe/b83bzPSDAR8N8T3d8Pa\navobW0+5tsS60wsrSeiQ9DM8NH3XmMS1EtcLi1+r6Jehw79gkM5xkTRz8v1GT/wD\ncs9VDGTloyxITROtm6+jDKsnSAXhn14N2mw409eaXKZO8Az7eWp3RaZaVvCKqrjp\nPgY3Zq8NZOko1vIbKdPfG8uD4zNGnVZj5KnpA326vSqsiIvty/pPGXZ5SVozem45\n0s0odc1JYvANP+bsIpAy7pyLZfpVTeRX8HT/ba5OLJY0DkdG3N8Z94pCGV3N1ful\n3xY0NsL3pnfK5gOH5vhnoZHxRBVtzOm9nXjL9Ik6LN6ZTExYoIPiD2cCWXTWA1Wx\noNE4PH7FfNdWqso8iNwMZkLnuxdLZZ4NYC4kcnGAnY9FyU0AuSWGsEmAXW14jZss\nSIuMAkJig1vFDAlrUfyxW0DPWW+3XdTN+PHSdx5lEqoH8LIinHkeCRhnARe8rC/J\nKSEtFq6ZZngmSjpJjbnsyTcA1ARirsa6/7Jp6CetDA0Ai/ANiw5O7IVKLP4aWbbz\noTopXrKiWlkZ6Phj11Ca\n=a2dO\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-26T07:58:59Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/glattziehen/lazyfwd/commit/4f2db8bfec184cd373131a636ece2f0e05ee3119",
+      "node_id": "C_kwDOVwZiudoAKDRmMmRiOGJmZWMxODRjZDM3MzEzMWE2MzZlY2UyZjBlMDVlZTMxMTk",
+      "parents": [
+        {
+          "html_url": "https://github.com/glattziehen/lazyfwd/commit/94ae16617984ad6c3b63283910044836ac82048d",
+          "sha": "94ae16617984ad6c3b63283910044836ac82048d",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/94ae16617984ad6c3b63283910044836ac82048d"
+        }
+      ],
+      "sha": "4f2db8bfec184cd373131a636ece2f0e05ee3119",
+      "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/4f2db8bfec184cd373131a636ece2f0e05ee3119"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/in/801323?v=4",
+        "events_url": "https://api.github.com/users/octo-sts%5Bbot%5D/events{/privacy}",
+        "followers_url": "https://api.github.com/users/octo-sts%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/octo-sts%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/octo-sts%5Bbot%5D/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/apps/octo-sts",
+        "id": 157150467,
+        "login": "octo-sts[bot]",
+        "node_id": "BOT_kgDOCV3tAw",
+        "organizations_url": "https://api.github.com/users/octo-sts%5Bbot%5D/orgs",
+        "received_events_url": "https://api.github.com/users/octo-sts%5Bbot%5D/received_events",
+        "repos_url": "https://api.github.com/users/octo-sts%5Bbot%5D/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/octo-sts%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/octo-sts%5Bbot%5D/subscriptions",
+        "type": "Bot",
+        "url": "https://api.github.com/users/octo-sts%5Bbot%5D",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/94ae16617984ad6c3b63283910044836ac82048d/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-20T14:13:45Z",
+          "email": "157150467+octo-sts[bot]@users.noreply.github.com",
+          "name": "octo-sts[bot]"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-20T14:13:45Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "chore: release 0.1.2 (#39)\n\nCo-authored-by: octo-sts[bot] <157150467+octo-sts[bot]@users.noreply.github.com>",
+        "tree": {
+          "sha": "7a466de1a89ed4a3c28319cee36290de4eca27a5",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/trees/7a466de1a89ed4a3c28319cee36290de4eca27a5"
+        },
+        "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/commits/94ae16617984ad6c3b63283910044836ac82048d",
+        "verification": {
+          "payload": "tree 7a466de1a89ed4a3c28319cee36290de4eca27a5\nparent 2f41109789201c68904b3562b13778ba9cb7644c\nauthor octo-sts[bot] <157150467+octo-sts[bot]@users.noreply.github.com> 1795184025 +0100\ncommitter GitHub <noreply@github.com> 1795184025 +0100\n\nchore: release 0.1.2 (#39)\n\nCo-authored-by: octo-sts[bot] <157150467+octo-sts[bot]@users.noreply.github.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrAFWZCRC1aQ7uu5UhlAAAZRIQAFd2BVowlfYKOdzzI23o7xz0\nbFF0gzw3sk89PpIW1U0Ys99JM+FEJbagS6PPE0Z3X4vfNSGHh0gVDlpatEGfr+im\nbaHBP7T0tXcBRqsMHuAzrjOPVb5x1Jkd5M5IM23aH4WfzePcy2jDQ4WzLFEXlTtG\nxiiz7QRNWFEnyI+z/2X/eMSUBqwmpw5noFG2eRyX5lhlB/E3nWujPwb8GRrdtnUR\nY/TOsb1sRuPV3yJAgOWJ4eb1tJsp52YomeHogT32WN3h6OSZu1VGoA6UdWv3xuNS\n0HzIV+me4gyJkNQzyhTJtHAgTOc9nsieZr//5RpmczYs/d30EAWOzlxzHOC3fqLF\ni70RdbFkCUSy3NuzVH5MYzBgc0Yr9OuWKZDTFzBmjsAsHEJ18farA1XQghxYoez2\nmm44cd2TILANmuPeeiSY0HwVz/lwidpdR8doAMs8EvIfVzAke8b0vkMdVbuJkUTb\nKOrp0pN+ZBe28YDRzmfrvy3p20j01Hp2qJ8Y+3QJ+I5fEDlu6xqUuCtt7fVsBbNc\nV2a11UaDxUb/Hs6urS+o57QVUu7ug5Szh+hqo0GvJUvEGrKV/WvkTOR4Znoj2mK6\n6S/uK5mKgJaER/J1o/DgCz89qkGCAOdsHyGaqxfjMcYxdxOzdiNAjeAvWOBGiTVP\nfDXT+bAQaS1DFty8Idsk\n=ugrT\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-20T14:13:46Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/glattziehen/lazyfwd/commit/94ae16617984ad6c3b63283910044836ac82048d",
+      "node_id": "C_kwDOVwZiudoAKDk0YWUxNjYxNzk4NGFkNmMzYjYzMjgzOTEwMDQ0ODM2YWM4MjA0OGQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/glattziehen/lazyfwd/commit/2f41109789201c68904b3562b13778ba9cb7644c",
+          "sha": "2f41109789201c68904b3562b13778ba9cb7644c",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/2f41109789201c68904b3562b13778ba9cb7644c"
+        }
+      ],
+      "sha": "94ae16617984ad6c3b63283910044836ac82048d",
+      "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/94ae16617984ad6c3b63283910044836ac82048d"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58488209?v=4",
+        "events_url": "https://api.github.com/users/moritzwilksch/events{/privacy}",
+        "followers_url": "https://api.github.com/users/moritzwilksch/followers",
+        "following_url": "https://api.github.com/users/moritzwilksch/following{/other_user}",
+        "gists_url": "https://api.github.com/users/moritzwilksch/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/moritzwilksch",
+        "id": 58488209,
+        "login": "moritzwilksch",
+        "node_id": "MDQ6VXNlcjU4NDg4MjA5",
+        "organizations_url": "https://api.github.com/users/moritzwilksch/orgs",
+        "received_events_url": "https://api.github.com/users/moritzwilksch/received_events",
+        "repos_url": "https://api.github.com/users/moritzwilksch/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/moritzwilksch/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/moritzwilksch/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/moritzwilksch",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/2f41109789201c68904b3562b13778ba9cb7644c/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-20T13:31:15Z",
+          "email": "58488209+moritzwilksch@users.noreply.github.com",
+          "name": "Moritz Wilksch"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-20T13:31:15Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "feat(tui): delete a port's forward from the Listening panel (#40)",
+        "tree": {
+          "sha": "7499f416c290160d9ee47d7c4aae4bf0c7d47f94",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/trees/7499f416c290160d9ee47d7c4aae4bf0c7d47f94"
+        },
+        "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/commits/2f41109789201c68904b3562b13778ba9cb7644c",
+        "verification": {
+          "payload": "tree 7499f416c290160d9ee47d7c4aae4bf0c7d47f94\nparent f5a6669973ced4daea3644675f79243d099e08b3\nauthor Moritz Wilksch <58488209+moritzwilksch@users.noreply.github.com> 1795181475 +0000\ncommitter GitHub <noreply@github.com> 1795181475 +0000\n\nfeat(tui): delete a port's forward from the Listening panel (#40)",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrAEujCRC1aQ7uu5UhlAAAqSoQABpykbUHEw/2qm0ExoubA7Yq\nfnq5lriPdZGrhsA05YkqzBXwfyrcp+gm+U3s5m0aIdykuN+7xZoY6vwSP+sF37J1\nqvbsdpANJ7H50BgTDAcJ+0CiC8g+lYN/RhROEQwDPKjBP0BloizJzQfbW+dLUCIw\nBQpsk8xMiRyxW+5XDPgeU5R3wyL3w+C3rvg+n2gx0d1PRhOSCvWg7dwZcfOYb5Ld\nXzc9ilGZLRSl+tPf5B1BYeEStKN1SrLzz4jqRS2uLfTkvDBpucqhz4WB3JT40u0n\nZ0G4q7FiY10Y+fSUYpBalx3abzWVjNWe0n77wSDz7VJqiAze6dKeFeneJMs072x0\nFeMYeO9oPuo8D1PLXYyxW7uHT4/CjVqv+M7AwMxJGv6cHbdiB8BE+/QzMKtGpaGa\nOHde7DozqKm57wUJ3oeFiHxJ+j71R+GadWpalw2SInX8TNyC4ve+h93fVkdlX/Yr\nhkUny11r+p35wlD+vkFDCAbtthxcvqUE+uMXAQDSY2zJ5xlaNpFScYtkUXafZd0o\nFkw1nE8aB5IAM7HOPrCCo/X2FPErr5Iu29DsTPCAmgnjEk2xNt0q+VHTE7QU51gm\nxoVK0+xt5kVJvebd1Y1cYOfsNVR2TG/K4svjt+IxX6D4vifS7yLi45UwHnW2SMIy\nGmEbNgp6JBY7GrpUUacg\n=l5zn\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-20T13:31:16Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/glattziehen/lazyfwd/commit/2f41109789201c68904b3562b13778ba9cb7644c",
+      "node_id": "C_kwDOVwZiudoAKDJmNDExMDk3ODkyMDFjNjg5MDRiMzU2MmIxMzc3OGJhOWNiNzY0NGM",
+      "parents": [
+        {
+          "html_url": "https://github.com/glattziehen/lazyfwd/commit/f5a6669973ced4daea3644675f79243d099e08b3",
+          "sha": "f5a6669973ced4daea3644675f79243d099e08b3",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/f5a6669973ced4daea3644675f79243d099e08b3"
+        }
+      ],
+      "sha": "2f41109789201c68904b3562b13778ba9cb7644c",
+      "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/2f41109789201c68904b3562b13778ba9cb7644c"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58488209?v=4",
+        "events_url": "https://api.github.com/users/moritzwilksch/events{/privacy}",
+        "followers_url": "https://api.github.com/users/moritzwilksch/followers",
+        "following_url": "https://api.github.com/users/moritzwilksch/following{/other_user}",
+        "gists_url": "https://api.github.com/users/moritzwilksch/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/moritzwilksch",
+        "id": 58488209,
+        "login": "moritzwilksch",
+        "node_id": "MDQ6VXNlcjU4NDg4MjA5",
+        "organizations_url": "https://api.github.com/users/moritzwilksch/orgs",
+        "received_events_url": "https://api.github.com/users/moritzwilksch/received_events",
+        "repos_url": "https://api.github.com/users/moritzwilksch/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/moritzwilksch/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/moritzwilksch/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/moritzwilksch",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/f5a6669973ced4daea3644675f79243d099e08b3/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-20T09:17:31Z",
+          "email": "58488209+moritzwilksch@users.noreply.github.com",
+          "name": "Moritz Wilksch"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-20T09:17:31Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "feat: install with a one-line shell or PowerShell script (#38)",
+        "tree": {
+          "sha": "963041da69f23bcc83b8302b88aba3059ab1ce14",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/trees/963041da69f23bcc83b8302b88aba3059ab1ce14"
+        },
+        "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/commits/f5a6669973ced4daea3644675f79243d099e08b3",
+        "verification": {
+          "payload": "tree 963041da69f23bcc83b8302b88aba3059ab1ce14\nparent 1bf040fb5fec1293a9a093e4aaa93f497d38f6c4\nauthor Moritz Wilksch <58488209+moritzwilksch@users.noreply.github.com> 1795166251 +0000\ncommitter GitHub <noreply@github.com> 1795166251 +0100\n\nfeat: install with a one-line shell or PowerShell script (#38)",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrABArCRC1aQ7uu5UhlAAAyJQQAABFWDzNanKR5HHFgQcAHV+O\nqVfL73/tXfPnOeR39IRbFbPp2tMoG/A3YvRi4ANvMedgxZX8BAn4JCjfbxmkufvd\nTcGQt5YwHta6PVQQRs/Mr4YtlWcBi1on/rME182WMuAxVPzlptDrk08TfplH8S5z\nYURlImB9pbqj14CDIXKwpQE3l2fKCQUfHw0sGFE8LkStM6r/U3qT706ASzcMJmYJ\n5v0+fnSzTQuBzPe5wipKEh34ZOsVkEIV85H4SsxNX0/tlhh2H23ndp30NQdAHSf4\nFUCD9SaWoQDviJ6nKrRP5AoN9otLSmkxX8pIRpp9bP33StDjcdyHmrRGIjHyIarV\ndFnPgry2loZoMxSW5KTlOVoMDWVhPkNPBpb8oMgoLkG0UahQNbi2h2oKrH5zZpuY\njvg8cnWdmeNdAaGbLYVenynTBASkw+2ezkPWi0tZrgqb0/nhqnysalQNIJnUaILB\ncemNqIy/sofHQfircGwC/OHG8zbXbjmYuEHDz25P5GLgcfZKP+bTBdS9rhNOxxOg\nTd92o34IPQV6ydTwZoPziIQI088JJ+gvO/ApQyLInvz8BL/UJoZ4LJg/lfWv4gVu\nB3hW2viYLGxl4cOpFuAD0/FsWgYcEG9AFTaeSKx4aZ92aUZ0iDbBZ0VzY2ta/sHe\n56SSMDnQRtj5M9RnYm0h\n=VwCR\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-20T09:17:31Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/glattziehen/lazyfwd/commit/f5a6669973ced4daea3644675f79243d099e08b3",
+      "node_id": "C_kwDOVwZiudoAKGY1YTY2Njk5NzNjZWQ0ZGFlYTM2NDQ2NzVmNzkyNDNkMDk5ZTA4YjM",
+      "parents": [
+        {
+          "html_url": "https://github.com/glattziehen/lazyfwd/commit/1bf040fb5fec1293a9a093e4aaa93f497d38f6c4",
+          "sha": "1bf040fb5fec1293a9a093e4aaa93f497d38f6c4",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/1bf040fb5fec1293a9a093e4aaa93f497d38f6c4"
+        }
+      ],
+      "sha": "f5a6669973ced4daea3644675f79243d099e08b3",
+      "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/f5a6669973ced4daea3644675f79243d099e08b3"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/in/801323?v=4",
+        "events_url": "https://api.github.com/users/octo-sts%5Bbot%5D/events{/privacy}",
+        "followers_url": "https://api.github.com/users/octo-sts%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/octo-sts%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/octo-sts%5Bbot%5D/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/apps/octo-sts",
+        "id": 157150467,
+        "login": "octo-sts[bot]",
+        "node_id": "BOT_kgDOCV3tAw",
+        "organizations_url": "https://api.github.com/users/octo-sts%5Bbot%5D/orgs",
+        "received_events_url": "https://api.github.com/users/octo-sts%5Bbot%5D/received_events",
+        "repos_url": "https://api.github.com/users/octo-sts%5Bbot%5D/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/octo-sts%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/octo-sts%5Bbot%5D/subscriptions",
+        "type": "Bot",
+        "url": "https://api.github.com/users/octo-sts%5Bbot%5D",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/1bf040fb5fec1293a9a093e4aaa93f497d38f6c4/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-19T16:39:52Z",
+          "email": "157150467+octo-sts[bot]@users.noreply.github.com",
+          "name": "octo-sts[bot]"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-19T16:39:52Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "chore: release 0.1.1 (#32)",
+        "tree": {
+          "sha": "5e26611575b371e22bb6bb4711f5bec7f6ce4bdb",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/trees/5e26611575b371e22bb6bb4711f5bec7f6ce4bdb"
+        },
+        "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/commits/1bf040fb5fec1293a9a093e4aaa93f497d38f6c4",
+        "verification": {
+          "payload": "tree 5e26611575b371e22bb6bb4711f5bec7f6ce4bdb\nparent 0edccdb19f090007da7cec7974655994a940b452\nauthor octo-sts[bot] <157150467+octo-sts[bot]@users.noreply.github.com> 1795106392 +0100\ncommitter GitHub <noreply@github.com> 1795106392 +0100\n\nchore: release 0.1.1 (#32)",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq/yZYCRC1aQ7uu5UhlAAAMBMQAISFz+J8qiRbTSQxiPRoUZ2S\ne5P55tgF3/3GIkjKAcH9Ad33ncUBaq/mIvap/VuXP4fbqYLi4eRe2MEzFQFwUgIO\nffmA1hWZzQPH1Sate/x0Dlr5BIFPuihMVbOmuVK0vgTTzb8aH21oK1nvgIQWTJ57\nWiZ2Z7UAMe306Ao3TB3SjQ/eRnK0dtXedP1QVOidIDlP5bWaJjdxsmVsn4FPYdCQ\nVmO1K05A8r2SEQ7Z3adlepce/uHgIPR+ofowVeU6iZOmpvMVX7h5YPta5ToX0Im/\noUvgm5dovTsw/0rgHaCLwzSiCyTL8ySL4un+BhNCkqqnUTxVzb8mrSEYdVtAQvO5\n7h9ojGvk/yuzBdoOKH9AEqYTsOVmFWkc9UT7jzUHUIo3gx6SEal7mxUvl9xng/O0\naeHs9WwEs3O7FNFuMrDtbyj8oGhQ/bLjPaHt0V4KUiT2Xq2QSaAp48MqIlyGE+MW\nBgbE+EZY2n1pPa/G6TR2+PcGrzzKCaKJfF63bKahJRRGstK2xzv2iMQm7xX1vs/H\nbVmJIElBZdA+WA5s7X6cC46IEnkUIrUaDuMZeG/188U8axSMWnmjovP7TFBCUFCD\nTbLPWJf4YhSbXX/3CyJfwIMxVWqKkZzgRQUCvo8BdB9ykVZt2dox/1Qd+skJnwNp\nQL/Dl4p1hlD7ObjegbFl\n=d27k\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-19T16:39:52Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/glattziehen/lazyfwd/commit/1bf040fb5fec1293a9a093e4aaa93f497d38f6c4",
+      "node_id": "C_kwDOVwZiudoAKDFiZjA0MGZiNWZlYzEyOTNhOWEwOTNlNGFhYTkzZjQ5N2QzOGY2YzQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/glattziehen/lazyfwd/commit/0edccdb19f090007da7cec7974655994a940b452",
+          "sha": "0edccdb19f090007da7cec7974655994a940b452",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/0edccdb19f090007da7cec7974655994a940b452"
+        }
+      ],
+      "sha": "1bf040fb5fec1293a9a093e4aaa93f497d38f6c4",
+      "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/1bf040fb5fec1293a9a093e4aaa93f497d38f6c4"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/29506042?v=4",
+        "events_url": "https://api.github.com/users/pavelzw/events{/privacy}",
+        "followers_url": "https://api.github.com/users/pavelzw/followers",
+        "following_url": "https://api.github.com/users/pavelzw/following{/other_user}",
+        "gists_url": "https://api.github.com/users/pavelzw/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/pavelzw",
+        "id": 29506042,
+        "login": "pavelzw",
+        "node_id": "MDQ6VXNlcjI5NTA2MDQy",
+        "organizations_url": "https://api.github.com/users/pavelzw/orgs",
+        "received_events_url": "https://api.github.com/users/pavelzw/received_events",
+        "repos_url": "https://api.github.com/users/pavelzw/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/pavelzw/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/pavelzw/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/pavelzw",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/0edccdb19f090007da7cec7974655994a940b452/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-19T16:35:30Z",
+          "email": "pavelzw@gmail.com",
+          "name": "Pavel Zwerschke"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-19T16:35:30Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "docs: record the demo in Geist Mono (#37)",
+        "tree": {
+          "sha": "e0a1a531c6e6ae9aed92890978546d8a49c29889",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/trees/e0a1a531c6e6ae9aed92890978546d8a49c29889"
+        },
+        "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/commits/0edccdb19f090007da7cec7974655994a940b452",
+        "verification": {
+          "payload": "tree e0a1a531c6e6ae9aed92890978546d8a49c29889\nparent 232f751a80e889247a0e335c87ebaa40c5385159\nauthor Pavel Zwerschke <pavelzw@gmail.com> 1795106130 +0100\ncommitter GitHub <noreply@github.com> 1795106130 +0100\n\ndocs: record the demo in Geist Mono (#37)",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq/yVTCRC1aQ7uu5UhlAAA+LsQAJJODhqxUZXwiYfQGnmN9uMx\n05QV9mQ1eCnRGCy+O+jjL+E+NBnJBpS7/GiW1uvxwzYh9MEhqn7Ug3XGyexRY7ox\n+MODTusmqZhOb+RSwbagRs0p9hh7QSi2TgsSY9WKo7ugBGC+x3AwWcGl+zqbM8aE\nOJa+c66JMFWzzY5S9kYDe5qu90dxcgUZKkqlKRhF4fj2NQeIAc7Qqom6gcqr7aTR\nkSZHjLJ3gNcRPNXTGRXwjbBF4R6H7a1H9WTbVGitQeFG+lU5NsCIz0enbtglV8JF\no+CKNjPV1fcKIZFNQR+3Rl8C7Ezs9dia2pl03H3ZJbn5VntfPSDjXzAekpooIOOE\nDxi1IWIAhB9HuLtnTXzxtt2W61IQ1zkaTcLwusvPRlkd+v8aRRUo9MILHeWxei07\ncG7byLIuoV/0ihK3B56KjVQGeQk7O/zM947Z6BRR+nnv9M5oWWlMSLodYFoJPVHk\nIt+kqQcFhhzPmtjv5JzxwWcirCz7FuOv0d2Upm6fqkKydIqMSgey8bLjgRL6wGv5\nCEHlMaVrOxn1qKPzm4ij5rrJ1fnNmjFaoSbKXw6LOXyEoOUlI9D8XI4gXzNgEVPV\nPpC/FaSR8UHcmoBKdi3QrLMiyboS0tbmBMjR6+nRnGwKPelVXkTRZJaePUIjOetE\nvL0DjydDGQaPc3ZHJWWC\n=sEkB\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-19T16:35:31Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/glattziehen/lazyfwd/commit/0edccdb19f090007da7cec7974655994a940b452",
+      "node_id": "C_kwDOVwZiudoAKDBlZGNjZGIxOWYwOTAwMDdkYTdjZWM3OTc0NjU1OTk0YTk0MGI0NTI",
+      "parents": [
+        {
+          "html_url": "https://github.com/glattziehen/lazyfwd/commit/232f751a80e889247a0e335c87ebaa40c5385159",
+          "sha": "232f751a80e889247a0e335c87ebaa40c5385159",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/232f751a80e889247a0e335c87ebaa40c5385159"
+        }
+      ],
+      "sha": "0edccdb19f090007da7cec7974655994a940b452",
+      "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/0edccdb19f090007da7cec7974655994a940b452"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58488209?v=4",
+        "events_url": "https://api.github.com/users/moritzwilksch/events{/privacy}",
+        "followers_url": "https://api.github.com/users/moritzwilksch/followers",
+        "following_url": "https://api.github.com/users/moritzwilksch/following{/other_user}",
+        "gists_url": "https://api.github.com/users/moritzwilksch/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/moritzwilksch",
+        "id": 58488209,
+        "login": "moritzwilksch",
+        "node_id": "MDQ6VXNlcjU4NDg4MjA5",
+        "organizations_url": "https://api.github.com/users/moritzwilksch/orgs",
+        "received_events_url": "https://api.github.com/users/moritzwilksch/received_events",
+        "repos_url": "https://api.github.com/users/moritzwilksch/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/moritzwilksch/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/moritzwilksch/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/moritzwilksch",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/232f751a80e889247a0e335c87ebaa40c5385159/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-19T10:55:07Z",
+          "email": "58488209+moritzwilksch@users.noreply.github.com",
+          "name": "Moritz Wilksch"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-19T10:55:07Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "feat(tui): modernize selection and key hint styling (#36)",
+        "tree": {
+          "sha": "cf7c10d775268394a5fa976031abda2450474502",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/trees/cf7c10d775268394a5fa976031abda2450474502"
+        },
+        "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/commits/232f751a80e889247a0e335c87ebaa40c5385159",
+        "verification": {
+          "payload": "tree cf7c10d775268394a5fa976031abda2450474502\nparent 4b520c1836cb2775cecbdc1b9f38a861e61e67a4\nauthor Moritz Wilksch <58488209+moritzwilksch@users.noreply.github.com> 1795085707 +0000\ncommitter GitHub <noreply@github.com> 1795085707 +0000\n\nfeat(tui): modernize selection and key hint styling (#36)",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq/tWLCRC1aQ7uu5UhlAAAPk4QABoJreEMgu0QeFZj6ufi/jPu\nE16IqWL+/12PZc5KpH1Sd2oxrP1eSrp//bUB+VHM8EIWmbpGE+0jltjqC5/+WEhj\nGW6HVh5jwCKuA1xGwOmq0yG6Skvq5POlUg+1kbsz+4EOShB7GX6wH6lXnyNauXr/\noJel+PS+lnej3rbKH2yIXuhOJVDr2s9nJ1n4+aqA7+oeg+rDt4GAJ7YQ17RPQzxF\nWJDdL45x6mHxX9p6Ta6Pq0V6hPSD8fEyC2Wo1JlT9FZy6fRv2+NxJ0O131gH4C9+\nmS+4zioU1rpMTsuK8HdBOAvciiclyz+gHfBPM658aOwuNbo5aG7m+YTUM/rooNra\nQPKE+68B6a9I3m+BX+6JswIS1cqS0tttM64fENWySzUbOH6Mw7tXxrfuGewnGLr4\nWgi+J+sO4WhMKCQrArPDDQR51zXAMsC3Sa/DAgcd4P9mu6zvbJeh1ka+u6bVpK6S\nhcANKs1R+fQnB8e50WUkRzzmNoJ0KYWnC5FoIu697L2Z0ReBYk3JF72NYDz+I53s\nf8h4oPcjoMAf/as6C8HhLmqNNkj5Tqx4hWYpZ2zW9O0wGoliZI5owQ6Rd3RQxzFF\nejh2zSF0jFV91g0QzRZF4io0ODtrXWgRFdT2OAc+05U12BAx9oH4r5BJMWuc5jXp\nOlzASeZSiJMM1q0GwS1+\n=FhA3\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-19T10:55:08Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/glattziehen/lazyfwd/commit/232f751a80e889247a0e335c87ebaa40c5385159",
+      "node_id": "C_kwDOVwZiudoAKDIzMmY3NTFhODBlODg5MjQ3YTBlMzM1Yzg3ZWJhYTQwYzUzODUxNTk",
+      "parents": [
+        {
+          "html_url": "https://github.com/glattziehen/lazyfwd/commit/4b520c1836cb2775cecbdc1b9f38a861e61e67a4",
+          "sha": "4b520c1836cb2775cecbdc1b9f38a861e61e67a4",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/4b520c1836cb2775cecbdc1b9f38a861e61e67a4"
+        }
+      ],
+      "sha": "232f751a80e889247a0e335c87ebaa40c5385159",
+      "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/232f751a80e889247a0e335c87ebaa40c5385159"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/29506042?v=4",
+        "events_url": "https://api.github.com/users/pavelzw/events{/privacy}",
+        "followers_url": "https://api.github.com/users/pavelzw/followers",
+        "following_url": "https://api.github.com/users/pavelzw/following{/other_user}",
+        "gists_url": "https://api.github.com/users/pavelzw/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/pavelzw",
+        "id": 29506042,
+        "login": "pavelzw",
+        "node_id": "MDQ6VXNlcjI5NTA2MDQy",
+        "organizations_url": "https://api.github.com/users/pavelzw/orgs",
+        "received_events_url": "https://api.github.com/users/pavelzw/received_events",
+        "repos_url": "https://api.github.com/users/pavelzw/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/pavelzw/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/pavelzw/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/pavelzw",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/4b520c1836cb2775cecbdc1b9f38a861e61e67a4/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-17T16:07:51Z",
+          "email": "pavelzw@gmail.com",
+          "name": "Pavel Zwerschke"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-17T16:07:51Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "chore(dev): Add codeowners (#35)",
+        "tree": {
+          "sha": "132fc2bffb00ebed47a035013c260caf291fe1f4",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/trees/132fc2bffb00ebed47a035013c260caf291fe1f4"
+        },
+        "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/commits/4b520c1836cb2775cecbdc1b9f38a861e61e67a4",
+        "verification": {
+          "payload": "tree 132fc2bffb00ebed47a035013c260caf291fe1f4\nparent 888d9771b600c4b223eb06ca257d943555240ce2\nauthor Pavel Zwerschke <pavelzw@gmail.com> 1794931671 +0100\ncommitter GitHub <noreply@github.com> 1794931671 +0100\n\nchore(dev): Add codeowners (#35)",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq/HvXCRC1aQ7uu5UhlAAAg9IQAHPRfn8pLqFNU5MsmLqpsIPI\nZQeaEDXwD2rIF550GvuKQBCh980kaO+0Yg26jqcLV9I4onn4k/d/hP7cSNh0fyia\ndL0fyJ5NWnEgKyOdc3h3y8d5TY10+oligEASG9euDv6L5Vuc2I8g0wiGTIkm/dbb\ncZrYykPhFGUnS075ZldW0oKvDyD1FFf1SZeSW/Gz5wFtNLcD/XTlV4IxXaCjRRjj\nRsJkC5lM6l87Qlr3Fj20qt2eTOutWmbhQ9UzccXwwNpYR1OK8NpgqNYwluPuvgEZ\nr7nBg0R0T52rPmGhZerkbvR7PqB5FTHEkKR/2wgTHb/n5mEKA3n6m1Y7AXpN4nvw\nJvSuhm2YFWaLVg2KtGQiDn6KNmaDWfWnNuU68zoCv47pMhS5N28Gc15mT0Ss5w7N\nhmNH+B8WVPvo2xkCNKRN8pwdCZ3QG+zTyBW4wc5hP5920/rByvdwiTDKdsfFLFZa\nOGsRjYhk4FFbqAengS2pLD+PFgvY3Kdwxg0a8vv5447vqVWSAHAIJfmx+QtKTrJT\nRzMBaRgPsDGRz8M60XPpfbG/sNMPkK8tiuWoLds624P6gv4PxsHwx2EE6HvnnAjk\nB8V4WpxFTESWNIYH13UYw7Ocx3Yrpgb9BDD/rnaLzTJcTWYVnMSp2Xut6bu2QwnD\nWlo0p5xhFFfcuEp/5ST8\n=YOWB\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-17T16:07:51Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/glattziehen/lazyfwd/commit/4b520c1836cb2775cecbdc1b9f38a861e61e67a4",
+      "node_id": "C_kwDOVwZiudoAKDRiNTIwYzE4MzZjYjI3NzVjZWNiZGMxYjlmMzhhODYxZTYxZTY3YTQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/glattziehen/lazyfwd/commit/888d9771b600c4b223eb06ca257d943555240ce2",
+          "sha": "888d9771b600c4b223eb06ca257d943555240ce2",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/888d9771b600c4b223eb06ca257d943555240ce2"
+        }
+      ],
+      "sha": "4b520c1836cb2775cecbdc1b9f38a861e61e67a4",
+      "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/4b520c1836cb2775cecbdc1b9f38a861e61e67a4"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/29506042?v=4",
+        "events_url": "https://api.github.com/users/pavelzw/events{/privacy}",
+        "followers_url": "https://api.github.com/users/pavelzw/followers",
+        "following_url": "https://api.github.com/users/pavelzw/following{/other_user}",
+        "gists_url": "https://api.github.com/users/pavelzw/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/pavelzw",
+        "id": 29506042,
+        "login": "pavelzw",
+        "node_id": "MDQ6VXNlcjI5NTA2MDQy",
+        "organizations_url": "https://api.github.com/users/pavelzw/orgs",
+        "received_events_url": "https://api.github.com/users/pavelzw/received_events",
+        "repos_url": "https://api.github.com/users/pavelzw/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/pavelzw/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/pavelzw/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/pavelzw",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/888d9771b600c4b223eb06ca257d943555240ce2/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-17T16:07:37Z",
+          "email": "pavelzw@gmail.com",
+          "name": "Pavel Zwerschke"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-17T16:07:37Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "docs: record the demo as MP4 next to the GIF and on macOS (#34)",
+        "tree": {
+          "sha": "05e8e0b290c303a5ecd7a84a7d123a5e89afe62b",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/trees/05e8e0b290c303a5ecd7a84a7d123a5e89afe62b"
+        },
+        "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/commits/888d9771b600c4b223eb06ca257d943555240ce2",
+        "verification": {
+          "payload": "tree 05e8e0b290c303a5ecd7a84a7d123a5e89afe62b\nparent e1a8c77e935f419cba9a4d0fc019b723b35e58ef\nauthor Pavel Zwerschke <pavelzw@gmail.com> 1794931657 +0100\ncommitter GitHub <noreply@github.com> 1794931657 +0100\n\ndocs: record the demo as MP4 next to the GIF and on macOS (#34)",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq/HvJCRC1aQ7uu5UhlAAAXXkQAKbvW724nVpnUKU/Q7BHlvTS\n/hkY5gqB/jGYBi4jiHd42EqeZMLvylQHfA0/rbqIDXWl32nc6+8VW/GEQnkLOpZZ\nRQiZ9jss2quM8PbdaWZge5GEqTiosxbQvC5jOyoRl3WsjsXinq2ojoKWLox/kAVk\nvSZ24mjicjoD6vc1PMvr2jU2HpXjd1MiBpCxEu1haRoW2yKuow6x27VzDCs/5p6H\n1f7Em0al3tFmS6eJtC5PIbIXrI4TjhW23MCx0vEKdhPbkTMaVxL1RXEblbQfQioh\nOYoATUPfkR5tMth7JP3VaecbdVb2PMfWBnBGBOf6+3slWCS7+4NbHK40HJ4rzvvp\nS4nZ8vO9U6nTCE6ulLrNM4KOl9zVTiwlGXTtIcAv9MkgTg3eSLqoZqpgp3Lwg4i/\nEQANvP0//fSjLfWDjsWRh3zy9S9UWyL8t0epaFPGdXBOIsasi9CuIbYF4HpWgTWt\nGvdHd9mLJUdSGFwDDgjEHnmZy14RYwLTg9LkXXfW8ty2yAPKQjP6Hxvp056irS2v\no8ulrKApPgcuGnU6p+TY1TPDq92W3pYV3n1x24jgYBGQRhHNm/iFYeNooL8JIF/m\nQ82JpPLuJCjrkRh/6t4yMoWs7tfOfAgoej/iUzi3TOXoYuLOzeAuIyLkMGUS28dF\ny00j/2z9hqL+EtJvbhB9\n=Fu6c\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-17T16:07:38Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/glattziehen/lazyfwd/commit/888d9771b600c4b223eb06ca257d943555240ce2",
+      "node_id": "C_kwDOVwZiudoAKDg4OGQ5NzcxYjYwMGM0YjIyM2ViMDZjYTI1N2Q5NDM1NTUyNDBjZTI",
+      "parents": [
+        {
+          "html_url": "https://github.com/glattziehen/lazyfwd/commit/e1a8c77e935f419cba9a4d0fc019b723b35e58ef",
+          "sha": "e1a8c77e935f419cba9a4d0fc019b723b35e58ef",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/e1a8c77e935f419cba9a4d0fc019b723b35e58ef"
+        }
+      ],
+      "sha": "888d9771b600c4b223eb06ca257d943555240ce2",
+      "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/888d9771b600c4b223eb06ca257d943555240ce2"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58488209?v=4",
+        "events_url": "https://api.github.com/users/moritzwilksch/events{/privacy}",
+        "followers_url": "https://api.github.com/users/moritzwilksch/followers",
+        "following_url": "https://api.github.com/users/moritzwilksch/following{/other_user}",
+        "gists_url": "https://api.github.com/users/moritzwilksch/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/moritzwilksch",
+        "id": 58488209,
+        "login": "moritzwilksch",
+        "node_id": "MDQ6VXNlcjU4NDg4MjA5",
+        "organizations_url": "https://api.github.com/users/moritzwilksch/orgs",
+        "received_events_url": "https://api.github.com/users/moritzwilksch/received_events",
+        "repos_url": "https://api.github.com/users/moritzwilksch/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/moritzwilksch/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/moritzwilksch/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/moritzwilksch",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/e1a8c77e935f419cba9a4d0fc019b723b35e58ef/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-17T14:07:35Z",
+          "email": "58488209+moritzwilksch@users.noreply.github.com",
+          "name": "Moritz Wilksch"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-17T14:07:35Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "docs: replace the README screenshot with a recorded demo GIF (#33)",
+        "tree": {
+          "sha": "4ab789c0bce79d9841e9e48e46b0ac859a9c730c",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/trees/4ab789c0bce79d9841e9e48e46b0ac859a9c730c"
+        },
+        "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/commits/e1a8c77e935f419cba9a4d0fc019b723b35e58ef",
+        "verification": {
+          "payload": "tree 4ab789c0bce79d9841e9e48e46b0ac859a9c730c\nparent 9d9948d8809a395db6d6b6cff53cfb2b193ed7dd\nauthor Moritz Wilksch <58488209+moritzwilksch@users.noreply.github.com> 1794924455 +0100\ncommitter GitHub <noreply@github.com> 1794924455 +0100\n\ndocs: replace the README screenshot with a recorded demo GIF (#33)",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq/F+nCRC1aQ7uu5UhlAAAJ8UQAICBbnt/H/3h1eCa4GvLa2nf\n7C3TU/GOaHDUXWhfJYoCdoMOJBs0lElutMUhVBDnQM/fSEkpQgDsh/NhHWjOekcX\nl6g0kiwso/d2EAVw4vCGg1duylLahNCFGHLybdF7ZTgeBDwrQmtJX2f3Yk2CG3ve\n5gmhlZB5PKXDS6SzoiCF0FcUSpbIMKNljFTnqM0Sv+geECB773Jg5kDecGI72cs/\nmyz5s52klveqgXR71SWyOYgbnhd7hmSJXxBrSpuHqYaPpqiycZUKRxkDumUxSBHl\nTOMFtq0XnZaWZXB/82hqYKx1N4ZCKkTVcMVaZOCtkUrEvkYc4A8jBYypQWYjsxGA\nciqDFSx3WiaPF5/3TCMOF8tM5uDXIs6TRxZgE3kS2OvpsJl3l/wiHuUOrVnysovT\nY6QgKPTN3d+YbJY6+bMS6AQKdkVdg3D8NN5TM6kGbJM3qLrNkKH3UXsSN5qxfM//\n++Z1Q+b6XbgjCUCA+GJWRaerDMOToB5MH8vGnL+UHDYqeYH5JHmhnskz4bCzxXhL\nOP8TRW4HDZm2JvT2fmgz155Mnl3S+AJ2EA2Do4bCMQwm+4SoVqRDQLAozeFl7Eh0\nGLDKiKxpqz8LwdTjRngvNEgmB6++w0zwadqZUfZlNtNiIp5X+YJbwJvn8X9nkoaT\nClCYybLu9LKvIrEANQ10\n=IF/P\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-17T14:07:36Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/glattziehen/lazyfwd/commit/e1a8c77e935f419cba9a4d0fc019b723b35e58ef",
+      "node_id": "C_kwDOVwZiudoAKGUxYThjNzdlOTM1ZjQxOWNiYTlhNGQwZmMwMTliNzIzYjM1ZTU4ZWY",
+      "parents": [
+        {
+          "html_url": "https://github.com/glattziehen/lazyfwd/commit/9d9948d8809a395db6d6b6cff53cfb2b193ed7dd",
+          "sha": "9d9948d8809a395db6d6b6cff53cfb2b193ed7dd",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/9d9948d8809a395db6d6b6cff53cfb2b193ed7dd"
+        }
+      ],
+      "sha": "e1a8c77e935f419cba9a4d0fc019b723b35e58ef",
+      "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/e1a8c77e935f419cba9a4d0fc019b723b35e58ef"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/29506042?v=4",
+        "events_url": "https://api.github.com/users/pavelzw/events{/privacy}",
+        "followers_url": "https://api.github.com/users/pavelzw/followers",
+        "following_url": "https://api.github.com/users/pavelzw/following{/other_user}",
+        "gists_url": "https://api.github.com/users/pavelzw/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/pavelzw",
+        "id": 29506042,
+        "login": "pavelzw",
+        "node_id": "MDQ6VXNlcjI5NTA2MDQy",
+        "organizations_url": "https://api.github.com/users/pavelzw/orgs",
+        "received_events_url": "https://api.github.com/users/pavelzw/received_events",
+        "repos_url": "https://api.github.com/users/pavelzw/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/pavelzw/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/pavelzw/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/pavelzw",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/9d9948d8809a395db6d6b6cff53cfb2b193ed7dd/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-17T12:56:32Z",
+          "email": "pavelzw@gmail.com",
+          "name": "Pavel Zwerschke"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-17T12:56:32Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "fix(release): publish the changelog as release notes and ship third-party licenses (#30)",
+        "tree": {
+          "sha": "5cd97eb235ed4569706ec4a8c5210b7c59219a8d",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/trees/5cd97eb235ed4569706ec4a8c5210b7c59219a8d"
+        },
+        "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/commits/9d9948d8809a395db6d6b6cff53cfb2b193ed7dd",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/glattziehen/lazyfwd/commit/9d9948d8809a395db6d6b6cff53cfb2b193ed7dd",
+      "node_id": "C_kwDOVwZiudoAKDlkOTk0OGQ4ODA5YTM5NWRiNmQ2YjZjZmY1M2NmYjJiMTkzZWQ3ZGQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/glattziehen/lazyfwd/commit/232aec19a70b7ad884474f86791bd1544f0a40dc",
+          "sha": "232aec19a70b7ad884474f86791bd1544f0a40dc",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/232aec19a70b7ad884474f86791bd1544f0a40dc"
+        }
+      ],
+      "sha": "9d9948d8809a395db6d6b6cff53cfb2b193ed7dd",
+      "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/9d9948d8809a395db6d6b6cff53cfb2b193ed7dd"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/29506042?v=4",
+        "events_url": "https://api.github.com/users/pavelzw/events{/privacy}",
+        "followers_url": "https://api.github.com/users/pavelzw/followers",
+        "following_url": "https://api.github.com/users/pavelzw/following{/other_user}",
+        "gists_url": "https://api.github.com/users/pavelzw/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/pavelzw",
+        "id": 29506042,
+        "login": "pavelzw",
+        "node_id": "MDQ6VXNlcjI5NTA2MDQy",
+        "organizations_url": "https://api.github.com/users/pavelzw/orgs",
+        "received_events_url": "https://api.github.com/users/pavelzw/received_events",
+        "repos_url": "https://api.github.com/users/pavelzw/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/pavelzw/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/pavelzw/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/pavelzw",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/232aec19a70b7ad884474f86791bd1544f0a40dc/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-17T10:12:46Z",
+          "email": "pavelzw@gmail.com",
+          "name": "Pavel Zwerschke"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-17T10:12:46Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "refactor: hard-code the version as a constant instead of embedding VERSION (#29)",
+        "tree": {
+          "sha": "235f5a372cd1b54cf1f3b044939d134fac818746",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/trees/235f5a372cd1b54cf1f3b044939d134fac818746"
+        },
+        "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/commits/232aec19a70b7ad884474f86791bd1544f0a40dc",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/glattziehen/lazyfwd/commit/232aec19a70b7ad884474f86791bd1544f0a40dc",
+      "node_id": "C_kwDOVwZiudoAKDIzMmFlYzE5YTcwYjdhZDg4NDQ3NGY4Njc5MWJkMTU0NGYwYTQwZGM",
+      "parents": [
+        {
+          "html_url": "https://github.com/glattziehen/lazyfwd/commit/3e68ccb2071d014b2c75ebc72eae6d4f0a06fcf4",
+          "sha": "3e68ccb2071d014b2c75ebc72eae6d4f0a06fcf4",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/3e68ccb2071d014b2c75ebc72eae6d4f0a06fcf4"
+        }
+      ],
+      "sha": "232aec19a70b7ad884474f86791bd1544f0a40dc",
+      "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/232aec19a70b7ad884474f86791bd1544f0a40dc"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58488209?v=4",
+        "events_url": "https://api.github.com/users/moritzwilksch/events{/privacy}",
+        "followers_url": "https://api.github.com/users/moritzwilksch/followers",
+        "following_url": "https://api.github.com/users/moritzwilksch/following{/other_user}",
+        "gists_url": "https://api.github.com/users/moritzwilksch/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/moritzwilksch",
+        "id": 58488209,
+        "login": "moritzwilksch",
+        "node_id": "MDQ6VXNlcjU4NDg4MjA5",
+        "organizations_url": "https://api.github.com/users/moritzwilksch/orgs",
+        "received_events_url": "https://api.github.com/users/moritzwilksch/received_events",
+        "repos_url": "https://api.github.com/users/moritzwilksch/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/moritzwilksch/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/moritzwilksch/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/moritzwilksch",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/3e68ccb2071d014b2c75ebc72eae6d4f0a06fcf4/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-16T19:32:14Z",
+          "email": "58488209+moritzwilksch@users.noreply.github.com",
+          "name": "Moritz Wilksch"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-16T19:32:14Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "feat: run forwards on Windows (#28)",
+        "tree": {
+          "sha": "bc33af473313dd87f1119482d6662192ae8d9e31",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/trees/bc33af473313dd87f1119482d6662192ae8d9e31"
+        },
+        "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/commits/3e68ccb2071d014b2c75ebc72eae6d4f0a06fcf4",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/glattziehen/lazyfwd/commit/3e68ccb2071d014b2c75ebc72eae6d4f0a06fcf4",
+      "node_id": "C_kwDOVwZiudoAKDNlNjhjY2IyMDcxZDAxNGIyYzc1ZWJjNzJlYWU2ZDRmMGEwNmZjZjQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/glattziehen/lazyfwd/commit/f2ba1908387962f95b5bf0a796f7f7749bdb8720",
+          "sha": "f2ba1908387962f95b5bf0a796f7f7749bdb8720",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/f2ba1908387962f95b5bf0a796f7f7749bdb8720"
+        }
+      ],
+      "sha": "3e68ccb2071d014b2c75ebc72eae6d4f0a06fcf4",
+      "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/3e68ccb2071d014b2c75ebc72eae6d4f0a06fcf4"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58488209?v=4",
+        "events_url": "https://api.github.com/users/moritzwilksch/events{/privacy}",
+        "followers_url": "https://api.github.com/users/moritzwilksch/followers",
+        "following_url": "https://api.github.com/users/moritzwilksch/following{/other_user}",
+        "gists_url": "https://api.github.com/users/moritzwilksch/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/moritzwilksch",
+        "id": 58488209,
+        "login": "moritzwilksch",
+        "node_id": "MDQ6VXNlcjU4NDg4MjA5",
+        "organizations_url": "https://api.github.com/users/moritzwilksch/orgs",
+        "received_events_url": "https://api.github.com/users/moritzwilksch/received_events",
+        "repos_url": "https://api.github.com/users/moritzwilksch/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/moritzwilksch/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/moritzwilksch/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/moritzwilksch",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/f2ba1908387962f95b5bf0a796f7f7749bdb8720/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-16T18:34:31Z",
+          "email": "58488209+moritzwilksch@users.noreply.github.com",
+          "name": "Moritz Wilksch"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-16T18:34:31Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "feat: build and test on Windows (#27)",
+        "tree": {
+          "sha": "ed45f4af06d6c9eb16dab02dc4dae4fc0cfce11e",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/trees/ed45f4af06d6c9eb16dab02dc4dae4fc0cfce11e"
+        },
+        "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/commits/f2ba1908387962f95b5bf0a796f7f7749bdb8720",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/glattziehen/lazyfwd/commit/f2ba1908387962f95b5bf0a796f7f7749bdb8720",
+      "node_id": "C_kwDOVwZiudoAKGYyYmExOTA4Mzg3OTYyZjk1YjViZjBhNzk2ZjdmNzc0OWJkYjg3MjA",
+      "parents": [
+        {
+          "html_url": "https://github.com/glattziehen/lazyfwd/commit/f7b30e951b23a16c6f39afda582ddb04cb983058",
+          "sha": "f7b30e951b23a16c6f39afda582ddb04cb983058",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/f7b30e951b23a16c6f39afda582ddb04cb983058"
+        }
+      ],
+      "sha": "f2ba1908387962f95b5bf0a796f7f7749bdb8720",
+      "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/f2ba1908387962f95b5bf0a796f7f7749bdb8720"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58488209?v=4",
+        "events_url": "https://api.github.com/users/moritzwilksch/events{/privacy}",
+        "followers_url": "https://api.github.com/users/moritzwilksch/followers",
+        "following_url": "https://api.github.com/users/moritzwilksch/following{/other_user}",
+        "gists_url": "https://api.github.com/users/moritzwilksch/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/moritzwilksch",
+        "id": 58488209,
+        "login": "moritzwilksch",
+        "node_id": "MDQ6VXNlcjU4NDg4MjA5",
+        "organizations_url": "https://api.github.com/users/moritzwilksch/orgs",
+        "received_events_url": "https://api.github.com/users/moritzwilksch/received_events",
+        "repos_url": "https://api.github.com/users/moritzwilksch/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/moritzwilksch/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/moritzwilksch/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/moritzwilksch",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/f7b30e951b23a16c6f39afda582ddb04cb983058/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-16T18:23:59Z",
+          "email": "58488209+moritzwilksch@users.noreply.github.com",
+          "name": "Moritz Wilksch"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-16T18:23:59Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "feat(cli): manage hosts, forwards, and listening ports from the command line, with a headless serve (#25)",
+        "tree": {
+          "sha": "284fc8c0f99fbbe1c0e36592b5b0dc18c2cba1b5",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/trees/284fc8c0f99fbbe1c0e36592b5b0dc18c2cba1b5"
+        },
+        "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/commits/f7b30e951b23a16c6f39afda582ddb04cb983058",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/glattziehen/lazyfwd/commit/f7b30e951b23a16c6f39afda582ddb04cb983058",
+      "node_id": "C_kwDOVwZiudoAKGY3YjMwZTk1MWIyM2ExNmM2ZjM5YWZkYTU4MmRkYjA0Y2I5ODMwNTg",
+      "parents": [
+        {
+          "html_url": "https://github.com/glattziehen/lazyfwd/commit/ca2592ab1a6bb0aee617d8d46a92c8085bc5b2c6",
+          "sha": "ca2592ab1a6bb0aee617d8d46a92c8085bc5b2c6",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/ca2592ab1a6bb0aee617d8d46a92c8085bc5b2c6"
+        }
+      ],
+      "sha": "f7b30e951b23a16c6f39afda582ddb04cb983058",
+      "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/f7b30e951b23a16c6f39afda582ddb04cb983058"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/in/801323?v=4",
+        "events_url": "https://api.github.com/users/octo-sts%5Bbot%5D/events{/privacy}",
+        "followers_url": "https://api.github.com/users/octo-sts%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/octo-sts%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/octo-sts%5Bbot%5D/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/apps/octo-sts",
+        "id": 157150467,
+        "login": "octo-sts[bot]",
+        "node_id": "BOT_kgDOCV3tAw",
+        "organizations_url": "https://api.github.com/users/octo-sts%5Bbot%5D/orgs",
+        "received_events_url": "https://api.github.com/users/octo-sts%5Bbot%5D/received_events",
+        "repos_url": "https://api.github.com/users/octo-sts%5Bbot%5D/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/octo-sts%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/octo-sts%5Bbot%5D/subscriptions",
+        "type": "Bot",
+        "url": "https://api.github.com/users/octo-sts%5Bbot%5D",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/ca2592ab1a6bb0aee617d8d46a92c8085bc5b2c6/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-16T18:07:23Z",
+          "email": "157150467+octo-sts[bot]@users.noreply.github.com",
+          "name": "octo-sts[bot]"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-16T18:07:23Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "chore: release 0.1.0 (#23)\n\nCo-authored-by: octo-sts[bot] <157150467+octo-sts[bot]@users.noreply.github.com>",
+        "tree": {
+          "sha": "6f2214da2b55141cdd56b1c2532bab43642e905f",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/trees/6f2214da2b55141cdd56b1c2532bab43642e905f"
+        },
+        "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/commits/ca2592ab1a6bb0aee617d8d46a92c8085bc5b2c6",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/glattziehen/lazyfwd/commit/ca2592ab1a6bb0aee617d8d46a92c8085bc5b2c6",
+      "node_id": "C_kwDOVwZiudoAKGNhMjU5MmFiMWE2YmIwYWVlNjE3ZDhkNDZhOTJjODA4NWJjNWIyYzY",
+      "parents": [
+        {
+          "html_url": "https://github.com/glattziehen/lazyfwd/commit/ec9853e47c5edb885b195ff54aad5c6ddb944718",
+          "sha": "ec9853e47c5edb885b195ff54aad5c6ddb944718",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/ec9853e47c5edb885b195ff54aad5c6ddb944718"
+        }
+      ],
+      "sha": "ca2592ab1a6bb0aee617d8d46a92c8085bc5b2c6",
+      "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/ca2592ab1a6bb0aee617d8d46a92c8085bc5b2c6"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58488209?v=4",
+        "events_url": "https://api.github.com/users/moritzwilksch/events{/privacy}",
+        "followers_url": "https://api.github.com/users/moritzwilksch/followers",
+        "following_url": "https://api.github.com/users/moritzwilksch/following{/other_user}",
+        "gists_url": "https://api.github.com/users/moritzwilksch/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/moritzwilksch",
+        "id": 58488209,
+        "login": "moritzwilksch",
+        "node_id": "MDQ6VXNlcjU4NDg4MjA5",
+        "organizations_url": "https://api.github.com/users/moritzwilksch/orgs",
+        "received_events_url": "https://api.github.com/users/moritzwilksch/received_events",
+        "repos_url": "https://api.github.com/users/moritzwilksch/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/moritzwilksch/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/moritzwilksch/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/moritzwilksch",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/ec9853e47c5edb885b195ff54aad5c6ddb944718/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-16T17:30:57Z",
+          "email": "58488209+moritzwilksch@users.noreply.github.com",
+          "name": "Moritz Wilksch"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-16T17:30:57Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "fix: print a plain semantic version from VERSION (#24)",
+        "tree": {
+          "sha": "e8813206789b3ca709c158daac16602934d3eb1a",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/trees/e8813206789b3ca709c158daac16602934d3eb1a"
+        },
+        "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/commits/ec9853e47c5edb885b195ff54aad5c6ddb944718",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/glattziehen/lazyfwd/commit/ec9853e47c5edb885b195ff54aad5c6ddb944718",
+      "node_id": "C_kwDOVwZiudoAKGVjOTg1M2U0N2M1ZWRiODg1YjE5NWZmNTRhYWQ1YzZkZGI5NDQ3MTg",
+      "parents": [
+        {
+          "html_url": "https://github.com/glattziehen/lazyfwd/commit/6b51fc28d13833ca8bd920dabf8f011cb3a8e37b",
+          "sha": "6b51fc28d13833ca8bd920dabf8f011cb3a8e37b",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/6b51fc28d13833ca8bd920dabf8f011cb3a8e37b"
+        }
+      ],
+      "sha": "ec9853e47c5edb885b195ff54aad5c6ddb944718",
+      "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/ec9853e47c5edb885b195ff54aad5c6ddb944718"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58488209?v=4",
+        "events_url": "https://api.github.com/users/moritzwilksch/events{/privacy}",
+        "followers_url": "https://api.github.com/users/moritzwilksch/followers",
+        "following_url": "https://api.github.com/users/moritzwilksch/following{/other_user}",
+        "gists_url": "https://api.github.com/users/moritzwilksch/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/moritzwilksch",
+        "id": 58488209,
+        "login": "moritzwilksch",
+        "node_id": "MDQ6VXNlcjU4NDg4MjA5",
+        "organizations_url": "https://api.github.com/users/moritzwilksch/orgs",
+        "received_events_url": "https://api.github.com/users/moritzwilksch/received_events",
+        "repos_url": "https://api.github.com/users/moritzwilksch/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/moritzwilksch/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/moritzwilksch/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/moritzwilksch",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/6b51fc28d13833ca8bd920dabf8f011cb3a8e37b/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-16T17:17:10Z",
+          "email": "58488209+moritzwilksch@users.noreply.github.com",
+          "name": "Moritz Wilksch"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-16T17:17:10Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "feat(tui): ask before quitting, with Yes selected (#22)",
+        "tree": {
+          "sha": "d3348e9ecef144deb0b18a878c5f5b0214890a3a",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/trees/d3348e9ecef144deb0b18a878c5f5b0214890a3a"
+        },
+        "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/commits/6b51fc28d13833ca8bd920dabf8f011cb3a8e37b",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/glattziehen/lazyfwd/commit/6b51fc28d13833ca8bd920dabf8f011cb3a8e37b",
+      "node_id": "C_kwDOVwZiudoAKDZiNTFmYzI4ZDEzODMzY2E4YmQ5MjBkYWJmOGYwMTFjYjNhOGUzN2I",
+      "parents": [
+        {
+          "html_url": "https://github.com/glattziehen/lazyfwd/commit/b68d66a852e505a084392347d9b6c32be6453a15",
+          "sha": "b68d66a852e505a084392347d9b6c32be6453a15",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/b68d66a852e505a084392347d9b6c32be6453a15"
+        }
+      ],
+      "sha": "6b51fc28d13833ca8bd920dabf8f011cb3a8e37b",
+      "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/6b51fc28d13833ca8bd920dabf8f011cb3a8e37b"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/29506042?v=4",
+        "events_url": "https://api.github.com/users/pavelzw/events{/privacy}",
+        "followers_url": "https://api.github.com/users/pavelzw/followers",
+        "following_url": "https://api.github.com/users/pavelzw/following{/other_user}",
+        "gists_url": "https://api.github.com/users/pavelzw/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/pavelzw",
+        "id": 29506042,
+        "login": "pavelzw",
+        "node_id": "MDQ6VXNlcjI5NTA2MDQy",
+        "organizations_url": "https://api.github.com/users/pavelzw/orgs",
+        "received_events_url": "https://api.github.com/users/pavelzw/received_events",
+        "repos_url": "https://api.github.com/users/pavelzw/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/pavelzw/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/pavelzw/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/pavelzw",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/b68d66a852e505a084392347d9b6c32be6453a15/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-16T17:05:00Z",
+          "email": "pavelzw@gmail.com",
+          "name": "Pavel Zwerschke"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-16T17:05:00Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "fix: trust release tokens from glattziehen/lazyfwd (#21)",
+        "tree": {
+          "sha": "3661425d1a21cec2b6ff4b5bbc6f28d524673b65",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/trees/3661425d1a21cec2b6ff4b5bbc6f28d524673b65"
+        },
+        "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/commits/b68d66a852e505a084392347d9b6c32be6453a15",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/glattziehen/lazyfwd/commit/b68d66a852e505a084392347d9b6c32be6453a15",
+      "node_id": "C_kwDOVwZiudoAKGI2OGQ2NmE4NTJlNTA1YTA4NDM5MjM0N2Q5YjZjMzJiZTY0NTNhMTU",
+      "parents": [
+        {
+          "html_url": "https://github.com/glattziehen/lazyfwd/commit/f43e037f73b0f5f396a1144056d19250ae65e5f7",
+          "sha": "f43e037f73b0f5f396a1144056d19250ae65e5f7",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/f43e037f73b0f5f396a1144056d19250ae65e5f7"
+        }
+      ],
+      "sha": "b68d66a852e505a084392347d9b6c32be6453a15",
+      "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/b68d66a852e505a084392347d9b6c32be6453a15"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58488209?v=4",
+        "events_url": "https://api.github.com/users/moritzwilksch/events{/privacy}",
+        "followers_url": "https://api.github.com/users/moritzwilksch/followers",
+        "following_url": "https://api.github.com/users/moritzwilksch/following{/other_user}",
+        "gists_url": "https://api.github.com/users/moritzwilksch/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/moritzwilksch",
+        "id": 58488209,
+        "login": "moritzwilksch",
+        "node_id": "MDQ6VXNlcjU4NDg4MjA5",
+        "organizations_url": "https://api.github.com/users/moritzwilksch/orgs",
+        "received_events_url": "https://api.github.com/users/moritzwilksch/received_events",
+        "repos_url": "https://api.github.com/users/moritzwilksch/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/moritzwilksch/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/moritzwilksch/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/moritzwilksch",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/f43e037f73b0f5f396a1144056d19250ae65e5f7/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-16T17:02:30Z",
+          "email": "58488209+moritzwilksch@users.noreply.github.com",
+          "name": "Moritz Wilksch"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-16T17:02:30Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "feat(tui): move the Live panel to the bottom as [4] (#20)",
+        "tree": {
+          "sha": "308f2f8fb5a0c3a7b74475eceed437995e18ee40",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/trees/308f2f8fb5a0c3a7b74475eceed437995e18ee40"
+        },
+        "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/commits/f43e037f73b0f5f396a1144056d19250ae65e5f7",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/glattziehen/lazyfwd/commit/f43e037f73b0f5f396a1144056d19250ae65e5f7",
+      "node_id": "C_kwDOVwZiudoAKGY0M2UwMzdmNzNiMGY1ZjM5NmExMTQ0MDU2ZDE5MjUwYWU2NWU1Zjc",
+      "parents": [
+        {
+          "html_url": "https://github.com/glattziehen/lazyfwd/commit/0929171a923127ddb6e05bfab966c306c4dc5659",
+          "sha": "0929171a923127ddb6e05bfab966c306c4dc5659",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/0929171a923127ddb6e05bfab966c306c4dc5659"
+        }
+      ],
+      "sha": "f43e037f73b0f5f396a1144056d19250ae65e5f7",
+      "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/f43e037f73b0f5f396a1144056d19250ae65e5f7"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58488209?v=4",
+        "events_url": "https://api.github.com/users/moritzwilksch/events{/privacy}",
+        "followers_url": "https://api.github.com/users/moritzwilksch/followers",
+        "following_url": "https://api.github.com/users/moritzwilksch/following{/other_user}",
+        "gists_url": "https://api.github.com/users/moritzwilksch/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/moritzwilksch",
+        "id": 58488209,
+        "login": "moritzwilksch",
+        "node_id": "MDQ6VXNlcjU4NDg4MjA5",
+        "organizations_url": "https://api.github.com/users/moritzwilksch/orgs",
+        "received_events_url": "https://api.github.com/users/moritzwilksch/received_events",
+        "repos_url": "https://api.github.com/users/moritzwilksch/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/moritzwilksch/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/moritzwilksch/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/moritzwilksch",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/0929171a923127ddb6e05bfab966c306c4dc5659/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-16T16:58:42Z",
+          "email": "58488209+moritzwilksch@users.noreply.github.com",
+          "name": "Moritz Wilksch"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-16T16:58:42Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "feat(tui): show a socket path as a listening end in the add-forward forms (#19)\n\nThe listening-end hints read only \"auto: ...\", so nothing showed that\nthis end can be a unix socket too. Both now read \"8080 or /tmp/app.sock;\nempty: <rule>\". The fields grow from 40 to 42 columns so the remote hint\nis not cut.",
+        "tree": {
+          "sha": "f5a8a8a5d41e35a25dee09718d11487223341d44",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/trees/f5a8a8a5d41e35a25dee09718d11487223341d44"
+        },
+        "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/commits/0929171a923127ddb6e05bfab966c306c4dc5659",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/glattziehen/lazyfwd/commit/0929171a923127ddb6e05bfab966c306c4dc5659",
+      "node_id": "C_kwDOVwZiudoAKDA5MjkxNzFhOTIzMTI3ZGRiNmUwNWJmYWI5NjZjMzA2YzRkYzU2NTk",
+      "parents": [
+        {
+          "html_url": "https://github.com/glattziehen/lazyfwd/commit/866290642c9af4ef1b5e131259e98362c57c19f4",
+          "sha": "866290642c9af4ef1b5e131259e98362c57c19f4",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/866290642c9af4ef1b5e131259e98362c57c19f4"
+        }
+      ],
+      "sha": "0929171a923127ddb6e05bfab966c306c4dc5659",
+      "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/0929171a923127ddb6e05bfab966c306c4dc5659"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58488209?v=4",
+        "events_url": "https://api.github.com/users/moritzwilksch/events{/privacy}",
+        "followers_url": "https://api.github.com/users/moritzwilksch/followers",
+        "following_url": "https://api.github.com/users/moritzwilksch/following{/other_user}",
+        "gists_url": "https://api.github.com/users/moritzwilksch/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/moritzwilksch",
+        "id": 58488209,
+        "login": "moritzwilksch",
+        "node_id": "MDQ6VXNlcjU4NDg4MjA5",
+        "organizations_url": "https://api.github.com/users/moritzwilksch/orgs",
+        "received_events_url": "https://api.github.com/users/moritzwilksch/received_events",
+        "repos_url": "https://api.github.com/users/moritzwilksch/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/moritzwilksch/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/moritzwilksch/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/moritzwilksch",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/866290642c9af4ef1b5e131259e98362c57c19f4/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-16T16:56:58Z",
+          "email": "58488209+moritzwilksch@users.noreply.github.com",
+          "name": "Moritz Wilksch"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-16T16:56:58Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "docs: shorten README for new users (#18)\n\n* docs: shorten README for new users\n\n* docs: highlight forwarding features",
+        "tree": {
+          "sha": "49a2d5ee48c49c833e398a05ecb2907db2e3299b",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/trees/49a2d5ee48c49c833e398a05ecb2907db2e3299b"
+        },
+        "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/commits/866290642c9af4ef1b5e131259e98362c57c19f4",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/glattziehen/lazyfwd/commit/866290642c9af4ef1b5e131259e98362c57c19f4",
+      "node_id": "C_kwDOVwZiudoAKDg2NjI5MDY0MmM5YWY0ZWYxYjVlMTMxMjU5ZTk4MzYyYzU3YzE5ZjQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/glattziehen/lazyfwd/commit/a07b925f4285d69e363a6fedd84131669f54a953",
+          "sha": "a07b925f4285d69e363a6fedd84131669f54a953",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/a07b925f4285d69e363a6fedd84131669f54a953"
+        }
+      ],
+      "sha": "866290642c9af4ef1b5e131259e98362c57c19f4",
+      "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/866290642c9af4ef1b5e131259e98362c57c19f4"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58488209?v=4",
+        "events_url": "https://api.github.com/users/moritzwilksch/events{/privacy}",
+        "followers_url": "https://api.github.com/users/moritzwilksch/followers",
+        "following_url": "https://api.github.com/users/moritzwilksch/following{/other_user}",
+        "gists_url": "https://api.github.com/users/moritzwilksch/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/moritzwilksch",
+        "id": 58488209,
+        "login": "moritzwilksch",
+        "node_id": "MDQ6VXNlcjU4NDg4MjA5",
+        "organizations_url": "https://api.github.com/users/moritzwilksch/orgs",
+        "received_events_url": "https://api.github.com/users/moritzwilksch/received_events",
+        "repos_url": "https://api.github.com/users/moritzwilksch/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/moritzwilksch/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/moritzwilksch/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/moritzwilksch",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/a07b925f4285d69e363a6fedd84131669f54a953/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-16T16:53:41Z",
+          "email": "58488209+moritzwilksch@users.noreply.github.com",
+          "name": "Moritz Wilksch"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-16T16:53:41Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "fix(workspace): refuse a workspace.json whose forwards the forms could not make (#14)",
+        "tree": {
+          "sha": "9a924cb57b9c3bca963423a0eb1c2438cabb49d8",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/trees/9a924cb57b9c3bca963423a0eb1c2438cabb49d8"
+        },
+        "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/commits/a07b925f4285d69e363a6fedd84131669f54a953",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/glattziehen/lazyfwd/commit/a07b925f4285d69e363a6fedd84131669f54a953",
+      "node_id": "C_kwDOVwZiudoAKGEwN2I5MjVmNDI4NWQ2OWUzNjNhNmZlZGQ4NDEzMTY2OWY1NGE5NTM",
+      "parents": [
+        {
+          "html_url": "https://github.com/glattziehen/lazyfwd/commit/81163919253c132a37c35ec86c9d4f9a656169da",
+          "sha": "81163919253c132a37c35ec86c9d4f9a656169da",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/81163919253c132a37c35ec86c9d4f9a656169da"
+        }
+      ],
+      "sha": "a07b925f4285d69e363a6fedd84131669f54a953",
+      "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/a07b925f4285d69e363a6fedd84131669f54a953"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58488209?v=4",
+        "events_url": "https://api.github.com/users/moritzwilksch/events{/privacy}",
+        "followers_url": "https://api.github.com/users/moritzwilksch/followers",
+        "following_url": "https://api.github.com/users/moritzwilksch/following{/other_user}",
+        "gists_url": "https://api.github.com/users/moritzwilksch/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/moritzwilksch",
+        "id": 58488209,
+        "login": "moritzwilksch",
+        "node_id": "MDQ6VXNlcjU4NDg4MjA5",
+        "organizations_url": "https://api.github.com/users/moritzwilksch/orgs",
+        "received_events_url": "https://api.github.com/users/moritzwilksch/received_events",
+        "repos_url": "https://api.github.com/users/moritzwilksch/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/moritzwilksch/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/moritzwilksch/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/moritzwilksch",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/81163919253c132a37c35ec86c9d4f9a656169da/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-16T16:50:43Z",
+          "email": "58488209+moritzwilksch@users.noreply.github.com",
+          "name": "Moritz Wilksch"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-16T16:50:43Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "ci: lint and format with a lefthook pre-commit hook, also in CI (#16)\n\n* build: add lefthook, golangci-lint, and actionlint via pixi\n\nThe pre-commit hook formats staged Go files (gofumpt, goimports), runs\ngolangci-lint with fixes, go mod tidy, actionlint, and a trailing-whitespace\ncheck, and stages what it fixed. `pixi run lint` runs it over every file.\n\n* style: format with gofumpt\n\n* refactor: discard Close and Fprintf errors explicitly\n\nerrcheck flags them; none of these errors carries information the caller\ncan act on (lock files, read-only files, listeners, connections, a log, the\nterminal). No behaviour change.\n\n* ci: run the pre-commit hook over every file in a lint job",
+        "tree": {
+          "sha": "1465af2bcc73699c9b5b01e42cc1a052542a7013",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/trees/1465af2bcc73699c9b5b01e42cc1a052542a7013"
+        },
+        "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/commits/81163919253c132a37c35ec86c9d4f9a656169da",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/glattziehen/lazyfwd/commit/81163919253c132a37c35ec86c9d4f9a656169da",
+      "node_id": "C_kwDOVwZiudoAKDgxMTYzOTE5MjUzYzEzMmEzN2MzNWVjODZjOWQ0ZjlhNjU2MTY5ZGE",
+      "parents": [
+        {
+          "html_url": "https://github.com/glattziehen/lazyfwd/commit/46e31213d254c0c8117751647e4ae8e36bfc4876",
+          "sha": "46e31213d254c0c8117751647e4ae8e36bfc4876",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/46e31213d254c0c8117751647e4ae8e36bfc4876"
+        }
+      ],
+      "sha": "81163919253c132a37c35ec86c9d4f9a656169da",
+      "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/81163919253c132a37c35ec86c9d4f9a656169da"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58488209?v=4",
+        "events_url": "https://api.github.com/users/moritzwilksch/events{/privacy}",
+        "followers_url": "https://api.github.com/users/moritzwilksch/followers",
+        "following_url": "https://api.github.com/users/moritzwilksch/following{/other_user}",
+        "gists_url": "https://api.github.com/users/moritzwilksch/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/moritzwilksch",
+        "id": 58488209,
+        "login": "moritzwilksch",
+        "node_id": "MDQ6VXNlcjU4NDg4MjA5",
+        "organizations_url": "https://api.github.com/users/moritzwilksch/orgs",
+        "received_events_url": "https://api.github.com/users/moritzwilksch/received_events",
+        "repos_url": "https://api.github.com/users/moritzwilksch/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/moritzwilksch/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/moritzwilksch/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/moritzwilksch",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/46e31213d254c0c8117751647e4ae8e36bfc4876/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-16T16:28:05Z",
+          "email": "58488209+moritzwilksch@users.noreply.github.com",
+          "name": "Moritz Wilksch"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-16T16:28:05Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "fix: bugs found by fuzzing: hangs on stalled hosts, duplicate listening ends, refused edits, symlinked state, and more (#13)\n\n* fix(workspace): give each loaded forward its own id, so one delete removes one forward\n\n* fix(tui): keep a forward running when its edit is refused\n\n* fix(tunnel): bound every connect, never block key presses on a slow host\n\n* fix(tunnel): end a pending port listing's connect when lazyfwd quits\n\n* fix(tui): show a forward's failure reason without blaming ssh\n\n* fix(workspace): refuse `%` in socket paths, which ssh expands into another path\n\n* fix(tunnel): show what ssh printed before its log opened when a connect fails\n\n* fix(workspace): save through a symlinked workspace.json, keep its mode\n\n* fix(workspace): refuse a listening end that another forward already uses\n\n* fix(tui): move once per key when movement keys arrive together\n\n* fix(listeners): say when a host shows only your own ports, instead of an identical \"all\" list",
+        "tree": {
+          "sha": "8264255480f2743998f953e634f61dafbc52b541",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/trees/8264255480f2743998f953e634f61dafbc52b541"
+        },
+        "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/commits/46e31213d254c0c8117751647e4ae8e36bfc4876",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/glattziehen/lazyfwd/commit/46e31213d254c0c8117751647e4ae8e36bfc4876",
+      "node_id": "C_kwDOVwZiudoAKDQ2ZTMxMjEzZDI1NGMwYzgxMTc3NTE2NDdlNGFlOGUzNmJmYzQ4NzY",
+      "parents": [
+        {
+          "html_url": "https://github.com/glattziehen/lazyfwd/commit/1e5739eeaf5632d98de5aeb4de4584ab6667cd10",
+          "sha": "1e5739eeaf5632d98de5aeb4de4584ab6667cd10",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/1e5739eeaf5632d98de5aeb4de4584ab6667cd10"
+        }
+      ],
+      "sha": "46e31213d254c0c8117751647e4ae8e36bfc4876",
+      "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/46e31213d254c0c8117751647e4ae8e36bfc4876"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58488209?v=4",
+        "events_url": "https://api.github.com/users/moritzwilksch/events{/privacy}",
+        "followers_url": "https://api.github.com/users/moritzwilksch/followers",
+        "following_url": "https://api.github.com/users/moritzwilksch/following{/other_user}",
+        "gists_url": "https://api.github.com/users/moritzwilksch/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/moritzwilksch",
+        "id": 58488209,
+        "login": "moritzwilksch",
+        "node_id": "MDQ6VXNlcjU4NDg4MjA5",
+        "organizations_url": "https://api.github.com/users/moritzwilksch/orgs",
+        "received_events_url": "https://api.github.com/users/moritzwilksch/received_events",
+        "repos_url": "https://api.github.com/users/moritzwilksch/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/moritzwilksch/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/moritzwilksch/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/moritzwilksch",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/1e5739eeaf5632d98de5aeb4de4584ab6667cd10/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-16T16:06:16Z",
+          "email": "58488209+moritzwilksch@users.noreply.github.com",
+          "name": "Moritz Wilksch"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-16T16:06:16Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "fix(tunnel): fail a forward whose port another program holds on one loopback family (#12)\n\n* fix(tunnel): fail a local forward whose port another program holds on one loopback family\n\nssh binds localhost on 127.0.0.1 and ::1 and reports success when only\none bind works, so the forward answered on half of localhost. Connect to\nboth addresses before asking the master for the forward; a connect works\nonly against a listener, so a port in TIME_WAIT still counts as free.\n\n* fix(tunnel): fail a remote forward whose port another program holds on the host\n\nsshd binds localhost on both families too and reports success when only\none bind works. Probe 127.0.0.1 and ::1 on the host through the master\nwith ssh -W, which the stale remote socket check already uses.",
+        "tree": {
+          "sha": "47183eaff2b53bfb24dad1de51d92f66bee28a6b",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/trees/47183eaff2b53bfb24dad1de51d92f66bee28a6b"
+        },
+        "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/commits/1e5739eeaf5632d98de5aeb4de4584ab6667cd10",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/glattziehen/lazyfwd/commit/1e5739eeaf5632d98de5aeb4de4584ab6667cd10",
+      "node_id": "C_kwDOVwZiudoAKDFlNTczOWVlYWY1NjMyZDk4ZGU1YWViNGRlNDU4NGFiNjY2N2NkMTA",
+      "parents": [
+        {
+          "html_url": "https://github.com/glattziehen/lazyfwd/commit/2174d067a99eeaa7827c58c90da49e49a24f18a7",
+          "sha": "2174d067a99eeaa7827c58c90da49e49a24f18a7",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/2174d067a99eeaa7827c58c90da49e49a24f18a7"
+        }
+      ],
+      "sha": "1e5739eeaf5632d98de5aeb4de4584ab6667cd10",
+      "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/1e5739eeaf5632d98de5aeb4de4584ab6667cd10"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58488209?v=4",
+        "events_url": "https://api.github.com/users/moritzwilksch/events{/privacy}",
+        "followers_url": "https://api.github.com/users/moritzwilksch/followers",
+        "following_url": "https://api.github.com/users/moritzwilksch/following{/other_user}",
+        "gists_url": "https://api.github.com/users/moritzwilksch/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/moritzwilksch",
+        "id": 58488209,
+        "login": "moritzwilksch",
+        "node_id": "MDQ6VXNlcjU4NDg4MjA5",
+        "organizations_url": "https://api.github.com/users/moritzwilksch/orgs",
+        "received_events_url": "https://api.github.com/users/moritzwilksch/received_events",
+        "repos_url": "https://api.github.com/users/moritzwilksch/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/moritzwilksch/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/moritzwilksch/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/moritzwilksch",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/2174d067a99eeaa7827c58c90da49e49a24f18a7/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-16T16:01:28Z",
+          "email": "58488209+moritzwilksch@users.noreply.github.com",
+          "name": "Moritz Wilksch"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-16T16:01:28Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "feat(tui): esc focuses the Hosts panel (#11)\n\nFrom Live, Forwards, or Listening, esc now does what 1 does: focus Hosts\nwithout fetching. Forms and the help still take esc first.",
+        "tree": {
+          "sha": "032f324b3f8d84e1b45b54eeb86e4aa99791dc0f",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/trees/032f324b3f8d84e1b45b54eeb86e4aa99791dc0f"
+        },
+        "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/commits/2174d067a99eeaa7827c58c90da49e49a24f18a7",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/glattziehen/lazyfwd/commit/2174d067a99eeaa7827c58c90da49e49a24f18a7",
+      "node_id": "C_kwDOVwZiudoAKDIxNzRkMDY3YTk5ZWVhYTc4MjdjNThjOTBkYTQ5ZTQ5YTI0ZjE4YTc",
+      "parents": [
+        {
+          "html_url": "https://github.com/glattziehen/lazyfwd/commit/ed84a250513e2537cbb0681317a28360445dddac",
+          "sha": "ed84a250513e2537cbb0681317a28360445dddac",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/ed84a250513e2537cbb0681317a28360445dddac"
+        }
+      ],
+      "sha": "2174d067a99eeaa7827c58c90da49e49a24f18a7",
+      "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/2174d067a99eeaa7827c58c90da49e49a24f18a7"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58488209?v=4",
+        "events_url": "https://api.github.com/users/moritzwilksch/events{/privacy}",
+        "followers_url": "https://api.github.com/users/moritzwilksch/followers",
+        "following_url": "https://api.github.com/users/moritzwilksch/following{/other_user}",
+        "gists_url": "https://api.github.com/users/moritzwilksch/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/moritzwilksch",
+        "id": 58488209,
+        "login": "moritzwilksch",
+        "node_id": "MDQ6VXNlcjU4NDg4MjA5",
+        "organizations_url": "https://api.github.com/users/moritzwilksch/orgs",
+        "received_events_url": "https://api.github.com/users/moritzwilksch/received_events",
+        "repos_url": "https://api.github.com/users/moritzwilksch/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/moritzwilksch/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/moritzwilksch/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/moritzwilksch",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/ed84a250513e2537cbb0681317a28360445dddac/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-16T15:39:07Z",
+          "email": "58488209+moritzwilksch@users.noreply.github.com",
+          "name": "Moritz Wilksch"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-16T15:39:07Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "feat(tui): open a forwarded port from the Listening panel, space out host counts (#10)\n\n* fix(tui): put a space between a host's status symbol and its count\n\n\"nuc ●1\" read cramped. Host rows now read \"nuc ● 2  ✗ 1\", with two\nspaces between the groups so the counts stay apart.\n\n* feat(tui): open a forwarded port with o from the Listening panel\n\no on a row whose port has a forward runs the Forwards panel's open for\nit. On a row without a forward it says to forward the port first with\nenter, and creates nothing.",
+        "tree": {
+          "sha": "082e2727bc520531eb8279ab61d25e6c85364120",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/trees/082e2727bc520531eb8279ab61d25e6c85364120"
+        },
+        "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/commits/ed84a250513e2537cbb0681317a28360445dddac",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/glattziehen/lazyfwd/commit/ed84a250513e2537cbb0681317a28360445dddac",
+      "node_id": "C_kwDOVwZiudoAKGVkODRhMjUwNTEzZTI1MzdjYmIwNjgxMzE3YTI4MzYwNDQ1ZGRkYWM",
+      "parents": [
+        {
+          "html_url": "https://github.com/glattziehen/lazyfwd/commit/8b0134b4d56ba8468d9d7b472e48c2acbe8c0430",
+          "sha": "8b0134b4d56ba8468d9d7b472e48c2acbe8c0430",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/8b0134b4d56ba8468d9d7b472e48c2acbe8c0430"
+        }
+      ],
+      "sha": "ed84a250513e2537cbb0681317a28360445dddac",
+      "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/ed84a250513e2537cbb0681317a28360445dddac"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58488209?v=4",
+        "events_url": "https://api.github.com/users/moritzwilksch/events{/privacy}",
+        "followers_url": "https://api.github.com/users/moritzwilksch/followers",
+        "following_url": "https://api.github.com/users/moritzwilksch/following{/other_user}",
+        "gists_url": "https://api.github.com/users/moritzwilksch/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/moritzwilksch",
+        "id": 58488209,
+        "login": "moritzwilksch",
+        "node_id": "MDQ6VXNlcjU4NDg4MjA5",
+        "organizations_url": "https://api.github.com/users/moritzwilksch/orgs",
+        "received_events_url": "https://api.github.com/users/moritzwilksch/received_events",
+        "repos_url": "https://api.github.com/users/moritzwilksch/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/moritzwilksch/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/moritzwilksch/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/moritzwilksch",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/8b0134b4d56ba8468d9d7b472e48c2acbe8c0430/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-16T15:21:40Z",
+          "email": "58488209+moritzwilksch@users.noreply.github.com",
+          "name": "Moritz Wilksch"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-16T15:21:40Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "feat: forward unix sockets, say \"local\" instead of \"laptop\" (#9)\n\n* refactor: call the forward's end on this machine \"local\", not \"laptop\"\n\n* refactor(workspace): rename `Addr` to `End`\n\n* feat: forward to and from unix sockets, pre-fill edits as short as they parse back\n\n* docs: describe local and remote ends, unix socket forwards\n\n* test(tunnel): end the socket probe's options before the host",
+        "tree": {
+          "sha": "7888eb41a7361744eaab5b3b365f4b5bfce11d04",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/trees/7888eb41a7361744eaab5b3b365f4b5bfce11d04"
+        },
+        "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/commits/8b0134b4d56ba8468d9d7b472e48c2acbe8c0430",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/glattziehen/lazyfwd/commit/8b0134b4d56ba8468d9d7b472e48c2acbe8c0430",
+      "node_id": "C_kwDOVwZiudoAKDhiMDEzNGI0ZDU2YmE4NDY4ZDlkN2I0NzJlNDhjMmFjYmU4YzA0MzA",
+      "parents": [
+        {
+          "html_url": "https://github.com/glattziehen/lazyfwd/commit/33465743b6377577a7d216a13918e9b0f99d1f91",
+          "sha": "33465743b6377577a7d216a13918e9b0f99d1f91",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/33465743b6377577a7d216a13918e9b0f99d1f91"
+        }
+      ],
+      "sha": "8b0134b4d56ba8468d9d7b472e48c2acbe8c0430",
+      "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/8b0134b4d56ba8468d9d7b472e48c2acbe8c0430"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58488209?v=4",
+        "events_url": "https://api.github.com/users/moritzwilksch/events{/privacy}",
+        "followers_url": "https://api.github.com/users/moritzwilksch/followers",
+        "following_url": "https://api.github.com/users/moritzwilksch/following{/other_user}",
+        "gists_url": "https://api.github.com/users/moritzwilksch/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/moritzwilksch",
+        "id": 58488209,
+        "login": "moritzwilksch",
+        "node_id": "MDQ6VXNlcjU4NDg4MjA5",
+        "organizations_url": "https://api.github.com/users/moritzwilksch/orgs",
+        "received_events_url": "https://api.github.com/users/moritzwilksch/received_events",
+        "repos_url": "https://api.github.com/users/moritzwilksch/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/moritzwilksch/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/moritzwilksch/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/moritzwilksch",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/33465743b6377577a7d216a13918e9b0f99d1f91/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-16T15:10:29Z",
+          "email": "58488209+moritzwilksch@users.noreply.github.com",
+          "name": "Moritz Wilksch"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-16T15:10:29Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "feat: share one ssh connection per host and log in on the terminal when ssh prompts (#8)\n\n* feat(tunnel): share one ssh master per host, log in on the terminal when ssh prompts\n\n* fix(tunnel): report a login cancelled at ssh's prompt as cancelled\n\n* docs: explain shared connections, the login flow, and their limits\n\n* fix(tunnel): keep forwards from ~/.ssh/config off lazyfwd's connections\n\n* test(listeners): pin how `Fetch` tells ssh failures from script failures",
+        "tree": {
+          "sha": "12e4af501a7612a7842b47695d33bdb77bd8fc6f",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/trees/12e4af501a7612a7842b47695d33bdb77bd8fc6f"
+        },
+        "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/commits/33465743b6377577a7d216a13918e9b0f99d1f91",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/glattziehen/lazyfwd/commit/33465743b6377577a7d216a13918e9b0f99d1f91",
+      "node_id": "C_kwDOVwZiudoAKDMzNDY1NzQzYjYzNzc1NzdhN2QyMTZhMTM5MThlOWIwZjk5ZDFmOTE",
+      "parents": [
+        {
+          "html_url": "https://github.com/glattziehen/lazyfwd/commit/4180ae73955cf7b2ce752d57345bf7c73640d05f",
+          "sha": "4180ae73955cf7b2ce752d57345bf7c73640d05f",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/4180ae73955cf7b2ce752d57345bf7c73640d05f"
+        }
+      ],
+      "sha": "33465743b6377577a7d216a13918e9b0f99d1f91",
+      "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/33465743b6377577a7d216a13918e9b0f99d1f91"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58488209?v=4",
+        "events_url": "https://api.github.com/users/moritzwilksch/events{/privacy}",
+        "followers_url": "https://api.github.com/users/moritzwilksch/followers",
+        "following_url": "https://api.github.com/users/moritzwilksch/following{/other_user}",
+        "gists_url": "https://api.github.com/users/moritzwilksch/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/moritzwilksch",
+        "id": 58488209,
+        "login": "moritzwilksch",
+        "node_id": "MDQ6VXNlcjU4NDg4MjA5",
+        "organizations_url": "https://api.github.com/users/moritzwilksch/orgs",
+        "received_events_url": "https://api.github.com/users/moritzwilksch/received_events",
+        "repos_url": "https://api.github.com/users/moritzwilksch/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/moritzwilksch/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/moritzwilksch/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/moritzwilksch",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/4180ae73955cf7b2ce752d57345bf7c73640d05f/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-16T15:06:28Z",
+          "email": "58488209+moritzwilksch@users.noreply.github.com",
+          "name": "Moritz Wilksch"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-16T15:06:28Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "fix: portability across themes, platforms, and remote hosts (#7)\n\n* fix(tui): render muted text faint instead of ANSI 8\n\nSolarized Dark and similar themes map ANSI 8 to the background colour,\nwhich hid stopped forwards, hints, and unfocused borders.\n\n* fix: refuse a second lazyfwd instance on the same workspace\n\nBoth instances wrote workspace.json and neither saw the other's\nforwards. A flock next to the workspace file, taken before loading,\nmakes the second instance exit with a message; the kernel drops the\nlock when the holder exits or crashes.\n\n* fix(tunnel): see wildcard listeners in the laptop free-port check on BSD\n\nGo sets SO_REUSEADDR on listeners. On macOS and the BSDs that lets\n127.0.0.1:port bind while another process listens on *:port, so a taken\nport looked free and ssh would shadow the server. The check now turns\nSO_REUSEADDR off there; Linux keeps its behaviour. IsLaptopPortFree moves\nto its own file.\n\n* fix(browser): open from WSL and explain when no browser is available\n\no tried xdg-open and failed with a bare exec error on hosts without it.\nIt now uses wslview in WSL, refuses on a machine with no graphical\nsession (where xdg-open would start a text browser inside lazyfwd's\nterminal), and names the URL to open by hand.\n\n* fix(listeners): pick the listing tool per remote platform\n\nLinux hosts without ss ran macOS's lsof and netstat -anp tcp, which is\nwrong for net-tools and busybox netstat; FreeBSD hosts without lsof got\nno process names. The script now branches on uname: Linux uses ss, else\nnetstat -ltnp, else /proc/net/tcp; FreeBSD, NetBSD, and DragonFly use\nsockstat; macOS and OpenBSD keep lsof and netstat. It is one line, so\ncsh runs it too. A host that cannot run the script (Windows) or has an\nunknown OS gets one clear error.\n\n* feat(tui): show how many ports the yours filter hides\n\nDocker's published ports belong to root's docker-proxy, so the default\nfilter hid them without a trace. The Listening panel now ends with\n\"N more of other users, such as Docker: t shows all\".\n\n* feat(sshconfig): list hosts from /etc/ssh/ssh_config too\n\nssh reads the system config after the user's, so its Host aliases are\nreal destinations. Unopenable configs are skipped, as ssh does. Match\nblocks name no aliases and still add none.\n\n* feat: link laptop ends by the target's port\n\nEvery laptop end linked to http://, so a forward to an https service or\nto PostgreSQL got a misleading link. Targets on 443 and 8443 now link\nto https://; targets on well-known non-web ports, such as 5432 or 6379,\nget no link, and o says to use the service's client.\n\n* docs: state supported platforms and the new portability behaviour\n\n* fix(sshconfig): skip aliases that cannot be host names\n\nsystemd 256+ installs /etc/ssh/ssh_config.d/20-systemd-ssh-proxy.conf\nwith the aliases .host and machine/.host, which topped the Hosts list\nonce lazyfwd read the system config.",
+        "tree": {
+          "sha": "b99a30183befa878080e8ac7d81071e1e35407f3",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/trees/b99a30183befa878080e8ac7d81071e1e35407f3"
+        },
+        "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/commits/4180ae73955cf7b2ce752d57345bf7c73640d05f",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/glattziehen/lazyfwd/commit/4180ae73955cf7b2ce752d57345bf7c73640d05f",
+      "node_id": "C_kwDOVwZiudoAKDQxODBhZTczOTU1Y2Y3YjJjZTc1MmQ1NzM0NWJmN2M3MzY0MGQwNWY",
+      "parents": [
+        {
+          "html_url": "https://github.com/glattziehen/lazyfwd/commit/7893e423cd8272c2ba10825ef016471898e1f29b",
+          "sha": "7893e423cd8272c2ba10825ef016471898e1f29b",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/7893e423cd8272c2ba10825ef016471898e1f29b"
+        }
+      ],
+      "sha": "4180ae73955cf7b2ce752d57345bf7c73640d05f",
+      "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/4180ae73955cf7b2ce752d57345bf7c73640d05f"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58488209?v=4",
+        "events_url": "https://api.github.com/users/moritzwilksch/events{/privacy}",
+        "followers_url": "https://api.github.com/users/moritzwilksch/followers",
+        "following_url": "https://api.github.com/users/moritzwilksch/following{/other_user}",
+        "gists_url": "https://api.github.com/users/moritzwilksch/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/moritzwilksch",
+        "id": 58488209,
+        "login": "moritzwilksch",
+        "node_id": "MDQ6VXNlcjU4NDg4MjA5",
+        "organizations_url": "https://api.github.com/users/moritzwilksch/orgs",
+        "received_events_url": "https://api.github.com/users/moritzwilksch/received_events",
+        "repos_url": "https://api.github.com/users/moritzwilksch/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/moritzwilksch/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/moritzwilksch/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/moritzwilksch",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/7893e423cd8272c2ba10825ef016471898e1f29b/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-16T15:03:21Z",
+          "email": "58488209+moritzwilksch@users.noreply.github.com",
+          "name": "Moritz Wilksch"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-16T15:03:21Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "build: add CI, a changelog-driven release flow, and --version (#6)\n\n* feat: add --version, stamped by the go command from the module version\n\n* ci: check on Linux and macOS, release binaries with goreleaser on a version tag\n\n* release: name the project explicitly\n\n* docs: add install instructions for release binaries, go install, and source builds\n\n* ci: do not persist checkout credentials\n\n* ci: release through a changelog pull request and an octo-sts tag, as in diffle",
+        "tree": {
+          "sha": "9fb912b5ba136792ed5e6bef4531bd0120e48bd6",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/trees/9fb912b5ba136792ed5e6bef4531bd0120e48bd6"
+        },
+        "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/commits/7893e423cd8272c2ba10825ef016471898e1f29b",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/glattziehen/lazyfwd/commit/7893e423cd8272c2ba10825ef016471898e1f29b",
+      "node_id": "C_kwDOVwZiudoAKDc4OTNlNDIzY2Q4MjcyYzJiYTEwODI1ZWYwMTY0NzE4OThlMWYyOWI",
+      "parents": [
+        {
+          "html_url": "https://github.com/glattziehen/lazyfwd/commit/e76301b28073edc60e1f26f76c6ce1ebec3b1d3d",
+          "sha": "e76301b28073edc60e1f26f76c6ce1ebec3b1d3d",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/e76301b28073edc60e1f26f76c6ce1ebec3b1d3d"
+        }
+      ],
+      "sha": "7893e423cd8272c2ba10825ef016471898e1f29b",
+      "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/7893e423cd8272c2ba10825ef016471898e1f29b"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58488209?v=4",
+        "events_url": "https://api.github.com/users/moritzwilksch/events{/privacy}",
+        "followers_url": "https://api.github.com/users/moritzwilksch/followers",
+        "following_url": "https://api.github.com/users/moritzwilksch/following{/other_user}",
+        "gists_url": "https://api.github.com/users/moritzwilksch/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/moritzwilksch",
+        "id": 58488209,
+        "login": "moritzwilksch",
+        "node_id": "MDQ6VXNlcjU4NDg4MjA5",
+        "organizations_url": "https://api.github.com/users/moritzwilksch/orgs",
+        "received_events_url": "https://api.github.com/users/moritzwilksch/received_events",
+        "repos_url": "https://api.github.com/users/moritzwilksch/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/moritzwilksch/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/moritzwilksch/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/moritzwilksch",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/e76301b28073edc60e1f26f76c6ce1ebec3b1d3d/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-16T14:17:48Z",
+          "email": "58488209+moritzwilksch@users.noreply.github.com",
+          "name": "Moritz Wilksch"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-16T14:17:48Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "feat(tui): add a Live panel of running and failed forwards across hosts (#5)\n\n* refactor(tui): share forward rows, keys, footer across forward lists\n\n* feat(tui): add a Live panel of running and failed forwards across hosts\n\n* docs(readme): say a failed live forward stays until restarted or deleted",
+        "tree": {
+          "sha": "d4a3ee063c82f216e2cfa49f3bedf1770ee37418",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/trees/d4a3ee063c82f216e2cfa49f3bedf1770ee37418"
+        },
+        "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/commits/e76301b28073edc60e1f26f76c6ce1ebec3b1d3d",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/glattziehen/lazyfwd/commit/e76301b28073edc60e1f26f76c6ce1ebec3b1d3d",
+      "node_id": "C_kwDOVwZiudoAKGU3NjMwMWIyODA3M2VkYzYwZTFmMjZmNzZjNmNlMWViZWMzYjFkM2Q",
+      "parents": [
+        {
+          "html_url": "https://github.com/glattziehen/lazyfwd/commit/ec13b03f1ea19a5f2d1e2047edebeed6007c417d",
+          "sha": "ec13b03f1ea19a5f2d1e2047edebeed6007c417d",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/ec13b03f1ea19a5f2d1e2047edebeed6007c417d"
+        }
+      ],
+      "sha": "e76301b28073edc60e1f26f76c6ce1ebec3b1d3d",
+      "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/e76301b28073edc60e1f26f76c6ce1ebec3b1d3d"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58488209?v=4",
+        "events_url": "https://api.github.com/users/moritzwilksch/events{/privacy}",
+        "followers_url": "https://api.github.com/users/moritzwilksch/followers",
+        "following_url": "https://api.github.com/users/moritzwilksch/following{/other_user}",
+        "gists_url": "https://api.github.com/users/moritzwilksch/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/moritzwilksch",
+        "id": 58488209,
+        "login": "moritzwilksch",
+        "node_id": "MDQ6VXNlcjU4NDg4MjA5",
+        "organizations_url": "https://api.github.com/users/moritzwilksch/orgs",
+        "received_events_url": "https://api.github.com/users/moritzwilksch/received_events",
+        "repos_url": "https://api.github.com/users/moritzwilksch/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/moritzwilksch/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/moritzwilksch/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/moritzwilksch",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/ec13b03f1ea19a5f2d1e2047edebeed6007c417d/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-16T14:12:46Z",
+          "email": "58488209+moritzwilksch@users.noreply.github.com",
+          "name": "Moritz Wilksch"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-16T14:12:46Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "feat(tui): toggle an existing forward from the Listening panel (#4)\n\nSpace, enter, and f on a forwarded port now start or stop its forward\nthrough the same path as space in the Forwards panel, instead of\nreporting that the port is already forwarded.",
+        "tree": {
+          "sha": "3a52ed242bede220cc2f16d08635023a9bf92130",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/trees/3a52ed242bede220cc2f16d08635023a9bf92130"
+        },
+        "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/commits/ec13b03f1ea19a5f2d1e2047edebeed6007c417d",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/glattziehen/lazyfwd/commit/ec13b03f1ea19a5f2d1e2047edebeed6007c417d",
+      "node_id": "C_kwDOVwZiudoAKGVjMTNiMDNmMWVhMTlhNWYyZDFlMjA0N2VkZWJlZWQ2MDA3YzQxN2Q",
+      "parents": [
+        {
+          "html_url": "https://github.com/glattziehen/lazyfwd/commit/ed7270598c3b8bc8823c02955a757f53368e1402",
+          "sha": "ed7270598c3b8bc8823c02955a757f53368e1402",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/ed7270598c3b8bc8823c02955a757f53368e1402"
+        }
+      ],
+      "sha": "ec13b03f1ea19a5f2d1e2047edebeed6007c417d",
+      "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/ec13b03f1ea19a5f2d1e2047edebeed6007c417d"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58488209?v=4",
+        "events_url": "https://api.github.com/users/moritzwilksch/events{/privacy}",
+        "followers_url": "https://api.github.com/users/moritzwilksch/followers",
+        "following_url": "https://api.github.com/users/moritzwilksch/following{/other_user}",
+        "gists_url": "https://api.github.com/users/moritzwilksch/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/moritzwilksch",
+        "id": 58488209,
+        "login": "moritzwilksch",
+        "node_id": "MDQ6VXNlcjU4NDg4MjA5",
+        "organizations_url": "https://api.github.com/users/moritzwilksch/orgs",
+        "received_events_url": "https://api.github.com/users/moritzwilksch/received_events",
+        "repos_url": "https://api.github.com/users/moritzwilksch/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/moritzwilksch/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/moritzwilksch/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/moritzwilksch",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/ed7270598c3b8bc8823c02955a757f53368e1402/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-16T13:50:42Z",
+          "email": "58488209+moritzwilksch@users.noreply.github.com",
+          "name": "Moritz Wilksch"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-16T13:50:42Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "feat(tui): give lazyfwd a lazygit-style look (#3)\n\n* feat(tui): lazygit-style frames, status colours, and symbols\n\n* feat(tui): arrows carry direction, help grouped by panel, README legend\n\n* fix(tui): clamp frame borders so narrow terminals do not panic\n\n* fix(tui): lead footer key hints with ? help so it shows at 80 columns",
+        "tree": {
+          "sha": "d008cd2f633dc78a869a1a7c029b82971647e858",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/trees/d008cd2f633dc78a869a1a7c029b82971647e858"
+        },
+        "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/commits/ed7270598c3b8bc8823c02955a757f53368e1402",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/glattziehen/lazyfwd/commit/ed7270598c3b8bc8823c02955a757f53368e1402",
+      "node_id": "C_kwDOVwZiudoAKGVkNzI3MDU5OGMzYjhiYzg4MjNjMDI5NTVhNzU3ZjUzMzY4ZTE0MDI",
+      "parents": [
+        {
+          "html_url": "https://github.com/glattziehen/lazyfwd/commit/5d3e916bd54e5a0486e71362be8055f868d3ca9e",
+          "sha": "5d3e916bd54e5a0486e71362be8055f868d3ca9e",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/5d3e916bd54e5a0486e71362be8055f868d3ca9e"
+        }
+      ],
+      "sha": "ed7270598c3b8bc8823c02955a757f53368e1402",
+      "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/ed7270598c3b8bc8823c02955a757f53368e1402"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58488209?v=4",
+        "events_url": "https://api.github.com/users/moritzwilksch/events{/privacy}",
+        "followers_url": "https://api.github.com/users/moritzwilksch/followers",
+        "following_url": "https://api.github.com/users/moritzwilksch/following{/other_user}",
+        "gists_url": "https://api.github.com/users/moritzwilksch/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/moritzwilksch",
+        "id": 58488209,
+        "login": "moritzwilksch",
+        "node_id": "MDQ6VXNlcjU4NDg4MjA5",
+        "organizations_url": "https://api.github.com/users/moritzwilksch/orgs",
+        "received_events_url": "https://api.github.com/users/moritzwilksch/received_events",
+        "repos_url": "https://api.github.com/users/moritzwilksch/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/moritzwilksch/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/moritzwilksch/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/moritzwilksch",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/5d3e916bd54e5a0486e71362be8055f868d3ca9e/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-16T13:48:02Z",
+          "email": "58488209+moritzwilksch@users.noreply.github.com",
+          "name": "Moritz Wilksch"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-16T13:48:02Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "fix: list listening ports on macOS hosts (#2)\n\n* fix(listeners): list macOS ports with lsof and netstat, one-line fetch errors\n\n* docs: describe macOS listening ports in README",
+        "tree": {
+          "sha": "45feb4d0ea299359d8b1b896fcd8dd56c6f6e10e",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/trees/45feb4d0ea299359d8b1b896fcd8dd56c6f6e10e"
+        },
+        "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/commits/5d3e916bd54e5a0486e71362be8055f868d3ca9e",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/glattziehen/lazyfwd/commit/5d3e916bd54e5a0486e71362be8055f868d3ca9e",
+      "node_id": "C_kwDOVwZiudoAKDVkM2U5MTZiZDU0ZTVhMDQ4NmU3MTM2MmJlODA1NWY4NjhkM2NhOWU",
+      "parents": [
+        {
+          "html_url": "https://github.com/glattziehen/lazyfwd/commit/07ecaaa80598dc7cd334276f44f2f4a26e3241b7",
+          "sha": "07ecaaa80598dc7cd334276f44f2f4a26e3241b7",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/07ecaaa80598dc7cd334276f44f2f4a26e3241b7"
+        }
+      ],
+      "sha": "5d3e916bd54e5a0486e71362be8055f868d3ca9e",
+      "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/5d3e916bd54e5a0486e71362be8055f868d3ca9e"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58488209?v=4",
+        "events_url": "https://api.github.com/users/moritzwilksch/events{/privacy}",
+        "followers_url": "https://api.github.com/users/moritzwilksch/followers",
+        "following_url": "https://api.github.com/users/moritzwilksch/following{/other_user}",
+        "gists_url": "https://api.github.com/users/moritzwilksch/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/moritzwilksch",
+        "id": 58488209,
+        "login": "moritzwilksch",
+        "node_id": "MDQ6VXNlcjU4NDg4MjA5",
+        "organizations_url": "https://api.github.com/users/moritzwilksch/orgs",
+        "received_events_url": "https://api.github.com/users/moritzwilksch/received_events",
+        "repos_url": "https://api.github.com/users/moritzwilksch/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/moritzwilksch/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/moritzwilksch/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/moritzwilksch",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/07ecaaa80598dc7cd334276f44f2f4a26e3241b7/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-16T13:28:25Z",
+          "email": "58488209+moritzwilksch@users.noreply.github.com",
+          "name": "Moritz Wilksch"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-16T13:28:25Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "feat: add lazyfwd TUI for ssh port forwards (#1)\n\n* build: add pixi go toolchain, go module\n\n* feat(workspace): add hosts, forwards, free laptop port assignment\n\n* feat(sshconfig): list host aliases from ~/.ssh/config\n\n* feat(tui): add hosts and forwards panels driving ssh processes\n\n* feat(listeners): list remote listening ports, forward one with enter\n\nFetches `ss -ltnp` over one ssh call when a host is entered or on r; shows only the ssh user's own processes by default, t shows all. Also replaces the reverse-video cursor with a marker column, which survived styled cells.\n\n* docs: add README with install, usage, keys\n\n* fix(tui): refuse to remove a host that still has forwards\n\nOne key no longer deletes more than one forward; `RemoveHost` keeps forwards.\n\n* fix(workspace): time out forward connects after 10s\n\n* refactor(tui): assign key commands before returning the model\n\n* feat(tui): add vim and lazygit keys for jumping, paging, help\n\ng/G and </> jump to top/bottom, ctrl+d/ctrl+u and ./, move half a page, ? shows all keys; h/l step to the previous/next panel.",
+        "tree": {
+          "sha": "c549f57b507e30d2f83d57345a13c2d25316d998",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/trees/c549f57b507e30d2f83d57345a13c2d25316d998"
+        },
+        "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/commits/07ecaaa80598dc7cd334276f44f2f4a26e3241b7",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/glattziehen/lazyfwd/commit/07ecaaa80598dc7cd334276f44f2f4a26e3241b7",
+      "node_id": "C_kwDOVwZiudoAKDA3ZWNhYWE4MDU5OGRjN2NkMzM0Mjc2ZjQ0ZjJmNGEyNmUzMjQxYjc",
+      "parents": [
+        {
+          "html_url": "https://github.com/glattziehen/lazyfwd/commit/dfb7c0f9cf716f159b762c67398472fcf11dfea9",
+          "sha": "dfb7c0f9cf716f159b762c67398472fcf11dfea9",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/dfb7c0f9cf716f159b762c67398472fcf11dfea9"
+        }
+      ],
+      "sha": "07ecaaa80598dc7cd334276f44f2f4a26e3241b7",
+      "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/07ecaaa80598dc7cd334276f44f2f4a26e3241b7"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58488209?v=4",
+        "events_url": "https://api.github.com/users/moritzwilksch/events{/privacy}",
+        "followers_url": "https://api.github.com/users/moritzwilksch/followers",
+        "following_url": "https://api.github.com/users/moritzwilksch/following{/other_user}",
+        "gists_url": "https://api.github.com/users/moritzwilksch/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/moritzwilksch",
+        "id": 58488209,
+        "login": "moritzwilksch",
+        "node_id": "MDQ6VXNlcjU4NDg4MjA5",
+        "organizations_url": "https://api.github.com/users/moritzwilksch/orgs",
+        "received_events_url": "https://api.github.com/users/moritzwilksch/received_events",
+        "repos_url": "https://api.github.com/users/moritzwilksch/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/moritzwilksch/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/moritzwilksch/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/moritzwilksch",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/dfb7c0f9cf716f159b762c67398472fcf11dfea9/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-16T13:09:39Z",
+          "email": "58488209+moritzwilksch@users.noreply.github.com",
+          "name": "Moritz Wilksch"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-16T13:09:39Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "chore: initial commit",
+        "tree": {
+          "sha": "3d15d306251b73f14fef39082452da32b5be600d",
+          "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/trees/3d15d306251b73f14fef39082452da32b5be600d"
+        },
+        "url": "https://api.github.com/repos/glattziehen/lazyfwd/git/commits/dfb7c0f9cf716f159b762c67398472fcf11dfea9",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/glattziehen/lazyfwd/commit/dfb7c0f9cf716f159b762c67398472fcf11dfea9",
+      "node_id": "C_kwDOVwZiudoAKGRmYjdjMGY5Y2Y3MTZmMTU5Yjc2MmM2NzM5ODQ3MmZjZjExZGZlYTk",
+      "parents": [],
+      "sha": "dfb7c0f9cf716f159b762c67398472fcf11dfea9",
+      "url": "https://api.github.com/repos/glattziehen/lazyfwd/commits/dfb7c0f9cf716f159b762c67398472fcf11dfea9"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

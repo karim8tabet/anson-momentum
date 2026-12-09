@@ -1,0 +1,410 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/15356155?v=4",
+        "events_url": "https://api.github.com/users/saptashwab/events{/privacy}",
+        "followers_url": "https://api.github.com/users/saptashwab/followers",
+        "following_url": "https://api.github.com/users/saptashwab/following{/other_user}",
+        "gists_url": "https://api.github.com/users/saptashwab/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/saptashwab",
+        "id": 15356155,
+        "login": "saptashwab",
+        "node_id": "MDQ6VXNlcjE1MzU2MTU1",
+        "organizations_url": "https://api.github.com/users/saptashwab/orgs",
+        "received_events_url": "https://api.github.com/users/saptashwab/received_events",
+        "repos_url": "https://api.github.com/users/saptashwab/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/saptashwab/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/saptashwab/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/saptashwab",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/graphvein/graphvein/commits/0fe2a102c2c7a98916076fd663bcf2c0713184d7/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T16:32:55Z",
+          "email": "dev@graphvein.com",
+          "name": "Saptashwa Bandyopadhyay"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T16:32:55Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "List the query commands in help, correct the benchmark build identity, list TS clients, state no LLM (#17)\n\n- `graphvein help` lists the `query`, `callers` and `impact` commands,\nand the README status says the same questions work from the command line\nwith `--json`.\n- The benchmark results page says the build its runs used predates the\npublic history, instead of naming a public commit that does not exist.\n- The home page lists the TypeScript clients Graphvein reads (Angular\nHttpClient, hey-api and Orval generated clients, the Supabase JS\nclient).\n- The README says Graphvein runs locally, uses no LLM and opens no\nnetwork connection except to what you configure.",
+        "tree": {
+          "sha": "d12807919ec3546c8a47ac143d547c57297a27dd",
+          "url": "https://api.github.com/repos/graphvein/graphvein/git/trees/d12807919ec3546c8a47ac143d547c57297a27dd"
+        },
+        "url": "https://api.github.com/repos/graphvein/graphvein/git/commits/0fe2a102c2c7a98916076fd663bcf2c0713184d7",
+        "verification": {
+          "payload": "tree d12807919ec3546c8a47ac143d547c57297a27dd\nparent b6d37bf8fe9fddf61b5e5acc416762765d5e0b82\nauthor Saptashwa Bandyopadhyay <dev@graphvein.com> 1795710775 +0530\ncommitter GitHub <noreply@github.com> 1795710775 +0530\n\nList the query commands in help, correct the benchmark build identity, list TS clients, state no LLM (#17)\n\n- `graphvein help` lists the `query`, `callers` and `impact` commands,\nand the README status says the same questions work from the command line\nwith `--json`.\n- The benchmark results page says the build its runs used predates the\npublic history, instead of naming a public commit that does not exist.\n- The home page lists the TypeScript clients Graphvein reads (Angular\nHttpClient, hey-api and Orval generated clients, the Supabase JS\nclient).\n- The README says Graphvein runs locally, uses no LLM and opens no\nnetwork connection except to what you configure.",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCF83CRC1aQ7uu5UhlAAAkykQAGmMtbOnHgLA5e8+dUo/NJeo\nmKlDmyYvefX5WYNWBfeIAilCp50y+wPrRUSQmplVc2NBXy5HpebHnSIZq+84Ruvt\nh/Klv9dTbLDFALEsS+oWrLCjNS81AzL+cXDMiyxQbCnI6LNksScwYWoAiG47JfkC\nBaDPY9j0BbjYMsy1+PhtBbUIl3m1uz1B28DPzZnCl1yo6muSSlTsMZOhoy+BNMBS\nLsMGvnp7IYlu/INNYgjtGEADgwEct63jI+gftfimjNr4oq35Qh8zpQL3EvH7RsLq\nA2nV43SttcAytF2GBnk+TxouuUPUee+oER53atdeTN7xMpUF5249SFBzYjt+YNAS\n0bDN+Ff0D8gKGnWTKUPacfOvLswKa1A6nBPpdjwlYSy72SWpGhsvmOnipeIWJSvu\nLeMVMydFSiOuXU7XcTJxZbnqRCBxDiFy0avQUebCA90ufq5e+aIfgiOJZSjT9o9T\nGp69GshqmJIcSDDLJi2mUaR3/4eWuSyepJkxSjRoDXV/UWsL06xawsuqjGn9C8wD\nUOMU8ALssJ9HhXMQ+vXCnvUohWmGjrE3eGbSMPCceD+cOrbqZB0irRx8DXUc9Voi\nGcpe3GKFnYNPXFf7fya2kNnjVEtbTOgS5NQCqFkYPw8uaZVRTix16l/OpB4tlC9f\njsupg5Eqmif9UyV0vlZC\n=Mxk6\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-26T16:32:56Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/graphvein/graphvein/commit/0fe2a102c2c7a98916076fd663bcf2c0713184d7",
+      "node_id": "C_kwDOV8lXJdoAKDBmZTJhMTAyYzJjN2E5ODkxNjA3NmZkNjYzYmNmMmMwNzEzMTg0ZDc",
+      "parents": [
+        {
+          "html_url": "https://github.com/graphvein/graphvein/commit/b6d37bf8fe9fddf61b5e5acc416762765d5e0b82",
+          "sha": "b6d37bf8fe9fddf61b5e5acc416762765d5e0b82",
+          "url": "https://api.github.com/repos/graphvein/graphvein/commits/b6d37bf8fe9fddf61b5e5acc416762765d5e0b82"
+        }
+      ],
+      "sha": "0fe2a102c2c7a98916076fd663bcf2c0713184d7",
+      "url": "https://api.github.com/repos/graphvein/graphvein/commits/0fe2a102c2c7a98916076fd663bcf2c0713184d7"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/15356155?v=4",
+        "events_url": "https://api.github.com/users/saptashwab/events{/privacy}",
+        "followers_url": "https://api.github.com/users/saptashwab/followers",
+        "following_url": "https://api.github.com/users/saptashwab/following{/other_user}",
+        "gists_url": "https://api.github.com/users/saptashwab/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/saptashwab",
+        "id": 15356155,
+        "login": "saptashwab",
+        "node_id": "MDQ6VXNlcjE1MzU2MTU1",
+        "organizations_url": "https://api.github.com/users/saptashwab/orgs",
+        "received_events_url": "https://api.github.com/users/saptashwab/received_events",
+        "repos_url": "https://api.github.com/users/saptashwab/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/saptashwab/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/saptashwab/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/saptashwab",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/graphvein/graphvein/commits/b6d37bf8fe9fddf61b5e5acc416762765d5e0b82/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T15:24:35Z",
+          "email": "dev@graphvein.com",
+          "name": "Saptashwa Bandyopadhyay"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T15:24:35Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Run CI on main and pull requests; unwrap release notes; serve . in the quick start (#15)\n\n- CI runs on pushes to main and on pull requests only: a push to a pull request's branch no longer starts a second run that the pull request's run cancels, and tag pushes start only the release workflow.\n- The release workflow passes the release notes with soft-wrapped lines joined, so the release page renders paragraphs instead of broken lines.\n- The website's quick start ends with `graphvein serve .`, which opens the repository just indexed.",
+        "tree": {
+          "sha": "db3cd690d1dae380a3d847535d75f503b8547acb",
+          "url": "https://api.github.com/repos/graphvein/graphvein/git/trees/db3cd690d1dae380a3d847535d75f503b8547acb"
+        },
+        "url": "https://api.github.com/repos/graphvein/graphvein/git/commits/b6d37bf8fe9fddf61b5e5acc416762765d5e0b82",
+        "verification": {
+          "payload": "tree db3cd690d1dae380a3d847535d75f503b8547acb\nparent 90796e08c97e61d44167889b4b0913e5c4888924\nauthor Saptashwa Bandyopadhyay <dev@graphvein.com> 1795706675 +0530\ncommitter GitHub <noreply@github.com> 1795706675 +0530\n\nRun CI on main and pull requests; unwrap release notes; serve . in the quick start (#15)\n\n- CI runs on pushes to main and on pull requests only: a push to a pull request's branch no longer starts a second run that the pull request's run cancels, and tag pushes start only the release workflow.\n- The release workflow passes the release notes with soft-wrapped lines joined, so the release page renders paragraphs instead of broken lines.\n- The website's quick start ends with `graphvein serve .`, which opens the repository just indexed.",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCE8zCRC1aQ7uu5UhlAAAxH4QAGZYxLCpDl19EfVFfoUkccG6\nIRibq/2N6CLSDCCxocaIAXvEIpAsg11n4ZKnWLySBN72cvFIwWcFSIc0JUQETJYu\nADjT8wf0BXI9EoWFdBKc70JdXCBmnhIfkwyiAGU4WuDfvpQL0ZqgHKnh/74lQuNS\nzRgDFPGZ/fq44Z160J4/c9eUCXYayZidtzMpsba+cYWLWgpTUqr2emeNurOP1uFC\nB7bTEUET1vYoj359dZFd0liG8YzNGi5gKj/67V/Vp+5XPnAWMgI6dvz3YvXyZciq\nmgl76O56iJjDh5dzSHkljlZaaQxK0LB1B68A36JZ+iSqhPA33cbfcvg72C4ltz15\nzRbdTcOGRwFQfBhquuwmpS9jIs3DN5TOhIgUKP/DA1lFLNE/q8ilHvvF3kfDY22j\nRtbHZV86tI1XJjr+YcfEaxIeOU8sOnfbROG0U0sScBlsgACqiW7fuMmX24ubxT3B\nDod0kZBBeRVdM+U9UI6PfZ78/aLLxrtXMerXldYonfDn1W8Nw6Y4hg3k7P8IPhwi\np3IjbpNJbJ63reBZweWsAJ4p0rrYW5rLk9Zk2vdoidg1i47i84xlkUuTJtgrJa1f\nXsDv81sP97m8ed7DTrNF7M36X//iwcTBiMsNMTXc/V+JBbVysXwL8CIwIW3bemCi\nfmf1ANKyCx7/UxYeKQPR\n=NgQJ\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-26T15:24:36Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/graphvein/graphvein/commit/b6d37bf8fe9fddf61b5e5acc416762765d5e0b82",
+      "node_id": "C_kwDOV8lXJdoAKGI2ZDM3YmY4ZmU5ZmRkZjYxYjVlNWFjYzQxNjc2Mjc2NWQ1ZTBiODI",
+      "parents": [
+        {
+          "html_url": "https://github.com/graphvein/graphvein/commit/90796e08c97e61d44167889b4b0913e5c4888924",
+          "sha": "90796e08c97e61d44167889b4b0913e5c4888924",
+          "url": "https://api.github.com/repos/graphvein/graphvein/commits/90796e08c97e61d44167889b4b0913e5c4888924"
+        }
+      ],
+      "sha": "b6d37bf8fe9fddf61b5e5acc416762765d5e0b82",
+      "url": "https://api.github.com/repos/graphvein/graphvein/commits/b6d37bf8fe9fddf61b5e5acc416762765d5e0b82"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/15356155?v=4",
+        "events_url": "https://api.github.com/users/saptashwab/events{/privacy}",
+        "followers_url": "https://api.github.com/users/saptashwab/followers",
+        "following_url": "https://api.github.com/users/saptashwab/following{/other_user}",
+        "gists_url": "https://api.github.com/users/saptashwab/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/saptashwab",
+        "id": 15356155,
+        "login": "saptashwab",
+        "node_id": "MDQ6VXNlcjE1MzU2MTU1",
+        "organizations_url": "https://api.github.com/users/saptashwab/orgs",
+        "received_events_url": "https://api.github.com/users/saptashwab/received_events",
+        "repos_url": "https://api.github.com/users/saptashwab/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/saptashwab/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/saptashwab/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/saptashwab",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/graphvein/graphvein/commits/90796e08c97e61d44167889b4b0913e5c4888924/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T14:12:26Z",
+          "email": "dev@graphvein.com",
+          "name": "Saptashwa Bandyopadhyay"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T14:12:26Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Release state for v0.1.0 (#13)\n\n- README status and the site: \"Preview release (v0.1.0)\"; the home page\n  leads with the release download and `go install`.\n- The site's public-repository switch is on (https://graphvein.com).\n- Dependency review on pull requests.\n- Release notes and the changelog's 0.1.0 section.",
+        "tree": {
+          "sha": "66ad15c26d64e25e2dbd89bd3ca67a4657a1d0cd",
+          "url": "https://api.github.com/repos/graphvein/graphvein/git/trees/66ad15c26d64e25e2dbd89bd3ca67a4657a1d0cd"
+        },
+        "url": "https://api.github.com/repos/graphvein/graphvein/git/commits/90796e08c97e61d44167889b4b0913e5c4888924",
+        "verification": {
+          "payload": "tree 66ad15c26d64e25e2dbd89bd3ca67a4657a1d0cd\nparent 755ee1d50c8019d64f62271e1c6ef6257ecbbd3b\nauthor Saptashwa Bandyopadhyay <dev@graphvein.com> 1795702346 +0530\ncommitter GitHub <noreply@github.com> 1795702346 +0530\n\nRelease state for v0.1.0 (#13)\n\n- README status and the site: \"Preview release (v0.1.0)\"; the home page\n  leads with the release download and `go install`.\n- The site's public-repository switch is on (https://graphvein.com).\n- Dependency review on pull requests.\n- Release notes and the changelog's 0.1.0 section.",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCD5KCRC1aQ7uu5UhlAAAvo4QAEddIvC7DEU1tequGZsWyrn0\naxj8Q3ZnpFbiKN60Bs8qDdcwlnSkqpnjG7FnwF/Cdk1czLyUngFoge5PjjLdigmc\ncT7yaV/Jjrnmlw448ZhvrHRW5dYWC4ldyk8M/MLCNC4gHtemJaLYfvA7ZuAuLqKo\nHsqp2rLNsqu1l55pYMPBFAp5881bCxSaqs7jMl5D90CtOElaFdmEFDuen8WKLz3U\n2LJ3q4reh5a4QqdYcCRE+pGFLcDjDbKstoM5sVSQkaBUmEuWc6KhhBRLG3hYXHDP\nAwxxPmma4AVUitc90/K9e8DeTWTZ0/AVEtqGmL/gvF9KPe5y32ej8NBXh3l1A7Tn\nGnXZyOLbnonv5Aqp2f20Wn2VRFyyawKk8+z0RZUQAclUIi9mqP39aeKdLeA8o39u\nIcmgVE3Td9FKNxsEQ81ESf2KHNaj5D5C36+o6ZRzIh71tXy3hpmkSjOVok3EiOlM\nQTKaU7hcPQgYQxzAfKExJPA4uSTVTkpu/97/3WNEmHYNLmXkgb8/SV3mIDxSLRBA\nPUoMyKRlCd7T+G8TpTOpsForY6nlNfxpYOLozSisPZYJYxsKfy3LKGOD8ZB+dTH4\n0lIm7T7bhePbBcbiCX6jPL/FRvU2iZl3ST/i7AHU2WOPIx+4uc1v4b2HIHHz1Ybo\nQclVBbpA6cYwBeau41Ol\n=IZ1/\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-26T14:12:26Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/graphvein/graphvein/commit/90796e08c97e61d44167889b4b0913e5c4888924",
+      "node_id": "C_kwDOV8lXJdoAKDkwNzk2ZTA4Yzk3ZTYxZDQ0MTY3ODg5YjRiMDkxM2U1YzQ4ODg5MjQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/graphvein/graphvein/commit/755ee1d50c8019d64f62271e1c6ef6257ecbbd3b",
+          "sha": "755ee1d50c8019d64f62271e1c6ef6257ecbbd3b",
+          "url": "https://api.github.com/repos/graphvein/graphvein/commits/755ee1d50c8019d64f62271e1c6ef6257ecbbd3b"
+        }
+      ],
+      "sha": "90796e08c97e61d44167889b4b0913e5c4888924",
+      "url": "https://api.github.com/repos/graphvein/graphvein/commits/90796e08c97e61d44167889b4b0913e5c4888924"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/15356155?v=4",
+        "events_url": "https://api.github.com/users/saptashwab/events{/privacy}",
+        "followers_url": "https://api.github.com/users/saptashwab/followers",
+        "following_url": "https://api.github.com/users/saptashwab/following{/other_user}",
+        "gists_url": "https://api.github.com/users/saptashwab/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/saptashwab",
+        "id": 15356155,
+        "login": "saptashwab",
+        "node_id": "MDQ6VXNlcjE1MzU2MTU1",
+        "organizations_url": "https://api.github.com/users/saptashwab/orgs",
+        "received_events_url": "https://api.github.com/users/saptashwab/received_events",
+        "repos_url": "https://api.github.com/users/saptashwab/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/saptashwab/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/saptashwab/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/saptashwab",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/graphvein/graphvein/commits/755ee1d50c8019d64f62271e1c6ef6257ecbbd3b/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T12:53:25Z",
+          "email": "dev@graphvein.com",
+          "name": "Saptashwa Bandyopadhyay"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T12:53:25Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Pin the Python oracle tests, fix CI failures and lead recall with application code (#8)\n\n- CI: the Windows and macOS jobs set up the reference CPython 3.14 for\n  the Python oracle tests; the module-list test is exact only on Linux,\n  where the lists are generated. Indexing is unchanged.\n- Web UI: the page URL names the viewed index in the same update that\n  shows it.\n- Recall is reported for application code first; the home page gains a\n  recall card, and the MCP benchmark card shows 53 -> 62.\n- Dependabot groups major updates per ecosystem.",
+        "tree": {
+          "sha": "d3d5d017964d3f45defc6addbd71e417ac941bbd",
+          "url": "https://api.github.com/repos/graphvein/graphvein/git/trees/d3d5d017964d3f45defc6addbd71e417ac941bbd"
+        },
+        "url": "https://api.github.com/repos/graphvein/graphvein/git/commits/755ee1d50c8019d64f62271e1c6ef6257ecbbd3b",
+        "verification": {
+          "payload": "tree d3d5d017964d3f45defc6addbd71e417ac941bbd\nparent ede6b10ab587d6581dc8b8d76927ad525d41986b\nauthor Saptashwa Bandyopadhyay <dev@graphvein.com> 1795697605 +0530\ncommitter GitHub <noreply@github.com> 1795697605 +0530\n\nPin the Python oracle tests, fix CI failures and lead recall with application code (#8)\n\n- CI: the Windows and macOS jobs set up the reference CPython 3.14 for\n  the Python oracle tests; the module-list test is exact only on Linux,\n  where the lists are generated. Indexing is unchanged.\n- Web UI: the page URL names the viewed index in the same update that\n  shows it.\n- Recall is reported for application code first; the home page gains a\n  recall card, and the MCP benchmark card shows 53 -> 62.\n- Dependabot groups major updates per ecosystem.",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCCvFCRC1aQ7uu5UhlAAAqwYQAG6NNkZUMHXxM0XQ1SU2brMV\nZNIOZdD9bvHrWxLhs5TTht9G4VDch71Hle2kgsHN8j8PVK2KlSdlihialDU/5B2a\n/jnoSIb7BaJoBk2ke0X9Qj1o9H8VFdNkFWB8eU4YfY26V67H3Hp/z2PF169FQmGm\nwviiXIAthD9R4R0E49DHazLJ4TgPJBZbK0jouwgaG12WyDGv6a0KgEBzqcbUXvsa\nJSpFj29+oPmIESn4RgIsMZMB0Cbl/3jPFAsfe1+y51kEKj5IzYot1WnOFyu4u+9M\n4G6Ztuf1jOtFSWMVU4nArc47XVb58D1BM4/OTJBM3Haan/UbOncDltgov9qv/FBb\nSJQjiLiMK61GGvdQ9NonNpCkhkZa/4A4Y362y0Ygn2w0sXyHOrWdzmj+io02Hn3o\nLzpi5Jd3qo7zae+18HBo0nvvsseIqWsl1YWi7N8nZi3Gwy8JuYBFOwDapbWEb3Ur\nlCDhel8Nxmm17etRb3oI5n+kZg5LdI7zNxpDDETsA8XAwOTlnoNhS0dE19uMN4tX\nNPhI123n/WzGij3h6ytVQNavjTUTX/DuKO1z/lx+Y2uW1FcRKt/RS1O7iSjYzVP9\n6PIwKz5zGeSqnQD0i1aaZZtnGTDgRo8+9zLtb9kUh9/fr6IirYUo2crMHRhJom3m\njS/tubWpLArJwaNQt577\n=HPXB\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-26T12:53:26Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/graphvein/graphvein/commit/755ee1d50c8019d64f62271e1c6ef6257ecbbd3b",
+      "node_id": "C_kwDOV8lXJdoAKDc1NWVlMWQ1MGM4MDE5ZDY0ZjYyMjcxZTFjNmVmNjI1N2VjYmJkM2I",
+      "parents": [
+        {
+          "html_url": "https://github.com/graphvein/graphvein/commit/ede6b10ab587d6581dc8b8d76927ad525d41986b",
+          "sha": "ede6b10ab587d6581dc8b8d76927ad525d41986b",
+          "url": "https://api.github.com/repos/graphvein/graphvein/commits/ede6b10ab587d6581dc8b8d76927ad525d41986b"
+        }
+      ],
+      "sha": "755ee1d50c8019d64f62271e1c6ef6257ecbbd3b",
+      "url": "https://api.github.com/repos/graphvein/graphvein/commits/755ee1d50c8019d64f62271e1c6ef6257ecbbd3b"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/15356155?v=4",
+        "events_url": "https://api.github.com/users/saptashwab/events{/privacy}",
+        "followers_url": "https://api.github.com/users/saptashwab/followers",
+        "following_url": "https://api.github.com/users/saptashwab/following{/other_user}",
+        "gists_url": "https://api.github.com/users/saptashwab/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/saptashwab",
+        "id": 15356155,
+        "login": "saptashwab",
+        "node_id": "MDQ6VXNlcjE1MzU2MTU1",
+        "organizations_url": "https://api.github.com/users/saptashwab/orgs",
+        "received_events_url": "https://api.github.com/users/saptashwab/received_events",
+        "repos_url": "https://api.github.com/users/saptashwab/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/saptashwab/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/saptashwab/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/saptashwab",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/graphvein/graphvein/commits/ede6b10ab587d6581dc8b8d76927ad525d41986b/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T10:08:08Z",
+          "email": "dev@graphvein.com",
+          "name": "Saptashwa Bandyopadhyay"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T10:08:08Z",
+          "email": "dev@graphvein.com",
+          "name": "Saptashwa Bandyopadhyay"
+        },
+        "message": "Graphvein: initial public snapshot\n\nGraphvein was developed privately since October 2026. This repository\nstarts from a snapshot of that work; from here on, maintainer changes\narrive as one squashed commit per task, and contributions are made\nhere through pull requests (see CONTRIBUTING.md).\n\nTask: launch",
+        "tree": {
+          "sha": "6d31b2a0ee3ca6207c4665979460eaf4134c3be8",
+          "url": "https://api.github.com/repos/graphvein/graphvein/git/trees/6d31b2a0ee3ca6207c4665979460eaf4134c3be8"
+        },
+        "url": "https://api.github.com/repos/graphvein/graphvein/git/commits/ede6b10ab587d6581dc8b8d76927ad525d41986b",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/15356155?v=4",
+        "events_url": "https://api.github.com/users/saptashwab/events{/privacy}",
+        "followers_url": "https://api.github.com/users/saptashwab/followers",
+        "following_url": "https://api.github.com/users/saptashwab/following{/other_user}",
+        "gists_url": "https://api.github.com/users/saptashwab/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/saptashwab",
+        "id": 15356155,
+        "login": "saptashwab",
+        "node_id": "MDQ6VXNlcjE1MzU2MTU1",
+        "organizations_url": "https://api.github.com/users/saptashwab/orgs",
+        "received_events_url": "https://api.github.com/users/saptashwab/received_events",
+        "repos_url": "https://api.github.com/users/saptashwab/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/saptashwab/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/saptashwab/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/saptashwab",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/graphvein/graphvein/commit/ede6b10ab587d6581dc8b8d76927ad525d41986b",
+      "node_id": "C_kwDOV8lXJdoAKGVkZTZiMTBhYjU4N2Q2NTgxZGM4YjhkNzY5MjdhZDUyNWQ0MTk4NmI",
+      "parents": [],
+      "sha": "ede6b10ab587d6581dc8b8d76927ad525d41986b",
+      "url": "https://api.github.com/repos/graphvein/graphvein/commits/ede6b10ab587d6581dc8b8d76927ad525d41986b"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

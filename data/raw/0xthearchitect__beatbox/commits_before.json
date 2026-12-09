@@ -1,0 +1,1804 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/151155051?v=4",
+        "events_url": "https://api.github.com/users/0xthearchitect/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0xthearchitect/followers",
+        "following_url": "https://api.github.com/users/0xthearchitect/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0xthearchitect/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0xthearchitect",
+        "id": 151155051,
+        "login": "0xthearchitect",
+        "node_id": "U_kgDOCQJxaw",
+        "organizations_url": "https://api.github.com/users/0xthearchitect/orgs",
+        "received_events_url": "https://api.github.com/users/0xthearchitect/received_events",
+        "repos_url": "https://api.github.com/users/0xthearchitect/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0xthearchitect/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0xthearchitect/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0xthearchitect",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/29c23b9d59b72edb1cddd44be47b3a796213996b/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-19T17:50:09Z",
+          "email": "151155051+0xthearchitect@users.noreply.github.com",
+          "name": "TheArchitect"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-19T17:50:09Z",
+          "email": "151155051+0xthearchitect@users.noreply.github.com",
+          "name": "TheArchitect"
+        },
+        "message": "Servers: a machine that is off or frozen no longer looks like it is working\n\n- A Server whose machine is off, or was lost while BeatBox was closed,\n  says its services stopped, instead of still calling them working.\n- With its machine frozen, the Server's page still lists its services, and\n  Carry on brings them back without starting them again.\n- The page says once what a service is missing: Put to work waits until\n  the machine or network is on, and no old error is left after it comes on.\n- Groundwork for networks on Windows (#4): a cable can now be a local UDP\n  port as well as a file. Nothing changes on Linux yet.\n\nSource: 2e11b43dd68cece38b1098c248f903550f8f7431",
+        "tree": {
+          "sha": "ed01896da6484055f6a92b005e6fce442fbceb6a",
+          "url": "https://api.github.com/repos/0xthearchitect/beatbox/git/trees/ed01896da6484055f6a92b005e6fce442fbceb6a"
+        },
+        "url": "https://api.github.com/repos/0xthearchitect/beatbox/git/commits/29c23b9d59b72edb1cddd44be47b3a796213996b",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/151155051?v=4",
+        "events_url": "https://api.github.com/users/0xthearchitect/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0xthearchitect/followers",
+        "following_url": "https://api.github.com/users/0xthearchitect/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0xthearchitect/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0xthearchitect",
+        "id": 151155051,
+        "login": "0xthearchitect",
+        "node_id": "U_kgDOCQJxaw",
+        "organizations_url": "https://api.github.com/users/0xthearchitect/orgs",
+        "received_events_url": "https://api.github.com/users/0xthearchitect/received_events",
+        "repos_url": "https://api.github.com/users/0xthearchitect/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0xthearchitect/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0xthearchitect/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0xthearchitect",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/0xthearchitect/beatbox/commit/29c23b9d59b72edb1cddd44be47b3a796213996b",
+      "node_id": "C_kwDOVZde69oAKDI5YzIzYjlkNTliNzJlZGIxY2RkZDQ0YmU0N2IzYTc5NjIxMzk5NmI",
+      "parents": [
+        {
+          "html_url": "https://github.com/0xthearchitect/beatbox/commit/18bb255541f824d69c519c5daaa6ef75cb8a4a50",
+          "sha": "18bb255541f824d69c519c5daaa6ef75cb8a4a50",
+          "url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/18bb255541f824d69c519c5daaa6ef75cb8a4a50"
+        }
+      ],
+      "sha": "29c23b9d59b72edb1cddd44be47b3a796213996b",
+      "url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/29c23b9d59b72edb1cddd44be47b3a796213996b"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/151155051?v=4",
+        "events_url": "https://api.github.com/users/0xthearchitect/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0xthearchitect/followers",
+        "following_url": "https://api.github.com/users/0xthearchitect/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0xthearchitect/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0xthearchitect",
+        "id": 151155051,
+        "login": "0xthearchitect",
+        "node_id": "U_kgDOCQJxaw",
+        "organizations_url": "https://api.github.com/users/0xthearchitect/orgs",
+        "received_events_url": "https://api.github.com/users/0xthearchitect/received_events",
+        "repos_url": "https://api.github.com/users/0xthearchitect/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0xthearchitect/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0xthearchitect/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0xthearchitect",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/18bb255541f824d69c519c5daaa6ef75cb8a4a50/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-19T14:27:21Z",
+          "email": "151155051+0xthearchitect@users.noreply.github.com",
+          "name": "TheArchitect"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-19T14:27:21Z",
+          "email": "151155051+0xthearchitect@users.noreply.github.com",
+          "name": "TheArchitect"
+        },
+        "message": "README: how little memory a network takes, up front\n\nThe README now says in its first lines that a whole network of light PCs\nand servers takes about 8 MB, next to a 4 GB Windows machine. The\ncontributing guide links the issue about more languages.\n\nSource: c1fc02c",
+        "tree": {
+          "sha": "106230b17eb143982527932c6bd7767a9459171d",
+          "url": "https://api.github.com/repos/0xthearchitect/beatbox/git/trees/106230b17eb143982527932c6bd7767a9459171d"
+        },
+        "url": "https://api.github.com/repos/0xthearchitect/beatbox/git/commits/18bb255541f824d69c519c5daaa6ef75cb8a4a50",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/151155051?v=4",
+        "events_url": "https://api.github.com/users/0xthearchitect/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0xthearchitect/followers",
+        "following_url": "https://api.github.com/users/0xthearchitect/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0xthearchitect/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0xthearchitect",
+        "id": 151155051,
+        "login": "0xthearchitect",
+        "node_id": "U_kgDOCQJxaw",
+        "organizations_url": "https://api.github.com/users/0xthearchitect/orgs",
+        "received_events_url": "https://api.github.com/users/0xthearchitect/received_events",
+        "repos_url": "https://api.github.com/users/0xthearchitect/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0xthearchitect/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0xthearchitect/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0xthearchitect",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/0xthearchitect/beatbox/commit/18bb255541f824d69c519c5daaa6ef75cb8a4a50",
+      "node_id": "C_kwDOVZde69oAKDE4YmIyNTU1NDFmODI0ZDY5YzUxOWM1ZGFhYTZlZjc1Y2I4YTRhNTA",
+      "parents": [
+        {
+          "html_url": "https://github.com/0xthearchitect/beatbox/commit/13bc62145951334c8b7b0527fce809fbd4f2e4ff",
+          "sha": "13bc62145951334c8b7b0527fce809fbd4f2e4ff",
+          "url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/13bc62145951334c8b7b0527fce809fbd4f2e4ff"
+        }
+      ],
+      "sha": "18bb255541f824d69c519c5daaa6ef75cb8a4a50",
+      "url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/18bb255541f824d69c519c5daaa6ef75cb8a4a50"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/151155051?v=4",
+        "events_url": "https://api.github.com/users/0xthearchitect/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0xthearchitect/followers",
+        "following_url": "https://api.github.com/users/0xthearchitect/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0xthearchitect/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0xthearchitect",
+        "id": 151155051,
+        "login": "0xthearchitect",
+        "node_id": "U_kgDOCQJxaw",
+        "organizations_url": "https://api.github.com/users/0xthearchitect/orgs",
+        "received_events_url": "https://api.github.com/users/0xthearchitect/received_events",
+        "repos_url": "https://api.github.com/users/0xthearchitect/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0xthearchitect/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0xthearchitect/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0xthearchitect",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/13bc62145951334c8b7b0527fce809fbd4f2e4ff/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-18T15:39:04Z",
+          "email": "151155051+0xthearchitect@users.noreply.github.com",
+          "name": "TheArchitect"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-18T15:39:04Z",
+          "email": "151155051+0xthearchitect@users.noreply.github.com",
+          "name": "TheArchitect"
+        },
+        "message": "Release 0.1.3\n\nVersion 0.1.3, with its changelog: practice labs, save points that take\nthe whole lab back, a machine that keeps its disk when the computer\nstops while BeatBox is closed, and the server and network fixes from\n0.1.2 onwards.\n\nThe README now says how much memory a typical lab takes, as measured,\nand that on Windows only machines run for now: networks, servers and\nthe practice labs are Linux only.\n\nSource: 0da16e1",
+        "tree": {
+          "sha": "565d744666758bf35096c8dcf71902397a7fe989",
+          "url": "https://api.github.com/repos/0xthearchitect/beatbox/git/trees/565d744666758bf35096c8dcf71902397a7fe989"
+        },
+        "url": "https://api.github.com/repos/0xthearchitect/beatbox/git/commits/13bc62145951334c8b7b0527fce809fbd4f2e4ff",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/151155051?v=4",
+        "events_url": "https://api.github.com/users/0xthearchitect/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0xthearchitect/followers",
+        "following_url": "https://api.github.com/users/0xthearchitect/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0xthearchitect/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0xthearchitect",
+        "id": 151155051,
+        "login": "0xthearchitect",
+        "node_id": "U_kgDOCQJxaw",
+        "organizations_url": "https://api.github.com/users/0xthearchitect/orgs",
+        "received_events_url": "https://api.github.com/users/0xthearchitect/received_events",
+        "repos_url": "https://api.github.com/users/0xthearchitect/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0xthearchitect/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0xthearchitect/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0xthearchitect",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/0xthearchitect/beatbox/commit/13bc62145951334c8b7b0527fce809fbd4f2e4ff",
+      "node_id": "C_kwDOVZde69oAKDEzYmM2MjE0NTk1MTMzNGM4YjdiMDUyN2ZjZTgwOWZiZDRmMmU0ZmY",
+      "parents": [
+        {
+          "html_url": "https://github.com/0xthearchitect/beatbox/commit/5b3f5d6c423dbbba3833b3e9461cfa3839e296a2",
+          "sha": "5b3f5d6c423dbbba3833b3e9461cfa3839e296a2",
+          "url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/5b3f5d6c423dbbba3833b3e9461cfa3839e296a2"
+        }
+      ],
+      "sha": "13bc62145951334c8b7b0527fce809fbd4f2e4ff",
+      "url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/13bc62145951334c8b7b0527fce809fbd4f2e4ff"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/151155051?v=4",
+        "events_url": "https://api.github.com/users/0xthearchitect/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0xthearchitect/followers",
+        "following_url": "https://api.github.com/users/0xthearchitect/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0xthearchitect/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0xthearchitect",
+        "id": 151155051,
+        "login": "0xthearchitect",
+        "node_id": "U_kgDOCQJxaw",
+        "organizations_url": "https://api.github.com/users/0xthearchitect/orgs",
+        "received_events_url": "https://api.github.com/users/0xthearchitect/received_events",
+        "repos_url": "https://api.github.com/users/0xthearchitect/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0xthearchitect/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0xthearchitect/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0xthearchitect",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/5b3f5d6c423dbbba3833b3e9461cfa3839e296a2/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-18T15:00:40Z",
+          "email": "151155051+0xthearchitect@users.noreply.github.com",
+          "name": "TheArchitect"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-18T15:00:40Z",
+          "email": "151155051+0xthearchitect@users.noreply.github.com",
+          "name": "TheArchitect"
+        },
+        "message": "Practice labs, and save points that take the whole lab back\n\nNew network now starts with three practice labs where something is\nbroken on purpose: Sales can't get the files, the guests see everything,\nand a name that goes nowhere. Check tells you what is still wrong and\nopens the page to fix it on, a hint helps when you are stuck, and Try\nagain puts the lab back as it came.\n\nA network's save point can now take its running machines with it. Going\nback puts the network and those machines back together, and says which\nmachine did not come back and why.\n\nSource: 83fe0d6",
+        "tree": {
+          "sha": "be91c5f0050b368dcacc9ea192c40db1f633e6b2",
+          "url": "https://api.github.com/repos/0xthearchitect/beatbox/git/trees/be91c5f0050b368dcacc9ea192c40db1f633e6b2"
+        },
+        "url": "https://api.github.com/repos/0xthearchitect/beatbox/git/commits/5b3f5d6c423dbbba3833b3e9461cfa3839e296a2",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/151155051?v=4",
+        "events_url": "https://api.github.com/users/0xthearchitect/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0xthearchitect/followers",
+        "following_url": "https://api.github.com/users/0xthearchitect/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0xthearchitect/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0xthearchitect",
+        "id": 151155051,
+        "login": "0xthearchitect",
+        "node_id": "U_kgDOCQJxaw",
+        "organizations_url": "https://api.github.com/users/0xthearchitect/orgs",
+        "received_events_url": "https://api.github.com/users/0xthearchitect/received_events",
+        "repos_url": "https://api.github.com/users/0xthearchitect/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0xthearchitect/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0xthearchitect/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0xthearchitect",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/0xthearchitect/beatbox/commit/5b3f5d6c423dbbba3833b3e9461cfa3839e296a2",
+      "node_id": "C_kwDOVZde69oAKDViM2Y1ZDZjNDIzZGJiYmEzODMzYjNlOTQ2MWNmYTM4MzllMjk2YTI",
+      "parents": [
+        {
+          "html_url": "https://github.com/0xthearchitect/beatbox/commit/d98e289c5a2c66e1ff9745d90452e32e5463f7df",
+          "sha": "d98e289c5a2c66e1ff9745d90452e32e5463f7df",
+          "url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/d98e289c5a2c66e1ff9745d90452e32e5463f7df"
+        }
+      ],
+      "sha": "5b3f5d6c423dbbba3833b3e9461cfa3839e296a2",
+      "url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/5b3f5d6c423dbbba3833b3e9461cfa3839e296a2"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/151155051?v=4",
+        "events_url": "https://api.github.com/users/0xthearchitect/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0xthearchitect/followers",
+        "following_url": "https://api.github.com/users/0xthearchitect/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0xthearchitect/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0xthearchitect",
+        "id": 151155051,
+        "login": "0xthearchitect",
+        "node_id": "U_kgDOCQJxaw",
+        "organizations_url": "https://api.github.com/users/0xthearchitect/orgs",
+        "received_events_url": "https://api.github.com/users/0xthearchitect/received_events",
+        "repos_url": "https://api.github.com/users/0xthearchitect/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0xthearchitect/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0xthearchitect/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0xthearchitect",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/d98e289c5a2c66e1ff9745d90452e32e5463f7df/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-17T14:05:30Z",
+          "email": "151155051+0xthearchitect@users.noreply.github.com",
+          "name": "TheArchitect"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-17T14:05:30Z",
+          "email": "151155051+0xthearchitect@users.noreply.github.com",
+          "name": "TheArchitect"
+        },
+        "message": "Contributing: pull requests are welcome\n\nThe contributing guide now invites pull requests: where to start, how to\nsend one, what the checks ask, and that the changelog thanks you by name.\n\nSource: 3da69c3",
+        "tree": {
+          "sha": "ff0ba7ca4452380975413f4eb50cd988f3c25e4e",
+          "url": "https://api.github.com/repos/0xthearchitect/beatbox/git/trees/ff0ba7ca4452380975413f4eb50cd988f3c25e4e"
+        },
+        "url": "https://api.github.com/repos/0xthearchitect/beatbox/git/commits/d98e289c5a2c66e1ff9745d90452e32e5463f7df",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/151155051?v=4",
+        "events_url": "https://api.github.com/users/0xthearchitect/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0xthearchitect/followers",
+        "following_url": "https://api.github.com/users/0xthearchitect/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0xthearchitect/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0xthearchitect",
+        "id": 151155051,
+        "login": "0xthearchitect",
+        "node_id": "U_kgDOCQJxaw",
+        "organizations_url": "https://api.github.com/users/0xthearchitect/orgs",
+        "received_events_url": "https://api.github.com/users/0xthearchitect/received_events",
+        "repos_url": "https://api.github.com/users/0xthearchitect/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0xthearchitect/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0xthearchitect/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0xthearchitect",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/0xthearchitect/beatbox/commit/d98e289c5a2c66e1ff9745d90452e32e5463f7df",
+      "node_id": "C_kwDOVZde69oAKGQ5OGUyODljNWEyYzY2ZTFmZjk3NDVkOTA0NTJlMzJlNTQ2M2Y3ZGY",
+      "parents": [
+        {
+          "html_url": "https://github.com/0xthearchitect/beatbox/commit/a804dc7c2a64e47fe290971516e893648ef41196",
+          "sha": "a804dc7c2a64e47fe290971516e893648ef41196",
+          "url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/a804dc7c2a64e47fe290971516e893648ef41196"
+        }
+      ],
+      "sha": "d98e289c5a2c66e1ff9745d90452e32e5463f7df",
+      "url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/d98e289c5a2c66e1ff9745d90452e32e5463f7df"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/151155051?v=4",
+        "events_url": "https://api.github.com/users/0xthearchitect/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0xthearchitect/followers",
+        "following_url": "https://api.github.com/users/0xthearchitect/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0xthearchitect/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0xthearchitect",
+        "id": 151155051,
+        "login": "0xthearchitect",
+        "node_id": "U_kgDOCQJxaw",
+        "organizations_url": "https://api.github.com/users/0xthearchitect/orgs",
+        "received_events_url": "https://api.github.com/users/0xthearchitect/received_events",
+        "repos_url": "https://api.github.com/users/0xthearchitect/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0xthearchitect/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0xthearchitect/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0xthearchitect",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/a804dc7c2a64e47fe290971516e893648ef41196/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-16T19:16:52Z",
+          "email": "151155051+0xthearchitect@users.noreply.github.com",
+          "name": "TheArchitect"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-16T19:16:52Z",
+          "email": "151155051+0xthearchitect@users.noreply.github.com",
+          "name": "TheArchitect"
+        },
+        "message": "Machines keep their disk when they stop while BeatBox is closed\n\nA machine that stopped while BeatBox was closed (a restart, a crash, the\ncomputer running out of memory) came back as failed, and the only way on\nwas to put it back as it was made, which throws its disk away. It now\ncomes back off, with its disk, and starts again. Machines already stuck\nthat way recover the next time BeatBox opens.\n\nA server's DNS answers again after BeatBox reopens, whatever order things\ncome back in; before, its names could stay missing while it said it was\nhealthy. And when a network moves to another range, the DNS it hands out\nmoves with it.\n\nSource: 631e6c5",
+        "tree": {
+          "sha": "7762a4204871d058e52c43f515c414561d3de102",
+          "url": "https://api.github.com/repos/0xthearchitect/beatbox/git/trees/7762a4204871d058e52c43f515c414561d3de102"
+        },
+        "url": "https://api.github.com/repos/0xthearchitect/beatbox/git/commits/a804dc7c2a64e47fe290971516e893648ef41196",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/151155051?v=4",
+        "events_url": "https://api.github.com/users/0xthearchitect/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0xthearchitect/followers",
+        "following_url": "https://api.github.com/users/0xthearchitect/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0xthearchitect/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0xthearchitect",
+        "id": 151155051,
+        "login": "0xthearchitect",
+        "node_id": "U_kgDOCQJxaw",
+        "organizations_url": "https://api.github.com/users/0xthearchitect/orgs",
+        "received_events_url": "https://api.github.com/users/0xthearchitect/received_events",
+        "repos_url": "https://api.github.com/users/0xthearchitect/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0xthearchitect/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0xthearchitect/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0xthearchitect",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/0xthearchitect/beatbox/commit/a804dc7c2a64e47fe290971516e893648ef41196",
+      "node_id": "C_kwDOVZde69oAKGE4MDRkYzdjMmE2NGU0N2ZlMjkwOTcxNTE2ZTg5MzY0OGVmNDExOTY",
+      "parents": [
+        {
+          "html_url": "https://github.com/0xthearchitect/beatbox/commit/1566a06ecad1ad6c56f7f30fc77dbc6a5f23c894",
+          "sha": "1566a06ecad1ad6c56f7f30fc77dbc6a5f23c894",
+          "url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/1566a06ecad1ad6c56f7f30fc77dbc6a5f23c894"
+        }
+      ],
+      "sha": "a804dc7c2a64e47fe290971516e893648ef41196",
+      "url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/a804dc7c2a64e47fe290971516e893648ef41196"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/151155051?v=4",
+        "events_url": "https://api.github.com/users/0xthearchitect/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0xthearchitect/followers",
+        "following_url": "https://api.github.com/users/0xthearchitect/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0xthearchitect/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0xthearchitect",
+        "id": 151155051,
+        "login": "0xthearchitect",
+        "node_id": "U_kgDOCQJxaw",
+        "organizations_url": "https://api.github.com/users/0xthearchitect/orgs",
+        "received_events_url": "https://api.github.com/users/0xthearchitect/received_events",
+        "repos_url": "https://api.github.com/users/0xthearchitect/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0xthearchitect/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0xthearchitect/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0xthearchitect",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/1566a06ecad1ad6c56f7f30fc77dbc6a5f23c894/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-16T16:43:09Z",
+          "email": "151155051+0xthearchitect@users.noreply.github.com",
+          "name": "TheArchitect"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-16T16:43:09Z",
+          "email": "151155051+0xthearchitect@users.noreply.github.com",
+          "name": "TheArchitect"
+        },
+        "message": "Release 0.1.2\n\nMachine pages no longer go blank while a long command runs, a working\nwebsite no longer shows a \"Connection reset\" error in its log, and the\nserver page shows times as 17:14.\n\nSource: 9fe15c7",
+        "tree": {
+          "sha": "3abddfe28e285479325104d4447b9484ac0a3eb6",
+          "url": "https://api.github.com/repos/0xthearchitect/beatbox/git/trees/3abddfe28e285479325104d4447b9484ac0a3eb6"
+        },
+        "url": "https://api.github.com/repos/0xthearchitect/beatbox/git/commits/1566a06ecad1ad6c56f7f30fc77dbc6a5f23c894",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/151155051?v=4",
+        "events_url": "https://api.github.com/users/0xthearchitect/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0xthearchitect/followers",
+        "following_url": "https://api.github.com/users/0xthearchitect/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0xthearchitect/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0xthearchitect",
+        "id": 151155051,
+        "login": "0xthearchitect",
+        "node_id": "U_kgDOCQJxaw",
+        "organizations_url": "https://api.github.com/users/0xthearchitect/orgs",
+        "received_events_url": "https://api.github.com/users/0xthearchitect/received_events",
+        "repos_url": "https://api.github.com/users/0xthearchitect/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0xthearchitect/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0xthearchitect/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0xthearchitect",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/0xthearchitect/beatbox/commit/1566a06ecad1ad6c56f7f30fc77dbc6a5f23c894",
+      "node_id": "C_kwDOVZde69oAKDE1NjZhMDZlY2FkMWFkNmM1NmY3ZjMwZmM3N2RiYzZhNWYyM2M4OTQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/0xthearchitect/beatbox/commit/2dcaaf5ad49c3a5b78e2a7d296f33ee3d15cb130",
+          "sha": "2dcaaf5ad49c3a5b78e2a7d296f33ee3d15cb130",
+          "url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/2dcaaf5ad49c3a5b78e2a7d296f33ee3d15cb130"
+        }
+      ],
+      "sha": "1566a06ecad1ad6c56f7f30fc77dbc6a5f23c894",
+      "url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/1566a06ecad1ad6c56f7f30fc77dbc6a5f23c894"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/151155051?v=4",
+        "events_url": "https://api.github.com/users/0xthearchitect/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0xthearchitect/followers",
+        "following_url": "https://api.github.com/users/0xthearchitect/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0xthearchitect/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0xthearchitect",
+        "id": 151155051,
+        "login": "0xthearchitect",
+        "node_id": "U_kgDOCQJxaw",
+        "organizations_url": "https://api.github.com/users/0xthearchitect/orgs",
+        "received_events_url": "https://api.github.com/users/0xthearchitect/received_events",
+        "repos_url": "https://api.github.com/users/0xthearchitect/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0xthearchitect/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0xthearchitect/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0xthearchitect",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/2dcaaf5ad49c3a5b78e2a7d296f33ee3d15cb130/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-16T16:27:06Z",
+          "email": "151155051+0xthearchitect@users.noreply.github.com",
+          "name": "TheArchitect"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-16T16:27:06Z",
+          "email": "151155051+0xthearchitect@users.noreply.github.com",
+          "name": "TheArchitect"
+        },
+        "message": "Servers: a website's check no longer puts an error in its log\n\nA working website no longer shows a \"Connection reset\" error in its live\nlog every few seconds. BeatBox's check now reads the whole answer before\nit hangs up.\n\nSource: 633e0c8",
+        "tree": {
+          "sha": "c00ab85510813569b629b1e260d852a515833a0d",
+          "url": "https://api.github.com/repos/0xthearchitect/beatbox/git/trees/c00ab85510813569b629b1e260d852a515833a0d"
+        },
+        "url": "https://api.github.com/repos/0xthearchitect/beatbox/git/commits/2dcaaf5ad49c3a5b78e2a7d296f33ee3d15cb130",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/151155051?v=4",
+        "events_url": "https://api.github.com/users/0xthearchitect/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0xthearchitect/followers",
+        "following_url": "https://api.github.com/users/0xthearchitect/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0xthearchitect/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0xthearchitect",
+        "id": 151155051,
+        "login": "0xthearchitect",
+        "node_id": "U_kgDOCQJxaw",
+        "organizations_url": "https://api.github.com/users/0xthearchitect/orgs",
+        "received_events_url": "https://api.github.com/users/0xthearchitect/received_events",
+        "repos_url": "https://api.github.com/users/0xthearchitect/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0xthearchitect/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0xthearchitect/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0xthearchitect",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/0xthearchitect/beatbox/commit/2dcaaf5ad49c3a5b78e2a7d296f33ee3d15cb130",
+      "node_id": "C_kwDOVZde69oAKDJkY2FhZjVhZDQ5YzNhNWI3OGUyYTdkMjk2ZjMzZWUzZDE1Y2IxMzA",
+      "parents": [
+        {
+          "html_url": "https://github.com/0xthearchitect/beatbox/commit/29c4a0cec3b1c38a16d87034e2eace28f6f7b543",
+          "sha": "29c4a0cec3b1c38a16d87034e2eace28f6f7b543",
+          "url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/29c4a0cec3b1c38a16d87034e2eace28f6f7b543"
+        }
+      ],
+      "sha": "2dcaaf5ad49c3a5b78e2a7d296f33ee3d15cb130",
+      "url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/2dcaaf5ad49c3a5b78e2a7d296f33ee3d15cb130"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/151155051?v=4",
+        "events_url": "https://api.github.com/users/0xthearchitect/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0xthearchitect/followers",
+        "following_url": "https://api.github.com/users/0xthearchitect/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0xthearchitect/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0xthearchitect",
+        "id": 151155051,
+        "login": "0xthearchitect",
+        "node_id": "U_kgDOCQJxaw",
+        "organizations_url": "https://api.github.com/users/0xthearchitect/orgs",
+        "received_events_url": "https://api.github.com/users/0xthearchitect/received_events",
+        "repos_url": "https://api.github.com/users/0xthearchitect/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0xthearchitect/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0xthearchitect/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0xthearchitect",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/29c4a0cec3b1c38a16d87034e2eace28f6f7b543/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-16T15:59:49Z",
+          "email": "151155051+0xthearchitect@users.noreply.github.com",
+          "name": "TheArchitect"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-16T15:59:49Z",
+          "email": "151155051+0xthearchitect@users.noreply.github.com",
+          "name": "TheArchitect"
+        },
+        "message": "Machines: pages keep showing while a long command runs\n\nA machine's pages no longer go blank while a long command runs inside\nit: they show what is known, and catch up when it is done. The server\npage shows times as 17:14, like the rest of BeatBox.\n\nSource: afd9fb7",
+        "tree": {
+          "sha": "f6ea1ed2c06e601f5230dbc1aefea0a29a3e6af7",
+          "url": "https://api.github.com/repos/0xthearchitect/beatbox/git/trees/f6ea1ed2c06e601f5230dbc1aefea0a29a3e6af7"
+        },
+        "url": "https://api.github.com/repos/0xthearchitect/beatbox/git/commits/29c4a0cec3b1c38a16d87034e2eace28f6f7b543",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/151155051?v=4",
+        "events_url": "https://api.github.com/users/0xthearchitect/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0xthearchitect/followers",
+        "following_url": "https://api.github.com/users/0xthearchitect/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0xthearchitect/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0xthearchitect",
+        "id": 151155051,
+        "login": "0xthearchitect",
+        "node_id": "U_kgDOCQJxaw",
+        "organizations_url": "https://api.github.com/users/0xthearchitect/orgs",
+        "received_events_url": "https://api.github.com/users/0xthearchitect/received_events",
+        "repos_url": "https://api.github.com/users/0xthearchitect/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0xthearchitect/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0xthearchitect/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0xthearchitect",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/0xthearchitect/beatbox/commit/29c4a0cec3b1c38a16d87034e2eace28f6f7b543",
+      "node_id": "C_kwDOVZde69oAKDI5YzRhMGNlYzNiMWMzOGExNmQ4NzAzNGUyZWFjZTI4ZjZmN2I1NDM",
+      "parents": [
+        {
+          "html_url": "https://github.com/0xthearchitect/beatbox/commit/47ff8df6dfd0dc6baaabf20fe804854422739e63",
+          "sha": "47ff8df6dfd0dc6baaabf20fe804854422739e63",
+          "url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/47ff8df6dfd0dc6baaabf20fe804854422739e63"
+        }
+      ],
+      "sha": "29c4a0cec3b1c38a16d87034e2eace28f6f7b543",
+      "url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/29c4a0cec3b1c38a16d87034e2eace28f6f7b543"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/151155051?v=4",
+        "events_url": "https://api.github.com/users/0xthearchitect/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0xthearchitect/followers",
+        "following_url": "https://api.github.com/users/0xthearchitect/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0xthearchitect/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0xthearchitect",
+        "id": 151155051,
+        "login": "0xthearchitect",
+        "node_id": "U_kgDOCQJxaw",
+        "organizations_url": "https://api.github.com/users/0xthearchitect/orgs",
+        "received_events_url": "https://api.github.com/users/0xthearchitect/received_events",
+        "repos_url": "https://api.github.com/users/0xthearchitect/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0xthearchitect/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0xthearchitect/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0xthearchitect",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/47ff8df6dfd0dc6baaabf20fe804854422739e63/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-13T15:05:39Z",
+          "email": "151155051+0xthearchitect@users.noreply.github.com",
+          "name": "TheArchitect"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-13T15:05:39Z",
+          "email": "151155051+0xthearchitect@users.noreply.github.com",
+          "name": "TheArchitect"
+        },
+        "message": "BeatBox 0.1.1\n\nThe version and the changelog for 0.1.1: the fixes for machines,\nnetworks and servers since 0.1.0.\n\nSource: a808815",
+        "tree": {
+          "sha": "853c16f353042ccaec26955566588940ef2b956a",
+          "url": "https://api.github.com/repos/0xthearchitect/beatbox/git/trees/853c16f353042ccaec26955566588940ef2b956a"
+        },
+        "url": "https://api.github.com/repos/0xthearchitect/beatbox/git/commits/47ff8df6dfd0dc6baaabf20fe804854422739e63",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/151155051?v=4",
+        "events_url": "https://api.github.com/users/0xthearchitect/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0xthearchitect/followers",
+        "following_url": "https://api.github.com/users/0xthearchitect/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0xthearchitect/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0xthearchitect",
+        "id": 151155051,
+        "login": "0xthearchitect",
+        "node_id": "U_kgDOCQJxaw",
+        "organizations_url": "https://api.github.com/users/0xthearchitect/orgs",
+        "received_events_url": "https://api.github.com/users/0xthearchitect/received_events",
+        "repos_url": "https://api.github.com/users/0xthearchitect/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0xthearchitect/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0xthearchitect/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0xthearchitect",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/0xthearchitect/beatbox/commit/47ff8df6dfd0dc6baaabf20fe804854422739e63",
+      "node_id": "C_kwDOVZde69oAKDQ3ZmY4ZGY2ZGZkMGRjNmJhYWFiZjIwZmU4MDQ4NTQ0MjI3MzllNjM",
+      "parents": [
+        {
+          "html_url": "https://github.com/0xthearchitect/beatbox/commit/6fc12ec2b2d639673451533deb4e8f063178f497",
+          "sha": "6fc12ec2b2d639673451533deb4e8f063178f497",
+          "url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/6fc12ec2b2d639673451533deb4e8f063178f497"
+        }
+      ],
+      "sha": "47ff8df6dfd0dc6baaabf20fe804854422739e63",
+      "url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/47ff8df6dfd0dc6baaabf20fe804854422739e63"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/151155051?v=4",
+        "events_url": "https://api.github.com/users/0xthearchitect/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0xthearchitect/followers",
+        "following_url": "https://api.github.com/users/0xthearchitect/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0xthearchitect/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0xthearchitect",
+        "id": 151155051,
+        "login": "0xthearchitect",
+        "node_id": "U_kgDOCQJxaw",
+        "organizations_url": "https://api.github.com/users/0xthearchitect/orgs",
+        "received_events_url": "https://api.github.com/users/0xthearchitect/received_events",
+        "repos_url": "https://api.github.com/users/0xthearchitect/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0xthearchitect/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0xthearchitect/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0xthearchitect",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/6fc12ec2b2d639673451533deb4e8f063178f497/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-13T14:27:33Z",
+          "email": "151155051+0xthearchitect@users.noreply.github.com",
+          "name": "TheArchitect"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-13T14:27:33Z",
+          "email": "151155051+0xthearchitect@users.noreply.github.com",
+          "name": "TheArchitect"
+        },
+        "message": "Servers: a machine that started again no longer reads as a failure\n\nWhen a machine was switched off and on, or went back to a save point,\nwhile its server page was closed, the server's services showed \"Did not\nstart\". They now show \"Stopped with its machine\", as they already did\nwhen the page saw the machine go off. A service that really stops on its\nown is still shown as one.\n\nThe server's Configuration page shows your kinds-of-service folder as\n~/… instead of your full home path. Copying it still gives the full path.\n\nSource: b0e8d74",
+        "tree": {
+          "sha": "c967e384895f7fe75ac00b1d40c17934a438d850",
+          "url": "https://api.github.com/repos/0xthearchitect/beatbox/git/trees/c967e384895f7fe75ac00b1d40c17934a438d850"
+        },
+        "url": "https://api.github.com/repos/0xthearchitect/beatbox/git/commits/6fc12ec2b2d639673451533deb4e8f063178f497",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/151155051?v=4",
+        "events_url": "https://api.github.com/users/0xthearchitect/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0xthearchitect/followers",
+        "following_url": "https://api.github.com/users/0xthearchitect/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0xthearchitect/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0xthearchitect",
+        "id": 151155051,
+        "login": "0xthearchitect",
+        "node_id": "U_kgDOCQJxaw",
+        "organizations_url": "https://api.github.com/users/0xthearchitect/orgs",
+        "received_events_url": "https://api.github.com/users/0xthearchitect/received_events",
+        "repos_url": "https://api.github.com/users/0xthearchitect/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0xthearchitect/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0xthearchitect/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0xthearchitect",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/0xthearchitect/beatbox/commit/6fc12ec2b2d639673451533deb4e8f063178f497",
+      "node_id": "C_kwDOVZde69oAKDZmYzEyZWMyYjJkNjM5NjczNDUxNTMzZGViNGU4ZjA2MzE3OGY0OTc",
+      "parents": [
+        {
+          "html_url": "https://github.com/0xthearchitect/beatbox/commit/ce483abf9ba6b1b12b29d81c345a932a8c5a52c6",
+          "sha": "ce483abf9ba6b1b12b29d81c345a932a8c5a52c6",
+          "url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/ce483abf9ba6b1b12b29d81c345a932a8c5a52c6"
+        }
+      ],
+      "sha": "6fc12ec2b2d639673451533deb4e8f063178f497",
+      "url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/6fc12ec2b2d639673451533deb4e8f063178f497"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/151155051?v=4",
+        "events_url": "https://api.github.com/users/0xthearchitect/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0xthearchitect/followers",
+        "following_url": "https://api.github.com/users/0xthearchitect/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0xthearchitect/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0xthearchitect",
+        "id": 151155051,
+        "login": "0xthearchitect",
+        "node_id": "U_kgDOCQJxaw",
+        "organizations_url": "https://api.github.com/users/0xthearchitect/orgs",
+        "received_events_url": "https://api.github.com/users/0xthearchitect/received_events",
+        "repos_url": "https://api.github.com/users/0xthearchitect/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0xthearchitect/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0xthearchitect/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0xthearchitect",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/ce483abf9ba6b1b12b29d81c345a932a8c5a52c6/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-11T19:54:21Z",
+          "email": "151155051+0xthearchitect@users.noreply.github.com",
+          "name": "TheArchitect"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-11T19:54:21Z",
+          "email": "151155051+0xthearchitect@users.noreply.github.com",
+          "name": "TheArchitect"
+        },
+        "message": "README: BeatBox at work in three short clips\n\nThe Machines, Networks and Servers sections now show a short video\neach, in place of their screenshots.\n\nSmall fixes on screen too. A server page that just opened no longer\nflashes \"Off\" or \"None\" before it has checked. A command that runs past\nits time limit and keeps going reads \"Still running\", not as a failure.\nA long status message no longer pushes a machine's buttons onto a\nsecond row.\n\nSource: 1da79c9",
+        "tree": {
+          "sha": "d5f58e3c322b3098a07fd916edfb7c60e8788f8b",
+          "url": "https://api.github.com/repos/0xthearchitect/beatbox/git/trees/d5f58e3c322b3098a07fd916edfb7c60e8788f8b"
+        },
+        "url": "https://api.github.com/repos/0xthearchitect/beatbox/git/commits/ce483abf9ba6b1b12b29d81c345a932a8c5a52c6",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/151155051?v=4",
+        "events_url": "https://api.github.com/users/0xthearchitect/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0xthearchitect/followers",
+        "following_url": "https://api.github.com/users/0xthearchitect/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0xthearchitect/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0xthearchitect",
+        "id": 151155051,
+        "login": "0xthearchitect",
+        "node_id": "U_kgDOCQJxaw",
+        "organizations_url": "https://api.github.com/users/0xthearchitect/orgs",
+        "received_events_url": "https://api.github.com/users/0xthearchitect/received_events",
+        "repos_url": "https://api.github.com/users/0xthearchitect/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0xthearchitect/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0xthearchitect/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0xthearchitect",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/0xthearchitect/beatbox/commit/ce483abf9ba6b1b12b29d81c345a932a8c5a52c6",
+      "node_id": "C_kwDOVZde69oAKGNlNDgzYWJmOWJhNmIxYjEyYjI5ZDgxYzM0NWE5MzJhOGM1YTUyYzY",
+      "parents": [
+        {
+          "html_url": "https://github.com/0xthearchitect/beatbox/commit/de4443a08942a9cdbf6e2c659b4b2e28746106c9",
+          "sha": "de4443a08942a9cdbf6e2c659b4b2e28746106c9",
+          "url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/de4443a08942a9cdbf6e2c659b4b2e28746106c9"
+        }
+      ],
+      "sha": "ce483abf9ba6b1b12b29d81c345a932a8c5a52c6",
+      "url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/ce483abf9ba6b1b12b29d81c345a932a8c5a52c6"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/151155051?v=4",
+        "events_url": "https://api.github.com/users/0xthearchitect/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0xthearchitect/followers",
+        "following_url": "https://api.github.com/users/0xthearchitect/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0xthearchitect/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0xthearchitect",
+        "id": 151155051,
+        "login": "0xthearchitect",
+        "node_id": "U_kgDOCQJxaw",
+        "organizations_url": "https://api.github.com/users/0xthearchitect/orgs",
+        "received_events_url": "https://api.github.com/users/0xthearchitect/received_events",
+        "repos_url": "https://api.github.com/users/0xthearchitect/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0xthearchitect/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0xthearchitect/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0xthearchitect",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/de4443a08942a9cdbf6e2c659b4b2e28746106c9/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-10T18:05:43Z",
+          "email": "151155051+0xthearchitect@users.noreply.github.com",
+          "name": "TheArchitect"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-10T18:05:43Z",
+          "email": "151155051+0xthearchitect@users.noreply.github.com",
+          "name": "TheArchitect"
+        },
+        "message": "Networks: English names in every template, and a cleaner file path\n\nThe \"Exposed servers\" template now uses English names for its sites\nand its web address when BeatBox is in English. The file picker no\nlonger shows the top of the disk twice in its path.\n\nSource: eacb07c",
+        "tree": {
+          "sha": "499e4087642766472f568c7b876c4ac4f6f6bab6",
+          "url": "https://api.github.com/repos/0xthearchitect/beatbox/git/trees/499e4087642766472f568c7b876c4ac4f6f6bab6"
+        },
+        "url": "https://api.github.com/repos/0xthearchitect/beatbox/git/commits/de4443a08942a9cdbf6e2c659b4b2e28746106c9",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/151155051?v=4",
+        "events_url": "https://api.github.com/users/0xthearchitect/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0xthearchitect/followers",
+        "following_url": "https://api.github.com/users/0xthearchitect/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0xthearchitect/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0xthearchitect",
+        "id": 151155051,
+        "login": "0xthearchitect",
+        "node_id": "U_kgDOCQJxaw",
+        "organizations_url": "https://api.github.com/users/0xthearchitect/orgs",
+        "received_events_url": "https://api.github.com/users/0xthearchitect/received_events",
+        "repos_url": "https://api.github.com/users/0xthearchitect/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0xthearchitect/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0xthearchitect/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0xthearchitect",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/0xthearchitect/beatbox/commit/de4443a08942a9cdbf6e2c659b4b2e28746106c9",
+      "node_id": "C_kwDOVZde69oAKGRlNDQ0M2EwODk0MmE5Y2RiZjZlMmM2NTliNGIyZTI4NzQ2MTA2Yzk",
+      "parents": [
+        {
+          "html_url": "https://github.com/0xthearchitect/beatbox/commit/270ab4a176dea378251cd2bab6c28e4ce8b83cad",
+          "sha": "270ab4a176dea378251cd2bab6c28e4ce8b83cad",
+          "url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/270ab4a176dea378251cd2bab6c28e4ce8b83cad"
+        }
+      ],
+      "sha": "de4443a08942a9cdbf6e2c659b4b2e28746106c9",
+      "url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/de4443a08942a9cdbf6e2c659b4b2e28746106c9"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/151155051?v=4",
+        "events_url": "https://api.github.com/users/0xthearchitect/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0xthearchitect/followers",
+        "following_url": "https://api.github.com/users/0xthearchitect/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0xthearchitect/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0xthearchitect",
+        "id": 151155051,
+        "login": "0xthearchitect",
+        "node_id": "U_kgDOCQJxaw",
+        "organizations_url": "https://api.github.com/users/0xthearchitect/orgs",
+        "received_events_url": "https://api.github.com/users/0xthearchitect/received_events",
+        "repos_url": "https://api.github.com/users/0xthearchitect/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0xthearchitect/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0xthearchitect/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0xthearchitect",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/270ab4a176dea378251cd2bab6c28e4ce8b83cad/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-10T17:22:28Z",
+          "email": "151155051+0xthearchitect@users.noreply.github.com",
+          "name": "TheArchitect"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-10T17:22:28Z",
+          "email": "151155051+0xthearchitect@users.noreply.github.com",
+          "name": "TheArchitect"
+        },
+        "message": "Questions now go to Discussions\n\nThe README has a Questions section, CONTRIBUTING says where questions\nand labs you built go, and opening an issue now offers \"A question\",\nwhich takes you to Discussions.\n\nSource: 31b5eae",
+        "tree": {
+          "sha": "a471545048ee8bce28f3bdf2592723f83c1db9e3",
+          "url": "https://api.github.com/repos/0xthearchitect/beatbox/git/trees/a471545048ee8bce28f3bdf2592723f83c1db9e3"
+        },
+        "url": "https://api.github.com/repos/0xthearchitect/beatbox/git/commits/270ab4a176dea378251cd2bab6c28e4ce8b83cad",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/151155051?v=4",
+        "events_url": "https://api.github.com/users/0xthearchitect/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0xthearchitect/followers",
+        "following_url": "https://api.github.com/users/0xthearchitect/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0xthearchitect/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0xthearchitect",
+        "id": 151155051,
+        "login": "0xthearchitect",
+        "node_id": "U_kgDOCQJxaw",
+        "organizations_url": "https://api.github.com/users/0xthearchitect/orgs",
+        "received_events_url": "https://api.github.com/users/0xthearchitect/received_events",
+        "repos_url": "https://api.github.com/users/0xthearchitect/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0xthearchitect/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0xthearchitect/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0xthearchitect",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/0xthearchitect/beatbox/commit/270ab4a176dea378251cd2bab6c28e4ce8b83cad",
+      "node_id": "C_kwDOVZde69oAKDI3MGFiNGExNzZkZWEzNzgyNTFjZDJiYWI2YzI4ZTRjZThiODNjYWQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/0xthearchitect/beatbox/commit/872dc42f16043897e010978b98138befac9cadbc",
+          "sha": "872dc42f16043897e010978b98138befac9cadbc",
+          "url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/872dc42f16043897e010978b98138befac9cadbc"
+        }
+      ],
+      "sha": "270ab4a176dea378251cd2bab6c28e4ce8b83cad",
+      "url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/270ab4a176dea378251cd2bab6c28e4ce8b83cad"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/151155051?v=4",
+        "events_url": "https://api.github.com/users/0xthearchitect/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0xthearchitect/followers",
+        "following_url": "https://api.github.com/users/0xthearchitect/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0xthearchitect/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0xthearchitect",
+        "id": 151155051,
+        "login": "0xthearchitect",
+        "node_id": "U_kgDOCQJxaw",
+        "organizations_url": "https://api.github.com/users/0xthearchitect/orgs",
+        "received_events_url": "https://api.github.com/users/0xthearchitect/received_events",
+        "repos_url": "https://api.github.com/users/0xthearchitect/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0xthearchitect/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0xthearchitect/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0xthearchitect",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/872dc42f16043897e010978b98138befac9cadbc/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-05T13:54:52Z",
+          "email": "151155051+0xthearchitect@users.noreply.github.com",
+          "name": "TheArchitect"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-05T13:54:52Z",
+          "email": "151155051+0xthearchitect@users.noreply.github.com",
+          "name": "TheArchitect"
+        },
+        "message": "Servers: a service that started is no longer called dead\n\nOn a busy computer BeatBox could say a service did not start, with no\nmessage, while it was already running and no longer tracked. BeatBox now\nwaits for it to be running before it checks.\n\nThe changelog gives 0.1.0 its date.\n\nCo-Authored-By: Claude <noreply@anthropic.com>\nSource: 5b1d536",
+        "tree": {
+          "sha": "d99e16f7608ccc16c62be62dd63d916633419634",
+          "url": "https://api.github.com/repos/0xthearchitect/beatbox/git/trees/d99e16f7608ccc16c62be62dd63d916633419634"
+        },
+        "url": "https://api.github.com/repos/0xthearchitect/beatbox/git/commits/872dc42f16043897e010978b98138befac9cadbc",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/151155051?v=4",
+        "events_url": "https://api.github.com/users/0xthearchitect/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0xthearchitect/followers",
+        "following_url": "https://api.github.com/users/0xthearchitect/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0xthearchitect/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0xthearchitect",
+        "id": 151155051,
+        "login": "0xthearchitect",
+        "node_id": "U_kgDOCQJxaw",
+        "organizations_url": "https://api.github.com/users/0xthearchitect/orgs",
+        "received_events_url": "https://api.github.com/users/0xthearchitect/received_events",
+        "repos_url": "https://api.github.com/users/0xthearchitect/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0xthearchitect/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0xthearchitect/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0xthearchitect",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/0xthearchitect/beatbox/commit/872dc42f16043897e010978b98138befac9cadbc",
+      "node_id": "C_kwDOVZde69oAKDg3MmRjNDJmMTYwNDM4OTdlMDEwOTc4Yjk4MTM4YmVmYWM5Y2FkYmM",
+      "parents": [
+        {
+          "html_url": "https://github.com/0xthearchitect/beatbox/commit/a69e61de42cadd1b3b3afa55b5af611a71d26527",
+          "sha": "a69e61de42cadd1b3b3afa55b5af611a71d26527",
+          "url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/a69e61de42cadd1b3b3afa55b5af611a71d26527"
+        }
+      ],
+      "sha": "872dc42f16043897e010978b98138befac9cadbc",
+      "url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/872dc42f16043897e010978b98138befac9cadbc"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/151155051?v=4",
+        "events_url": "https://api.github.com/users/0xthearchitect/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0xthearchitect/followers",
+        "following_url": "https://api.github.com/users/0xthearchitect/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0xthearchitect/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0xthearchitect",
+        "id": 151155051,
+        "login": "0xthearchitect",
+        "node_id": "U_kgDOCQJxaw",
+        "organizations_url": "https://api.github.com/users/0xthearchitect/orgs",
+        "received_events_url": "https://api.github.com/users/0xthearchitect/received_events",
+        "repos_url": "https://api.github.com/users/0xthearchitect/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0xthearchitect/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0xthearchitect/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0xthearchitect",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/a69e61de42cadd1b3b3afa55b5af611a71d26527/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-04T23:46:36Z",
+          "email": "151155051+0xthearchitect@users.noreply.github.com",
+          "name": "TheArchitect"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-04T23:46:36Z",
+          "email": "151155051+0xthearchitect@users.noreply.github.com",
+          "name": "TheArchitect"
+        },
+        "message": "Linux AppImage and Windows: QEMU installs and runs as it should\n\nAppImage: QEMU no longer loads the libraries inside the image, which on\nFedora made it look as if it had no window. Installing it from Setup now\nworks without restarting BeatBox.\n\nWindows: QEMU, winget and the other programs BeatBox starts no longer open\nan empty black window, which killed them when closed. If installing QEMU\nfrom Setup fails, the message now includes the error code.\n\nCo-Authored-By: Claude <noreply@anthropic.com>\nSource: bb5bb35",
+        "tree": {
+          "sha": "bfd8dff397c9ccf1f4c83f63fbb666d715472632",
+          "url": "https://api.github.com/repos/0xthearchitect/beatbox/git/trees/bfd8dff397c9ccf1f4c83f63fbb666d715472632"
+        },
+        "url": "https://api.github.com/repos/0xthearchitect/beatbox/git/commits/a69e61de42cadd1b3b3afa55b5af611a71d26527",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/151155051?v=4",
+        "events_url": "https://api.github.com/users/0xthearchitect/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0xthearchitect/followers",
+        "following_url": "https://api.github.com/users/0xthearchitect/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0xthearchitect/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0xthearchitect",
+        "id": 151155051,
+        "login": "0xthearchitect",
+        "node_id": "U_kgDOCQJxaw",
+        "organizations_url": "https://api.github.com/users/0xthearchitect/orgs",
+        "received_events_url": "https://api.github.com/users/0xthearchitect/received_events",
+        "repos_url": "https://api.github.com/users/0xthearchitect/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0xthearchitect/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0xthearchitect/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0xthearchitect",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/0xthearchitect/beatbox/commit/a69e61de42cadd1b3b3afa55b5af611a71d26527",
+      "node_id": "C_kwDOVZde69oAKGE2OWU2MWRlNDJjYWRkMWIzYjNhZmE1NWI1YWY2MTFhNzFkMjY1Mjc",
+      "parents": [
+        {
+          "html_url": "https://github.com/0xthearchitect/beatbox/commit/a2b95304232da04047edf2619f46fcdec9a9503d",
+          "sha": "a2b95304232da04047edf2619f46fcdec9a9503d",
+          "url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/a2b95304232da04047edf2619f46fcdec9a9503d"
+        }
+      ],
+      "sha": "a69e61de42cadd1b3b3afa55b5af611a71d26527",
+      "url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/a69e61de42cadd1b3b3afa55b5af611a71d26527"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/151155051?v=4",
+        "events_url": "https://api.github.com/users/0xthearchitect/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0xthearchitect/followers",
+        "following_url": "https://api.github.com/users/0xthearchitect/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0xthearchitect/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0xthearchitect",
+        "id": 151155051,
+        "login": "0xthearchitect",
+        "node_id": "U_kgDOCQJxaw",
+        "organizations_url": "https://api.github.com/users/0xthearchitect/orgs",
+        "received_events_url": "https://api.github.com/users/0xthearchitect/received_events",
+        "repos_url": "https://api.github.com/users/0xthearchitect/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0xthearchitect/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0xthearchitect/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0xthearchitect",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/a2b95304232da04047edf2619f46fcdec9a9503d/comments",
+      "commit": {
+        "author": {
+          "date": "2026-10-28T14:41:19Z",
+          "email": "151155051+0xthearchitect@users.noreply.github.com",
+          "name": "TheArchitect"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-10-28T14:41:19Z",
+          "email": "151155051+0xthearchitect@users.noreply.github.com",
+          "name": "TheArchitect"
+        },
+        "message": "README: screenshots of BeatBox at work\n\nThe start screen, a machine booting an installer, a network with VLANs,\nits firewall and the services a server can run. The changelog also says\nthat machines can keep running after you close BeatBox.\n\nSource: f3dbeaf\nCo-Authored-By: Claude <noreply@anthropic.com>",
+        "tree": {
+          "sha": "066e222e41dece21277d4912ac0456435aab7eff",
+          "url": "https://api.github.com/repos/0xthearchitect/beatbox/git/trees/066e222e41dece21277d4912ac0456435aab7eff"
+        },
+        "url": "https://api.github.com/repos/0xthearchitect/beatbox/git/commits/a2b95304232da04047edf2619f46fcdec9a9503d",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/151155051?v=4",
+        "events_url": "https://api.github.com/users/0xthearchitect/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0xthearchitect/followers",
+        "following_url": "https://api.github.com/users/0xthearchitect/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0xthearchitect/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0xthearchitect",
+        "id": 151155051,
+        "login": "0xthearchitect",
+        "node_id": "U_kgDOCQJxaw",
+        "organizations_url": "https://api.github.com/users/0xthearchitect/orgs",
+        "received_events_url": "https://api.github.com/users/0xthearchitect/received_events",
+        "repos_url": "https://api.github.com/users/0xthearchitect/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0xthearchitect/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0xthearchitect/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0xthearchitect",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/0xthearchitect/beatbox/commit/a2b95304232da04047edf2619f46fcdec9a9503d",
+      "node_id": "C_kwDOVZde69oAKGEyYjk1MzA0MjMyZGEwNDA0N2VkZjI2MTlmNDZmY2RlYzlhOTUwM2Q",
+      "parents": [
+        {
+          "html_url": "https://github.com/0xthearchitect/beatbox/commit/57f1683f44a5b5b2feca4b27ea9e80abd2196031",
+          "sha": "57f1683f44a5b5b2feca4b27ea9e80abd2196031",
+          "url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/57f1683f44a5b5b2feca4b27ea9e80abd2196031"
+        }
+      ],
+      "sha": "a2b95304232da04047edf2619f46fcdec9a9503d",
+      "url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/a2b95304232da04047edf2619f46fcdec9a9503d"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/151155051?v=4",
+        "events_url": "https://api.github.com/users/0xthearchitect/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0xthearchitect/followers",
+        "following_url": "https://api.github.com/users/0xthearchitect/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0xthearchitect/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0xthearchitect",
+        "id": 151155051,
+        "login": "0xthearchitect",
+        "node_id": "U_kgDOCQJxaw",
+        "organizations_url": "https://api.github.com/users/0xthearchitect/orgs",
+        "received_events_url": "https://api.github.com/users/0xthearchitect/received_events",
+        "repos_url": "https://api.github.com/users/0xthearchitect/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0xthearchitect/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0xthearchitect/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0xthearchitect",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/57f1683f44a5b5b2feca4b27ea9e80abd2196031/comments",
+      "commit": {
+        "author": {
+          "date": "2026-10-28T13:04:26Z",
+          "email": "151155051+0xthearchitect@users.noreply.github.com",
+          "name": "TheArchitect"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-10-28T13:04:26Z",
+          "email": "151155051+0xthearchitect@users.noreply.github.com",
+          "name": "TheArchitect"
+        },
+        "message": "Network test: wait for the lease before comparing exports\n\nA light server's DHCP answer could arrive between two exports the test\ncompares, and only the second would carry the lease.\n\nSource: a5cea01\nCo-Authored-By: Claude <noreply@anthropic.com>",
+        "tree": {
+          "sha": "4acf6b6a02028912bb70ba78cfe28b03dfbd650c",
+          "url": "https://api.github.com/repos/0xthearchitect/beatbox/git/trees/4acf6b6a02028912bb70ba78cfe28b03dfbd650c"
+        },
+        "url": "https://api.github.com/repos/0xthearchitect/beatbox/git/commits/57f1683f44a5b5b2feca4b27ea9e80abd2196031",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/151155051?v=4",
+        "events_url": "https://api.github.com/users/0xthearchitect/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0xthearchitect/followers",
+        "following_url": "https://api.github.com/users/0xthearchitect/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0xthearchitect/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0xthearchitect",
+        "id": 151155051,
+        "login": "0xthearchitect",
+        "node_id": "U_kgDOCQJxaw",
+        "organizations_url": "https://api.github.com/users/0xthearchitect/orgs",
+        "received_events_url": "https://api.github.com/users/0xthearchitect/received_events",
+        "repos_url": "https://api.github.com/users/0xthearchitect/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0xthearchitect/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0xthearchitect/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0xthearchitect",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/0xthearchitect/beatbox/commit/57f1683f44a5b5b2feca4b27ea9e80abd2196031",
+      "node_id": "C_kwDOVZde69oAKDU3ZjE2ODNmNDRhNWI1YjJmZWNhNGIyN2VhOWU4MGFiZDIxOTYwMzE",
+      "parents": [
+        {
+          "html_url": "https://github.com/0xthearchitect/beatbox/commit/f4213f217e4cc08e59e4c7ce833cb9c7133510fd",
+          "sha": "f4213f217e4cc08e59e4c7ce833cb9c7133510fd",
+          "url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/f4213f217e4cc08e59e4c7ce833cb9c7133510fd"
+        }
+      ],
+      "sha": "57f1683f44a5b5b2feca4b27ea9e80abd2196031",
+      "url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/57f1683f44a5b5b2feca4b27ea9e80abd2196031"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/151155051?v=4",
+        "events_url": "https://api.github.com/users/0xthearchitect/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0xthearchitect/followers",
+        "following_url": "https://api.github.com/users/0xthearchitect/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0xthearchitect/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0xthearchitect",
+        "id": 151155051,
+        "login": "0xthearchitect",
+        "node_id": "U_kgDOCQJxaw",
+        "organizations_url": "https://api.github.com/users/0xthearchitect/orgs",
+        "received_events_url": "https://api.github.com/users/0xthearchitect/received_events",
+        "repos_url": "https://api.github.com/users/0xthearchitect/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0xthearchitect/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0xthearchitect/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0xthearchitect",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/f4213f217e4cc08e59e4c7ce833cb9c7133510fd/comments",
+      "commit": {
+        "author": {
+          "date": "2026-10-28T11:24:20Z",
+          "email": "151155051+0xthearchitect@users.noreply.github.com",
+          "name": "TheArchitect"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-10-28T11:24:20Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Update README.md",
+        "tree": {
+          "sha": "f3cc12724cbc03002562930ca530cf2ba5171e71",
+          "url": "https://api.github.com/repos/0xthearchitect/beatbox/git/trees/f3cc12724cbc03002562930ca530cf2ba5171e71"
+        },
+        "url": "https://api.github.com/repos/0xthearchitect/beatbox/git/commits/f4213f217e4cc08e59e4c7ce833cb9c7133510fd",
+        "verification": {
+          "payload": "tree f3cc12724cbc03002562930ca530cf2ba5171e71\nparent f9128d52e57ece3473b7f7c87dd4f6d03fd137db\nauthor TheArchitect <151155051+0xthearchitect@users.noreply.github.com> 1793186660 +0000\ncommitter GitHub <noreply@github.com> 1793186660 +0000\n\nUpdate README.md",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq4dtkCRC1aQ7uu5UhlAAAEzsQAHMNGUtINcDAqgGZjve2R/Uj\nzAFMc+PuIEcwYVDN/jjUay+3z/1NDjdBDXXICltJ9sC1leiT0TLvgWS6FdS5D3ow\nisqhxfryNdFqXQQtT0oBWliZXDTCdzd//WvotwN+pqBrlFVRmbtVrZOQ7LLYmpOI\nsUgxlIeO7xHlMz6XoQsF0abxm6HzVodUHb6qQAqnJQsUNAq/E57hrEKN6bIlvmRm\nE5QLixwbJJtL3HKJVdn3yw9yQPKu1s/cHvjJYXQC2AQZuBp9tO3l6e+dH1DPRxxG\n9P1l2K7UtJi8SF3q0RlCcVfxet3vV5UBVQXL9EoCEJ5Nw7XwGlPvra1vxY3txdIo\n8AAVZS5lGxzF/PQWstV4M1ut2aHddi54Y885zlDJ07OdalOo1ZO1HPjOSVHAv8ey\nOpeoqa53KPeY8gsDg1Eoi33KnLR5cXjU00QGZhIHEJNqJWdtpdU77dmw30SggcSZ\n3CuxIl0QsAb+S9q/4wZXJCD37xvMXsEXnzhvO3XiqF4wsrXNTEvu6IE7zFetFaCs\ntjBxLJ+pwinjaGn75kg10wZn4XHtAB1gr7xl5g4tZxzxVxqo9ksXeMNSnOdovwi1\n0VfNENMh9wZltKYxVCnNW8GE1k8Rm8GX6DkpDwTDq1WxV9u9QzZgoIpuvbqhu8Zb\nr7ImRqFkOrn6qSC0x6zp\n=EREp\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-10-28T11:24:21Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/0xthearchitect/beatbox/commit/f4213f217e4cc08e59e4c7ce833cb9c7133510fd",
+      "node_id": "C_kwDOVZde69oAKGY0MjEzZjIxN2U0Y2MwOGU1OWU0YzdjZTgzM2NiOWM3MTMzNTEwZmQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/0xthearchitect/beatbox/commit/f9128d52e57ece3473b7f7c87dd4f6d03fd137db",
+          "sha": "f9128d52e57ece3473b7f7c87dd4f6d03fd137db",
+          "url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/f9128d52e57ece3473b7f7c87dd4f6d03fd137db"
+        }
+      ],
+      "sha": "f4213f217e4cc08e59e4c7ce833cb9c7133510fd",
+      "url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/f4213f217e4cc08e59e4c7ce833cb9c7133510fd"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/151155051?v=4",
+        "events_url": "https://api.github.com/users/0xthearchitect/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0xthearchitect/followers",
+        "following_url": "https://api.github.com/users/0xthearchitect/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0xthearchitect/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0xthearchitect",
+        "id": 151155051,
+        "login": "0xthearchitect",
+        "node_id": "U_kgDOCQJxaw",
+        "organizations_url": "https://api.github.com/users/0xthearchitect/orgs",
+        "received_events_url": "https://api.github.com/users/0xthearchitect/received_events",
+        "repos_url": "https://api.github.com/users/0xthearchitect/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0xthearchitect/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0xthearchitect/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0xthearchitect",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/f9128d52e57ece3473b7f7c87dd4f6d03fd137db/comments",
+      "commit": {
+        "author": {
+          "date": "2026-10-27T22:16:18Z",
+          "email": "151155051+0xthearchitect@users.noreply.github.com",
+          "name": "TheArchitect"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-10-27T22:16:18Z",
+          "email": "151155051+0xthearchitect@users.noreply.github.com",
+          "name": "TheArchitect"
+        },
+        "message": "BeatBox 0.1.0: the code\n\nMachines, networks and servers on your own computer: the engine\n(beatboxd), the window, the interface in English and Portuguese, the\ntests, and the CI that runs them on Linux and Windows.\n\nSource: 1721baf\nCo-Authored-By: Claude <noreply@anthropic.com>",
+        "tree": {
+          "sha": "1aa99dd759dc15dc384dc42c9314fb0b12a98fba",
+          "url": "https://api.github.com/repos/0xthearchitect/beatbox/git/trees/1aa99dd759dc15dc384dc42c9314fb0b12a98fba"
+        },
+        "url": "https://api.github.com/repos/0xthearchitect/beatbox/git/commits/f9128d52e57ece3473b7f7c87dd4f6d03fd137db",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/151155051?v=4",
+        "events_url": "https://api.github.com/users/0xthearchitect/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0xthearchitect/followers",
+        "following_url": "https://api.github.com/users/0xthearchitect/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0xthearchitect/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0xthearchitect",
+        "id": 151155051,
+        "login": "0xthearchitect",
+        "node_id": "U_kgDOCQJxaw",
+        "organizations_url": "https://api.github.com/users/0xthearchitect/orgs",
+        "received_events_url": "https://api.github.com/users/0xthearchitect/received_events",
+        "repos_url": "https://api.github.com/users/0xthearchitect/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0xthearchitect/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0xthearchitect/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0xthearchitect",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/0xthearchitect/beatbox/commit/f9128d52e57ece3473b7f7c87dd4f6d03fd137db",
+      "node_id": "C_kwDOVZde69oAKGY5MTI4ZDUyZTU3ZWNlMzQ3M2I3ZjdjODdkZDRmNmQwM2ZkMTM3ZGI",
+      "parents": [
+        {
+          "html_url": "https://github.com/0xthearchitect/beatbox/commit/f70b62c387723582fe3e92f0d1baedd5159c63a7",
+          "sha": "f70b62c387723582fe3e92f0d1baedd5159c63a7",
+          "url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/f70b62c387723582fe3e92f0d1baedd5159c63a7"
+        }
+      ],
+      "sha": "f9128d52e57ece3473b7f7c87dd4f6d03fd137db",
+      "url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/f9128d52e57ece3473b7f7c87dd4f6d03fd137db"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/151155051?v=4",
+        "events_url": "https://api.github.com/users/0xthearchitect/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0xthearchitect/followers",
+        "following_url": "https://api.github.com/users/0xthearchitect/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0xthearchitect/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0xthearchitect",
+        "id": 151155051,
+        "login": "0xthearchitect",
+        "node_id": "U_kgDOCQJxaw",
+        "organizations_url": "https://api.github.com/users/0xthearchitect/orgs",
+        "received_events_url": "https://api.github.com/users/0xthearchitect/received_events",
+        "repos_url": "https://api.github.com/users/0xthearchitect/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0xthearchitect/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0xthearchitect/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0xthearchitect",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/f70b62c387723582fe3e92f0d1baedd5159c63a7/comments",
+      "commit": {
+        "author": {
+          "date": "2026-10-27T17:22:15Z",
+          "email": "151155051+0xthearchitect@users.noreply.github.com",
+          "name": "TheArchitect"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-10-27T17:22:15Z",
+          "email": "151155051+0xthearchitect@users.noreply.github.com",
+          "name": "TheArchitect"
+        },
+        "message": "Security policy, changelog and issue forms\n\nHow to report a security problem privately, what 0.1.0 brings, how to\nhelp, and two forms for issues: something broke, or an idea.\n\nSource: 962e290\nCo-Authored-By: Claude <noreply@anthropic.com>",
+        "tree": {
+          "sha": "98d5251db7b23170f9bae049e35c0e4e2cbdd833",
+          "url": "https://api.github.com/repos/0xthearchitect/beatbox/git/trees/98d5251db7b23170f9bae049e35c0e4e2cbdd833"
+        },
+        "url": "https://api.github.com/repos/0xthearchitect/beatbox/git/commits/f70b62c387723582fe3e92f0d1baedd5159c63a7",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/151155051?v=4",
+        "events_url": "https://api.github.com/users/0xthearchitect/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0xthearchitect/followers",
+        "following_url": "https://api.github.com/users/0xthearchitect/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0xthearchitect/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0xthearchitect",
+        "id": 151155051,
+        "login": "0xthearchitect",
+        "node_id": "U_kgDOCQJxaw",
+        "organizations_url": "https://api.github.com/users/0xthearchitect/orgs",
+        "received_events_url": "https://api.github.com/users/0xthearchitect/received_events",
+        "repos_url": "https://api.github.com/users/0xthearchitect/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0xthearchitect/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0xthearchitect/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0xthearchitect",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/0xthearchitect/beatbox/commit/f70b62c387723582fe3e92f0d1baedd5159c63a7",
+      "node_id": "C_kwDOVZde69oAKGY3MGI2MmMzODc3MjM1ODJmZTNlOTJmMGQxYmFlZGQ1MTU5YzYzYTc",
+      "parents": [
+        {
+          "html_url": "https://github.com/0xthearchitect/beatbox/commit/a88512a1e69860a4033fc36bfceb2490a2fe515f",
+          "sha": "a88512a1e69860a4033fc36bfceb2490a2fe515f",
+          "url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/a88512a1e69860a4033fc36bfceb2490a2fe515f"
+        }
+      ],
+      "sha": "f70b62c387723582fe3e92f0d1baedd5159c63a7",
+      "url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/f70b62c387723582fe3e92f0d1baedd5159c63a7"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/151155051?v=4",
+        "events_url": "https://api.github.com/users/0xthearchitect/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0xthearchitect/followers",
+        "following_url": "https://api.github.com/users/0xthearchitect/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0xthearchitect/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0xthearchitect",
+        "id": 151155051,
+        "login": "0xthearchitect",
+        "node_id": "U_kgDOCQJxaw",
+        "organizations_url": "https://api.github.com/users/0xthearchitect/orgs",
+        "received_events_url": "https://api.github.com/users/0xthearchitect/received_events",
+        "repos_url": "https://api.github.com/users/0xthearchitect/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0xthearchitect/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0xthearchitect/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0xthearchitect",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/a88512a1e69860a4033fc36bfceb2490a2fe515f/comments",
+      "commit": {
+        "author": {
+          "date": "2026-10-27T16:55:50Z",
+          "email": "151155051+0xthearchitect@users.noreply.github.com",
+          "name": "TheArchitect"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-10-27T16:55:50Z",
+          "email": "151155051+0xthearchitect@users.noreply.github.com",
+          "name": "TheArchitect"
+        },
+        "message": "BeatBox: README and licences\n\nWhat BeatBox is, how to download it and how to build it yourself.\nBeatBox is available under MIT or Apache-2.0, at your option.\n\nSource: fa44be1\nCo-Authored-By: Claude <noreply@anthropic.com>",
+        "tree": {
+          "sha": "29e6f40e53ab903c7a9bfcb141d5a530b3c83bef",
+          "url": "https://api.github.com/repos/0xthearchitect/beatbox/git/trees/29e6f40e53ab903c7a9bfcb141d5a530b3c83bef"
+        },
+        "url": "https://api.github.com/repos/0xthearchitect/beatbox/git/commits/a88512a1e69860a4033fc36bfceb2490a2fe515f",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/151155051?v=4",
+        "events_url": "https://api.github.com/users/0xthearchitect/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0xthearchitect/followers",
+        "following_url": "https://api.github.com/users/0xthearchitect/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0xthearchitect/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0xthearchitect",
+        "id": 151155051,
+        "login": "0xthearchitect",
+        "node_id": "U_kgDOCQJxaw",
+        "organizations_url": "https://api.github.com/users/0xthearchitect/orgs",
+        "received_events_url": "https://api.github.com/users/0xthearchitect/received_events",
+        "repos_url": "https://api.github.com/users/0xthearchitect/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0xthearchitect/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0xthearchitect/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0xthearchitect",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/0xthearchitect/beatbox/commit/a88512a1e69860a4033fc36bfceb2490a2fe515f",
+      "node_id": "C_kwDOVZde69oAKGE4ODUxMmExZTY5ODYwYTQwMzNmYzM2YmZjZWIyNDkwYTJmZTUxNWY",
+      "parents": [],
+      "sha": "a88512a1e69860a4033fc36bfceb2490a2fe515f",
+      "url": "https://api.github.com/repos/0xthearchitect/beatbox/commits/a88512a1e69860a4033fc36bfceb2490a2fe515f"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

@@ -1,0 +1,88 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/899351?v=4",
+        "events_url": "https://api.github.com/users/skorotkiewicz/events{/privacy}",
+        "followers_url": "https://api.github.com/users/skorotkiewicz/followers",
+        "following_url": "https://api.github.com/users/skorotkiewicz/following{/other_user}",
+        "gists_url": "https://api.github.com/users/skorotkiewicz/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/skorotkiewicz",
+        "id": 899351,
+        "login": "skorotkiewicz",
+        "node_id": "MDQ6VXNlcjg5OTM1MQ==",
+        "organizations_url": "https://api.github.com/users/skorotkiewicz/orgs",
+        "received_events_url": "https://api.github.com/users/skorotkiewicz/received_events",
+        "repos_url": "https://api.github.com/users/skorotkiewicz/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/skorotkiewicz/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/skorotkiewicz/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/skorotkiewicz",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/skorotkiewicz/library-of-babel/commits/6f8e9dc2ebcc03aa1c1ddd7dc7902685f913a7bb/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T21:45:07Z",
+          "email": "skorotkiewicz@gmail.com",
+          "name": "Sebastian Korotkiewicz"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T21:45:07Z",
+          "email": "skorotkiewicz@gmail.com",
+          "name": "Sebastian Korotkiewicz"
+        },
+        "message": "Fix stairwell sign direction and target calculation",
+        "tree": {
+          "sha": "cdde04f9ca7e2c482dbbdb357472e2ac719847a7",
+          "url": "https://api.github.com/repos/skorotkiewicz/library-of-babel/git/trees/cdde04f9ca7e2c482dbbdb357472e2ac719847a7"
+        },
+        "url": "https://api.github.com/repos/skorotkiewicz/library-of-babel/git/commits/6f8e9dc2ebcc03aa1c1ddd7dc7902685f913a7bb",
+        "verification": {
+          "payload": "tree cdde04f9ca7e2c482dbbdb357472e2ac719847a7\nparent fe090650d39fc24a5e2fab89c6b056b3e388935d\nauthor Sebastian Korotkiewicz <skorotkiewicz@gmail.com> 1795902307 +0100\ncommitter Sebastian Korotkiewicz <skorotkiewicz@gmail.com> 1795902307 +0100\n\nFix stairwell sign direction and target calculation\n",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\niQIzBAABCgAdFiEEtJji5BCQL4rsEI9PW9xVe0lr2w0FAmsLS2MACgkQW9xVe0lr\n2w2laA//dLFg6KmO/eVGwzKPhaG60z76stEO9FObutsi2x/NAyQDR9shBDlVgTKj\nWPMSXfKrUVfOnnFmj1JdWTAtQQ/GiP/gFAdZkbc7SF7NmAX7+J+gBL/FqRfgCcYg\n3oL4HHm46bUyN3mnkBhzuhzi8fwIpsiqYhBeG8UI34zfQnyWt80/RqJZbnAAtlyj\n3uicLLd65rdoy9TCmbbFY6wOHR8iCzsaMQfFQdf8O6qV+olR9T/dG8VG2tC6HplC\nlMlEr5CDQYLsFIMRyQ5GXAsv5KJKTdGupj1P2zr72UEoAzFlhkr2hXdbbT9GWTq/\nJpbd8XUyG1HKM/JaSZx2VgOTdh43P9t3hSRzYj4TBLSYf7XOVt/WxY9RiSVTqahb\nDX84jh/FqOGEDaMWoTDfoIensJIhuQkePDdUigoMHgoEf72N4wiPC2+eTHLAYFU4\nBMdTmXdDCx0S6bTo7pWLCQT7+8RcXiPXx7oaGsJlICaC5+OSZA9KvFqGAaEhJr8u\nuP9tmuMXONxRzO+DAe3CD//KO4jJGT+ZkvWOIGsmASB3F68+zty4JzXZVnHtkw6B\naV5qAJC4Almk39aEHTaFapDfNHgcycI35o4Depf4ncLIH+BsqodRFTkXjHyuKUUe\nkIcAqDLyQ2AYwlv9qthtvg2aIOhd7Fy1F20+MDCNXjp9glJjrVo=\n=VTJY\n-----END PGP SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-28T21:45:15Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/899351?v=4",
+        "events_url": "https://api.github.com/users/skorotkiewicz/events{/privacy}",
+        "followers_url": "https://api.github.com/users/skorotkiewicz/followers",
+        "following_url": "https://api.github.com/users/skorotkiewicz/following{/other_user}",
+        "gists_url": "https://api.github.com/users/skorotkiewicz/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/skorotkiewicz",
+        "id": 899351,
+        "login": "skorotkiewicz",
+        "node_id": "MDQ6VXNlcjg5OTM1MQ==",
+        "organizations_url": "https://api.github.com/users/skorotkiewicz/orgs",
+        "received_events_url": "https://api.github.com/users/skorotkiewicz/received_events",
+        "repos_url": "https://api.github.com/users/skorotkiewicz/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/skorotkiewicz/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/skorotkiewicz/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/skorotkiewicz",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/skorotkiewicz/library-of-babel/commit/6f8e9dc2ebcc03aa1c1ddd7dc7902685f913a7bb",
+      "node_id": "C_kwDOTBAffdoAKDZmOGU5ZGMyZWJjYzAzYWExYzFkZGQ3ZGM3OTAyNjg1ZjkxM2E3YmI",
+      "parents": [
+        {
+          "html_url": "https://github.com/skorotkiewicz/library-of-babel/commit/fe090650d39fc24a5e2fab89c6b056b3e388935d",
+          "sha": "fe090650d39fc24a5e2fab89c6b056b3e388935d",
+          "url": "https://api.github.com/repos/skorotkiewicz/library-of-babel/commits/fe090650d39fc24a5e2fab89c6b056b3e388935d"
+        }
+      ],
+      "sha": "6f8e9dc2ebcc03aa1c1ddd7dc7902685f913a7bb",
+      "url": "https://api.github.com/repos/skorotkiewicz/library-of-babel/commits/6f8e9dc2ebcc03aa1c1ddd7dc7902685f913a7bb"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

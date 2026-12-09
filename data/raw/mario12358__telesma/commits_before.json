@@ -1,0 +1,1672 @@
+{
+  "body": [
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/mario12358/telesma/commits/47f690b2552075138a172ca60505a627c856e907/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T14:02:04Z",
+          "email": "m.iskra@it-learn.pl",
+          "name": "Mariusz"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T14:02:04Z",
+          "email": "m.iskra@it-learn.pl",
+          "name": "Mariusz"
+        },
+        "message": "Telesma 1.6.0 — a second model reviews every task\n\n- an independent review of every task by a second model, called by done (## Review, off by\n  default): an OpenAI-format endpoint, a separate Claude Code session or Gemini CLI; a blocker\n  refuses, the author fixes or contests it\n- the instructions go into the system prompt, the state into the first message; an\n  autonomous session compacts its context at 500k tokens\n- --usage shows the context per step\n- sandbox limits: Playwright from Python and Metro; a task may cite the clarification's answers\n- a green Swift Testing run is no longer 0 tests; a (flow:) tag finds its step under Flows\n\n🤖 Generated with Telesma",
+        "tree": {
+          "sha": "0e3d90c34004ca8b3f67b22146094a31d9250e61",
+          "url": "https://api.github.com/repos/mario12358/telesma/git/trees/0e3d90c34004ca8b3f67b22146094a31d9250e61"
+        },
+        "url": "https://api.github.com/repos/mario12358/telesma/git/commits/47f690b2552075138a172ca60505a627c856e907",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/mario12358/telesma/commit/47f690b2552075138a172ca60505a627c856e907",
+      "node_id": "C_kwDOVTdOgtoAKDQ3ZjY5MGIyNTUyMDc1MTM4YTE3MmNhNjA1MDVhNjI3Yzg1NmU5MDc",
+      "parents": [
+        {
+          "html_url": "https://github.com/mario12358/telesma/commit/70b351bde33fd63f7d5f4a383c6e898e3ea48d20",
+          "sha": "70b351bde33fd63f7d5f4a383c6e898e3ea48d20",
+          "url": "https://api.github.com/repos/mario12358/telesma/commits/70b351bde33fd63f7d5f4a383c6e898e3ea48d20"
+        }
+      ],
+      "sha": "47f690b2552075138a172ca60505a627c856e907",
+      "url": "https://api.github.com/repos/mario12358/telesma/commits/47f690b2552075138a172ca60505a627c856e907"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/mario12358/telesma/commits/70b351bde33fd63f7d5f4a383c6e898e3ea48d20/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-18T12:35:35Z",
+          "email": "m.iskra@it-learn.pl",
+          "name": "Mariusz"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-18T12:35:35Z",
+          "email": "m.iskra@it-learn.pl",
+          "name": "Mariusz"
+        },
+        "message": "Sandbox limits up front, e2e waiting for the person, ## Tests at clarification, inherited findings at adoption (format 24)\n\n- what the sandbox cannot do (Playwright, Docker, watchman) is asked once at the start\n- an e2e test the session cannot run waits for the person: done --e2e-not-run, e2e-ran;\n  release refuses meanwhile\n- ## Tests is set at clarification and in the adoption survey; a refused done names the\n  changed fields and the start command\n- findings of the code as adopted may be accepted as inherited (telesma-checks.py --inherit,\n  dependency-audit and sast only, in the terminal)\n\n🤖 Generated with Telesma",
+        "tree": {
+          "sha": "59dcc2b909243759e21166154a2242d9f99309e9",
+          "url": "https://api.github.com/repos/mario12358/telesma/git/trees/59dcc2b909243759e21166154a2242d9f99309e9"
+        },
+        "url": "https://api.github.com/repos/mario12358/telesma/git/commits/70b351bde33fd63f7d5f4a383c6e898e3ea48d20",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/mario12358/telesma/commit/70b351bde33fd63f7d5f4a383c6e898e3ea48d20",
+      "node_id": "C_kwDOVTdOgtoAKDcwYjM1MWJkZTMzZmQ2M2Y3ZDVmNGEzODNjNmU4OThlM2VhNDhkMjA",
+      "parents": [
+        {
+          "html_url": "https://github.com/mario12358/telesma/commit/deced58252387654cfb6ebf1737efab52d252fea",
+          "sha": "deced58252387654cfb6ebf1737efab52d252fea",
+          "url": "https://api.github.com/repos/mario12358/telesma/commits/deced58252387654cfb6ebf1737efab52d252fea"
+        }
+      ],
+      "sha": "70b351bde33fd63f7d5f4a383c6e898e3ea48d20",
+      "url": "https://api.github.com/repos/mario12358/telesma/commits/70b351bde33fd63f7d5f4a383c6e898e3ea48d20"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/mario12358/telesma/commits/deced58252387654cfb6ebf1737efab52d252fea/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-16T09:05:36Z",
+          "email": "m.iskra@it-learn.pl",
+          "name": "Mariusz"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-16T09:05:36Z",
+          "email": "m.iskra@it-learn.pl",
+          "name": "Mariusz"
+        },
+        "message": "Telesma 1.5.0 — know what each task cost\n\n🤖 Generated with Telesma",
+        "tree": {
+          "sha": "26bb0b324472fe311618803288ffeec6039fe9f9",
+          "url": "https://api.github.com/repos/mario12358/telesma/git/trees/26bb0b324472fe311618803288ffeec6039fe9f9"
+        },
+        "url": "https://api.github.com/repos/mario12358/telesma/git/commits/deced58252387654cfb6ebf1737efab52d252fea",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/mario12358/telesma/commit/deced58252387654cfb6ebf1737efab52d252fea",
+      "node_id": "C_kwDOVTdOgtoAKGRlY2VkNTgyNTIzODc2NTRjZmI2ZWJmMTczN2VmYWI1MmQyNTJmZWE",
+      "parents": [
+        {
+          "html_url": "https://github.com/mario12358/telesma/commit/a3915a9c3672b34d4776fd40a60421226c6fede4",
+          "sha": "a3915a9c3672b34d4776fd40a60421226c6fede4",
+          "url": "https://api.github.com/repos/mario12358/telesma/commits/a3915a9c3672b34d4776fd40a60421226c6fede4"
+        }
+      ],
+      "sha": "deced58252387654cfb6ebf1737efab52d252fea",
+      "url": "https://api.github.com/repos/mario12358/telesma/commits/deced58252387654cfb6ebf1737efab52d252fea"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/mario12358/telesma/commits/a3915a9c3672b34d4776fd40a60421226c6fede4/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-13T19:36:48Z",
+          "email": "m.iskra@it-learn.pl",
+          "name": "Mariusz"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-13T19:36:48Z",
+          "email": "m.iskra@it-learn.pl",
+          "name": "Mariusz"
+        },
+        "message": "Telesma 1.4.2 — tests that start a server, Playwright, parked tasks\n\n🤖 Generated with Telesma",
+        "tree": {
+          "sha": "5757c2525a3458f4c677686a41e2db5ca34354ec",
+          "url": "https://api.github.com/repos/mario12358/telesma/git/trees/5757c2525a3458f4c677686a41e2db5ca34354ec"
+        },
+        "url": "https://api.github.com/repos/mario12358/telesma/git/commits/a3915a9c3672b34d4776fd40a60421226c6fede4",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/mario12358/telesma/commit/a3915a9c3672b34d4776fd40a60421226c6fede4",
+      "node_id": "C_kwDOVTdOgtoAKGEzOTE1YTljMzY3MmIzNGQ0Nzc2ZmQ0MGE2MDQyMTIyNmM2ZmVkZTQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/mario12358/telesma/commit/82c4a79cb1908d8207f38f5ec66e2870e5c6044d",
+          "sha": "82c4a79cb1908d8207f38f5ec66e2870e5c6044d",
+          "url": "https://api.github.com/repos/mario12358/telesma/commits/82c4a79cb1908d8207f38f5ec66e2870e5c6044d"
+        }
+      ],
+      "sha": "a3915a9c3672b34d4776fd40a60421226c6fede4",
+      "url": "https://api.github.com/repos/mario12358/telesma/commits/a3915a9c3672b34d4776fd40a60421226c6fede4"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/mario12358/telesma/commits/82c4a79cb1908d8207f38f5ec66e2870e5c6044d/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-12T20:57:23Z",
+          "email": "m.iskra@it-learn.pl",
+          "name": "Mariusz"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-12T20:57:23Z",
+          "email": "m.iskra@it-learn.pl",
+          "name": "Mariusz"
+        },
+        "message": "Telesma 1.4.1 — a new linter no longer stops the first task\n\n🤖 Generated with Telesma",
+        "tree": {
+          "sha": "cf51581d58554b5f567029b00b7643228ae6968b",
+          "url": "https://api.github.com/repos/mario12358/telesma/git/trees/cf51581d58554b5f567029b00b7643228ae6968b"
+        },
+        "url": "https://api.github.com/repos/mario12358/telesma/git/commits/82c4a79cb1908d8207f38f5ec66e2870e5c6044d",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/mario12358/telesma/commit/82c4a79cb1908d8207f38f5ec66e2870e5c6044d",
+      "node_id": "C_kwDOVTdOgtoAKDgyYzRhNzljYjE5MDhkODIwN2YzOGY1ZWM2NmUyODcwZTVjNjA0NGQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/mario12358/telesma/commit/261f8e3ba99b29bdb8d0ccfb5064120bca016b11",
+          "sha": "261f8e3ba99b29bdb8d0ccfb5064120bca016b11",
+          "url": "https://api.github.com/repos/mario12358/telesma/commits/261f8e3ba99b29bdb8d0ccfb5064120bca016b11"
+        }
+      ],
+      "sha": "82c4a79cb1908d8207f38f5ec66e2870e5c6044d",
+      "url": "https://api.github.com/repos/mario12358/telesma/commits/82c4a79cb1908d8207f38f5ec66e2870e5c6044d"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/mario12358/telesma/commits/261f8e3ba99b29bdb8d0ccfb5064120bca016b11/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-12T14:30:11Z",
+          "email": "m.iskra@it-learn.pl",
+          "name": "Mariusz"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-12T14:30:11Z",
+          "email": "m.iskra@it-learn.pl",
+          "name": "Mariusz"
+        },
+        "message": "CI: the audit fixture readable on Python 3.9, and 3.9 on Ubuntu 24.04\n\nThe dependency-audit test committed a poetry.lock; on a Python without tomllib the audit rightly\nreports it as not checked, so the test failed on the macOS 3.9 job. ubuntu-latest moved to 26.04,\nwhich has no Python 3.9 build.\n\n🤖 Generated with Telesma",
+        "tree": {
+          "sha": "a6b50312c8e8e2d50ef0caf9f92fef65e2b3544b",
+          "url": "https://api.github.com/repos/mario12358/telesma/git/trees/a6b50312c8e8e2d50ef0caf9f92fef65e2b3544b"
+        },
+        "url": "https://api.github.com/repos/mario12358/telesma/git/commits/261f8e3ba99b29bdb8d0ccfb5064120bca016b11",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/mario12358/telesma/commit/261f8e3ba99b29bdb8d0ccfb5064120bca016b11",
+      "node_id": "C_kwDOVTdOgtoAKDI2MWY4ZTNiYTk5YjI5YmRiOGQwY2NmYjUwNjQxMjBiY2EwMTZiMTE",
+      "parents": [
+        {
+          "html_url": "https://github.com/mario12358/telesma/commit/b58eebbaf99dd9981d9c9128766d3ce602e1c403",
+          "sha": "b58eebbaf99dd9981d9c9128766d3ce602e1c403",
+          "url": "https://api.github.com/repos/mario12358/telesma/commits/b58eebbaf99dd9981d9c9128766d3ce602e1c403"
+        }
+      ],
+      "sha": "261f8e3ba99b29bdb8d0ccfb5064120bca016b11",
+      "url": "https://api.github.com/repos/mario12358/telesma/commits/261f8e3ba99b29bdb8d0ccfb5064120bca016b11"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/20556040?v=4",
+        "events_url": "https://api.github.com/users/mario12358/events{/privacy}",
+        "followers_url": "https://api.github.com/users/mario12358/followers",
+        "following_url": "https://api.github.com/users/mario12358/following{/other_user}",
+        "gists_url": "https://api.github.com/users/mario12358/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/mario12358",
+        "id": 20556040,
+        "login": "mario12358",
+        "node_id": "MDQ6VXNlcjIwNTU2MDQw",
+        "organizations_url": "https://api.github.com/users/mario12358/orgs",
+        "received_events_url": "https://api.github.com/users/mario12358/received_events",
+        "repos_url": "https://api.github.com/users/mario12358/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/mario12358/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/mario12358/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/mario12358",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/mario12358/telesma/commits/b58eebbaf99dd9981d9c9128766d3ce602e1c403/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-12T12:07:43Z",
+          "email": "mariusz.iskra@gmail.com",
+          "name": "Mariusz Iskra"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-12T13:40:18Z",
+          "email": "m.iskra@it-learn.pl",
+          "name": "Mariusz"
+        },
+        "message": "Telesma 1.4.0 — a script runs the loop, a sandbox under every command\n\nThe task loop moves into tools/telesma-task.py (next, done, suite,\nchanges, release; the GitHub flow), a hook keeps the agent to writing code,\na session budget stops a loop that goes in circles, and Claude Code's\nbuilt-in sandbox runs under every command. A project's config is confirmed\non each machine; the permission judge and the quality checks were hardened\nafter an internal audit. State format 23.\n\n🤖 Generated with Telesma",
+        "tree": {
+          "sha": "376248760f7b21950f9c044df55adbf5e3caa612",
+          "url": "https://api.github.com/repos/mario12358/telesma/git/trees/376248760f7b21950f9c044df55adbf5e3caa612"
+        },
+        "url": "https://api.github.com/repos/mario12358/telesma/git/commits/b58eebbaf99dd9981d9c9128766d3ce602e1c403",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/mario12358/telesma/commit/b58eebbaf99dd9981d9c9128766d3ce602e1c403",
+      "node_id": "C_kwDOVTdOgtoAKGI1OGVlYmJhZjk5ZGQ5OTgxZDljOTEyODc2NmQzY2U2MDJlMWM0MDM",
+      "parents": [
+        {
+          "html_url": "https://github.com/mario12358/telesma/commit/c3ef025484fe6db4664d5f2d94d97ddd19666bcd",
+          "sha": "c3ef025484fe6db4664d5f2d94d97ddd19666bcd",
+          "url": "https://api.github.com/repos/mario12358/telesma/commits/c3ef025484fe6db4664d5f2d94d97ddd19666bcd"
+        }
+      ],
+      "sha": "b58eebbaf99dd9981d9c9128766d3ce602e1c403",
+      "url": "https://api.github.com/repos/mario12358/telesma/commits/b58eebbaf99dd9981d9c9128766d3ce602e1c403"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/mario12358/telesma/commits/c3ef025484fe6db4664d5f2d94d97ddd19666bcd/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-06T11:56:01Z",
+          "email": "m.iskra@it-learn.pl",
+          "name": "Mariusz"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-06T11:56:01Z",
+          "email": "m.iskra@it-learn.pl",
+          "name": "Mariusz"
+        },
+        "message": "Telesma 1.3.2 — the clarification fix gets its own release\n\nRelease tags are immutable on GitHub (the ruleset from 1.3.0), so v1.3.1 stays on the commit it was\npushed with: the telesma command and the adoption baseline. The clarification fix and the README\nrecording move to 1.3.2 in the changelog; nothing else changes.\n\n🤖 Generated with Telesma",
+        "tree": {
+          "sha": "8cc800269bf301f6f903319d82aedf2fd1d429e6",
+          "url": "https://api.github.com/repos/mario12358/telesma/git/trees/8cc800269bf301f6f903319d82aedf2fd1d429e6"
+        },
+        "url": "https://api.github.com/repos/mario12358/telesma/git/commits/c3ef025484fe6db4664d5f2d94d97ddd19666bcd",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/mario12358/telesma/commit/c3ef025484fe6db4664d5f2d94d97ddd19666bcd",
+      "node_id": "C_kwDOVTdOgtoAKGMzZWYwMjU0ODRmZTZkYjQ2NjRkNWYyZDk0ZDk3ZGRkMTk2NjZiY2Q",
+      "parents": [
+        {
+          "html_url": "https://github.com/mario12358/telesma/commit/2979f2dd9ac2eae3d735d79ae836257c7c1df933",
+          "sha": "2979f2dd9ac2eae3d735d79ae836257c7c1df933",
+          "url": "https://api.github.com/repos/mario12358/telesma/commits/2979f2dd9ac2eae3d735d79ae836257c7c1df933"
+        }
+      ],
+      "sha": "c3ef025484fe6db4664d5f2d94d97ddd19666bcd",
+      "url": "https://api.github.com/repos/mario12358/telesma/commits/c3ef025484fe6db4664d5f2d94d97ddd19666bcd"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/mario12358/telesma/commits/2979f2dd9ac2eae3d735d79ae836257c7c1df933/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-06T11:49:03Z",
+          "email": "m.iskra@it-learn.pl",
+          "name": "Mariusz"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-06T11:49:03Z",
+          "email": "m.iskra@it-learn.pl",
+          "name": "Mariusz"
+        },
+        "message": "README: the demo recording — two minutes from a written specification to the first committed task\n\ndocs/assets/demo.gif, one take, four starts of the same command, with the model's work in between\ncut; a link to the same recording as a video. GIFs are binary in .gitattributes.\n\n🤖 Generated with Telesma",
+        "tree": {
+          "sha": "9833bf1fbb6fa6bc413ea97e1316dfa70623dcc5",
+          "url": "https://api.github.com/repos/mario12358/telesma/git/trees/9833bf1fbb6fa6bc413ea97e1316dfa70623dcc5"
+        },
+        "url": "https://api.github.com/repos/mario12358/telesma/git/commits/2979f2dd9ac2eae3d735d79ae836257c7c1df933",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/mario12358/telesma/commit/2979f2dd9ac2eae3d735d79ae836257c7c1df933",
+      "node_id": "C_kwDOVTdOgtoAKDI5NzlmMmRkOWFjMmVhZTNkNzM1ZDc5YWU4MzYyNTdjN2MxZGY5MzM",
+      "parents": [
+        {
+          "html_url": "https://github.com/mario12358/telesma/commit/05f5a3476dcd193a6009d3ca06c366efd8bc4508",
+          "sha": "05f5a3476dcd193a6009d3ca06c366efd8bc4508",
+          "url": "https://api.github.com/repos/mario12358/telesma/commits/05f5a3476dcd193a6009d3ca06c366efd8bc4508"
+        }
+      ],
+      "sha": "2979f2dd9ac2eae3d735d79ae836257c7c1df933",
+      "url": "https://api.github.com/repos/mario12358/telesma/commits/2979f2dd9ac2eae3d735d79ae836257c7c1df933"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/mario12358/telesma/commits/05f5a3476dcd193a6009d3ca06c366efd8bc4508/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-05T11:59:42Z",
+          "email": "m.iskra@it-learn.pl",
+          "name": "Mariusz"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-05T11:59:42Z",
+          "email": "m.iskra@it-learn.pl",
+          "name": "Mariusz"
+        },
+        "message": "Clarification asks every assumption and question — ENTER on the last contradiction no longer accepts them all\n\nThe awk that writes an answer into telesma/state/QUESTIONS.md reset its \"inside this item\" flag only\nat the next heading of the same kind. After the last `### S` there is none, so one ENTER on it rewrote\nevery `- **Status**:` below — all assumptions and all questions became ✅, the loops had nothing left to\nask, and the plan session built the plan from the proposals. Every heading ends the item now, in the\nfour rewrites; test-setup.py drives a contradiction, two assumptions and a question through a pty.\n\n🤖 Generated with Telesma",
+        "tree": {
+          "sha": "ff5839f6f7ea9a18687f44e064a212f393f681d2",
+          "url": "https://api.github.com/repos/mario12358/telesma/git/trees/ff5839f6f7ea9a18687f44e064a212f393f681d2"
+        },
+        "url": "https://api.github.com/repos/mario12358/telesma/git/commits/05f5a3476dcd193a6009d3ca06c366efd8bc4508",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/mario12358/telesma/commit/05f5a3476dcd193a6009d3ca06c366efd8bc4508",
+      "node_id": "C_kwDOVTdOgtoAKDA1ZjVhMzQ3NmRjZDE5M2E2MDA5ZDNjYTA2YzM2NmVmZDhiYzQ1MDg",
+      "parents": [
+        {
+          "html_url": "https://github.com/mario12358/telesma/commit/4ba7f5ca1bb7725fa5599543abd442b6da557f54",
+          "sha": "4ba7f5ca1bb7725fa5599543abd442b6da557f54",
+          "url": "https://api.github.com/repos/mario12358/telesma/commits/4ba7f5ca1bb7725fa5599543abd442b6da557f54"
+        }
+      ],
+      "sha": "05f5a3476dcd193a6009d3ca06c366efd8bc4508",
+      "url": "https://api.github.com/repos/mario12358/telesma/commits/05f5a3476dcd193a6009d3ca06c366efd8bc4508"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/mario12358/telesma/commits/4ba7f5ca1bb7725fa5599543abd442b6da557f54/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-05T09:53:36Z",
+          "email": "m.iskra@it-learn.pl",
+          "name": "Mariusz"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-05T09:53:36Z",
+          "email": "m.iskra@it-learn.pl",
+          "name": "Mariusz"
+        },
+        "message": "Telesma 1.3.1 — the telesma command works again\n\nThe launcher follows the ~/.local/bin symlink the installer creates (every start as\n`telesma …` died on msg.sh since 1.2.1), and the baseline at adoption checks only the tools its\nown command calls.\n\n🤖 Generated with Telesma",
+        "tree": {
+          "sha": "398766d3d0930d1568824efe4d14e216c2c35a64",
+          "url": "https://api.github.com/repos/mario12358/telesma/git/trees/398766d3d0930d1568824efe4d14e216c2c35a64"
+        },
+        "url": "https://api.github.com/repos/mario12358/telesma/git/commits/4ba7f5ca1bb7725fa5599543abd442b6da557f54",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/mario12358/telesma/commit/4ba7f5ca1bb7725fa5599543abd442b6da557f54",
+      "node_id": "C_kwDOVTdOgtoAKDRiYTdmNWNhMWJiNzcyNWZhNTU5OTU0M2FiZDQ0MmI2ZGE1NTdmNTQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/mario12358/telesma/commit/e73cb6f776122a004ee20fd98c49e8c923d8d40b",
+          "sha": "e73cb6f776122a004ee20fd98c49e8c923d8d40b",
+          "url": "https://api.github.com/repos/mario12358/telesma/commits/e73cb6f776122a004ee20fd98c49e8c923d8d40b"
+        }
+      ],
+      "sha": "4ba7f5ca1bb7725fa5599543abd442b6da557f54",
+      "url": "https://api.github.com/repos/mario12358/telesma/commits/4ba7f5ca1bb7725fa5599543abd442b6da557f54"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/mario12358/telesma/commits/e73cb6f776122a004ee20fd98c49e8c923d8d40b/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-05T08:57:51Z",
+          "email": "m.iskra@it-learn.pl",
+          "name": "Mariusz"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-05T08:57:51Z",
+          "email": "m.iskra@it-learn.pl",
+          "name": "Mariusz"
+        },
+        "message": "GitHub Pages: keep Jekyll off the templates\n🤖 Generated with Telesma",
+        "tree": {
+          "sha": "07f67449f8e865b7d5ee2e3256ef52f913d1a8b8",
+          "url": "https://api.github.com/repos/mario12358/telesma/git/trees/07f67449f8e865b7d5ee2e3256ef52f913d1a8b8"
+        },
+        "url": "https://api.github.com/repos/mario12358/telesma/git/commits/e73cb6f776122a004ee20fd98c49e8c923d8d40b",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/mario12358/telesma/commit/e73cb6f776122a004ee20fd98c49e8c923d8d40b",
+      "node_id": "C_kwDOVTdOgtoAKGU3M2NiNmY3NzYxMjJhMDA0ZWUyMGZkOThjNDllOGM5MjNkOGQ0MGI",
+      "parents": [
+        {
+          "html_url": "https://github.com/mario12358/telesma/commit/06089d22615a553e6c2231f3f81f7f4470808f15",
+          "sha": "06089d22615a553e6c2231f3f81f7f4470808f15",
+          "url": "https://api.github.com/repos/mario12358/telesma/commits/06089d22615a553e6c2231f3f81f7f4470808f15"
+        }
+      ],
+      "sha": "e73cb6f776122a004ee20fd98c49e8c923d8d40b",
+      "url": "https://api.github.com/repos/mario12358/telesma/commits/e73cb6f776122a004ee20fd98c49e8c923d8d40b"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/20556040?v=4",
+        "events_url": "https://api.github.com/users/mario12358/events{/privacy}",
+        "followers_url": "https://api.github.com/users/mario12358/followers",
+        "following_url": "https://api.github.com/users/mario12358/following{/other_user}",
+        "gists_url": "https://api.github.com/users/mario12358/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/mario12358",
+        "id": 20556040,
+        "login": "mario12358",
+        "node_id": "MDQ6VXNlcjIwNTU2MDQw",
+        "organizations_url": "https://api.github.com/users/mario12358/orgs",
+        "received_events_url": "https://api.github.com/users/mario12358/received_events",
+        "repos_url": "https://api.github.com/users/mario12358/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/mario12358/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/mario12358/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/mario12358",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/mario12358/telesma/commits/06089d22615a553e6c2231f3f81f7f4470808f15/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-05T07:39:14Z",
+          "email": "mariusz.iskra@gmail.com",
+          "name": "Mariusz"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-05T07:39:14Z",
+          "email": "mariusz.iskra@gmail.com",
+          "name": "Mariusz"
+        },
+        "message": "Baseline at adoption checks only the tools its own command calls\n\nThe wizard's default linter and typechecker for Python (ruff check ., mypy .) are often not\ninstalled on the machine that adopts a project, and the baseline never runs them — yet\npreflight_stack demanded every tool of ## Tests, so their absence left the baseline NOT RUN with\n\"a tool it needs is not installed\". On the CI runners, which have neither, test-setup.py failed\nsince 1.3.0; locally both tools exist, so it passed.\n\npreflight_stack_tools takes --command \"<cmd>\" for one command, preflight_stack a third argument\nthat narrows the check to it; the baseline passes the suite's command. The pre-build check is\nunchanged. test_adopt sets the linter to a tool that does not exist before the baseline start and\nexpects the suite to run anyway — the fixture fails without the launcher change on any machine.\n\n🤖 Generated with Telesma",
+        "tree": {
+          "sha": "a0c00e0450a23ae040e8db38b213fb3d46cc7332",
+          "url": "https://api.github.com/repos/mario12358/telesma/git/trees/a0c00e0450a23ae040e8db38b213fb3d46cc7332"
+        },
+        "url": "https://api.github.com/repos/mario12358/telesma/git/commits/06089d22615a553e6c2231f3f81f7f4470808f15",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/20556040?v=4",
+        "events_url": "https://api.github.com/users/mario12358/events{/privacy}",
+        "followers_url": "https://api.github.com/users/mario12358/followers",
+        "following_url": "https://api.github.com/users/mario12358/following{/other_user}",
+        "gists_url": "https://api.github.com/users/mario12358/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/mario12358",
+        "id": 20556040,
+        "login": "mario12358",
+        "node_id": "MDQ6VXNlcjIwNTU2MDQw",
+        "organizations_url": "https://api.github.com/users/mario12358/orgs",
+        "received_events_url": "https://api.github.com/users/mario12358/received_events",
+        "repos_url": "https://api.github.com/users/mario12358/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/mario12358/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/mario12358/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/mario12358",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/mario12358/telesma/commit/06089d22615a553e6c2231f3f81f7f4470808f15",
+      "node_id": "C_kwDOVTdOgtoAKDA2MDg5ZDIyNjE1YTU1M2U2YzIyMzFmM2Y4MWY3ZjQ0NzA4MDhmMTU",
+      "parents": [
+        {
+          "html_url": "https://github.com/mario12358/telesma/commit/62ed46e820022cd1bee6784f2ace157ad6d55923",
+          "sha": "62ed46e820022cd1bee6784f2ace157ad6d55923",
+          "url": "https://api.github.com/repos/mario12358/telesma/commits/62ed46e820022cd1bee6784f2ace157ad6d55923"
+        }
+      ],
+      "sha": "06089d22615a553e6c2231f3f81f7f4470808f15",
+      "url": "https://api.github.com/repos/mario12358/telesma/commits/06089d22615a553e6c2231f3f81f7f4470808f15"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/20556040?v=4",
+        "events_url": "https://api.github.com/users/mario12358/events{/privacy}",
+        "followers_url": "https://api.github.com/users/mario12358/followers",
+        "following_url": "https://api.github.com/users/mario12358/following{/other_user}",
+        "gists_url": "https://api.github.com/users/mario12358/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/mario12358",
+        "id": 20556040,
+        "login": "mario12358",
+        "node_id": "MDQ6VXNlcjIwNTU2MDQw",
+        "organizations_url": "https://api.github.com/users/mario12358/orgs",
+        "received_events_url": "https://api.github.com/users/mario12358/received_events",
+        "repos_url": "https://api.github.com/users/mario12358/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/mario12358/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/mario12358/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/mario12358",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/mario12358/telesma/commits/62ed46e820022cd1bee6784f2ace157ad6d55923/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-04T14:28:02Z",
+          "email": "mariusz.iskra@gmail.com",
+          "name": "Mariusz"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-04T14:28:02Z",
+          "email": "mariusz.iskra@gmail.com",
+          "name": "Mariusz"
+        },
+        "message": "Telesma 1.3.0 — adopting an existing project\n\ntelesma --adopt takes over code Telesma did not write: preconditions (code, a git commit, a\nclean tree; git init and a first commit offered, secrets and build output into .gitignore\nfirst), the setup wizard, Adopted: yes. The next start records the test baseline in REPORT.md,\nruns the quality checks once over the whole repository, mines the git history into a SURVEY:\ndigest (tools/telesma-survey.py — counts and paths, never an author or a subject) and writes\nPhase 0 into the plan, one task per part of the code; a survey session (SURVEY.md, section -3)\nworks through it and writes telesma/spec/AS_BUILT.md — the system as found, one When/then line\nper behaviour with path:lines and a verified-by-test / inferred tag — plus PROJECT_CONTEXT.md\nand the conventions found, writing only inside telesma/. The clarification keeps Phase 0 and\nplans from Phase 1; a test red at adoption is an inherited failure, not a regression; modes 2\nand 3 work before any plan exists. Also: the guidelines index names in full only the tags the\nproject uses; CI hardened with SHA-pinned actions; telemetry state events carry an adopted\nflag. State format 20. README reworked around the new path.\n\n🤖 Generated with Telesma",
+        "tree": {
+          "sha": "9babaad699a0d1f98dcc32ca70bbebc6c6d4ffb8",
+          "url": "https://api.github.com/repos/mario12358/telesma/git/trees/9babaad699a0d1f98dcc32ca70bbebc6c6d4ffb8"
+        },
+        "url": "https://api.github.com/repos/mario12358/telesma/git/commits/62ed46e820022cd1bee6784f2ace157ad6d55923",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/20556040?v=4",
+        "events_url": "https://api.github.com/users/mario12358/events{/privacy}",
+        "followers_url": "https://api.github.com/users/mario12358/followers",
+        "following_url": "https://api.github.com/users/mario12358/following{/other_user}",
+        "gists_url": "https://api.github.com/users/mario12358/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/mario12358",
+        "id": 20556040,
+        "login": "mario12358",
+        "node_id": "MDQ6VXNlcjIwNTU2MDQw",
+        "organizations_url": "https://api.github.com/users/mario12358/orgs",
+        "received_events_url": "https://api.github.com/users/mario12358/received_events",
+        "repos_url": "https://api.github.com/users/mario12358/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/mario12358/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/mario12358/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/mario12358",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/mario12358/telesma/commit/62ed46e820022cd1bee6784f2ace157ad6d55923",
+      "node_id": "C_kwDOVTdOgtoAKDYyZWQ0NmU4MjAwMjJjZDFiZWU2Nzg0ZjJhY2UxNTdhZDZkNTU5MjM",
+      "parents": [
+        {
+          "html_url": "https://github.com/mario12358/telesma/commit/283b2d6d4692eaa04d71e31560c898acfce5335f",
+          "sha": "283b2d6d4692eaa04d71e31560c898acfce5335f",
+          "url": "https://api.github.com/repos/mario12358/telesma/commits/283b2d6d4692eaa04d71e31560c898acfce5335f"
+        }
+      ],
+      "sha": "62ed46e820022cd1bee6784f2ace157ad6d55923",
+      "url": "https://api.github.com/repos/mario12358/telesma/commits/62ed46e820022cd1bee6784f2ace157ad6d55923"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4",
+        "events_url": "https://api.github.com/users/dependabot%5Bbot%5D/events{/privacy}",
+        "followers_url": "https://api.github.com/users/dependabot%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/dependabot%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/dependabot%5Bbot%5D/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/apps/dependabot",
+        "id": 49699333,
+        "login": "dependabot[bot]",
+        "node_id": "MDM6Qm90NDk2OTkzMzM=",
+        "organizations_url": "https://api.github.com/users/dependabot%5Bbot%5D/orgs",
+        "received_events_url": "https://api.github.com/users/dependabot%5Bbot%5D/received_events",
+        "repos_url": "https://api.github.com/users/dependabot%5Bbot%5D/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/dependabot%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/dependabot%5Bbot%5D/subscriptions",
+        "type": "Bot",
+        "url": "https://api.github.com/users/dependabot%5Bbot%5D",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/mario12358/telesma/commits/283b2d6d4692eaa04d71e31560c898acfce5335f/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-04T09:02:01Z",
+          "email": "49699333+dependabot[bot]@users.noreply.github.com",
+          "name": "dependabot[bot]"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-04T09:02:01Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Bump actions/setup-python from 5.6.0 to 7.1.0 (#2)\n\nBumps [actions/setup-python](https://github.com/actions/setup-python) from 5.6.0 to 7.1.0.\n- [Release notes](https://github.com/actions/setup-python/releases)\n- [Commits](https://github.com/actions/setup-python/compare/a26af69be951a213d495a4c3e4e4022e16d87065...6d4fd22b20465ccc0f7354476588e8df7c9ca0e0)\n\n---\nupdated-dependencies:\n- dependency-name: actions/setup-python\n  dependency-version: 7.1.0\n  dependency-type: direct:production\n  update-type: version-update:semver-major\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+        "tree": {
+          "sha": "060b06dac77333112f93b5d4b9b14281965adc82",
+          "url": "https://api.github.com/repos/mario12358/telesma/git/trees/060b06dac77333112f93b5d4b9b14281965adc82"
+        },
+        "url": "https://api.github.com/repos/mario12358/telesma/git/commits/283b2d6d4692eaa04d71e31560c898acfce5335f",
+        "verification": {
+          "payload": "tree 060b06dac77333112f93b5d4b9b14281965adc82\nparent a9312588f90c3acec92f913d4f899f217fda2e81\nauthor dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com> 1793782921 +0100\ncommitter GitHub <noreply@github.com> 1793782921 +0100\n\nBump actions/setup-python from 5.6.0 to 7.1.0 (#2)\n\nBumps [actions/setup-python](https://github.com/actions/setup-python) from 5.6.0 to 7.1.0.\n- [Release notes](https://github.com/actions/setup-python/releases)\n- [Commits](https://github.com/actions/setup-python/compare/a26af69be951a213d495a4c3e4e4022e16d87065...6d4fd22b20465ccc0f7354476588e8df7c9ca0e0)\n\n---\nupdated-dependencies:\n- dependency-name: actions/setup-python\n  dependency-version: 7.1.0\n  dependency-type: direct:production\n  update-type: version-update:semver-major\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq6vSJCRC1aQ7uu5UhlAAAgskQAJeQ/lxvm7m/ke6MHmanmMe3\n63CHHwkVCqyFyLbezec6V0ZD9dE9N+sY04+JaZCEPhjdV8VQX4/Bz/T9slQ+YWy6\n5bX+XGWGv5+dLaSjcLjsx0GVEkBdWVkZg4wH0S11QYMulhlk2SBUv9D6+C5neTcT\n+Oo/Z9ERizLZAExnJDhLozNN3+IGJyjU/za6fqlTksBLzcr7Ock2GzB3Bqa7PIL9\nRCgBNjMOJwPOgjzyqscf6mpkp6V81k/ZnlkAPsyfWSWix/CQD80+pdUzl/mVqAz5\nRc/lvB496u+iuiWatnwfxacf9U4OP9TMdLtyjpSx89qrJdhEQWv4tEKRXhfqUAZt\n1zKQ2QEfBbDb++Dov568PNVIWONj1GIwtnHMhkoz9LC1jEEp264GZdj5+ZN1cPaT\npFmRU1WVqRZtVfkKe/AS8rYCio9/L+EdrAtFyFmU/JZH3bfkW0rK4uQJCc3bB4s5\nbZqCSsjx86YFDWQA9May8XaeMN6sdIDD6P2cErQLbE44+p7+YZ3w2QQHTtp4+T0w\nGgLBGPuxiERiY9Eb3A7VGRrEyjdN3wBoP6+QMP+TtgJkcDq9cTrFedoCM8nfoRmN\np6Gw5KSLT5Qu9c3HR7yqYgLli3bZIoqsrv3ENfgk0iQblSQL0Zj6f9nQBrv6vCFl\n8ALX4awhawCLrBpVGrRH\n=2x9w\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-04T09:02:02Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/mario12358/telesma/commit/283b2d6d4692eaa04d71e31560c898acfce5335f",
+      "node_id": "C_kwDOVTdOgtoAKDI4M2IyZDZkNDY5MmVhYTA0ZDcxZTMxNTYwYzg5OGFjZmNlNTMzNWY",
+      "parents": [
+        {
+          "html_url": "https://github.com/mario12358/telesma/commit/a9312588f90c3acec92f913d4f899f217fda2e81",
+          "sha": "a9312588f90c3acec92f913d4f899f217fda2e81",
+          "url": "https://api.github.com/repos/mario12358/telesma/commits/a9312588f90c3acec92f913d4f899f217fda2e81"
+        }
+      ],
+      "sha": "283b2d6d4692eaa04d71e31560c898acfce5335f",
+      "url": "https://api.github.com/repos/mario12358/telesma/commits/283b2d6d4692eaa04d71e31560c898acfce5335f"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4",
+        "events_url": "https://api.github.com/users/dependabot%5Bbot%5D/events{/privacy}",
+        "followers_url": "https://api.github.com/users/dependabot%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/dependabot%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/dependabot%5Bbot%5D/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/apps/dependabot",
+        "id": 49699333,
+        "login": "dependabot[bot]",
+        "node_id": "MDM6Qm90NDk2OTkzMzM=",
+        "organizations_url": "https://api.github.com/users/dependabot%5Bbot%5D/orgs",
+        "received_events_url": "https://api.github.com/users/dependabot%5Bbot%5D/received_events",
+        "repos_url": "https://api.github.com/users/dependabot%5Bbot%5D/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/dependabot%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/dependabot%5Bbot%5D/subscriptions",
+        "type": "Bot",
+        "url": "https://api.github.com/users/dependabot%5Bbot%5D",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/mario12358/telesma/commits/a9312588f90c3acec92f913d4f899f217fda2e81/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-04T09:01:57Z",
+          "email": "49699333+dependabot[bot]@users.noreply.github.com",
+          "name": "dependabot[bot]"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-04T09:01:57Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Bump actions/checkout from 4.4.0 to 7.0.1 (#1)\n\nBumps [actions/checkout](https://github.com/actions/checkout) from 4.4.0 to 7.0.1.\n- [Release notes](https://github.com/actions/checkout/releases)\n- [Changelog](https://github.com/actions/checkout/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/actions/checkout/compare/11d5960a326750d5838078e36cf38b85af677262...3d3c42e5aac5ba805825da76410c181273ba90b1)\n\n---\nupdated-dependencies:\n- dependency-name: actions/checkout\n  dependency-version: 7.0.1\n  dependency-type: direct:production\n  update-type: version-update:semver-major\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+        "tree": {
+          "sha": "8ad7bd5eb6dcdf73e94217155e555abd9e0331e4",
+          "url": "https://api.github.com/repos/mario12358/telesma/git/trees/8ad7bd5eb6dcdf73e94217155e555abd9e0331e4"
+        },
+        "url": "https://api.github.com/repos/mario12358/telesma/git/commits/a9312588f90c3acec92f913d4f899f217fda2e81",
+        "verification": {
+          "payload": "tree 8ad7bd5eb6dcdf73e94217155e555abd9e0331e4\nparent bf79dcb4040c9ba8279dd227e768d9ff3e1f1a1f\nauthor dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com> 1793782917 +0100\ncommitter GitHub <noreply@github.com> 1793782917 +0100\n\nBump actions/checkout from 4.4.0 to 7.0.1 (#1)\n\nBumps [actions/checkout](https://github.com/actions/checkout) from 4.4.0 to 7.0.1.\n- [Release notes](https://github.com/actions/checkout/releases)\n- [Changelog](https://github.com/actions/checkout/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/actions/checkout/compare/11d5960a326750d5838078e36cf38b85af677262...3d3c42e5aac5ba805825da76410c181273ba90b1)\n\n---\nupdated-dependencies:\n- dependency-name: actions/checkout\n  dependency-version: 7.0.1\n  dependency-type: direct:production\n  update-type: version-update:semver-major\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq6vSFCRC1aQ7uu5UhlAAAvmoQABITukMySN5hbJLO28QUbrnA\nTisfbEyot3G0fy+RcL+Xgt+nLBqlaUHv1Rqi/vty7PxSGPyKeCXpKUeoJmF08Jyd\nbbJkI7Kiepz4vDMjx+5ux104qhalFlL4VAgRNX3ykCgsPKvaDoss0o8LNUrAne0G\nbGrqzvVpn7zFNmtg5zJpCFOnT7pbQoimZdQ6Godfj9Ay8hGKv7bXhN3FYsec/DBY\nfgNaztgK0108aV7NP6WTSzec1htW0NeQAq5/7gNt5HyUM91P5uSMnB0zk/fK5R6U\nw989bHhImU8gmX2AATLDYb9p7RMNBZzMAzWUqJHn0F+frsFb9pEjmHP3gVFLMIF1\n51sTN4lMVFSyIpt/SBMkhvjItHu3zST4NTLm6rfKYlk+EfvsXo2y/8Jg+pYl7cxa\nI10lzRpA+eF+/P71KBNk47CU2bp/0wu3HJG6NHSek73kD47A2BEGNwh9Vq3B260c\nsO+oXccxN5GSt0NVlxL/8p2ACkBnWxYCtLaMU4TlWlJB75lRQtb53dYE88xdaI29\nfbCqK2dUgSUCM3sugYM0Nwz83CRm0WmsdPOCe1+cNJTBpW3WlJWq3O8Y783WtPpN\nsZfI2acxGaTPP5efTR8LPprW9saU5NG8T0ASgRSaH5uSnajSndg7sfAX5livu79k\nHHJu88Zxw6yD8WmnG2P3\n=zVZx\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-04T09:01:57Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/mario12358/telesma/commit/a9312588f90c3acec92f913d4f899f217fda2e81",
+      "node_id": "C_kwDOVTdOgtoAKGE5MzEyNTg4ZjkwYzNhY2VjOTJmOTEzZDRmODk5ZjIxN2ZkYTJlODE",
+      "parents": [
+        {
+          "html_url": "https://github.com/mario12358/telesma/commit/bf79dcb4040c9ba8279dd227e768d9ff3e1f1a1f",
+          "sha": "bf79dcb4040c9ba8279dd227e768d9ff3e1f1a1f",
+          "url": "https://api.github.com/repos/mario12358/telesma/commits/bf79dcb4040c9ba8279dd227e768d9ff3e1f1a1f"
+        }
+      ],
+      "sha": "a9312588f90c3acec92f913d4f899f217fda2e81",
+      "url": "https://api.github.com/repos/mario12358/telesma/commits/a9312588f90c3acec92f913d4f899f217fda2e81"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/20556040?v=4",
+        "events_url": "https://api.github.com/users/mario12358/events{/privacy}",
+        "followers_url": "https://api.github.com/users/mario12358/followers",
+        "following_url": "https://api.github.com/users/mario12358/following{/other_user}",
+        "gists_url": "https://api.github.com/users/mario12358/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/mario12358",
+        "id": 20556040,
+        "login": "mario12358",
+        "node_id": "MDQ6VXNlcjIwNTU2MDQw",
+        "organizations_url": "https://api.github.com/users/mario12358/orgs",
+        "received_events_url": "https://api.github.com/users/mario12358/received_events",
+        "repos_url": "https://api.github.com/users/mario12358/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/mario12358/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/mario12358/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/mario12358",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/mario12358/telesma/commits/bf79dcb4040c9ba8279dd227e768d9ff3e1f1a1f/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-04T07:28:37Z",
+          "email": "mariusz.iskra@gmail.com",
+          "name": "Mariusz"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-04T07:28:37Z",
+          "email": "mariusz.iskra@gmail.com",
+          "name": "Mariusz"
+        },
+        "message": "CI hardened: read-only token, SHA-pinned actions, job timeout; the Specky CI template the same\n\nThe workflow now follows what guidelines/github-actions.md tells user projects: permissions\ncontents: read, persist-credentials: false (the self-tests build their own fixture repositories),\ntimeout-minutes: 30 instead of the 6-hour default, actions pinned to a full commit SHA with the tag\nas a comment and Dependabot bumping them weekly, a newer commit cancelling the run still going.\n\nThe Specky CI template delivered to projects gets the same read-only token, a 20-minute timeout,\npersist-credentials: false and PR-only cancellation; a run on main is never cancelled, Specky\ncollects the evidence of every merge commit from it. Its actions stay on tags: the file is a copy\nof the Specky plugin's template that the project adapts to its stack.\n\n🤖 Generated with Telesma",
+        "tree": {
+          "sha": "05627f23769df76cfa166206f59c04fa2090a87f",
+          "url": "https://api.github.com/repos/mario12358/telesma/git/trees/05627f23769df76cfa166206f59c04fa2090a87f"
+        },
+        "url": "https://api.github.com/repos/mario12358/telesma/git/commits/bf79dcb4040c9ba8279dd227e768d9ff3e1f1a1f",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/20556040?v=4",
+        "events_url": "https://api.github.com/users/mario12358/events{/privacy}",
+        "followers_url": "https://api.github.com/users/mario12358/followers",
+        "following_url": "https://api.github.com/users/mario12358/following{/other_user}",
+        "gists_url": "https://api.github.com/users/mario12358/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/mario12358",
+        "id": 20556040,
+        "login": "mario12358",
+        "node_id": "MDQ6VXNlcjIwNTU2MDQw",
+        "organizations_url": "https://api.github.com/users/mario12358/orgs",
+        "received_events_url": "https://api.github.com/users/mario12358/received_events",
+        "repos_url": "https://api.github.com/users/mario12358/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/mario12358/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/mario12358/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/mario12358",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/mario12358/telesma/commit/bf79dcb4040c9ba8279dd227e768d9ff3e1f1a1f",
+      "node_id": "C_kwDOVTdOgtoAKGJmNzlkY2I0MDQwYzliYTgyNzlkZDIyN2U3NjhkOWZmM2UxZjFhMWY",
+      "parents": [
+        {
+          "html_url": "https://github.com/mario12358/telesma/commit/f74679accfa3ad3987d43d8ee167d75f3b830068",
+          "sha": "f74679accfa3ad3987d43d8ee167d75f3b830068",
+          "url": "https://api.github.com/repos/mario12358/telesma/commits/f74679accfa3ad3987d43d8ee167d75f3b830068"
+        }
+      ],
+      "sha": "bf79dcb4040c9ba8279dd227e768d9ff3e1f1a1f",
+      "url": "https://api.github.com/repos/mario12358/telesma/commits/bf79dcb4040c9ba8279dd227e768d9ff3e1f1a1f"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/20556040?v=4",
+        "events_url": "https://api.github.com/users/mario12358/events{/privacy}",
+        "followers_url": "https://api.github.com/users/mario12358/followers",
+        "following_url": "https://api.github.com/users/mario12358/following{/other_user}",
+        "gists_url": "https://api.github.com/users/mario12358/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/mario12358",
+        "id": 20556040,
+        "login": "mario12358",
+        "node_id": "MDQ6VXNlcjIwNTU2MDQw",
+        "organizations_url": "https://api.github.com/users/mario12358/orgs",
+        "received_events_url": "https://api.github.com/users/mario12358/received_events",
+        "repos_url": "https://api.github.com/users/mario12358/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/mario12358/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/mario12358/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/mario12358",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/mario12358/telesma/commits/f74679accfa3ad3987d43d8ee167d75f3b830068/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-04T07:03:59Z",
+          "email": "mariusz.iskra@gmail.com",
+          "name": "Mariusz"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-04T07:03:59Z",
+          "email": "mariusz.iskra@gmail.com",
+          "name": "Mariusz"
+        },
+        "message": "Telesma 1.2.1 — the telesma command, README around one install path\n\nThe installers put a telesma command in ~/.local/bin (a symlink on macOS and Linux; on Windows a Git Bash script plus telesma.cmd, the folder on the user's PATH). README reworked around that one path: a which-start-does-what table, a comparison with Claude Code by hand and a plain Ralph loop, three showcase thumbnails, an FAQ, the long sections cut to a few lines with links into docs/.\n\n🤖 Generated with Telesma",
+        "tree": {
+          "sha": "a8c591ec632ccfaf5270590bf23e197fa91476b0",
+          "url": "https://api.github.com/repos/mario12358/telesma/git/trees/a8c591ec632ccfaf5270590bf23e197fa91476b0"
+        },
+        "url": "https://api.github.com/repos/mario12358/telesma/git/commits/f74679accfa3ad3987d43d8ee167d75f3b830068",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/20556040?v=4",
+        "events_url": "https://api.github.com/users/mario12358/events{/privacy}",
+        "followers_url": "https://api.github.com/users/mario12358/followers",
+        "following_url": "https://api.github.com/users/mario12358/following{/other_user}",
+        "gists_url": "https://api.github.com/users/mario12358/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/mario12358",
+        "id": 20556040,
+        "login": "mario12358",
+        "node_id": "MDQ6VXNlcjIwNTU2MDQw",
+        "organizations_url": "https://api.github.com/users/mario12358/orgs",
+        "received_events_url": "https://api.github.com/users/mario12358/received_events",
+        "repos_url": "https://api.github.com/users/mario12358/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/mario12358/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/mario12358/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/mario12358",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/mario12358/telesma/commit/f74679accfa3ad3987d43d8ee167d75f3b830068",
+      "node_id": "C_kwDOVTdOgtoAKGY3NDY3OWFjY2ZhM2FkMzk4N2Q0M2Q4ZWUxNjdkNzVmM2I4MzAwNjg",
+      "parents": [
+        {
+          "html_url": "https://github.com/mario12358/telesma/commit/fae29645465264a9c4b8cbdced52cb1f86a66756",
+          "sha": "fae29645465264a9c4b8cbdced52cb1f86a66756",
+          "url": "https://api.github.com/repos/mario12358/telesma/commits/fae29645465264a9c4b8cbdced52cb1f86a66756"
+        }
+      ],
+      "sha": "f74679accfa3ad3987d43d8ee167d75f3b830068",
+      "url": "https://api.github.com/repos/mario12358/telesma/commits/f74679accfa3ad3987d43d8ee167d75f3b830068"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/20556040?v=4",
+        "events_url": "https://api.github.com/users/mario12358/events{/privacy}",
+        "followers_url": "https://api.github.com/users/mario12358/followers",
+        "following_url": "https://api.github.com/users/mario12358/following{/other_user}",
+        "gists_url": "https://api.github.com/users/mario12358/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/mario12358",
+        "id": 20556040,
+        "login": "mario12358",
+        "node_id": "MDQ6VXNlcjIwNTU2MDQw",
+        "organizations_url": "https://api.github.com/users/mario12358/orgs",
+        "received_events_url": "https://api.github.com/users/mario12358/received_events",
+        "repos_url": "https://api.github.com/users/mario12358/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/mario12358/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/mario12358/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/mario12358",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/mario12358/telesma/commits/fae29645465264a9c4b8cbdced52cb1f86a66756/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-03T23:01:19Z",
+          "email": "mariusz.iskra@gmail.com",
+          "name": "Mariusz"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-03T23:01:19Z",
+          "email": "mariusz.iskra@gmail.com",
+          "name": "Mariusz"
+        },
+        "message": "Telesma 1.2.0 — earlier decisions are recalled, not re-made\n\nState format 19: one Grep of the topic across the logs that are never in a prompt before any\nanswer, fix proposal, change plan or question; the hit quoted verbatim; a contradicting proposal\ngets \"change the decision, or the proposal?\" and nothing is written until the user answers;\npointers from Key decisions / Known problems rows to their full entries; supersession in place.\ndocs/ADOPTION.md: design proposal for adopting an existing project.\n\n🤖 Generated with Telesma",
+        "tree": {
+          "sha": "d3354539f722073bb1103ad93051d13a4304eaca",
+          "url": "https://api.github.com/repos/mario12358/telesma/git/trees/d3354539f722073bb1103ad93051d13a4304eaca"
+        },
+        "url": "https://api.github.com/repos/mario12358/telesma/git/commits/fae29645465264a9c4b8cbdced52cb1f86a66756",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/20556040?v=4",
+        "events_url": "https://api.github.com/users/mario12358/events{/privacy}",
+        "followers_url": "https://api.github.com/users/mario12358/followers",
+        "following_url": "https://api.github.com/users/mario12358/following{/other_user}",
+        "gists_url": "https://api.github.com/users/mario12358/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/mario12358",
+        "id": 20556040,
+        "login": "mario12358",
+        "node_id": "MDQ6VXNlcjIwNTU2MDQw",
+        "organizations_url": "https://api.github.com/users/mario12358/orgs",
+        "received_events_url": "https://api.github.com/users/mario12358/received_events",
+        "repos_url": "https://api.github.com/users/mario12358/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/mario12358/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/mario12358/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/mario12358",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/mario12358/telesma/commit/fae29645465264a9c4b8cbdced52cb1f86a66756",
+      "node_id": "C_kwDOVTdOgtoAKGZhZTI5NjQ1NDY1MjY0YTljNGI4Y2JkY2VkNTJjYjFmODZhNjY3NTY",
+      "parents": [
+        {
+          "html_url": "https://github.com/mario12358/telesma/commit/4fb74e7f8811863518c83d9c1873fda47c07566e",
+          "sha": "4fb74e7f8811863518c83d9c1873fda47c07566e",
+          "url": "https://api.github.com/repos/mario12358/telesma/commits/4fb74e7f8811863518c83d9c1873fda47c07566e"
+        }
+      ],
+      "sha": "fae29645465264a9c4b8cbdced52cb1f86a66756",
+      "url": "https://api.github.com/repos/mario12358/telesma/commits/fae29645465264a9c4b8cbdced52cb1f86a66756"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/20556040?v=4",
+        "events_url": "https://api.github.com/users/mario12358/events{/privacy}",
+        "followers_url": "https://api.github.com/users/mario12358/followers",
+        "following_url": "https://api.github.com/users/mario12358/following{/other_user}",
+        "gists_url": "https://api.github.com/users/mario12358/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/mario12358",
+        "id": 20556040,
+        "login": "mario12358",
+        "node_id": "MDQ6VXNlcjIwNTU2MDQw",
+        "organizations_url": "https://api.github.com/users/mario12358/orgs",
+        "received_events_url": "https://api.github.com/users/mario12358/received_events",
+        "repos_url": "https://api.github.com/users/mario12358/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/mario12358/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/mario12358/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/mario12358",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/mario12358/telesma/commits/4fb74e7f8811863518c83d9c1873fda47c07566e/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-03T10:41:54Z",
+          "email": "mariusz.iskra@gmail.com",
+          "name": "Mariusz Iskra"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-03T10:41:54Z",
+          "email": "mariusz.iskra@gmail.com",
+          "name": "Mariusz Iskra"
+        },
+        "message": "Telesma 1.1.1 — Smart App Control, update offer at the start, showcase\n\nBefore a Windows build that compiles its own programs, Smart App Control is named with what\nthe choice is; a newer release is offered at the start and pulled on yes; every release says\nhow to start it; six programs in SHOWCASE.md. See CHANGELOG.md.",
+        "tree": {
+          "sha": "0b838b4297ab84faa1ae5282a55a68b8255645bc",
+          "url": "https://api.github.com/repos/mario12358/telesma/git/trees/0b838b4297ab84faa1ae5282a55a68b8255645bc"
+        },
+        "url": "https://api.github.com/repos/mario12358/telesma/git/commits/4fb74e7f8811863518c83d9c1873fda47c07566e",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/20556040?v=4",
+        "events_url": "https://api.github.com/users/mario12358/events{/privacy}",
+        "followers_url": "https://api.github.com/users/mario12358/followers",
+        "following_url": "https://api.github.com/users/mario12358/following{/other_user}",
+        "gists_url": "https://api.github.com/users/mario12358/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/mario12358",
+        "id": 20556040,
+        "login": "mario12358",
+        "node_id": "MDQ6VXNlcjIwNTU2MDQw",
+        "organizations_url": "https://api.github.com/users/mario12358/orgs",
+        "received_events_url": "https://api.github.com/users/mario12358/received_events",
+        "repos_url": "https://api.github.com/users/mario12358/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/mario12358/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/mario12358/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/mario12358",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/mario12358/telesma/commit/4fb74e7f8811863518c83d9c1873fda47c07566e",
+      "node_id": "C_kwDOVTdOgtoAKDRmYjc0ZTdmODgxMTg2MzUxOGM4M2Q5YzE4NzNmZGE0N2MwNzU2NmU",
+      "parents": [
+        {
+          "html_url": "https://github.com/mario12358/telesma/commit/c90eab278fcaebf51d0c769d4de414d5cdea6c97",
+          "sha": "c90eab278fcaebf51d0c769d4de414d5cdea6c97",
+          "url": "https://api.github.com/repos/mario12358/telesma/commits/c90eab278fcaebf51d0c769d4de414d5cdea6c97"
+        }
+      ],
+      "sha": "4fb74e7f8811863518c83d9c1873fda47c07566e",
+      "url": "https://api.github.com/repos/mario12358/telesma/commits/4fb74e7f8811863518c83d9c1873fda47c07566e"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/20556040?v=4",
+        "events_url": "https://api.github.com/users/mario12358/events{/privacy}",
+        "followers_url": "https://api.github.com/users/mario12358/followers",
+        "following_url": "https://api.github.com/users/mario12358/following{/other_user}",
+        "gists_url": "https://api.github.com/users/mario12358/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/mario12358",
+        "id": 20556040,
+        "login": "mario12358",
+        "node_id": "MDQ6VXNlcjIwNTU2MDQw",
+        "organizations_url": "https://api.github.com/users/mario12358/orgs",
+        "received_events_url": "https://api.github.com/users/mario12358/received_events",
+        "repos_url": "https://api.github.com/users/mario12358/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/mario12358/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/mario12358/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/mario12358",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/mario12358/telesma/commits/c90eab278fcaebf51d0c769d4de414d5cdea6c97/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-02T22:08:49Z",
+          "email": "mariusz.iskra@gmail.com",
+          "name": "Mariusz Iskra"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-02T22:12:58Z",
+          "email": "mariusz.iskra@gmail.com",
+          "name": "Mariusz Iskra"
+        },
+        "message": "Smart App Control named before a Windows build that compiles its own programs; showcase with six programs",
+        "tree": {
+          "sha": "e67f2a02a4df7a2411eafa126a063b265b5c4f99",
+          "url": "https://api.github.com/repos/mario12358/telesma/git/trees/e67f2a02a4df7a2411eafa126a063b265b5c4f99"
+        },
+        "url": "https://api.github.com/repos/mario12358/telesma/git/commits/c90eab278fcaebf51d0c769d4de414d5cdea6c97",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/20556040?v=4",
+        "events_url": "https://api.github.com/users/mario12358/events{/privacy}",
+        "followers_url": "https://api.github.com/users/mario12358/followers",
+        "following_url": "https://api.github.com/users/mario12358/following{/other_user}",
+        "gists_url": "https://api.github.com/users/mario12358/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/mario12358",
+        "id": 20556040,
+        "login": "mario12358",
+        "node_id": "MDQ6VXNlcjIwNTU2MDQw",
+        "organizations_url": "https://api.github.com/users/mario12358/orgs",
+        "received_events_url": "https://api.github.com/users/mario12358/received_events",
+        "repos_url": "https://api.github.com/users/mario12358/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/mario12358/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/mario12358/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/mario12358",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/mario12358/telesma/commit/c90eab278fcaebf51d0c769d4de414d5cdea6c97",
+      "node_id": "C_kwDOVTdOgtoAKGM5MGVhYjI3OGZjYWViZjUxZDBjNzY5ZDRkZTQxNGQ1Y2RlYTZjOTc",
+      "parents": [
+        {
+          "html_url": "https://github.com/mario12358/telesma/commit/fac85ff951931869c65dc4ebc23eee1728ea8a74",
+          "sha": "fac85ff951931869c65dc4ebc23eee1728ea8a74",
+          "url": "https://api.github.com/repos/mario12358/telesma/commits/fac85ff951931869c65dc4ebc23eee1728ea8a74"
+        }
+      ],
+      "sha": "c90eab278fcaebf51d0c769d4de414d5cdea6c97",
+      "url": "https://api.github.com/repos/mario12358/telesma/commits/c90eab278fcaebf51d0c769d4de414d5cdea6c97"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/20556040?v=4",
+        "events_url": "https://api.github.com/users/mario12358/events{/privacy}",
+        "followers_url": "https://api.github.com/users/mario12358/followers",
+        "following_url": "https://api.github.com/users/mario12358/following{/other_user}",
+        "gists_url": "https://api.github.com/users/mario12358/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/mario12358",
+        "id": 20556040,
+        "login": "mario12358",
+        "node_id": "MDQ6VXNlcjIwNTU2MDQw",
+        "organizations_url": "https://api.github.com/users/mario12358/orgs",
+        "received_events_url": "https://api.github.com/users/mario12358/received_events",
+        "repos_url": "https://api.github.com/users/mario12358/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/mario12358/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/mario12358/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/mario12358",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/mario12358/telesma/commits/fac85ff951931869c65dc4ebc23eee1728ea8a74/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-02T20:06:27Z",
+          "email": "mariusz.iskra@gmail.com",
+          "name": "Mariusz Iskra"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-02T20:06:27Z",
+          "email": "mariusz.iskra@gmail.com",
+          "name": "Mariusz Iskra"
+        },
+        "message": "Tests: the machine's LC_ALL no longer overrides the LANG a test gives (macOS CI)",
+        "tree": {
+          "sha": "a6bcd74ec2bf0055aa37b26c23537dfcdcf63afa",
+          "url": "https://api.github.com/repos/mario12358/telesma/git/trees/a6bcd74ec2bf0055aa37b26c23537dfcdcf63afa"
+        },
+        "url": "https://api.github.com/repos/mario12358/telesma/git/commits/fac85ff951931869c65dc4ebc23eee1728ea8a74",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/20556040?v=4",
+        "events_url": "https://api.github.com/users/mario12358/events{/privacy}",
+        "followers_url": "https://api.github.com/users/mario12358/followers",
+        "following_url": "https://api.github.com/users/mario12358/following{/other_user}",
+        "gists_url": "https://api.github.com/users/mario12358/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/mario12358",
+        "id": 20556040,
+        "login": "mario12358",
+        "node_id": "MDQ6VXNlcjIwNTU2MDQw",
+        "organizations_url": "https://api.github.com/users/mario12358/orgs",
+        "received_events_url": "https://api.github.com/users/mario12358/received_events",
+        "repos_url": "https://api.github.com/users/mario12358/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/mario12358/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/mario12358/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/mario12358",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/mario12358/telesma/commit/fac85ff951931869c65dc4ebc23eee1728ea8a74",
+      "node_id": "C_kwDOVTdOgtoAKGZhYzg1ZmY5NTE5MzE4NjljNjVkYzRlYmMyM2VlZTE3MjhlYThhNzQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/mario12358/telesma/commit/6c846a695eeae127459a997fe56f46c25af49fc8",
+          "sha": "6c846a695eeae127459a997fe56f46c25af49fc8",
+          "url": "https://api.github.com/repos/mario12358/telesma/commits/6c846a695eeae127459a997fe56f46c25af49fc8"
+        }
+      ],
+      "sha": "fac85ff951931869c65dc4ebc23eee1728ea8a74",
+      "url": "https://api.github.com/repos/mario12358/telesma/commits/fac85ff951931869c65dc4ebc23eee1728ea8a74"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/20556040?v=4",
+        "events_url": "https://api.github.com/users/mario12358/events{/privacy}",
+        "followers_url": "https://api.github.com/users/mario12358/followers",
+        "following_url": "https://api.github.com/users/mario12358/following{/other_user}",
+        "gists_url": "https://api.github.com/users/mario12358/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/mario12358",
+        "id": 20556040,
+        "login": "mario12358",
+        "node_id": "MDQ6VXNlcjIwNTU2MDQw",
+        "organizations_url": "https://api.github.com/users/mario12358/orgs",
+        "received_events_url": "https://api.github.com/users/mario12358/received_events",
+        "repos_url": "https://api.github.com/users/mario12358/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/mario12358/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/mario12358/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/mario12358",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/mario12358/telesma/commits/6c846a695eeae127459a997fe56f46c25af49fc8/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-02T17:22:00Z",
+          "email": "mariusz.iskra@gmail.com",
+          "name": "Mariusz Iskra"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-02T19:30:14Z",
+          "email": "mariusz.iskra@gmail.com",
+          "name": "Mariusz Iskra"
+        },
+        "message": "Telesma 1.1.0 — Windows, starting from an idea\n\nOne-line installers for Windows and macOS with a desktop start menu, an interview that\nwrites the specification from an idea (--new), a beginner experience, launcher messages\nin your language, the machine check (--doctor), WPF and PySide6 guidelines, and the\nopt-in shared telemetry hub. See CHANGELOG.md.",
+        "tree": {
+          "sha": "a12d0b77624d856b63d649a6f311d5ed027275ea",
+          "url": "https://api.github.com/repos/mario12358/telesma/git/trees/a12d0b77624d856b63d649a6f311d5ed027275ea"
+        },
+        "url": "https://api.github.com/repos/mario12358/telesma/git/commits/6c846a695eeae127459a997fe56f46c25af49fc8",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/20556040?v=4",
+        "events_url": "https://api.github.com/users/mario12358/events{/privacy}",
+        "followers_url": "https://api.github.com/users/mario12358/followers",
+        "following_url": "https://api.github.com/users/mario12358/following{/other_user}",
+        "gists_url": "https://api.github.com/users/mario12358/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/mario12358",
+        "id": 20556040,
+        "login": "mario12358",
+        "node_id": "MDQ6VXNlcjIwNTU2MDQw",
+        "organizations_url": "https://api.github.com/users/mario12358/orgs",
+        "received_events_url": "https://api.github.com/users/mario12358/received_events",
+        "repos_url": "https://api.github.com/users/mario12358/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/mario12358/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/mario12358/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/mario12358",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/mario12358/telesma/commit/6c846a695eeae127459a997fe56f46c25af49fc8",
+      "node_id": "C_kwDOVTdOgtoAKDZjODQ2YTY5NWVlYWUxMjc0NTlhOTk3ZmU1NmY0NmMyNWFmNDlmYzg",
+      "parents": [
+        {
+          "html_url": "https://github.com/mario12358/telesma/commit/33888aa934158306bd382a2d5338bb3576fb02d2",
+          "sha": "33888aa934158306bd382a2d5338bb3576fb02d2",
+          "url": "https://api.github.com/repos/mario12358/telesma/commits/33888aa934158306bd382a2d5338bb3576fb02d2"
+        }
+      ],
+      "sha": "6c846a695eeae127459a997fe56f46c25af49fc8",
+      "url": "https://api.github.com/repos/mario12358/telesma/commits/6c846a695eeae127459a997fe56f46c25af49fc8"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/20556040?v=4",
+        "events_url": "https://api.github.com/users/mario12358/events{/privacy}",
+        "followers_url": "https://api.github.com/users/mario12358/followers",
+        "following_url": "https://api.github.com/users/mario12358/following{/other_user}",
+        "gists_url": "https://api.github.com/users/mario12358/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/mario12358",
+        "id": 20556040,
+        "login": "mario12358",
+        "node_id": "MDQ6VXNlcjIwNTU2MDQw",
+        "organizations_url": "https://api.github.com/users/mario12358/orgs",
+        "received_events_url": "https://api.github.com/users/mario12358/received_events",
+        "repos_url": "https://api.github.com/users/mario12358/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/mario12358/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/mario12358/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/mario12358",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/mario12358/telesma/commits/33888aa934158306bd382a2d5338bb3576fb02d2/comments",
+      "commit": {
+        "author": {
+          "date": "2026-10-23T21:30:21Z",
+          "email": "mariusz.iskra@gmail.com",
+          "name": "Mariusz Iskra"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-10-23T21:30:21Z",
+          "email": "mariusz.iskra@gmail.com",
+          "name": "Mariusz Iskra"
+        },
+        "message": "README: tagline",
+        "tree": {
+          "sha": "8ed74233261c672f8ddf74bc203b61cda9065857",
+          "url": "https://api.github.com/repos/mario12358/telesma/git/trees/8ed74233261c672f8ddf74bc203b61cda9065857"
+        },
+        "url": "https://api.github.com/repos/mario12358/telesma/git/commits/33888aa934158306bd382a2d5338bb3576fb02d2",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/20556040?v=4",
+        "events_url": "https://api.github.com/users/mario12358/events{/privacy}",
+        "followers_url": "https://api.github.com/users/mario12358/followers",
+        "following_url": "https://api.github.com/users/mario12358/following{/other_user}",
+        "gists_url": "https://api.github.com/users/mario12358/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/mario12358",
+        "id": 20556040,
+        "login": "mario12358",
+        "node_id": "MDQ6VXNlcjIwNTU2MDQw",
+        "organizations_url": "https://api.github.com/users/mario12358/orgs",
+        "received_events_url": "https://api.github.com/users/mario12358/received_events",
+        "repos_url": "https://api.github.com/users/mario12358/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/mario12358/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/mario12358/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/mario12358",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/mario12358/telesma/commit/33888aa934158306bd382a2d5338bb3576fb02d2",
+      "node_id": "C_kwDOVTdOgtoAKDMzODg4YWE5MzQxNTgzMDZiZDM4MmEyZDUzMzhiYjM1NzZmYjAyZDI",
+      "parents": [
+        {
+          "html_url": "https://github.com/mario12358/telesma/commit/350d2fb7a084aab6a906cd8ced6bd90fed75435f",
+          "sha": "350d2fb7a084aab6a906cd8ced6bd90fed75435f",
+          "url": "https://api.github.com/repos/mario12358/telesma/commits/350d2fb7a084aab6a906cd8ced6bd90fed75435f"
+        }
+      ],
+      "sha": "33888aa934158306bd382a2d5338bb3576fb02d2",
+      "url": "https://api.github.com/repos/mario12358/telesma/commits/33888aa934158306bd382a2d5338bb3576fb02d2"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/20556040?v=4",
+        "events_url": "https://api.github.com/users/mario12358/events{/privacy}",
+        "followers_url": "https://api.github.com/users/mario12358/followers",
+        "following_url": "https://api.github.com/users/mario12358/following{/other_user}",
+        "gists_url": "https://api.github.com/users/mario12358/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/mario12358",
+        "id": 20556040,
+        "login": "mario12358",
+        "node_id": "MDQ6VXNlcjIwNTU2MDQw",
+        "organizations_url": "https://api.github.com/users/mario12358/orgs",
+        "received_events_url": "https://api.github.com/users/mario12358/received_events",
+        "repos_url": "https://api.github.com/users/mario12358/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/mario12358/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/mario12358/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/mario12358",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/mario12358/telesma/commits/350d2fb7a084aab6a906cd8ced6bd90fed75435f/comments",
+      "commit": {
+        "author": {
+          "date": "2026-10-23T21:21:54Z",
+          "email": "mariusz.iskra@gmail.com",
+          "name": "Mariusz Iskra"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-10-23T21:21:54Z",
+          "email": "mariusz.iskra@gmail.com",
+          "name": "Mariusz Iskra"
+        },
+        "message": "Telesma 1.0.0 — initial public release",
+        "tree": {
+          "sha": "88e03c0bb26dcd3ec04b6f9fad36fa8e5723bd02",
+          "url": "https://api.github.com/repos/mario12358/telesma/git/trees/88e03c0bb26dcd3ec04b6f9fad36fa8e5723bd02"
+        },
+        "url": "https://api.github.com/repos/mario12358/telesma/git/commits/350d2fb7a084aab6a906cd8ced6bd90fed75435f",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/20556040?v=4",
+        "events_url": "https://api.github.com/users/mario12358/events{/privacy}",
+        "followers_url": "https://api.github.com/users/mario12358/followers",
+        "following_url": "https://api.github.com/users/mario12358/following{/other_user}",
+        "gists_url": "https://api.github.com/users/mario12358/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/mario12358",
+        "id": 20556040,
+        "login": "mario12358",
+        "node_id": "MDQ6VXNlcjIwNTU2MDQw",
+        "organizations_url": "https://api.github.com/users/mario12358/orgs",
+        "received_events_url": "https://api.github.com/users/mario12358/received_events",
+        "repos_url": "https://api.github.com/users/mario12358/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/mario12358/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/mario12358/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/mario12358",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/mario12358/telesma/commit/350d2fb7a084aab6a906cd8ced6bd90fed75435f",
+      "node_id": "C_kwDOVTdOgtoAKDM1MGQyZmI3YTA4NGFhYjZhOTA2Y2Q4Y2VkNmJkOTBmZWQ3NTQzNWY",
+      "parents": [
+        {
+          "html_url": "https://github.com/mario12358/telesma/commit/666479258b089235946536d7cb5ef6b78d13778d",
+          "sha": "666479258b089235946536d7cb5ef6b78d13778d",
+          "url": "https://api.github.com/repos/mario12358/telesma/commits/666479258b089235946536d7cb5ef6b78d13778d"
+        }
+      ],
+      "sha": "350d2fb7a084aab6a906cd8ced6bd90fed75435f",
+      "url": "https://api.github.com/repos/mario12358/telesma/commits/350d2fb7a084aab6a906cd8ced6bd90fed75435f"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/20556040?v=4",
+        "events_url": "https://api.github.com/users/mario12358/events{/privacy}",
+        "followers_url": "https://api.github.com/users/mario12358/followers",
+        "following_url": "https://api.github.com/users/mario12358/following{/other_user}",
+        "gists_url": "https://api.github.com/users/mario12358/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/mario12358",
+        "id": 20556040,
+        "login": "mario12358",
+        "node_id": "MDQ6VXNlcjIwNTU2MDQw",
+        "organizations_url": "https://api.github.com/users/mario12358/orgs",
+        "received_events_url": "https://api.github.com/users/mario12358/received_events",
+        "repos_url": "https://api.github.com/users/mario12358/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/mario12358/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/mario12358/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/mario12358",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/mario12358/telesma/commits/666479258b089235946536d7cb5ef6b78d13778d/comments",
+      "commit": {
+        "author": {
+          "date": "2026-10-22T12:02:46Z",
+          "email": "mariusz.iskra@gmail.com",
+          "name": "Mariusz Iskra"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-10-22T12:02:46Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Initial commit",
+        "tree": {
+          "sha": "6b71bdd478f93c12c56d37fc0d4aec03fc4c910e",
+          "url": "https://api.github.com/repos/mario12358/telesma/git/trees/6b71bdd478f93c12c56d37fc0d4aec03fc4c910e"
+        },
+        "url": "https://api.github.com/repos/mario12358/telesma/git/commits/666479258b089235946536d7cb5ef6b78d13778d",
+        "verification": {
+          "payload": "tree 6b71bdd478f93c12c56d37fc0d4aec03fc4c910e\nauthor Mariusz Iskra <mariusz.iskra@gmail.com> 1792670566 +0200\ncommitter GitHub <noreply@github.com> 1792670566 +0200\n\nInitial commit",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq2ftmCRC1aQ7uu5UhlAAA9SEQAHnZndGSgKsoBreCR05lgsY2\nYeETTSjolEvokw6/gM54aJEpLPG2Dh1+2DtIv7XbbH92lR7KeEErGxDMgWsnMxPK\n7hYE/eUB/pJqkz0FdjENLeZQ4mvfWWr4iqjfYtl7rCOK1nHl8NDLPdclazSWlVa/\n+H0VUjhWkXRT8dyOYkro+9XV919/eKpro0NlUxEE5O39eTD3qDK/5QZn+3sxdeNn\nU3bVtEpRo2geJYZXpV7ta6RhwVJTuEY8FmcmcBVNrXnJmI3kQq0sfWLtrVsX5bI/\nWB64j0WBBobGQCHf/hQVgyDa8SwoVtKhUQ8GxzcHwGkFBxd0qQj/7cMszfPuNXXG\nHhd+DSTqR/A2QZy3q0w5KMlYO1U1rAo5oSU6e6FhFSIjSnqMDFQViT7+tNRuoSXW\nvh7YRQERhaj7tKLhXVXBC0wvE8kQGcVjxcRRbfsvgKSPuvQIwOV7tQBrUejBy7Kg\nmFTVlFz4gbdvy+ZITtYzqqXDkjuFWaQQd9qPEh8dCL8fZqLlEA1KF0Gpoc8W1x63\nKWJDL1ssrmxI7tbJt22ySjXZURMOCZDhZRGkJ9812iYRruzkt5JtfnjdI6XjYYy5\n2k8unxxdXqT5a5AsStBTQ7Mr6gYon7RgJCfPYwrWPoB1O+403ot5+dc4LCy6y6Bz\n4dphcrod+xRtRdiXUAVY\n=elEB\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-10-22T12:02:47Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/mario12358/telesma/commit/666479258b089235946536d7cb5ef6b78d13778d",
+      "node_id": "C_kwDOVTdOgtoAKDY2NjQ3OTI1OGIwODkyMzU5NDY1MzZkN2NiNWVmNmI3OGQxMzc3OGQ",
+      "parents": [],
+      "sha": "666479258b089235946536d7cb5ef6b78d13778d",
+      "url": "https://api.github.com/repos/mario12358/telesma/commits/666479258b089235946536d7cb5ef6b78d13778d"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

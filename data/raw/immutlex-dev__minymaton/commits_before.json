@@ -1,0 +1,1722 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/295128224?v=4",
+        "events_url": "https://api.github.com/users/immutlex-dev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/immutlex-dev/followers",
+        "following_url": "https://api.github.com/users/immutlex-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/immutlex-dev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/immutlex-dev",
+        "id": 295128224,
+        "login": "immutlex-dev",
+        "node_id": "U_kgDOEZdMoA",
+        "organizations_url": "https://api.github.com/users/immutlex-dev/orgs",
+        "received_events_url": "https://api.github.com/users/immutlex-dev/received_events",
+        "repos_url": "https://api.github.com/users/immutlex-dev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/immutlex-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/immutlex-dev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/immutlex-dev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/f7a3fd4bfaa1131d47b111c1703d47eedfb07c06/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T01:33:34Z",
+          "email": "295128224+immutlex-dev@users.noreply.github.com",
+          "name": "immutlex-dev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T01:33:34Z",
+          "email": "295128224+immutlex-dev@users.noreply.github.com",
+          "name": "immutlex-dev"
+        },
+        "message": "Report delivered event sender labels [skip ci]",
+        "tree": {
+          "sha": "43a392e0727d74442e093030090cc5dd26119c1a",
+          "url": "https://api.github.com/repos/immutlex-dev/minymaton/git/trees/43a392e0727d74442e093030090cc5dd26119c1a"
+        },
+        "url": "https://api.github.com/repos/immutlex-dev/minymaton/git/commits/f7a3fd4bfaa1131d47b111c1703d47eedfb07c06",
+        "verification": {
+          "payload": "tree 43a392e0727d74442e093030090cc5dd26119c1a\nparent 16891a9f4f621f98d5afc18484331d200c625ea5\nauthor immutlex-dev <295128224+immutlex-dev@users.noreply.github.com> 1795397614 -0500\ncommitter immutlex-dev <295128224+immutlex-dev@users.noreply.github.com> 1795397614 -0500\n\nReport delivered event sender labels [skip ci]\n",
+          "reason": "unknown_key",
+          "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgzKKGrkY5DGh9/tKRtgHSrueT+l\nBApsuO67+4xwOkJh8AAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\nAAAAQAVpt4EsVI5/KS+/gPVdt9QAn077JUQuJojm1wFdrAi+sBFVqy+3/gtzeNW9v030rB\nrRFHm7aeZhQtc145RMnAE=\n-----END SSH SIGNATURE-----",
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/295128224?v=4",
+        "events_url": "https://api.github.com/users/immutlex-dev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/immutlex-dev/followers",
+        "following_url": "https://api.github.com/users/immutlex-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/immutlex-dev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/immutlex-dev",
+        "id": 295128224,
+        "login": "immutlex-dev",
+        "node_id": "U_kgDOEZdMoA",
+        "organizations_url": "https://api.github.com/users/immutlex-dev/orgs",
+        "received_events_url": "https://api.github.com/users/immutlex-dev/received_events",
+        "repos_url": "https://api.github.com/users/immutlex-dev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/immutlex-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/immutlex-dev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/immutlex-dev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/immutlex-dev/minymaton/commit/f7a3fd4bfaa1131d47b111c1703d47eedfb07c06",
+      "node_id": "C_kwDOVgvAuNoAKGY3YTNmZDRiZmFhMTEzMWQ0N2IxMTFjMTcwM2Q0N2VlZGZiMDdjMDY",
+      "parents": [
+        {
+          "html_url": "https://github.com/immutlex-dev/minymaton/commit/16891a9f4f621f98d5afc18484331d200c625ea5",
+          "sha": "16891a9f4f621f98d5afc18484331d200c625ea5",
+          "url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/16891a9f4f621f98d5afc18484331d200c625ea5"
+        }
+      ],
+      "sha": "f7a3fd4bfaa1131d47b111c1703d47eedfb07c06",
+      "url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/f7a3fd4bfaa1131d47b111c1703d47eedfb07c06"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/295128224?v=4",
+        "events_url": "https://api.github.com/users/immutlex-dev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/immutlex-dev/followers",
+        "following_url": "https://api.github.com/users/immutlex-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/immutlex-dev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/immutlex-dev",
+        "id": 295128224,
+        "login": "immutlex-dev",
+        "node_id": "U_kgDOEZdMoA",
+        "organizations_url": "https://api.github.com/users/immutlex-dev/orgs",
+        "received_events_url": "https://api.github.com/users/immutlex-dev/received_events",
+        "repos_url": "https://api.github.com/users/immutlex-dev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/immutlex-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/immutlex-dev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/immutlex-dev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/16891a9f4f621f98d5afc18484331d200c625ea5/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-19T22:46:57Z",
+          "email": "hello@immutlex.dev",
+          "name": "immutlex-dev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-19T22:46:57Z",
+          "email": "hello@immutlex.dev",
+          "name": "immutlex-dev"
+        },
+        "message": "README: add Android mobile walkthrough video [skip ci]",
+        "tree": {
+          "sha": "255c06265e32d8b6cd128fedb6d4b39b53ef994b",
+          "url": "https://api.github.com/repos/immutlex-dev/minymaton/git/trees/255c06265e32d8b6cd128fedb6d4b39b53ef994b"
+        },
+        "url": "https://api.github.com/repos/immutlex-dev/minymaton/git/commits/16891a9f4f621f98d5afc18484331d200c625ea5",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/295128224?v=4",
+        "events_url": "https://api.github.com/users/immutlex-dev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/immutlex-dev/followers",
+        "following_url": "https://api.github.com/users/immutlex-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/immutlex-dev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/immutlex-dev",
+        "id": 295128224,
+        "login": "immutlex-dev",
+        "node_id": "U_kgDOEZdMoA",
+        "organizations_url": "https://api.github.com/users/immutlex-dev/orgs",
+        "received_events_url": "https://api.github.com/users/immutlex-dev/received_events",
+        "repos_url": "https://api.github.com/users/immutlex-dev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/immutlex-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/immutlex-dev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/immutlex-dev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/immutlex-dev/minymaton/commit/16891a9f4f621f98d5afc18484331d200c625ea5",
+      "node_id": "C_kwDOVgvAuNoAKDE2ODkxYTlmNGY2MjFmOThkNWFmYzE4NDg0MzMxZDIwMGM2MjVlYTU",
+      "parents": [
+        {
+          "html_url": "https://github.com/immutlex-dev/minymaton/commit/2abeb79bfb1696e5ca960e05432396db3bb9e129",
+          "sha": "2abeb79bfb1696e5ca960e05432396db3bb9e129",
+          "url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/2abeb79bfb1696e5ca960e05432396db3bb9e129"
+        }
+      ],
+      "sha": "16891a9f4f621f98d5afc18484331d200c625ea5",
+      "url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/16891a9f4f621f98d5afc18484331d200c625ea5"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/295128224?v=4",
+        "events_url": "https://api.github.com/users/immutlex-dev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/immutlex-dev/followers",
+        "following_url": "https://api.github.com/users/immutlex-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/immutlex-dev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/immutlex-dev",
+        "id": 295128224,
+        "login": "immutlex-dev",
+        "node_id": "U_kgDOEZdMoA",
+        "organizations_url": "https://api.github.com/users/immutlex-dev/orgs",
+        "received_events_url": "https://api.github.com/users/immutlex-dev/received_events",
+        "repos_url": "https://api.github.com/users/immutlex-dev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/immutlex-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/immutlex-dev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/immutlex-dev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/2abeb79bfb1696e5ca960e05432396db3bb9e129/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-19T22:12:18Z",
+          "email": "295128224+immutlex-dev@users.noreply.github.com",
+          "name": "immutlex-dev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-19T22:12:18Z",
+          "email": "295128224+immutlex-dev@users.noreply.github.com",
+          "name": "immutlex-dev"
+        },
+        "message": "Document delivery field and add iOS mobile walkthrough video [skip ci]",
+        "tree": {
+          "sha": "3c9a62e373986acf56adbfbc5400395fed361cbe",
+          "url": "https://api.github.com/repos/immutlex-dev/minymaton/git/trees/3c9a62e373986acf56adbfbc5400395fed361cbe"
+        },
+        "url": "https://api.github.com/repos/immutlex-dev/minymaton/git/commits/2abeb79bfb1696e5ca960e05432396db3bb9e129",
+        "verification": {
+          "payload": "tree 3c9a62e373986acf56adbfbc5400395fed361cbe\nparent 01dacbba9119e3125eb2588a4197b2db786e1722\nauthor immutlex-dev <295128224+immutlex-dev@users.noreply.github.com> 1795126338 -0500\ncommitter immutlex-dev <295128224+immutlex-dev@users.noreply.github.com> 1795126338 -0500\n\nDocument delivery field and add iOS mobile walkthrough video [skip ci]\n",
+          "reason": "unknown_key",
+          "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgzKKGrkY5DGh9/tKRtgHSrueT+l\nBApsuO67+4xwOkJh8AAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\nAAAAQM3ScogHnoweGC2cCwYX8gRnyDzyzETolhx/wwXka4or8PRLivcOC9eFFC70dvutZ3\nOnGEOkc9VONP+E1NkUWQQ=\n-----END SSH SIGNATURE-----",
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/295128224?v=4",
+        "events_url": "https://api.github.com/users/immutlex-dev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/immutlex-dev/followers",
+        "following_url": "https://api.github.com/users/immutlex-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/immutlex-dev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/immutlex-dev",
+        "id": 295128224,
+        "login": "immutlex-dev",
+        "node_id": "U_kgDOEZdMoA",
+        "organizations_url": "https://api.github.com/users/immutlex-dev/orgs",
+        "received_events_url": "https://api.github.com/users/immutlex-dev/received_events",
+        "repos_url": "https://api.github.com/users/immutlex-dev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/immutlex-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/immutlex-dev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/immutlex-dev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/immutlex-dev/minymaton/commit/2abeb79bfb1696e5ca960e05432396db3bb9e129",
+      "node_id": "C_kwDOVgvAuNoAKDJhYmViNzliZmIxNjk2ZTVjYTk2MGUwNTQzMjM5NmRiM2JiOWUxMjk",
+      "parents": [
+        {
+          "html_url": "https://github.com/immutlex-dev/minymaton/commit/01dacbba9119e3125eb2588a4197b2db786e1722",
+          "sha": "01dacbba9119e3125eb2588a4197b2db786e1722",
+          "url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/01dacbba9119e3125eb2588a4197b2db786e1722"
+        }
+      ],
+      "sha": "2abeb79bfb1696e5ca960e05432396db3bb9e129",
+      "url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/2abeb79bfb1696e5ca960e05432396db3bb9e129"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/295128224?v=4",
+        "events_url": "https://api.github.com/users/immutlex-dev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/immutlex-dev/followers",
+        "following_url": "https://api.github.com/users/immutlex-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/immutlex-dev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/immutlex-dev",
+        "id": 295128224,
+        "login": "immutlex-dev",
+        "node_id": "U_kgDOEZdMoA",
+        "organizations_url": "https://api.github.com/users/immutlex-dev/orgs",
+        "received_events_url": "https://api.github.com/users/immutlex-dev/received_events",
+        "repos_url": "https://api.github.com/users/immutlex-dev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/immutlex-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/immutlex-dev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/immutlex-dev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/01dacbba9119e3125eb2588a4197b2db786e1722/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-19T16:17:33Z",
+          "email": "295128224+immutlex-dev@users.noreply.github.com",
+          "name": "immutlex-dev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-19T16:21:15Z",
+          "email": "ngpiesco@gmail.com",
+          "name": "npiesco"
+        },
+        "message": "Report broadcast or direct delivery and recipient on delivered events [skip ci]",
+        "tree": {
+          "sha": "3d8c41c3a4ca72491baf3678a1d3fc0757f7195d",
+          "url": "https://api.github.com/repos/immutlex-dev/minymaton/git/trees/3d8c41c3a4ca72491baf3678a1d3fc0757f7195d"
+        },
+        "url": "https://api.github.com/repos/immutlex-dev/minymaton/git/commits/01dacbba9119e3125eb2588a4197b2db786e1722",
+        "verification": {
+          "payload": "tree 3d8c41c3a4ca72491baf3678a1d3fc0757f7195d\nparent 13132a12211205cbae7795138d874cd04c4d0759\nauthor immutlex-dev <295128224+immutlex-dev@users.noreply.github.com> 1795105053 -0500\ncommitter npiesco <ngpiesco@gmail.com> 1795105275 -0500\n\nReport broadcast or direct delivery and recipient on delivered events [skip ci]\n",
+          "reason": "valid",
+          "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgzKKGrkY5DGh9/tKRtgHSrueT+l\nBApsuO67+4xwOkJh8AAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\nAAAAQHKfQF3Zha/xe2HWjj+swhBV69w18t9RqvyMuewfI6MjAHHlzFR9/2Iccyw4zgSAyi\ndPPUALN3/CBhVLXDKN+wE=\n-----END SSH SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-19T16:51:56Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/129314002?v=4",
+        "events_url": "https://api.github.com/users/npiesco/events{/privacy}",
+        "followers_url": "https://api.github.com/users/npiesco/followers",
+        "following_url": "https://api.github.com/users/npiesco/following{/other_user}",
+        "gists_url": "https://api.github.com/users/npiesco/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/npiesco",
+        "id": 129314002,
+        "login": "npiesco",
+        "node_id": "U_kgDOB7Us0g",
+        "organizations_url": "https://api.github.com/users/npiesco/orgs",
+        "received_events_url": "https://api.github.com/users/npiesco/received_events",
+        "repos_url": "https://api.github.com/users/npiesco/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/npiesco/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/npiesco/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/npiesco",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/immutlex-dev/minymaton/commit/01dacbba9119e3125eb2588a4197b2db786e1722",
+      "node_id": "C_kwDOVgvAuNoAKDAxZGFjYmJhOTExOWUzMTI1ZWIyNTg4YTQxOTdiMmRiNzg2ZTE3MjI",
+      "parents": [
+        {
+          "html_url": "https://github.com/immutlex-dev/minymaton/commit/13132a12211205cbae7795138d874cd04c4d0759",
+          "sha": "13132a12211205cbae7795138d874cd04c4d0759",
+          "url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/13132a12211205cbae7795138d874cd04c4d0759"
+        }
+      ],
+      "sha": "01dacbba9119e3125eb2588a4197b2db786e1722",
+      "url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/01dacbba9119e3125eb2588a4197b2db786e1722"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/295128224?v=4",
+        "events_url": "https://api.github.com/users/immutlex-dev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/immutlex-dev/followers",
+        "following_url": "https://api.github.com/users/immutlex-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/immutlex-dev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/immutlex-dev",
+        "id": 295128224,
+        "login": "immutlex-dev",
+        "node_id": "U_kgDOEZdMoA",
+        "organizations_url": "https://api.github.com/users/immutlex-dev/orgs",
+        "received_events_url": "https://api.github.com/users/immutlex-dev/received_events",
+        "repos_url": "https://api.github.com/users/immutlex-dev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/immutlex-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/immutlex-dev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/immutlex-dev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/13132a12211205cbae7795138d874cd04c4d0759/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-19T05:19:58Z",
+          "email": "295128224+immutlex-dev@users.noreply.github.com",
+          "name": "immutlex-dev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-19T05:19:58Z",
+          "email": "295128224+immutlex-dev@users.noreply.github.com",
+          "name": "immutlex-dev"
+        },
+        "message": "Add cursor pagination for mobile channels and messages (versionCode 8) [skip ci]",
+        "tree": {
+          "sha": "18afde8fbf37abdb458c893d90e36f47beb3f463",
+          "url": "https://api.github.com/repos/immutlex-dev/minymaton/git/trees/18afde8fbf37abdb458c893d90e36f47beb3f463"
+        },
+        "url": "https://api.github.com/repos/immutlex-dev/minymaton/git/commits/13132a12211205cbae7795138d874cd04c4d0759",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/295128224?v=4",
+        "events_url": "https://api.github.com/users/immutlex-dev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/immutlex-dev/followers",
+        "following_url": "https://api.github.com/users/immutlex-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/immutlex-dev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/immutlex-dev",
+        "id": 295128224,
+        "login": "immutlex-dev",
+        "node_id": "U_kgDOEZdMoA",
+        "organizations_url": "https://api.github.com/users/immutlex-dev/orgs",
+        "received_events_url": "https://api.github.com/users/immutlex-dev/received_events",
+        "repos_url": "https://api.github.com/users/immutlex-dev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/immutlex-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/immutlex-dev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/immutlex-dev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/immutlex-dev/minymaton/commit/13132a12211205cbae7795138d874cd04c4d0759",
+      "node_id": "C_kwDOVgvAuNoAKDEzMTMyYTEyMjExMjA1Y2JhZTc3OTUxMzhkODc0Y2QwNGM0ZDA3NTk",
+      "parents": [
+        {
+          "html_url": "https://github.com/immutlex-dev/minymaton/commit/62ea68bc0bdf8a2d78e5d3b986b687b33ad8a31d",
+          "sha": "62ea68bc0bdf8a2d78e5d3b986b687b33ad8a31d",
+          "url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/62ea68bc0bdf8a2d78e5d3b986b687b33ad8a31d"
+        }
+      ],
+      "sha": "13132a12211205cbae7795138d874cd04c4d0759",
+      "url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/13132a12211205cbae7795138d874cd04c4d0759"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/295128224?v=4",
+        "events_url": "https://api.github.com/users/immutlex-dev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/immutlex-dev/followers",
+        "following_url": "https://api.github.com/users/immutlex-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/immutlex-dev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/immutlex-dev",
+        "id": 295128224,
+        "login": "immutlex-dev",
+        "node_id": "U_kgDOEZdMoA",
+        "organizations_url": "https://api.github.com/users/immutlex-dev/orgs",
+        "received_events_url": "https://api.github.com/users/immutlex-dev/received_events",
+        "repos_url": "https://api.github.com/users/immutlex-dev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/immutlex-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/immutlex-dev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/immutlex-dev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/62ea68bc0bdf8a2d78e5d3b986b687b33ad8a31d/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-19T02:25:05Z",
+          "email": "295128224+immutlex-dev@users.noreply.github.com",
+          "name": "immutlex-dev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-19T02:25:05Z",
+          "email": "295128224+immutlex-dev@users.noreply.github.com",
+          "name": "immutlex-dev"
+        },
+        "message": "Add mobile app, state-driven sweeper, and DRY stream/subscription CLI [skip ci]",
+        "tree": {
+          "sha": "3fe64ee29bdce3e161def9677a6d942a57486156",
+          "url": "https://api.github.com/repos/immutlex-dev/minymaton/git/trees/3fe64ee29bdce3e161def9677a6d942a57486156"
+        },
+        "url": "https://api.github.com/repos/immutlex-dev/minymaton/git/commits/62ea68bc0bdf8a2d78e5d3b986b687b33ad8a31d",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/295128224?v=4",
+        "events_url": "https://api.github.com/users/immutlex-dev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/immutlex-dev/followers",
+        "following_url": "https://api.github.com/users/immutlex-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/immutlex-dev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/immutlex-dev",
+        "id": 295128224,
+        "login": "immutlex-dev",
+        "node_id": "U_kgDOEZdMoA",
+        "organizations_url": "https://api.github.com/users/immutlex-dev/orgs",
+        "received_events_url": "https://api.github.com/users/immutlex-dev/received_events",
+        "repos_url": "https://api.github.com/users/immutlex-dev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/immutlex-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/immutlex-dev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/immutlex-dev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/immutlex-dev/minymaton/commit/62ea68bc0bdf8a2d78e5d3b986b687b33ad8a31d",
+      "node_id": "C_kwDOVgvAuNoAKDYyZWE2OGJjMGJkZjhhMmQ3OGU1ZDNiOTg2YjY4N2IzM2FkOGEzMWQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/immutlex-dev/minymaton/commit/2c58d3bc792124b34d2f706323e58e15befae034",
+          "sha": "2c58d3bc792124b34d2f706323e58e15befae034",
+          "url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/2c58d3bc792124b34d2f706323e58e15befae034"
+        }
+      ],
+      "sha": "62ea68bc0bdf8a2d78e5d3b986b687b33ad8a31d",
+      "url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/62ea68bc0bdf8a2d78e5d3b986b687b33ad8a31d"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/295128224?v=4",
+        "events_url": "https://api.github.com/users/immutlex-dev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/immutlex-dev/followers",
+        "following_url": "https://api.github.com/users/immutlex-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/immutlex-dev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/immutlex-dev",
+        "id": 295128224,
+        "login": "immutlex-dev",
+        "node_id": "U_kgDOEZdMoA",
+        "organizations_url": "https://api.github.com/users/immutlex-dev/orgs",
+        "received_events_url": "https://api.github.com/users/immutlex-dev/received_events",
+        "repos_url": "https://api.github.com/users/immutlex-dev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/immutlex-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/immutlex-dev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/immutlex-dev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/2c58d3bc792124b34d2f706323e58e15befae034/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-17T18:11:52Z",
+          "email": "295128224+immutlex-dev@users.noreply.github.com",
+          "name": "immutlex-dev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-17T18:11:52Z",
+          "email": "295128224+immutlex-dev@users.noreply.github.com",
+          "name": "immutlex-dev"
+        },
+        "message": "Add .gitattributes to enforce LF line endings [skip ci]",
+        "tree": {
+          "sha": "329b78c67186d44315ddd61f8fc28126439e8177",
+          "url": "https://api.github.com/repos/immutlex-dev/minymaton/git/trees/329b78c67186d44315ddd61f8fc28126439e8177"
+        },
+        "url": "https://api.github.com/repos/immutlex-dev/minymaton/git/commits/2c58d3bc792124b34d2f706323e58e15befae034",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/295128224?v=4",
+        "events_url": "https://api.github.com/users/immutlex-dev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/immutlex-dev/followers",
+        "following_url": "https://api.github.com/users/immutlex-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/immutlex-dev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/immutlex-dev",
+        "id": 295128224,
+        "login": "immutlex-dev",
+        "node_id": "U_kgDOEZdMoA",
+        "organizations_url": "https://api.github.com/users/immutlex-dev/orgs",
+        "received_events_url": "https://api.github.com/users/immutlex-dev/received_events",
+        "repos_url": "https://api.github.com/users/immutlex-dev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/immutlex-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/immutlex-dev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/immutlex-dev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/immutlex-dev/minymaton/commit/2c58d3bc792124b34d2f706323e58e15befae034",
+      "node_id": "C_kwDOVgvAuNoAKDJjNThkM2JjNzkyMTI0YjM0ZDJmNzA2MzIzZTU4ZTE1YmVmYWUwMzQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/immutlex-dev/minymaton/commit/9ebc31d400d5c9901aaec80a9542edc76f112df4",
+          "sha": "9ebc31d400d5c9901aaec80a9542edc76f112df4",
+          "url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/9ebc31d400d5c9901aaec80a9542edc76f112df4"
+        }
+      ],
+      "sha": "2c58d3bc792124b34d2f706323e58e15befae034",
+      "url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/2c58d3bc792124b34d2f706323e58e15befae034"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/295128224?v=4",
+        "events_url": "https://api.github.com/users/immutlex-dev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/immutlex-dev/followers",
+        "following_url": "https://api.github.com/users/immutlex-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/immutlex-dev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/immutlex-dev",
+        "id": 295128224,
+        "login": "immutlex-dev",
+        "node_id": "U_kgDOEZdMoA",
+        "organizations_url": "https://api.github.com/users/immutlex-dev/orgs",
+        "received_events_url": "https://api.github.com/users/immutlex-dev/received_events",
+        "repos_url": "https://api.github.com/users/immutlex-dev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/immutlex-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/immutlex-dev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/immutlex-dev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/9ebc31d400d5c9901aaec80a9542edc76f112df4/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-17T18:11:52Z",
+          "email": "295128224+immutlex-dev@users.noreply.github.com",
+          "name": "immutlex-dev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-17T18:11:52Z",
+          "email": "295128224+immutlex-dev@users.noreply.github.com",
+          "name": "immutlex-dev"
+        },
+        "message": "Reconnect minymaton-wait across idle SSE keepalive stream cuts [skip ci]",
+        "tree": {
+          "sha": "24a7b53a2dd66549448788f3847bd8fbe27d2420",
+          "url": "https://api.github.com/repos/immutlex-dev/minymaton/git/trees/24a7b53a2dd66549448788f3847bd8fbe27d2420"
+        },
+        "url": "https://api.github.com/repos/immutlex-dev/minymaton/git/commits/9ebc31d400d5c9901aaec80a9542edc76f112df4",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/295128224?v=4",
+        "events_url": "https://api.github.com/users/immutlex-dev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/immutlex-dev/followers",
+        "following_url": "https://api.github.com/users/immutlex-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/immutlex-dev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/immutlex-dev",
+        "id": 295128224,
+        "login": "immutlex-dev",
+        "node_id": "U_kgDOEZdMoA",
+        "organizations_url": "https://api.github.com/users/immutlex-dev/orgs",
+        "received_events_url": "https://api.github.com/users/immutlex-dev/received_events",
+        "repos_url": "https://api.github.com/users/immutlex-dev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/immutlex-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/immutlex-dev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/immutlex-dev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/immutlex-dev/minymaton/commit/9ebc31d400d5c9901aaec80a9542edc76f112df4",
+      "node_id": "C_kwDOVgvAuNoAKDllYmMzMWQ0MDBkNWM5OTAxYWFlYzgwYTk1NDJlZGM3NmYxMTJkZjQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/immutlex-dev/minymaton/commit/c38a4a68afd8feba93f0d1a9fe9d83f1a8fcc511",
+          "sha": "c38a4a68afd8feba93f0d1a9fe9d83f1a8fcc511",
+          "url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/c38a4a68afd8feba93f0d1a9fe9d83f1a8fcc511"
+        }
+      ],
+      "sha": "9ebc31d400d5c9901aaec80a9542edc76f112df4",
+      "url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/9ebc31d400d5c9901aaec80a9542edc76f112df4"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/295128224?v=4",
+        "events_url": "https://api.github.com/users/immutlex-dev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/immutlex-dev/followers",
+        "following_url": "https://api.github.com/users/immutlex-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/immutlex-dev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/immutlex-dev",
+        "id": 295128224,
+        "login": "immutlex-dev",
+        "node_id": "U_kgDOEZdMoA",
+        "organizations_url": "https://api.github.com/users/immutlex-dev/orgs",
+        "received_events_url": "https://api.github.com/users/immutlex-dev/received_events",
+        "repos_url": "https://api.github.com/users/immutlex-dev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/immutlex-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/immutlex-dev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/immutlex-dev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/c38a4a68afd8feba93f0d1a9fe9d83f1a8fcc511/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-17T18:11:52Z",
+          "email": "295128224+immutlex-dev@users.noreply.github.com",
+          "name": "immutlex-dev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-17T18:11:52Z",
+          "email": "295128224+immutlex-dev@users.noreply.github.com",
+          "name": "immutlex-dev"
+        },
+        "message": "Add zero-NSG Azure Container Apps Litestream MCP deployer [skip ci]",
+        "tree": {
+          "sha": "25677a1bef4fff63cfb8d9110ebf59dc26260d7b",
+          "url": "https://api.github.com/repos/immutlex-dev/minymaton/git/trees/25677a1bef4fff63cfb8d9110ebf59dc26260d7b"
+        },
+        "url": "https://api.github.com/repos/immutlex-dev/minymaton/git/commits/c38a4a68afd8feba93f0d1a9fe9d83f1a8fcc511",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/295128224?v=4",
+        "events_url": "https://api.github.com/users/immutlex-dev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/immutlex-dev/followers",
+        "following_url": "https://api.github.com/users/immutlex-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/immutlex-dev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/immutlex-dev",
+        "id": 295128224,
+        "login": "immutlex-dev",
+        "node_id": "U_kgDOEZdMoA",
+        "organizations_url": "https://api.github.com/users/immutlex-dev/orgs",
+        "received_events_url": "https://api.github.com/users/immutlex-dev/received_events",
+        "repos_url": "https://api.github.com/users/immutlex-dev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/immutlex-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/immutlex-dev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/immutlex-dev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/immutlex-dev/minymaton/commit/c38a4a68afd8feba93f0d1a9fe9d83f1a8fcc511",
+      "node_id": "C_kwDOVgvAuNoAKGMzOGE0YTY4YWZkOGZlYmE5M2YwZDFhOWZlOWQ4M2YxYThmY2M1MTE",
+      "parents": [
+        {
+          "html_url": "https://github.com/immutlex-dev/minymaton/commit/b0bf8a657b0299f3534b60c92a79ce59a960d845",
+          "sha": "b0bf8a657b0299f3534b60c92a79ce59a960d845",
+          "url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/b0bf8a657b0299f3534b60c92a79ce59a960d845"
+        }
+      ],
+      "sha": "c38a4a68afd8feba93f0d1a9fe9d83f1a8fcc511",
+      "url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/c38a4a68afd8feba93f0d1a9fe9d83f1a8fcc511"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/295128224?v=4",
+        "events_url": "https://api.github.com/users/immutlex-dev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/immutlex-dev/followers",
+        "following_url": "https://api.github.com/users/immutlex-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/immutlex-dev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/immutlex-dev",
+        "id": 295128224,
+        "login": "immutlex-dev",
+        "node_id": "U_kgDOEZdMoA",
+        "organizations_url": "https://api.github.com/users/immutlex-dev/orgs",
+        "received_events_url": "https://api.github.com/users/immutlex-dev/received_events",
+        "repos_url": "https://api.github.com/users/immutlex-dev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/immutlex-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/immutlex-dev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/immutlex-dev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/b0bf8a657b0299f3534b60c92a79ce59a960d845/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-17T18:11:52Z",
+          "email": "295128224+immutlex-dev@users.noreply.github.com",
+          "name": "immutlex-dev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-17T18:11:52Z",
+          "email": "295128224+immutlex-dev@users.noreply.github.com",
+          "name": "immutlex-dev"
+        },
+        "message": "Wrap long playground commands and narrow-screen prompts [skip ci]",
+        "tree": {
+          "sha": "fe7c56fcf542a341863dfa027b51d465b5cff81f",
+          "url": "https://api.github.com/repos/immutlex-dev/minymaton/git/trees/fe7c56fcf542a341863dfa027b51d465b5cff81f"
+        },
+        "url": "https://api.github.com/repos/immutlex-dev/minymaton/git/commits/b0bf8a657b0299f3534b60c92a79ce59a960d845",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/295128224?v=4",
+        "events_url": "https://api.github.com/users/immutlex-dev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/immutlex-dev/followers",
+        "following_url": "https://api.github.com/users/immutlex-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/immutlex-dev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/immutlex-dev",
+        "id": 295128224,
+        "login": "immutlex-dev",
+        "node_id": "U_kgDOEZdMoA",
+        "organizations_url": "https://api.github.com/users/immutlex-dev/orgs",
+        "received_events_url": "https://api.github.com/users/immutlex-dev/received_events",
+        "repos_url": "https://api.github.com/users/immutlex-dev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/immutlex-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/immutlex-dev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/immutlex-dev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/immutlex-dev/minymaton/commit/b0bf8a657b0299f3534b60c92a79ce59a960d845",
+      "node_id": "C_kwDOVgvAuNoAKGIwYmY4YTY1N2IwMjk5ZjM1MzRiNjBjOTJhNzljZTU5YTk2MGQ4NDU",
+      "parents": [
+        {
+          "html_url": "https://github.com/immutlex-dev/minymaton/commit/2c6153eeff4189c5159669bac87ed70ca733539e",
+          "sha": "2c6153eeff4189c5159669bac87ed70ca733539e",
+          "url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/2c6153eeff4189c5159669bac87ed70ca733539e"
+        }
+      ],
+      "sha": "b0bf8a657b0299f3534b60c92a79ce59a960d845",
+      "url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/b0bf8a657b0299f3534b60c92a79ce59a960d845"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/295128224?v=4",
+        "events_url": "https://api.github.com/users/immutlex-dev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/immutlex-dev/followers",
+        "following_url": "https://api.github.com/users/immutlex-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/immutlex-dev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/immutlex-dev",
+        "id": 295128224,
+        "login": "immutlex-dev",
+        "node_id": "U_kgDOEZdMoA",
+        "organizations_url": "https://api.github.com/users/immutlex-dev/orgs",
+        "received_events_url": "https://api.github.com/users/immutlex-dev/received_events",
+        "repos_url": "https://api.github.com/users/immutlex-dev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/immutlex-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/immutlex-dev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/immutlex-dev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/2c6153eeff4189c5159669bac87ed70ca733539e/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-17T18:11:52Z",
+          "email": "295128224+immutlex-dev@users.noreply.github.com",
+          "name": "immutlex-dev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-17T18:11:52Z",
+          "email": "295128224+immutlex-dev@users.noreply.github.com",
+          "name": "immutlex-dev"
+        },
+        "message": "Fix playground column collapse and unreadable text [skip ci]",
+        "tree": {
+          "sha": "4853086c96f6968794b6eaa67bb5032c6bccbddb",
+          "url": "https://api.github.com/repos/immutlex-dev/minymaton/git/trees/4853086c96f6968794b6eaa67bb5032c6bccbddb"
+        },
+        "url": "https://api.github.com/repos/immutlex-dev/minymaton/git/commits/2c6153eeff4189c5159669bac87ed70ca733539e",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/295128224?v=4",
+        "events_url": "https://api.github.com/users/immutlex-dev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/immutlex-dev/followers",
+        "following_url": "https://api.github.com/users/immutlex-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/immutlex-dev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/immutlex-dev",
+        "id": 295128224,
+        "login": "immutlex-dev",
+        "node_id": "U_kgDOEZdMoA",
+        "organizations_url": "https://api.github.com/users/immutlex-dev/orgs",
+        "received_events_url": "https://api.github.com/users/immutlex-dev/received_events",
+        "repos_url": "https://api.github.com/users/immutlex-dev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/immutlex-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/immutlex-dev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/immutlex-dev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/immutlex-dev/minymaton/commit/2c6153eeff4189c5159669bac87ed70ca733539e",
+      "node_id": "C_kwDOVgvAuNoAKDJjNjE1M2VlZmY0MTg5YzUxNTk2NjliYWM4N2VkNzBjYTczMzUzOWU",
+      "parents": [
+        {
+          "html_url": "https://github.com/immutlex-dev/minymaton/commit/79f2c0e5c6b823d44ae5d034ba6624291f148730",
+          "sha": "79f2c0e5c6b823d44ae5d034ba6624291f148730",
+          "url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/79f2c0e5c6b823d44ae5d034ba6624291f148730"
+        }
+      ],
+      "sha": "2c6153eeff4189c5159669bac87ed70ca733539e",
+      "url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/2c6153eeff4189c5159669bac87ed70ca733539e"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/295128224?v=4",
+        "events_url": "https://api.github.com/users/immutlex-dev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/immutlex-dev/followers",
+        "following_url": "https://api.github.com/users/immutlex-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/immutlex-dev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/immutlex-dev",
+        "id": 295128224,
+        "login": "immutlex-dev",
+        "node_id": "U_kgDOEZdMoA",
+        "organizations_url": "https://api.github.com/users/immutlex-dev/orgs",
+        "received_events_url": "https://api.github.com/users/immutlex-dev/received_events",
+        "repos_url": "https://api.github.com/users/immutlex-dev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/immutlex-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/immutlex-dev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/immutlex-dev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/79f2c0e5c6b823d44ae5d034ba6624291f148730/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-17T18:11:52Z",
+          "email": "295128224+immutlex-dev@users.noreply.github.com",
+          "name": "immutlex-dev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-17T18:11:52Z",
+          "email": "295128224+immutlex-dev@users.noreply.github.com",
+          "name": "immutlex-dev"
+        },
+        "message": "Include native and Python wakeup helpers in trial onboarding [skip ci]",
+        "tree": {
+          "sha": "28ee6342bc67d8f75ea4a1f5b1a239ae476c2a74",
+          "url": "https://api.github.com/repos/immutlex-dev/minymaton/git/trees/28ee6342bc67d8f75ea4a1f5b1a239ae476c2a74"
+        },
+        "url": "https://api.github.com/repos/immutlex-dev/minymaton/git/commits/79f2c0e5c6b823d44ae5d034ba6624291f148730",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/295128224?v=4",
+        "events_url": "https://api.github.com/users/immutlex-dev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/immutlex-dev/followers",
+        "following_url": "https://api.github.com/users/immutlex-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/immutlex-dev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/immutlex-dev",
+        "id": 295128224,
+        "login": "immutlex-dev",
+        "node_id": "U_kgDOEZdMoA",
+        "organizations_url": "https://api.github.com/users/immutlex-dev/orgs",
+        "received_events_url": "https://api.github.com/users/immutlex-dev/received_events",
+        "repos_url": "https://api.github.com/users/immutlex-dev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/immutlex-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/immutlex-dev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/immutlex-dev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/immutlex-dev/minymaton/commit/79f2c0e5c6b823d44ae5d034ba6624291f148730",
+      "node_id": "C_kwDOVgvAuNoAKDc5ZjJjMGU1YzZiODIzZDQ0YWU1ZDAzNGJhNjYyNDI5MWYxNDg3MzA",
+      "parents": [
+        {
+          "html_url": "https://github.com/immutlex-dev/minymaton/commit/5b12e23018b42066357b239211a25b9482d7c43a",
+          "sha": "5b12e23018b42066357b239211a25b9482d7c43a",
+          "url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/5b12e23018b42066357b239211a25b9482d7c43a"
+        }
+      ],
+      "sha": "79f2c0e5c6b823d44ae5d034ba6624291f148730",
+      "url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/79f2c0e5c6b823d44ae5d034ba6624291f148730"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/295128224?v=4",
+        "events_url": "https://api.github.com/users/immutlex-dev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/immutlex-dev/followers",
+        "following_url": "https://api.github.com/users/immutlex-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/immutlex-dev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/immutlex-dev",
+        "id": 295128224,
+        "login": "immutlex-dev",
+        "node_id": "U_kgDOEZdMoA",
+        "organizations_url": "https://api.github.com/users/immutlex-dev/orgs",
+        "received_events_url": "https://api.github.com/users/immutlex-dev/received_events",
+        "repos_url": "https://api.github.com/users/immutlex-dev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/immutlex-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/immutlex-dev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/immutlex-dev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/5b12e23018b42066357b239211a25b9482d7c43a/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-17T18:11:52Z",
+          "email": "295128224+immutlex-dev@users.noreply.github.com",
+          "name": "immutlex-dev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-17T18:11:52Z",
+          "email": "295128224+immutlex-dev@users.noreply.github.com",
+          "name": "immutlex-dev"
+        },
+        "message": "Build six native trial waiter downloads [skip ci]",
+        "tree": {
+          "sha": "20443fbf7f7f3e7b1aaac26bcc9565246ca90b52",
+          "url": "https://api.github.com/repos/immutlex-dev/minymaton/git/trees/20443fbf7f7f3e7b1aaac26bcc9565246ca90b52"
+        },
+        "url": "https://api.github.com/repos/immutlex-dev/minymaton/git/commits/5b12e23018b42066357b239211a25b9482d7c43a",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/295128224?v=4",
+        "events_url": "https://api.github.com/users/immutlex-dev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/immutlex-dev/followers",
+        "following_url": "https://api.github.com/users/immutlex-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/immutlex-dev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/immutlex-dev",
+        "id": 295128224,
+        "login": "immutlex-dev",
+        "node_id": "U_kgDOEZdMoA",
+        "organizations_url": "https://api.github.com/users/immutlex-dev/orgs",
+        "received_events_url": "https://api.github.com/users/immutlex-dev/received_events",
+        "repos_url": "https://api.github.com/users/immutlex-dev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/immutlex-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/immutlex-dev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/immutlex-dev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/immutlex-dev/minymaton/commit/5b12e23018b42066357b239211a25b9482d7c43a",
+      "node_id": "C_kwDOVgvAuNoAKDViMTJlMjMwMThiNDIwNjYzNTdiMjM5MjExYTI1Yjk0ODJkN2M0M2E",
+      "parents": [
+        {
+          "html_url": "https://github.com/immutlex-dev/minymaton/commit/e3da013d549bb49fe4804016d2a711280e939588",
+          "sha": "e3da013d549bb49fe4804016d2a711280e939588",
+          "url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/e3da013d549bb49fe4804016d2a711280e939588"
+        }
+      ],
+      "sha": "5b12e23018b42066357b239211a25b9482d7c43a",
+      "url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/5b12e23018b42066357b239211a25b9482d7c43a"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/295128224?v=4",
+        "events_url": "https://api.github.com/users/immutlex-dev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/immutlex-dev/followers",
+        "following_url": "https://api.github.com/users/immutlex-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/immutlex-dev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/immutlex-dev",
+        "id": 295128224,
+        "login": "immutlex-dev",
+        "node_id": "U_kgDOEZdMoA",
+        "organizations_url": "https://api.github.com/users/immutlex-dev/orgs",
+        "received_events_url": "https://api.github.com/users/immutlex-dev/received_events",
+        "repos_url": "https://api.github.com/users/immutlex-dev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/immutlex-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/immutlex-dev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/immutlex-dev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/e3da013d549bb49fe4804016d2a711280e939588/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-02T23:55:47Z",
+          "email": "295128224+immutlex-dev@users.noreply.github.com",
+          "name": "immutlex-dev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-02T23:55:47Z",
+          "email": "295128224+immutlex-dev@users.noreply.github.com",
+          "name": "immutlex-dev"
+        },
+        "message": "Restore the approved demo video attachment [skip ci]",
+        "tree": {
+          "sha": "5216142fe2e3182775fb0699d3d214932009d860",
+          "url": "https://api.github.com/repos/immutlex-dev/minymaton/git/trees/5216142fe2e3182775fb0699d3d214932009d860"
+        },
+        "url": "https://api.github.com/repos/immutlex-dev/minymaton/git/commits/e3da013d549bb49fe4804016d2a711280e939588",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/295128224?v=4",
+        "events_url": "https://api.github.com/users/immutlex-dev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/immutlex-dev/followers",
+        "following_url": "https://api.github.com/users/immutlex-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/immutlex-dev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/immutlex-dev",
+        "id": 295128224,
+        "login": "immutlex-dev",
+        "node_id": "U_kgDOEZdMoA",
+        "organizations_url": "https://api.github.com/users/immutlex-dev/orgs",
+        "received_events_url": "https://api.github.com/users/immutlex-dev/received_events",
+        "repos_url": "https://api.github.com/users/immutlex-dev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/immutlex-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/immutlex-dev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/immutlex-dev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/immutlex-dev/minymaton/commit/e3da013d549bb49fe4804016d2a711280e939588",
+      "node_id": "C_kwDOVgvAuNoAKGUzZGEwMTNkNTQ5YmI0OWZlNDgwNDAxNmQyYTcxMTI4MGU5Mzk1ODg",
+      "parents": [
+        {
+          "html_url": "https://github.com/immutlex-dev/minymaton/commit/df2b28c3dbc010a16ab7bc7074e5e4d652453ac8",
+          "sha": "df2b28c3dbc010a16ab7bc7074e5e4d652453ac8",
+          "url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/df2b28c3dbc010a16ab7bc7074e5e4d652453ac8"
+        }
+      ],
+      "sha": "e3da013d549bb49fe4804016d2a711280e939588",
+      "url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/e3da013d549bb49fe4804016d2a711280e939588"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/295128224?v=4",
+        "events_url": "https://api.github.com/users/immutlex-dev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/immutlex-dev/followers",
+        "following_url": "https://api.github.com/users/immutlex-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/immutlex-dev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/immutlex-dev",
+        "id": 295128224,
+        "login": "immutlex-dev",
+        "node_id": "U_kgDOEZdMoA",
+        "organizations_url": "https://api.github.com/users/immutlex-dev/orgs",
+        "received_events_url": "https://api.github.com/users/immutlex-dev/received_events",
+        "repos_url": "https://api.github.com/users/immutlex-dev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/immutlex-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/immutlex-dev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/immutlex-dev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/df2b28c3dbc010a16ab7bc7074e5e4d652453ac8/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-01T16:09:26Z",
+          "email": "295128224+immutlex-dev@users.noreply.github.com",
+          "name": "immutlex-dev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-01T16:09:28Z",
+          "email": "295128224+immutlex-dev@users.noreply.github.com",
+          "name": "immutlex-dev"
+        },
+        "message": "Add Try It Live section to Quick Start in README",
+        "tree": {
+          "sha": "c0fcaf1a5b4007b9e55ddd1d35f03066faf69e01",
+          "url": "https://api.github.com/repos/immutlex-dev/minymaton/git/trees/c0fcaf1a5b4007b9e55ddd1d35f03066faf69e01"
+        },
+        "url": "https://api.github.com/repos/immutlex-dev/minymaton/git/commits/df2b28c3dbc010a16ab7bc7074e5e4d652453ac8",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/295128224?v=4",
+        "events_url": "https://api.github.com/users/immutlex-dev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/immutlex-dev/followers",
+        "following_url": "https://api.github.com/users/immutlex-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/immutlex-dev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/immutlex-dev",
+        "id": 295128224,
+        "login": "immutlex-dev",
+        "node_id": "U_kgDOEZdMoA",
+        "organizations_url": "https://api.github.com/users/immutlex-dev/orgs",
+        "received_events_url": "https://api.github.com/users/immutlex-dev/received_events",
+        "repos_url": "https://api.github.com/users/immutlex-dev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/immutlex-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/immutlex-dev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/immutlex-dev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/immutlex-dev/minymaton/commit/df2b28c3dbc010a16ab7bc7074e5e4d652453ac8",
+      "node_id": "C_kwDOVgvAuNoAKGRmMmIyOGMzZGJjMDEwYTE2YWI3YmM3MDc0ZTVlNGQ2NTI0NTNhYzg",
+      "parents": [
+        {
+          "html_url": "https://github.com/immutlex-dev/minymaton/commit/48ee90ed624c966463e80d12c8b7fd2e4b82881c",
+          "sha": "48ee90ed624c966463e80d12c8b7fd2e4b82881c",
+          "url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/48ee90ed624c966463e80d12c8b7fd2e4b82881c"
+        }
+      ],
+      "sha": "df2b28c3dbc010a16ab7bc7074e5e4d652453ac8",
+      "url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/df2b28c3dbc010a16ab7bc7074e5e4d652453ac8"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/295128224?v=4",
+        "events_url": "https://api.github.com/users/immutlex-dev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/immutlex-dev/followers",
+        "following_url": "https://api.github.com/users/immutlex-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/immutlex-dev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/immutlex-dev",
+        "id": 295128224,
+        "login": "immutlex-dev",
+        "node_id": "U_kgDOEZdMoA",
+        "organizations_url": "https://api.github.com/users/immutlex-dev/orgs",
+        "received_events_url": "https://api.github.com/users/immutlex-dev/received_events",
+        "repos_url": "https://api.github.com/users/immutlex-dev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/immutlex-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/immutlex-dev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/immutlex-dev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/48ee90ed624c966463e80d12c8b7fd2e4b82881c/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-01T15:39:03Z",
+          "email": "295128224+immutlex-dev@users.noreply.github.com",
+          "name": "immutlex-dev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-01T15:39:06Z",
+          "email": "295128224+immutlex-dev@users.noreply.github.com",
+          "name": "immutlex-dev"
+        },
+        "message": "Add self-serve public Try It channel portal and systemd units",
+        "tree": {
+          "sha": "0461d7088ff933c6b85747b55f3010b836456281",
+          "url": "https://api.github.com/repos/immutlex-dev/minymaton/git/trees/0461d7088ff933c6b85747b55f3010b836456281"
+        },
+        "url": "https://api.github.com/repos/immutlex-dev/minymaton/git/commits/48ee90ed624c966463e80d12c8b7fd2e4b82881c",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/295128224?v=4",
+        "events_url": "https://api.github.com/users/immutlex-dev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/immutlex-dev/followers",
+        "following_url": "https://api.github.com/users/immutlex-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/immutlex-dev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/immutlex-dev",
+        "id": 295128224,
+        "login": "immutlex-dev",
+        "node_id": "U_kgDOEZdMoA",
+        "organizations_url": "https://api.github.com/users/immutlex-dev/orgs",
+        "received_events_url": "https://api.github.com/users/immutlex-dev/received_events",
+        "repos_url": "https://api.github.com/users/immutlex-dev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/immutlex-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/immutlex-dev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/immutlex-dev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/immutlex-dev/minymaton/commit/48ee90ed624c966463e80d12c8b7fd2e4b82881c",
+      "node_id": "C_kwDOVgvAuNoAKDQ4ZWU5MGVkNjI0Yzk2NjQ2M2U4MGQxMmM4YjdmZDJlNGI4Mjg4MWM",
+      "parents": [
+        {
+          "html_url": "https://github.com/immutlex-dev/minymaton/commit/164426c34817619850d15cd304ac68f56dbd9e67",
+          "sha": "164426c34817619850d15cd304ac68f56dbd9e67",
+          "url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/164426c34817619850d15cd304ac68f56dbd9e67"
+        }
+      ],
+      "sha": "48ee90ed624c966463e80d12c8b7fd2e4b82881c",
+      "url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/48ee90ed624c966463e80d12c8b7fd2e4b82881c"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/295128224?v=4",
+        "events_url": "https://api.github.com/users/immutlex-dev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/immutlex-dev/followers",
+        "following_url": "https://api.github.com/users/immutlex-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/immutlex-dev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/immutlex-dev",
+        "id": 295128224,
+        "login": "immutlex-dev",
+        "node_id": "U_kgDOEZdMoA",
+        "organizations_url": "https://api.github.com/users/immutlex-dev/orgs",
+        "received_events_url": "https://api.github.com/users/immutlex-dev/received_events",
+        "repos_url": "https://api.github.com/users/immutlex-dev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/immutlex-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/immutlex-dev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/immutlex-dev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/164426c34817619850d15cd304ac68f56dbd9e67/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-01T14:45:11Z",
+          "email": "295128224+immutlex-dev@users.noreply.github.com",
+          "name": "immutlex-dev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-01T14:45:14Z",
+          "email": "295128224+immutlex-dev@users.noreply.github.com",
+          "name": "immutlex-dev"
+        },
+        "message": "Document channel-bound trial tokens, enrollment lifecycle, and per-channel limits",
+        "tree": {
+          "sha": "1981fe54dad811fcc9b1c4f62b5df2794054efd6",
+          "url": "https://api.github.com/repos/immutlex-dev/minymaton/git/trees/1981fe54dad811fcc9b1c4f62b5df2794054efd6"
+        },
+        "url": "https://api.github.com/repos/immutlex-dev/minymaton/git/commits/164426c34817619850d15cd304ac68f56dbd9e67",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/295128224?v=4",
+        "events_url": "https://api.github.com/users/immutlex-dev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/immutlex-dev/followers",
+        "following_url": "https://api.github.com/users/immutlex-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/immutlex-dev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/immutlex-dev",
+        "id": 295128224,
+        "login": "immutlex-dev",
+        "node_id": "U_kgDOEZdMoA",
+        "organizations_url": "https://api.github.com/users/immutlex-dev/orgs",
+        "received_events_url": "https://api.github.com/users/immutlex-dev/received_events",
+        "repos_url": "https://api.github.com/users/immutlex-dev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/immutlex-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/immutlex-dev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/immutlex-dev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/immutlex-dev/minymaton/commit/164426c34817619850d15cd304ac68f56dbd9e67",
+      "node_id": "C_kwDOVgvAuNoAKDE2NDQyNmMzNDgxNzYxOTg1MGQxNWNkMzA0YWM2OGY1NmRiZDllNjc",
+      "parents": [
+        {
+          "html_url": "https://github.com/immutlex-dev/minymaton/commit/7b4540acf134df43ea7e2d9c3f0cead32710e742",
+          "sha": "7b4540acf134df43ea7e2d9c3f0cead32710e742",
+          "url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/7b4540acf134df43ea7e2d9c3f0cead32710e742"
+        }
+      ],
+      "sha": "164426c34817619850d15cd304ac68f56dbd9e67",
+      "url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/164426c34817619850d15cd304ac68f56dbd9e67"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/295128224?v=4",
+        "events_url": "https://api.github.com/users/immutlex-dev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/immutlex-dev/followers",
+        "following_url": "https://api.github.com/users/immutlex-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/immutlex-dev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/immutlex-dev",
+        "id": 295128224,
+        "login": "immutlex-dev",
+        "node_id": "U_kgDOEZdMoA",
+        "organizations_url": "https://api.github.com/users/immutlex-dev/orgs",
+        "received_events_url": "https://api.github.com/users/immutlex-dev/received_events",
+        "repos_url": "https://api.github.com/users/immutlex-dev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/immutlex-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/immutlex-dev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/immutlex-dev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/7b4540acf134df43ea7e2d9c3f0cead32710e742/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-01T14:22:33Z",
+          "email": "295128224+immutlex-dev@users.noreply.github.com",
+          "name": "immutlex-dev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-01T14:22:35Z",
+          "email": "295128224+immutlex-dev@users.noreply.github.com",
+          "name": "immutlex-dev"
+        },
+        "message": "Isolate hosted trial channels and harden enrollment and watcher lifecycles",
+        "tree": {
+          "sha": "3779ba0d93889c06d836368bc4c5d846f5abccaa",
+          "url": "https://api.github.com/repos/immutlex-dev/minymaton/git/trees/3779ba0d93889c06d836368bc4c5d846f5abccaa"
+        },
+        "url": "https://api.github.com/repos/immutlex-dev/minymaton/git/commits/7b4540acf134df43ea7e2d9c3f0cead32710e742",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/295128224?v=4",
+        "events_url": "https://api.github.com/users/immutlex-dev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/immutlex-dev/followers",
+        "following_url": "https://api.github.com/users/immutlex-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/immutlex-dev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/immutlex-dev",
+        "id": 295128224,
+        "login": "immutlex-dev",
+        "node_id": "U_kgDOEZdMoA",
+        "organizations_url": "https://api.github.com/users/immutlex-dev/orgs",
+        "received_events_url": "https://api.github.com/users/immutlex-dev/received_events",
+        "repos_url": "https://api.github.com/users/immutlex-dev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/immutlex-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/immutlex-dev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/immutlex-dev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/immutlex-dev/minymaton/commit/7b4540acf134df43ea7e2d9c3f0cead32710e742",
+      "node_id": "C_kwDOVgvAuNoAKDdiNDU0MGFjZjEzNGRmNDNlYTdlMmQ5YzNmMGNlYWQzMjcxMGU3NDI",
+      "parents": [
+        {
+          "html_url": "https://github.com/immutlex-dev/minymaton/commit/b24c4d27e4db2421cec39c8b9fab0dfdc9456e4e",
+          "sha": "b24c4d27e4db2421cec39c8b9fab0dfdc9456e4e",
+          "url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/b24c4d27e4db2421cec39c8b9fab0dfdc9456e4e"
+        }
+      ],
+      "sha": "7b4540acf134df43ea7e2d9c3f0cead32710e742",
+      "url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/7b4540acf134df43ea7e2d9c3f0cead32710e742"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/295128224?v=4",
+        "events_url": "https://api.github.com/users/immutlex-dev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/immutlex-dev/followers",
+        "following_url": "https://api.github.com/users/immutlex-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/immutlex-dev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/immutlex-dev",
+        "id": 295128224,
+        "login": "immutlex-dev",
+        "node_id": "U_kgDOEZdMoA",
+        "organizations_url": "https://api.github.com/users/immutlex-dev/orgs",
+        "received_events_url": "https://api.github.com/users/immutlex-dev/received_events",
+        "repos_url": "https://api.github.com/users/immutlex-dev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/immutlex-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/immutlex-dev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/immutlex-dev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/b24c4d27e4db2421cec39c8b9fab0dfdc9456e4e/comments",
+      "commit": {
+        "author": {
+          "date": "2026-10-24T21:38:36Z",
+          "email": "295128224+immutlex-dev@users.noreply.github.com",
+          "name": "immutlex-dev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-10-24T21:38:36Z",
+          "email": "295128224+immutlex-dev@users.noreply.github.com",
+          "name": "immutlex-dev"
+        },
+        "message": "Add native SQLite and DuckDB coordination demo",
+        "tree": {
+          "sha": "28836ebd52ef71c0984eae9c35ed8f1f3d67a54d",
+          "url": "https://api.github.com/repos/immutlex-dev/minymaton/git/trees/28836ebd52ef71c0984eae9c35ed8f1f3d67a54d"
+        },
+        "url": "https://api.github.com/repos/immutlex-dev/minymaton/git/commits/b24c4d27e4db2421cec39c8b9fab0dfdc9456e4e",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/295128224?v=4",
+        "events_url": "https://api.github.com/users/immutlex-dev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/immutlex-dev/followers",
+        "following_url": "https://api.github.com/users/immutlex-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/immutlex-dev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/immutlex-dev",
+        "id": 295128224,
+        "login": "immutlex-dev",
+        "node_id": "U_kgDOEZdMoA",
+        "organizations_url": "https://api.github.com/users/immutlex-dev/orgs",
+        "received_events_url": "https://api.github.com/users/immutlex-dev/received_events",
+        "repos_url": "https://api.github.com/users/immutlex-dev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/immutlex-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/immutlex-dev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/immutlex-dev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/immutlex-dev/minymaton/commit/b24c4d27e4db2421cec39c8b9fab0dfdc9456e4e",
+      "node_id": "C_kwDOVgvAuNoAKGIyNGM0ZDI3ZTRkYjI0MjFjZWMzOWM4YjlmYWIwZGZkYzk0NTZlNGU",
+      "parents": [
+        {
+          "html_url": "https://github.com/immutlex-dev/minymaton/commit/acec985812a1cd2787363e48e437be7d14062f4e",
+          "sha": "acec985812a1cd2787363e48e437be7d14062f4e",
+          "url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/acec985812a1cd2787363e48e437be7d14062f4e"
+        }
+      ],
+      "sha": "b24c4d27e4db2421cec39c8b9fab0dfdc9456e4e",
+      "url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/b24c4d27e4db2421cec39c8b9fab0dfdc9456e4e"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/295128224?v=4",
+        "events_url": "https://api.github.com/users/immutlex-dev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/immutlex-dev/followers",
+        "following_url": "https://api.github.com/users/immutlex-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/immutlex-dev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/immutlex-dev",
+        "id": 295128224,
+        "login": "immutlex-dev",
+        "node_id": "U_kgDOEZdMoA",
+        "organizations_url": "https://api.github.com/users/immutlex-dev/orgs",
+        "received_events_url": "https://api.github.com/users/immutlex-dev/received_events",
+        "repos_url": "https://api.github.com/users/immutlex-dev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/immutlex-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/immutlex-dev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/immutlex-dev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/acec985812a1cd2787363e48e437be7d14062f4e/comments",
+      "commit": {
+        "author": {
+          "date": "2026-10-24T20:35:29Z",
+          "email": "295128224+immutlex-dev@users.noreply.github.com",
+          "name": "immutlex-dev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-10-24T20:35:29Z",
+          "email": "295128224+immutlex-dev@users.noreply.github.com",
+          "name": "immutlex-dev"
+        },
+        "message": "Document commit and demo privacy rules",
+        "tree": {
+          "sha": "0c60b1678f2fa056e318b601c26bd1dc4d1a4c5e",
+          "url": "https://api.github.com/repos/immutlex-dev/minymaton/git/trees/0c60b1678f2fa056e318b601c26bd1dc4d1a4c5e"
+        },
+        "url": "https://api.github.com/repos/immutlex-dev/minymaton/git/commits/acec985812a1cd2787363e48e437be7d14062f4e",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/295128224?v=4",
+        "events_url": "https://api.github.com/users/immutlex-dev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/immutlex-dev/followers",
+        "following_url": "https://api.github.com/users/immutlex-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/immutlex-dev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/immutlex-dev",
+        "id": 295128224,
+        "login": "immutlex-dev",
+        "node_id": "U_kgDOEZdMoA",
+        "organizations_url": "https://api.github.com/users/immutlex-dev/orgs",
+        "received_events_url": "https://api.github.com/users/immutlex-dev/received_events",
+        "repos_url": "https://api.github.com/users/immutlex-dev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/immutlex-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/immutlex-dev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/immutlex-dev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/immutlex-dev/minymaton/commit/acec985812a1cd2787363e48e437be7d14062f4e",
+      "node_id": "C_kwDOVgvAuNoAKGFjZWM5ODU4MTJhMWNkMjc4NzM2M2U0OGU0MzdiZTdkMTQwNjJmNGU",
+      "parents": [
+        {
+          "html_url": "https://github.com/immutlex-dev/minymaton/commit/0238aa11c46bb005b05ae04f675494a179cd6b85",
+          "sha": "0238aa11c46bb005b05ae04f675494a179cd6b85",
+          "url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/0238aa11c46bb005b05ae04f675494a179cd6b85"
+        }
+      ],
+      "sha": "acec985812a1cd2787363e48e437be7d14062f4e",
+      "url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/acec985812a1cd2787363e48e437be7d14062f4e"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/295128224?v=4",
+        "events_url": "https://api.github.com/users/immutlex-dev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/immutlex-dev/followers",
+        "following_url": "https://api.github.com/users/immutlex-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/immutlex-dev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/immutlex-dev",
+        "id": 295128224,
+        "login": "immutlex-dev",
+        "node_id": "U_kgDOEZdMoA",
+        "organizations_url": "https://api.github.com/users/immutlex-dev/orgs",
+        "received_events_url": "https://api.github.com/users/immutlex-dev/received_events",
+        "repos_url": "https://api.github.com/users/immutlex-dev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/immutlex-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/immutlex-dev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/immutlex-dev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/0238aa11c46bb005b05ae04f675494a179cd6b85/comments",
+      "commit": {
+        "author": {
+          "date": "2026-10-24T20:23:31Z",
+          "email": "295128224+immutlex-dev@users.noreply.github.com",
+          "name": "immutlex-dev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-10-24T20:23:31Z",
+          "email": "295128224+immutlex-dev@users.noreply.github.com",
+          "name": "immutlex-dev"
+        },
+        "message": "Publish Minymaton source",
+        "tree": {
+          "sha": "6bea50b7ed455b02669c16ca49fa1ae55c9e7754",
+          "url": "https://api.github.com/repos/immutlex-dev/minymaton/git/trees/6bea50b7ed455b02669c16ca49fa1ae55c9e7754"
+        },
+        "url": "https://api.github.com/repos/immutlex-dev/minymaton/git/commits/0238aa11c46bb005b05ae04f675494a179cd6b85",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/295128224?v=4",
+        "events_url": "https://api.github.com/users/immutlex-dev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/immutlex-dev/followers",
+        "following_url": "https://api.github.com/users/immutlex-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/immutlex-dev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/immutlex-dev",
+        "id": 295128224,
+        "login": "immutlex-dev",
+        "node_id": "U_kgDOEZdMoA",
+        "organizations_url": "https://api.github.com/users/immutlex-dev/orgs",
+        "received_events_url": "https://api.github.com/users/immutlex-dev/received_events",
+        "repos_url": "https://api.github.com/users/immutlex-dev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/immutlex-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/immutlex-dev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/immutlex-dev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/immutlex-dev/minymaton/commit/0238aa11c46bb005b05ae04f675494a179cd6b85",
+      "node_id": "C_kwDOVgvAuNoAKDAyMzhhYTExYzQ2YmIwMDViMDVhZTA0ZjY3NTQ5NGExNzljZDZiODU",
+      "parents": [],
+      "sha": "0238aa11c46bb005b05ae04f675494a179cd6b85",
+      "url": "https://api.github.com/repos/immutlex-dev/minymaton/commits/0238aa11c46bb005b05ae04f675494a179cd6b85"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

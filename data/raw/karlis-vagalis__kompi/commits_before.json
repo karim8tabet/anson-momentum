@@ -1,0 +1,2957 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/a19827a93c924bb788538641190624ccd9e91c33/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T12:29:30Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T12:29:30Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "message": "Use command-specific checked native CLI responses at call sites",
+        "tree": {
+          "sha": "ffc1088f4bec4ea652586ea644b135764c70656e",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/trees/ffc1088f4bec4ea652586ea644b135764c70656e"
+        },
+        "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/commits/a19827a93c924bb788538641190624ccd9e91c33",
+        "verification": {
+          "payload": "tree ffc1088f4bec4ea652586ea644b135764c70656e\nparent 5fec2788414d433d5f859ff0861fae108b294812\nauthor karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795436970 +0100\ncommitter karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795436970 +0100\n\nUse command-specific checked native CLI responses at call sites\n",
+          "reason": "valid",
+          "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgBy0cIkV3xFnMcb0yDkvNqNBVW5\nEKsrx6GJ9LtWkJ1bEAAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\nAAAAQJnPudqAhptbU+c9jXnWd1KlkcnzCob/xfb8pMOBZVvvfMDLlN2y4otFhkBBv9c7ju\nyvmjNgJUjw4ONmiYWRUAQ=\n-----END SSH SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-23T12:29:41Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/karlis-vagalis/kompi/commit/a19827a93c924bb788538641190624ccd9e91c33",
+      "node_id": "C_kwDOV4gCI9oAKGExOTgyN2E5M2M5MjRiYjc4ODUzODY0MTE5MDYyNGNjZDllOTFjMzM",
+      "parents": [
+        {
+          "html_url": "https://github.com/karlis-vagalis/kompi/commit/5fec2788414d433d5f859ff0861fae108b294812",
+          "sha": "5fec2788414d433d5f859ff0861fae108b294812",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/5fec2788414d433d5f859ff0861fae108b294812"
+        }
+      ],
+      "sha": "a19827a93c924bb788538641190624ccd9e91c33",
+      "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/a19827a93c924bb788538641190624ccd9e91c33"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/5fec2788414d433d5f859ff0861fae108b294812/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T12:29:06Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T12:29:30Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "message": "Persist terminal prompt rejection and restore scoped attachment drafts off main",
+        "tree": {
+          "sha": "54e90ea72bc430cf22915efbca18d500a7fc50b7",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/trees/54e90ea72bc430cf22915efbca18d500a7fc50b7"
+        },
+        "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/commits/5fec2788414d433d5f859ff0861fae108b294812",
+        "verification": {
+          "payload": "tree 54e90ea72bc430cf22915efbca18d500a7fc50b7\nparent de6a565e126b778478bc141960a4032d165c5638\nauthor karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795436946 +0100\ncommitter karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795436970 +0100\n\nPersist terminal prompt rejection and restore scoped attachment drafts off main\n",
+          "reason": "valid",
+          "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgBy0cIkV3xFnMcb0yDkvNqNBVW5\nEKsrx6GJ9LtWkJ1bEAAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\nAAAAQA7Cv9u8uQ2bn/C70+r9skFyKYxZCJFDQNiBs+ZCq5N6ySrQqJxOdej0WR/Y352xMa\nbeTIM7/wqKW3M+jgLQ5QY=\n-----END SSH SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-23T12:29:41Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/karlis-vagalis/kompi/commit/5fec2788414d433d5f859ff0861fae108b294812",
+      "node_id": "C_kwDOV4gCI9oAKDVmZWMyNzg4NDE0ZDQzM2Q1Zjg1OWZmMDg2MWZhZTEwOGIyOTQ4MTI",
+      "parents": [
+        {
+          "html_url": "https://github.com/karlis-vagalis/kompi/commit/de6a565e126b778478bc141960a4032d165c5638",
+          "sha": "de6a565e126b778478bc141960a4032d165c5638",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/de6a565e126b778478bc141960a4032d165c5638"
+        }
+      ],
+      "sha": "5fec2788414d433d5f859ff0861fae108b294812",
+      "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/5fec2788414d433d5f859ff0861fae108b294812"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/de6a565e126b778478bc141960a4032d165c5638/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T12:16:09Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T12:29:30Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "message": "Generate shared payload alternatives and enforce binary and SQLite bounds at ingress",
+        "tree": {
+          "sha": "89179d75b9f0e9376f787d02f52956d62e2b4624",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/trees/89179d75b9f0e9376f787d02f52956d62e2b4624"
+        },
+        "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/commits/de6a565e126b778478bc141960a4032d165c5638",
+        "verification": {
+          "payload": "tree 89179d75b9f0e9376f787d02f52956d62e2b4624\nparent 795483c76c69b02bd6a4962ce9a90551401401de\nauthor karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795436169 +0100\ncommitter karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795436970 +0100\n\nGenerate shared payload alternatives and enforce binary and SQLite bounds at ingress\n",
+          "reason": "valid",
+          "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgBy0cIkV3xFnMcb0yDkvNqNBVW5\nEKsrx6GJ9LtWkJ1bEAAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\nAAAAQHYa8Y5yI48qzDQZhcCLZ1Cz9g5NiXt8hwtGBCMRINwaevVIsj1p/o/POZeTxvQswg\nAjIYCwl2nLn/hYNRW9GAc=\n-----END SSH SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-23T12:29:41Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/karlis-vagalis/kompi/commit/de6a565e126b778478bc141960a4032d165c5638",
+      "node_id": "C_kwDOV4gCI9oAKGRlNmE1NjVlMTI2Yjc3ODQ3OGJjMTQxOTYwYTQwMzJkMTY1YzU2Mzg",
+      "parents": [
+        {
+          "html_url": "https://github.com/karlis-vagalis/kompi/commit/795483c76c69b02bd6a4962ce9a90551401401de",
+          "sha": "795483c76c69b02bd6a4962ce9a90551401401de",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/795483c76c69b02bd6a4962ce9a90551401401de"
+        }
+      ],
+      "sha": "de6a565e126b778478bc141960a4032d165c5638",
+      "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/de6a565e126b778478bc141960a4032d165c5638"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/795483c76c69b02bd6a4962ce9a90551401401de/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T12:12:40Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T12:29:30Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "message": "docs: explain on-device speech recognition and playback in Live mode",
+        "tree": {
+          "sha": "7ee52ba50eb928502dd195677cb10d14a1164328",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/trees/7ee52ba50eb928502dd195677cb10d14a1164328"
+        },
+        "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/commits/795483c76c69b02bd6a4962ce9a90551401401de",
+        "verification": {
+          "payload": "tree 7ee52ba50eb928502dd195677cb10d14a1164328\nparent 3fd873bb94a3468d717b8c4a6aca57879c5d9eff\nauthor karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795435960 +0100\ncommitter karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795436970 +0100\n\ndocs: explain on-device speech recognition and playback in Live mode\n",
+          "reason": "valid",
+          "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgBy0cIkV3xFnMcb0yDkvNqNBVW5\nEKsrx6GJ9LtWkJ1bEAAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\nAAAAQIHgYoi17HCwELoYxzI8Og4jQqr9YzX2ivj2Ib7AiNcttu9UZgzfAFRzNGAIKaZYo8\nZA3vqXHcGez3dPAAGa5g8=\n-----END SSH SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-23T12:29:41Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/karlis-vagalis/kompi/commit/795483c76c69b02bd6a4962ce9a90551401401de",
+      "node_id": "C_kwDOV4gCI9oAKDc5NTQ4M2M3NmM2OWIwMmJkNmE0OTYyY2U5YTkwNTUxNDAxNDAxZGU",
+      "parents": [
+        {
+          "html_url": "https://github.com/karlis-vagalis/kompi/commit/3fd873bb94a3468d717b8c4a6aca57879c5d9eff",
+          "sha": "3fd873bb94a3468d717b8c4a6aca57879c5d9eff",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/3fd873bb94a3468d717b8c4a6aca57879c5d9eff"
+        }
+      ],
+      "sha": "795483c76c69b02bd6a4962ce9a90551401401de",
+      "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/795483c76c69b02bd6a4962ce9a90551401401de"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/3fd873bb94a3468d717b8c4a6aca57879c5d9eff/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T12:11:45Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T12:29:30Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "message": "Encode typed chunks as CBOR bytes and verify wire parity across runtimes",
+        "tree": {
+          "sha": "5b5fd0e288edef71c8fd33a6b4d4dbf1bcbcb3ff",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/trees/5b5fd0e288edef71c8fd33a6b4d4dbf1bcbcb3ff"
+        },
+        "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/commits/3fd873bb94a3468d717b8c4a6aca57879c5d9eff",
+        "verification": {
+          "payload": "tree 5b5fd0e288edef71c8fd33a6b4d4dbf1bcbcb3ff\nparent 0292b23d93c92a22f0b6c9be7627ba3dddae7a70\nauthor karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795435905 +0100\ncommitter karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795436970 +0100\n\nEncode typed chunks as CBOR bytes and verify wire parity across runtimes\n",
+          "reason": "valid",
+          "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgBy0cIkV3xFnMcb0yDkvNqNBVW5\nEKsrx6GJ9LtWkJ1bEAAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\nAAAAQMJfnH/YbMqg02Sz8s3KQhqfoH5oFYPNTh6eZk4d2nA7J4Cluo0kuSIiqzOrr3e0zU\nqLVn6M0Ah/FMEZN/7bDAM=\n-----END SSH SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-23T12:29:41Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/karlis-vagalis/kompi/commit/3fd873bb94a3468d717b8c4a6aca57879c5d9eff",
+      "node_id": "C_kwDOV4gCI9oAKDNmZDg3M2JiOTRhMzQ2OGQ3MTdiOGM0YTZhY2E1Nzg3OWM1ZDllZmY",
+      "parents": [
+        {
+          "html_url": "https://github.com/karlis-vagalis/kompi/commit/0292b23d93c92a22f0b6c9be7627ba3dddae7a70",
+          "sha": "0292b23d93c92a22f0b6c9be7627ba3dddae7a70",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/0292b23d93c92a22f0b6c9be7627ba3dddae7a70"
+        }
+      ],
+      "sha": "3fd873bb94a3468d717b8c4a6aca57879c5d9eff",
+      "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/3fd873bb94a3468d717b8c4a6aca57879c5d9eff"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/0292b23d93c92a22f0b6c9be7627ba3dddae7a70/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T12:09:43Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T12:29:30Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "message": "Supervise local control accepts and propagate fatal errors through daemon shutdown",
+        "tree": {
+          "sha": "6ccbcb96feec1da9584397f2393cc5fa0560c6c8",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/trees/6ccbcb96feec1da9584397f2393cc5fa0560c6c8"
+        },
+        "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/commits/0292b23d93c92a22f0b6c9be7627ba3dddae7a70",
+        "verification": {
+          "payload": "tree 6ccbcb96feec1da9584397f2393cc5fa0560c6c8\nparent 9db0ea82bda90fa25548ad71ccbf79372d67541d\nauthor karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795435783 +0100\ncommitter karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795436970 +0100\n\nSupervise local control accepts and propagate fatal errors through daemon shutdown\n",
+          "reason": "valid",
+          "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgBy0cIkV3xFnMcb0yDkvNqNBVW5\nEKsrx6GJ9LtWkJ1bEAAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\nAAAAQNmZHRzVzhfEoNSCQF+WP4sK3z/NDA6qe04hTbl+gn/UBBiDxPf7v5Gkv28+LIgCzi\nazPMf1EMWCAt2FLbCsKAo=\n-----END SSH SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-23T12:29:41Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/karlis-vagalis/kompi/commit/0292b23d93c92a22f0b6c9be7627ba3dddae7a70",
+      "node_id": "C_kwDOV4gCI9oAKDAyOTJiMjNkOTNjOTJhMjJmMGI2YzliZTc2MjdiYTNkZGRhZTdhNzA",
+      "parents": [
+        {
+          "html_url": "https://github.com/karlis-vagalis/kompi/commit/9db0ea82bda90fa25548ad71ccbf79372d67541d",
+          "sha": "9db0ea82bda90fa25548ad71ccbf79372d67541d",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/9db0ea82bda90fa25548ad71ccbf79372d67541d"
+        }
+      ],
+      "sha": "0292b23d93c92a22f0b6c9be7627ba3dddae7a70",
+      "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/0292b23d93c92a22f0b6c9be7627ba3dddae7a70"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/9db0ea82bda90fa25548ad71ccbf79372d67541d/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T12:09:34Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T12:29:30Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "message": "Resume paused Pi readers on shared queue drain and parse native CLI successes",
+        "tree": {
+          "sha": "2cfa253aebe52ac2c994e7f712e15b4e510dc95f",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/trees/2cfa253aebe52ac2c994e7f712e15b4e510dc95f"
+        },
+        "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/commits/9db0ea82bda90fa25548ad71ccbf79372d67541d",
+        "verification": {
+          "payload": "tree 2cfa253aebe52ac2c994e7f712e15b4e510dc95f\nparent cfd16aaf0590063282c43e41a7bdb2b8a058b77b\nauthor karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795435774 +0100\ncommitter karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795436970 +0100\n\nResume paused Pi readers on shared queue drain and parse native CLI successes\n",
+          "reason": "valid",
+          "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgBy0cIkV3xFnMcb0yDkvNqNBVW5\nEKsrx6GJ9LtWkJ1bEAAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\nAAAAQN5od22xascb78pkFyZSvx1qqA8xoRZE/MRHbjoOlxMk6wkwkpotvWRefhjpsxJfsL\nRv4/K9ozq0Cs+JEPKbmgU=\n-----END SSH SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-23T12:29:41Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/karlis-vagalis/kompi/commit/9db0ea82bda90fa25548ad71ccbf79372d67541d",
+      "node_id": "C_kwDOV4gCI9oAKDlkYjBlYTgyYmRhOTBmYTI1NTQ4YWQ3MWNjYmY3OTM3MmQ2NzU0MWQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/karlis-vagalis/kompi/commit/cfd16aaf0590063282c43e41a7bdb2b8a058b77b",
+          "sha": "cfd16aaf0590063282c43e41a7bdb2b8a058b77b",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/cfd16aaf0590063282c43e41a7bdb2b8a058b77b"
+        }
+      ],
+      "sha": "9db0ea82bda90fa25548ad71ccbf79372d67541d",
+      "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/9db0ea82bda90fa25548ad71ccbf79372d67541d"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/cfd16aaf0590063282c43e41a7bdb2b8a058b77b/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T12:28:49Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T12:28:49Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "message": "docs: start installed daemon directly in v0.1.1 quickstart",
+        "tree": {
+          "sha": "874901eb3490968ff58ea91ab3ce90fc8f40b9d9",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/trees/874901eb3490968ff58ea91ab3ce90fc8f40b9d9"
+        },
+        "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/commits/cfd16aaf0590063282c43e41a7bdb2b8a058b77b",
+        "verification": {
+          "payload": "tree 874901eb3490968ff58ea91ab3ce90fc8f40b9d9\nparent a5f08d2d9e6e5b652063796e50c4f561226a89d8\nauthor karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795436929 +0100\ncommitter karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795436929 +0100\n\ndocs: start installed daemon directly in v0.1.1 quickstart\n",
+          "reason": "valid",
+          "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgBy0cIkV3xFnMcb0yDkvNqNBVW5\nEKsrx6GJ9LtWkJ1bEAAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\nAAAAQImypfjTsJJfBQf+KGMJ3Bgf5t4D2nx4Ceewa4x0NMuVpszFZpBDGom2OM8r94oV8W\nv+MacYCL6gLlUPPGkXhQ4=\n-----END SSH SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-23T12:28:51Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/karlis-vagalis/kompi/commit/cfd16aaf0590063282c43e41a7bdb2b8a058b77b",
+      "node_id": "C_kwDOV4gCI9oAKGNmZDE2YWFmMDU5MDA2MzI4MmM0M2U0MWE3YmRiMmI4YTA1OGI3N2I",
+      "parents": [
+        {
+          "html_url": "https://github.com/karlis-vagalis/kompi/commit/a5f08d2d9e6e5b652063796e50c4f561226a89d8",
+          "sha": "a5f08d2d9e6e5b652063796e50c4f561226a89d8",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/a5f08d2d9e6e5b652063796e50c4f561226a89d8"
+        }
+      ],
+      "sha": "cfd16aaf0590063282c43e41a7bdb2b8a058b77b",
+      "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/cfd16aaf0590063282c43e41a7bdb2b8a058b77b"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/a5f08d2d9e6e5b652063796e50c4f561226a89d8/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T12:27:53Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T12:27:53Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "message": "chore: prepare Kompi v0.1.1",
+        "tree": {
+          "sha": "300a699c5add19cd4bd79a39c4b3662f2e6b951d",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/trees/300a699c5add19cd4bd79a39c4b3662f2e6b951d"
+        },
+        "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/commits/a5f08d2d9e6e5b652063796e50c4f561226a89d8",
+        "verification": {
+          "payload": "tree 300a699c5add19cd4bd79a39c4b3662f2e6b951d\nparent bbaf09a332de05d151af545adb4189b8e3f04ad8\nauthor karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795436873 +0100\ncommitter karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795436873 +0100\n\nchore: prepare Kompi v0.1.1\n",
+          "reason": "valid",
+          "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgBy0cIkV3xFnMcb0yDkvNqNBVW5\nEKsrx6GJ9LtWkJ1bEAAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\nAAAAQDjpgdAhK5YEXfr8Fo9IeGguXyUih9S0R1aNV3v+9aXpOCNwZ7tgHfVXYQr3YdxqS+\nqGvpHQllDvfI421ohl9QQ=\n-----END SSH SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-23T12:27:56Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/karlis-vagalis/kompi/commit/a5f08d2d9e6e5b652063796e50c4f561226a89d8",
+      "node_id": "C_kwDOV4gCI9oAKGE1ZjA4ZDJkOWU2ZTViNjUyMDYzNzk2ZTUwYzRmNTYxMjI2YTg5ZDg",
+      "parents": [
+        {
+          "html_url": "https://github.com/karlis-vagalis/kompi/commit/bbaf09a332de05d151af545adb4189b8e3f04ad8",
+          "sha": "bbaf09a332de05d151af545adb4189b8e3f04ad8",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/bbaf09a332de05d151af545adb4189b8e3f04ad8"
+        }
+      ],
+      "sha": "a5f08d2d9e6e5b652063796e50c4f561226a89d8",
+      "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/a5f08d2d9e6e5b652063796e50c4f561226a89d8"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/bbaf09a332de05d151af545adb4189b8e3f04ad8/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T12:26:31Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T12:26:31Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "message": "fix: make headset setup instructions brand-neutral",
+        "tree": {
+          "sha": "405cc261111ec52cc9a03add856c0ebf3c77685d",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/trees/405cc261111ec52cc9a03add856c0ebf3c77685d"
+        },
+        "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/commits/bbaf09a332de05d151af545adb4189b8e3f04ad8",
+        "verification": {
+          "payload": "tree 405cc261111ec52cc9a03add856c0ebf3c77685d\nparent eb35fa570e7d156c5e6421a6a66afb6b6c34b83c\nauthor karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795436791 +0100\ncommitter karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795436791 +0100\n\nfix: make headset setup instructions brand-neutral\n",
+          "reason": "valid",
+          "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgBy0cIkV3xFnMcb0yDkvNqNBVW5\nEKsrx6GJ9LtWkJ1bEAAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\nAAAAQI74v/kFf1HZT2IzMZNnzPNpclIweW75UOgiAIgiSYEu11DmI8WEJLsFPXO0j4yhx9\n7Z7aM0NT4dgko6gUOzaQY=\n-----END SSH SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-23T12:26:34Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/karlis-vagalis/kompi/commit/bbaf09a332de05d151af545adb4189b8e3f04ad8",
+      "node_id": "C_kwDOV4gCI9oAKGJiYWYwOWEzMzJkZTA1ZDE1MWFmNTQ1YWRiNDE4OWI4ZTNmMDRhZDg",
+      "parents": [
+        {
+          "html_url": "https://github.com/karlis-vagalis/kompi/commit/eb35fa570e7d156c5e6421a6a66afb6b6c34b83c",
+          "sha": "eb35fa570e7d156c5e6421a6a66afb6b6c34b83c",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/eb35fa570e7d156c5e6421a6a66afb6b6c34b83c"
+        }
+      ],
+      "sha": "bbaf09a332de05d151af545adb4189b8e3f04ad8",
+      "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/bbaf09a332de05d151af545adb4189b8e3f04ad8"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/eb35fa570e7d156c5e6421a6a66afb6b6c34b83c/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T12:23:38Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T12:23:38Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "message": "Make native packaging smoke rerunnable with the same checkout",
+        "tree": {
+          "sha": "db5b9d704f47f66ebd3e6ade26938c0c9646cb8a",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/trees/db5b9d704f47f66ebd3e6ade26938c0c9646cb8a"
+        },
+        "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/commits/eb35fa570e7d156c5e6421a6a66afb6b6c34b83c",
+        "verification": {
+          "payload": "tree db5b9d704f47f66ebd3e6ade26938c0c9646cb8a\nparent e3baeef38822db865a1a9cce60ee6240537a90b9\nauthor karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795436618 +0100\ncommitter karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795436618 +0100\n\nMake native packaging smoke rerunnable with the same checkout\n",
+          "reason": "valid",
+          "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgBy0cIkV3xFnMcb0yDkvNqNBVW5\nEKsrx6GJ9LtWkJ1bEAAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\nAAAAQL4fRxWVK+7pq1L4Cj0ffl82H0nP8StziM83sy2vY9Qhzir4IETUN1IQIbzH7KJ9J+\nNUQ5m+ObMod++NHvd12A8=\n-----END SSH SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-23T12:24:17Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/karlis-vagalis/kompi/commit/eb35fa570e7d156c5e6421a6a66afb6b6c34b83c",
+      "node_id": "C_kwDOV4gCI9oAKGViMzVmYTU3MGU3ZDE1NmM1ZTY0MjFhNmE2NmFmYjZiNmMzNGI4M2M",
+      "parents": [
+        {
+          "html_url": "https://github.com/karlis-vagalis/kompi/commit/e3baeef38822db865a1a9cce60ee6240537a90b9",
+          "sha": "e3baeef38822db865a1a9cce60ee6240537a90b9",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/e3baeef38822db865a1a9cce60ee6240537a90b9"
+        }
+      ],
+      "sha": "eb35fa570e7d156c5e6421a6a66afb6b6c34b83c",
+      "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/eb35fa570e7d156c5e6421a6a66afb6b6c34b83c"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/e3baeef38822db865a1a9cce60ee6240537a90b9/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T12:22:53Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T12:22:53Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "message": "Bundle locked worker modules so installed kompi serve needs no dependency setup",
+        "tree": {
+          "sha": "63f550ff60b2d27ebf2c403466457f93fb3b4864",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/trees/63f550ff60b2d27ebf2c403466457f93fb3b4864"
+        },
+        "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/commits/e3baeef38822db865a1a9cce60ee6240537a90b9",
+        "verification": {
+          "payload": "tree 63f550ff60b2d27ebf2c403466457f93fb3b4864\nparent 17e1293beea877ab92f8a68947ca814e624435ce\nauthor karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795436573 +0100\ncommitter karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795436573 +0100\n\nBundle locked worker modules so installed kompi serve needs no dependency setup\n",
+          "reason": "valid",
+          "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgBy0cIkV3xFnMcb0yDkvNqNBVW5\nEKsrx6GJ9LtWkJ1bEAAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\nAAAAQFt9WVIfeJ8mLB7VqAoOV23Q9/3K9nGBhfn822ug07YX/99gvqyRXHLWoI+HDAitZk\nh3z0/63N6NzInLMLxLOws=\n-----END SSH SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-23T12:24:17Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/karlis-vagalis/kompi/commit/e3baeef38822db865a1a9cce60ee6240537a90b9",
+      "node_id": "C_kwDOV4gCI9oAKGUzYmFlZWYzODgyMmRiODY1YTFhOWNjZTYwZWU2MjQwNTM3YTkwYjk",
+      "parents": [
+        {
+          "html_url": "https://github.com/karlis-vagalis/kompi/commit/17e1293beea877ab92f8a68947ca814e624435ce",
+          "sha": "17e1293beea877ab92f8a68947ca814e624435ce",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/17e1293beea877ab92f8a68947ca814e624435ce"
+        }
+      ],
+      "sha": "e3baeef38822db865a1a9cce60ee6240537a90b9",
+      "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/e3baeef38822db865a1a9cce60ee6240537a90b9"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/17e1293beea877ab92f8a68947ca814e624435ce/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T12:17:46Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T12:22:53Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "message": "docs: use one-line cargo-dist installer commands",
+        "tree": {
+          "sha": "834726987b46920a49fed3c8e348c431c4b4c9ee",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/trees/834726987b46920a49fed3c8e348c431c4b4c9ee"
+        },
+        "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/commits/17e1293beea877ab92f8a68947ca814e624435ce",
+        "verification": {
+          "payload": "tree 834726987b46920a49fed3c8e348c431c4b4c9ee\nparent 8014104b5fdca150e76fafcb4e87206eb1eff2a5\nauthor karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795436266 +0100\ncommitter karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795436573 +0100\n\ndocs: use one-line cargo-dist installer commands\n",
+          "reason": "valid",
+          "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgBy0cIkV3xFnMcb0yDkvNqNBVW5\nEKsrx6GJ9LtWkJ1bEAAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\nAAAAQNSbexgicSztyvev/6M8DuD7awukYRq6ggyt5Ze7CLZx7ddn1QmZB+dxaA5GKvSSTY\nlGLzmRE2UhQMJB4waB6g0=\n-----END SSH SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-23T12:24:17Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/karlis-vagalis/kompi/commit/17e1293beea877ab92f8a68947ca814e624435ce",
+      "node_id": "C_kwDOV4gCI9oAKDE3ZTEyOTNiZWVhODc3YWI5MmY4YTY4OTQ3Y2E4MTRlNjI0NDM1Y2U",
+      "parents": [
+        {
+          "html_url": "https://github.com/karlis-vagalis/kompi/commit/8014104b5fdca150e76fafcb4e87206eb1eff2a5",
+          "sha": "8014104b5fdca150e76fafcb4e87206eb1eff2a5",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/8014104b5fdca150e76fafcb4e87206eb1eff2a5"
+        }
+      ],
+      "sha": "17e1293beea877ab92f8a68947ca814e624435ce",
+      "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/17e1293beea877ab92f8a68947ca814e624435ce"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/8014104b5fdca150e76fafcb4e87206eb1eff2a5/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T11:52:28Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T11:52:28Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "message": "docs: explain how to uninstall Kompi and revoke phone access",
+        "tree": {
+          "sha": "298065ef363c70f6d8c368cbf18bdc2cf415c76e",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/trees/298065ef363c70f6d8c368cbf18bdc2cf415c76e"
+        },
+        "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/commits/8014104b5fdca150e76fafcb4e87206eb1eff2a5",
+        "verification": {
+          "payload": "tree 298065ef363c70f6d8c368cbf18bdc2cf415c76e\nparent 83562df2f3d478f9f887d414b5485d0d3d987d8d\nauthor karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795434748 +0100\ncommitter karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795434748 +0100\n\ndocs: explain how to uninstall Kompi and revoke phone access\n",
+          "reason": "valid",
+          "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgBy0cIkV3xFnMcb0yDkvNqNBVW5\nEKsrx6GJ9LtWkJ1bEAAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\nAAAAQJ6aX7oTa30umzM7HMSEUXdoKb5WMeTUVNT/dAnzYiGd5YJMlys/YYtcKzL9pdKrHy\n8AAcewKDJOVFsePrzo4wc=\n-----END SSH SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-23T11:52:32Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/karlis-vagalis/kompi/commit/8014104b5fdca150e76fafcb4e87206eb1eff2a5",
+      "node_id": "C_kwDOV4gCI9oAKDgwMTQxMDRiNWZkY2ExNTBlNzZmYWZjYjRlODcyMDZlYjFlZmYyYTU",
+      "parents": [
+        {
+          "html_url": "https://github.com/karlis-vagalis/kompi/commit/83562df2f3d478f9f887d414b5485d0d3d987d8d",
+          "sha": "83562df2f3d478f9f887d414b5485d0d3d987d8d",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/83562df2f3d478f9f887d414b5485d0d3d987d8d"
+        }
+      ],
+      "sha": "8014104b5fdca150e76fafcb4e87206eb1eff2a5",
+      "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/8014104b5fdca150e76fafcb4e87206eb1eff2a5"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/83562df2f3d478f9f887d414b5485d0d3d987d8d/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T11:48:06Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T11:48:06Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "message": "docs: show what Kompi can do as an Android assistant",
+        "tree": {
+          "sha": "66f303263f733d5426ec2800656e6e95dd88a31f",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/trees/66f303263f733d5426ec2800656e6e95dd88a31f"
+        },
+        "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/commits/83562df2f3d478f9f887d414b5485d0d3d987d8d",
+        "verification": {
+          "payload": "tree 66f303263f733d5426ec2800656e6e95dd88a31f\nparent 09d13d39bb3933dd778b6adf6cb5ff3c4dcc602d\nauthor karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795434486 +0100\ncommitter karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795434486 +0100\n\ndocs: show what Kompi can do as an Android assistant\n",
+          "reason": "valid",
+          "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgBy0cIkV3xFnMcb0yDkvNqNBVW5\nEKsrx6GJ9LtWkJ1bEAAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\nAAAAQKw4Yqzc6Yj98vuYMIbO1GOkecUjWh05r+SScTUKqpnHkcJwzz5FOkdg+fyJXCaC1v\nUW+8geqcjKrj+3+7oQtQc=\n-----END SSH SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-23T11:48:09Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/karlis-vagalis/kompi/commit/83562df2f3d478f9f887d414b5485d0d3d987d8d",
+      "node_id": "C_kwDOV4gCI9oAKDgzNTYyZGYyZjNkNDc4ZjlmODg3ZDQxNGI1NDg1ZDBkM2Q5ODdkOGQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/karlis-vagalis/kompi/commit/09d13d39bb3933dd778b6adf6cb5ff3c4dcc602d",
+          "sha": "09d13d39bb3933dd778b6adf6cb5ff3c4dcc602d",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/09d13d39bb3933dd778b6adf6cb5ff3c4dcc602d"
+        }
+      ],
+      "sha": "83562df2f3d478f9f887d414b5485d0d3d987d8d",
+      "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/83562df2f3d478f9f887d414b5485d0d3d987d8d"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/09d13d39bb3933dd778b6adf6cb5ff3c4dcc602d/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T10:49:08Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T10:49:08Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "message": "Ship Parakeet without the unverified Needle runtime on Android",
+        "tree": {
+          "sha": "8082cb685779179a876f4328a818f29d8870ef43",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/trees/8082cb685779179a876f4328a818f29d8870ef43"
+        },
+        "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/commits/09d13d39bb3933dd778b6adf6cb5ff3c4dcc602d",
+        "verification": {
+          "payload": "tree 8082cb685779179a876f4328a818f29d8870ef43\nparent 7f3b8da5b51c8a5973a3efbca7bc778c0f39b308\nauthor karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795430948 +0100\ncommitter karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795430948 +0100\n\nShip Parakeet without the unverified Needle runtime on Android\n",
+          "reason": "valid",
+          "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgBy0cIkV3xFnMcb0yDkvNqNBVW5\nEKsrx6GJ9LtWkJ1bEAAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\nAAAAQPoVUqVOu13e/oH02sfjDRj3TNrpwoBi85jtmZoIRzs0QnK5s8cNi9bpGBfZLnQKwP\n0+pumhUX+mj2uXt9iCygQ=\n-----END SSH SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-23T10:49:11Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/karlis-vagalis/kompi/commit/09d13d39bb3933dd778b6adf6cb5ff3c4dcc602d",
+      "node_id": "C_kwDOV4gCI9oAKDA5ZDEzZDM5YmIzOTMzZGQ3NzhiNmFkZjZjYjVmZjNjNGRjYzYwMmQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/karlis-vagalis/kompi/commit/7f3b8da5b51c8a5973a3efbca7bc778c0f39b308",
+          "sha": "7f3b8da5b51c8a5973a3efbca7bc778c0f39b308",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/7f3b8da5b51c8a5973a3efbca7bc778c0f39b308"
+        }
+      ],
+      "sha": "09d13d39bb3933dd778b6adf6cb5ff3c4dcc602d",
+      "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/09d13d39bb3933dd778b6adf6cb5ff3c4dcc602d"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/7f3b8da5b51c8a5973a3efbca7bc778c0f39b308/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T10:47:15Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T10:47:15Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "message": "Publish verified release drafts from protected version tags",
+        "tree": {
+          "sha": "4ba05f0d39ac80e4995c5770aab556fd48eb3163",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/trees/4ba05f0d39ac80e4995c5770aab556fd48eb3163"
+        },
+        "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/commits/7f3b8da5b51c8a5973a3efbca7bc778c0f39b308",
+        "verification": {
+          "payload": "tree 4ba05f0d39ac80e4995c5770aab556fd48eb3163\nparent bf02e8384b81a8d938d4c7dbaa67bb4c8fff7a6e\nauthor karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795430835 +0100\ncommitter karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795430835 +0100\n\nPublish verified release drafts from protected version tags\n",
+          "reason": "valid",
+          "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgBy0cIkV3xFnMcb0yDkvNqNBVW5\nEKsrx6GJ9LtWkJ1bEAAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\nAAAAQL6Y+/TUQ4Pqn5tOcsQM/f2mQLCH9DQ0yz6cvopfkXQxNoDDpOewHs4PfRoSXRcluZ\nHYIFaaBNgCVe0M7e0DnQc=\n-----END SSH SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-23T10:47:18Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/karlis-vagalis/kompi/commit/7f3b8da5b51c8a5973a3efbca7bc778c0f39b308",
+      "node_id": "C_kwDOV4gCI9oAKDdmM2I4ZGE1YjUxYzhhNTk3M2EzZWZiY2E3YmM3NzhjMGYzOWIzMDg",
+      "parents": [
+        {
+          "html_url": "https://github.com/karlis-vagalis/kompi/commit/bf02e8384b81a8d938d4c7dbaa67bb4c8fff7a6e",
+          "sha": "bf02e8384b81a8d938d4c7dbaa67bb4c8fff7a6e",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/bf02e8384b81a8d938d4c7dbaa67bb4c8fff7a6e"
+        }
+      ],
+      "sha": "7f3b8da5b51c8a5973a3efbca7bc778c0f39b308",
+      "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/7f3b8da5b51c8a5973a3efbca7bc778c0f39b308"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/bf02e8384b81a8d938d4c7dbaa67bb4c8fff7a6e/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T10:23:02Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T10:23:02Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "message": "Vendor Android and daemon lockfiles separately to preserve both ticket sources",
+        "tree": {
+          "sha": "3197e773f1fd463a6461a5f175306b6f44d0d0df",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/trees/3197e773f1fd463a6461a5f175306b6f44d0d0df"
+        },
+        "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/commits/bf02e8384b81a8d938d4c7dbaa67bb4c8fff7a6e",
+        "verification": {
+          "payload": "tree 3197e773f1fd463a6461a5f175306b6f44d0d0df\nparent fa2a398259d2ab75f7da18f3b89cf8a83c58d113\nauthor karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795429382 +0100\ncommitter karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795429382 +0100\n\nVendor Android and daemon lockfiles separately to preserve both ticket sources\n",
+          "reason": "valid",
+          "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgBy0cIkV3xFnMcb0yDkvNqNBVW5\nEKsrx6GJ9LtWkJ1bEAAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\nAAAAQOz+g0HCflAbPtwvyCS7qdpoPS4TxgeQlnSkloHap7ghP6ul4psWxZbPTll4XsyHhg\nY6GPz9IsN5g5MOgtzmrwA=\n-----END SSH SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-23T10:23:05Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/karlis-vagalis/kompi/commit/bf02e8384b81a8d938d4c7dbaa67bb4c8fff7a6e",
+      "node_id": "C_kwDOV4gCI9oAKGJmMDJlODM4NGI4MWE4ZDkzOGQ0YzdkYmFhNjdiYjRjOGZmZjdhNmU",
+      "parents": [
+        {
+          "html_url": "https://github.com/karlis-vagalis/kompi/commit/fa2a398259d2ab75f7da18f3b89cf8a83c58d113",
+          "sha": "fa2a398259d2ab75f7da18f3b89cf8a83c58d113",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/fa2a398259d2ab75f7da18f3b89cf8a83c58d113"
+        }
+      ],
+      "sha": "bf02e8384b81a8d938d4c7dbaa67bb4c8fff7a6e",
+      "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/bf02e8384b81a8d938d4c7dbaa67bb4c8fff7a6e"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/fa2a398259d2ab75f7da18f3b89cf8a83c58d113/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T10:21:25Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T10:21:25Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "message": "Merge remote-tracking branch 'origin/main'",
+        "tree": {
+          "sha": "d247978d291432d96af2b587585bc2759e3f5973",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/trees/d247978d291432d96af2b587585bc2759e3f5973"
+        },
+        "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/commits/fa2a398259d2ab75f7da18f3b89cf8a83c58d113",
+        "verification": {
+          "payload": "tree d247978d291432d96af2b587585bc2759e3f5973\nparent 9748e3525f822a97c79eb396043aa70583786239\nparent e8530b11c4c2445d84a9c2ac5b1e73d81514be42\nauthor karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795429285 +0100\ncommitter karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795429285 +0100\n\nMerge remote-tracking branch 'origin/main'\n",
+          "reason": "valid",
+          "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgBy0cIkV3xFnMcb0yDkvNqNBVW5\nEKsrx6GJ9LtWkJ1bEAAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\nAAAAQAc8bBL1vjjhbgJ2nZU4Dkz0zDZra22Ye/dndnMGilLGBxaDREjZSDfKgaUjtkiUAj\nI+00sn7HxJNZ9BSP1SawU=\n-----END SSH SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-23T10:21:29Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/karlis-vagalis/kompi/commit/fa2a398259d2ab75f7da18f3b89cf8a83c58d113",
+      "node_id": "C_kwDOV4gCI9oAKGZhMmEzOTgyNTlkMmFiNzVmN2RhMThmM2I4OWNmOGE4M2M1OGQxMTM",
+      "parents": [
+        {
+          "html_url": "https://github.com/karlis-vagalis/kompi/commit/9748e3525f822a97c79eb396043aa70583786239",
+          "sha": "9748e3525f822a97c79eb396043aa70583786239",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/9748e3525f822a97c79eb396043aa70583786239"
+        },
+        {
+          "html_url": "https://github.com/karlis-vagalis/kompi/commit/e8530b11c4c2445d84a9c2ac5b1e73d81514be42",
+          "sha": "e8530b11c4c2445d84a9c2ac5b1e73d81514be42",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/e8530b11c4c2445d84a9c2ac5b1e73d81514be42"
+        }
+      ],
+      "sha": "fa2a398259d2ab75f7da18f3b89cf8a83c58d113",
+      "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/fa2a398259d2ab75f7da18f3b89cf8a83c58d113"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/9748e3525f822a97c79eb396043aa70583786239/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T10:21:11Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T10:21:11Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "message": "Build Android runtime dependencies in CI and verify the packaged APK",
+        "tree": {
+          "sha": "fd0c14f98fbb7b36b2278ce7b932b18cfa4ae6da",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/trees/fd0c14f98fbb7b36b2278ce7b932b18cfa4ae6da"
+        },
+        "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/commits/9748e3525f822a97c79eb396043aa70583786239",
+        "verification": {
+          "payload": "tree fd0c14f98fbb7b36b2278ce7b932b18cfa4ae6da\nparent 38de84179dccf99fd3dd08d1619ddbea3c46ba59\nauthor karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795429271 +0100\ncommitter karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795429271 +0100\n\nBuild Android runtime dependencies in CI and verify the packaged APK\n",
+          "reason": "valid",
+          "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgBy0cIkV3xFnMcb0yDkvNqNBVW5\nEKsrx6GJ9LtWkJ1bEAAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\nAAAAQNnQxXmwcUwagXJn/quQGYMcx1L0r5e4htVWw0SsX8VmXyzZGqGKumqymWPEhty9FF\norWTbZbzSLtfc5VC0mXQw=\n-----END SSH SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-23T10:21:29Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/karlis-vagalis/kompi/commit/9748e3525f822a97c79eb396043aa70583786239",
+      "node_id": "C_kwDOV4gCI9oAKDk3NDhlMzUyNWY4MjJhOTdjNzllYjM5NjA0M2FhNzA1ODM3ODYyMzk",
+      "parents": [
+        {
+          "html_url": "https://github.com/karlis-vagalis/kompi/commit/38de84179dccf99fd3dd08d1619ddbea3c46ba59",
+          "sha": "38de84179dccf99fd3dd08d1619ddbea3c46ba59",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/38de84179dccf99fd3dd08d1619ddbea3c46ba59"
+        }
+      ],
+      "sha": "9748e3525f822a97c79eb396043aa70583786239",
+      "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/9748e3525f822a97c79eb396043aa70583786239"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/38de84179dccf99fd3dd08d1619ddbea3c46ba59/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T10:18:00Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T10:18:00Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "message": "Build Android transport from audited sources and verify native APK payloads",
+        "tree": {
+          "sha": "3c7f24dfd43a000e56df1fe8a3d38169ed119024",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/trees/3c7f24dfd43a000e56df1fe8a3d38169ed119024"
+        },
+        "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/commits/38de84179dccf99fd3dd08d1619ddbea3c46ba59",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/karlis-vagalis/kompi/commit/38de84179dccf99fd3dd08d1619ddbea3c46ba59",
+      "node_id": "C_kwDOV4gCI9oAKDM4ZGU4NDE3OWRjY2Y5OWZkM2RkMDhkMTYxOWRkYmVhM2M0NmJhNTk",
+      "parents": [
+        {
+          "html_url": "https://github.com/karlis-vagalis/kompi/commit/9b3084325e9649349ba1966825d7986250f7f149",
+          "sha": "9b3084325e9649349ba1966825d7986250f7f149",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/9b3084325e9649349ba1966825d7986250f7f149"
+        }
+      ],
+      "sha": "38de84179dccf99fd3dd08d1619ddbea3c46ba59",
+      "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/38de84179dccf99fd3dd08d1619ddbea3c46ba59"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/e8530b11c4c2445d84a9c2ac5b1e73d81514be42/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T10:13:45Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T10:13:45Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "message": "docs: capture emulator gallery with the full app background",
+        "tree": {
+          "sha": "2d15f3da0a469aa978af7673f01b2faf1cbc0a85",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/trees/2d15f3da0a469aa978af7673f01b2faf1cbc0a85"
+        },
+        "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/commits/e8530b11c4c2445d84a9c2ac5b1e73d81514be42",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/karlis-vagalis/kompi/commit/e8530b11c4c2445d84a9c2ac5b1e73d81514be42",
+      "node_id": "C_kwDOV4gCI9oAKGU4NTMwYjExYzRjMjQ0NWQ4NGE5YzJhYzViMWU3M2Q4MTUxNGJlNDI",
+      "parents": [
+        {
+          "html_url": "https://github.com/karlis-vagalis/kompi/commit/9b3084325e9649349ba1966825d7986250f7f149",
+          "sha": "9b3084325e9649349ba1966825d7986250f7f149",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/9b3084325e9649349ba1966825d7986250f7f149"
+        }
+      ],
+      "sha": "e8530b11c4c2445d84a9c2ac5b1e73d81514be42",
+      "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/e8530b11c4c2445d84a9c2ac5b1e73d81514be42"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/9b3084325e9649349ba1966825d7986250f7f149/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T10:11:39Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T10:11:39Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "message": "Install the matching daemon worker with native cargo-dist installers",
+        "tree": {
+          "sha": "7cab069cfe41339f37229ebae21e72d10c9c3459",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/trees/7cab069cfe41339f37229ebae21e72d10c9c3459"
+        },
+        "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/commits/9b3084325e9649349ba1966825d7986250f7f149",
+        "verification": {
+          "payload": "tree 7cab069cfe41339f37229ebae21e72d10c9c3459\nparent 55733c4d2574f348a65b6ccec42615207acdcdf3\nauthor karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795428699 +0100\ncommitter karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795428699 +0100\n\nInstall the matching daemon worker with native cargo-dist installers\n",
+          "reason": "valid",
+          "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgBy0cIkV3xFnMcb0yDkvNqNBVW5\nEKsrx6GJ9LtWkJ1bEAAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\nAAAAQA0Fdvk0vMIGP/GqpnNp0jggio3MKxg2ZAG6CIhvzwhr1nIuLyiTqY2b8rsWv+lV1V\ntmsIudsqVzqdINypt+FwA=\n-----END SSH SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-23T10:11:42Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/karlis-vagalis/kompi/commit/9b3084325e9649349ba1966825d7986250f7f149",
+      "node_id": "C_kwDOV4gCI9oAKDliMzA4NDMyNWU5NjQ5MzQ5YmExOTY2ODI1ZDc5ODYyNTBmN2YxNDk",
+      "parents": [
+        {
+          "html_url": "https://github.com/karlis-vagalis/kompi/commit/55733c4d2574f348a65b6ccec42615207acdcdf3",
+          "sha": "55733c4d2574f348a65b6ccec42615207acdcdf3",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/55733c4d2574f348a65b6ccec42615207acdcdf3"
+        }
+      ],
+      "sha": "9b3084325e9649349ba1966825d7986250f7f149",
+      "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/9b3084325e9649349ba1966825d7986250f7f149"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/55733c4d2574f348a65b6ccec42615207acdcdf3/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T10:06:43Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T10:06:43Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "message": "docs: link daemon downloads and Obtainium import",
+        "tree": {
+          "sha": "927a0b07aec2426288dc1ac904dbff27ed1ccad3",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/trees/927a0b07aec2426288dc1ac904dbff27ed1ccad3"
+        },
+        "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/commits/55733c4d2574f348a65b6ccec42615207acdcdf3",
+        "verification": {
+          "payload": "tree 927a0b07aec2426288dc1ac904dbff27ed1ccad3\nparent bda3c746cb24923489f1b1522debc9e38688285d\nauthor karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795428403 +0100\ncommitter karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795428403 +0100\n\ndocs: link daemon downloads and Obtainium import\n",
+          "reason": "valid",
+          "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgBy0cIkV3xFnMcb0yDkvNqNBVW5\nEKsrx6GJ9LtWkJ1bEAAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\nAAAAQF/zHWNQ4DJ1TIBOpQl0QoKhVxbuNl9QdZh1xAgqMgjbGiExMqeYkqqXKP1WTXApJQ\nolktfc39z05FK6rNo/gg4=\n-----END SSH SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-23T10:06:46Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/karlis-vagalis/kompi/commit/55733c4d2574f348a65b6ccec42615207acdcdf3",
+      "node_id": "C_kwDOV4gCI9oAKDU1NzMzYzRkMjU3NGYzNDhhNjViNmNjZWM0MjYxNTIwN2FjZGNkZjM",
+      "parents": [
+        {
+          "html_url": "https://github.com/karlis-vagalis/kompi/commit/bda3c746cb24923489f1b1522debc9e38688285d",
+          "sha": "bda3c746cb24923489f1b1522debc9e38688285d",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/bda3c746cb24923489f1b1522debc9e38688285d"
+        }
+      ],
+      "sha": "55733c4d2574f348a65b6ccec42615207acdcdf3",
+      "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/55733c4d2574f348a65b6ccec42615207acdcdf3"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/bda3c746cb24923489f1b1522debc9e38688285d/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T10:01:50Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T10:01:50Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "message": "Sign and attach assets when the owner publishes a release",
+        "tree": {
+          "sha": "3dfe7fa0f8e39c7b5762868251f172e961053769",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/trees/3dfe7fa0f8e39c7b5762868251f172e961053769"
+        },
+        "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/commits/bda3c746cb24923489f1b1522debc9e38688285d",
+        "verification": {
+          "payload": "tree 3dfe7fa0f8e39c7b5762868251f172e961053769\nparent 109457ba855eeac70c4adad4005d443567246c44\nauthor karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795428110 +0100\ncommitter karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795428110 +0100\n\nSign and attach assets when the owner publishes a release\n",
+          "reason": "valid",
+          "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgBy0cIkV3xFnMcb0yDkvNqNBVW5\nEKsrx6GJ9LtWkJ1bEAAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\nAAAAQJvSiGGQIUbgT9JXVUaKtQCdMkvVQxhYQIWSIBY7abgwasRiB0nFrqdAt+ilY1ZsSq\niI1VmXPBiZQCRlddodnwY=\n-----END SSH SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-23T10:01:53Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/karlis-vagalis/kompi/commit/bda3c746cb24923489f1b1522debc9e38688285d",
+      "node_id": "C_kwDOV4gCI9oAKGJkYTNjNzQ2Y2IyNDkyMzQ4OWYxYjE1MjJkZWJjOWUzODY4ODI4NWQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/karlis-vagalis/kompi/commit/109457ba855eeac70c4adad4005d443567246c44",
+          "sha": "109457ba855eeac70c4adad4005d443567246c44",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/109457ba855eeac70c4adad4005d443567246c44"
+        }
+      ],
+      "sha": "bda3c746cb24923489f1b1522debc9e38688285d",
+      "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/bda3c746cb24923489f1b1522debc9e38688285d"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/109457ba855eeac70c4adad4005d443567246c44/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T09:56:49Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T09:56:49Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "message": "Build and test native Linux and Windows daemon distributions",
+        "tree": {
+          "sha": "7b689b413f5f39ae06493614c228ac34817167ae",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/trees/7b689b413f5f39ae06493614c228ac34817167ae"
+        },
+        "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/commits/109457ba855eeac70c4adad4005d443567246c44",
+        "verification": {
+          "payload": "tree 7b689b413f5f39ae06493614c228ac34817167ae\nparent 628e83d8579716cf3e741135ed3eb59cbd0f848f\nauthor karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795427809 +0100\ncommitter karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795427809 +0100\n\nBuild and test native Linux and Windows daemon distributions\n",
+          "reason": "valid",
+          "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgBy0cIkV3xFnMcb0yDkvNqNBVW5\nEKsrx6GJ9LtWkJ1bEAAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\nAAAAQK3NIXoaB2xx6UJW7KSv6z0zy2HFLYfUPeuO9MaYGBzLUrOuEv58beBqTebQTJVaAQ\n0NsgWsWWWGyto//BSqOQQ=\n-----END SSH SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-23T09:56:52Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/karlis-vagalis/kompi/commit/109457ba855eeac70c4adad4005d443567246c44",
+      "node_id": "C_kwDOV4gCI9oAKDEwOTQ1N2JhODU1ZWVhYzcwYzRhZGFkNDAwNWQ0NDM1NjcyNDZjNDQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/karlis-vagalis/kompi/commit/628e83d8579716cf3e741135ed3eb59cbd0f848f",
+          "sha": "628e83d8579716cf3e741135ed3eb59cbd0f848f",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/628e83d8579716cf3e741135ed3eb59cbd0f848f"
+        }
+      ],
+      "sha": "109457ba855eeac70c4adad4005d443567246c44",
+      "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/109457ba855eeac70c4adad4005d443567246c44"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/628e83d8579716cf3e741135ed3eb59cbd0f848f/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T09:27:07Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T09:27:07Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "message": "Ship upstream Android runtime and native notices with the app",
+        "tree": {
+          "sha": "5a35997c143b5dc66344d6a97716bd94ad71fad6",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/trees/5a35997c143b5dc66344d6a97716bd94ad71fad6"
+        },
+        "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/commits/628e83d8579716cf3e741135ed3eb59cbd0f848f",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/karlis-vagalis/kompi/commit/628e83d8579716cf3e741135ed3eb59cbd0f848f",
+      "node_id": "C_kwDOV4gCI9oAKDYyOGU4M2Q4NTc5NzE2Y2YzZTc0MTEzNWVkM2ViNTljYmQwZjg0OGY",
+      "parents": [
+        {
+          "html_url": "https://github.com/karlis-vagalis/kompi/commit/b1f3db82acc879cbbe5012afb1eb727d12bad0a6",
+          "sha": "b1f3db82acc879cbbe5012afb1eb727d12bad0a6",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/b1f3db82acc879cbbe5012afb1eb727d12bad0a6"
+        }
+      ],
+      "sha": "628e83d8579716cf3e741135ed3eb59cbd0f848f",
+      "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/628e83d8579716cf3e741135ed3eb59cbd0f848f"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/b1f3db82acc879cbbe5012afb1eb727d12bad0a6/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T09:26:17Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T09:26:17Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "message": "Provide uv and Ninja for the Android audio build",
+        "tree": {
+          "sha": "af8b78f71fd2ccfdf058b49b4ea5b9ed164d7656",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/trees/af8b78f71fd2ccfdf058b49b4ea5b9ed164d7656"
+        },
+        "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/commits/b1f3db82acc879cbbe5012afb1eb727d12bad0a6",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/karlis-vagalis/kompi/commit/b1f3db82acc879cbbe5012afb1eb727d12bad0a6",
+      "node_id": "C_kwDOV4gCI9oAKGIxZjNkYjgyYWNjODc5Y2JiZTUwMTJhZmIxZWI3MjdkMTJiYWQwYTY",
+      "parents": [
+        {
+          "html_url": "https://github.com/karlis-vagalis/kompi/commit/2ee15d19924fed4e7d3e62f84820fb8e359f729f",
+          "sha": "2ee15d19924fed4e7d3e62f84820fb8e359f729f",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/2ee15d19924fed4e7d3e62f84820fb8e359f729f"
+        }
+      ],
+      "sha": "b1f3db82acc879cbbe5012afb1eb727d12bad0a6",
+      "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/b1f3db82acc879cbbe5012afb1eb727d12bad0a6"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/2ee15d19924fed4e7d3e62f84820fb8e359f729f/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T09:24:22Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T09:24:34Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "message": "Fetch verified Android native inputs and package patched crate notices",
+        "tree": {
+          "sha": "eec5aa31d8e73fe12d2b79503f03ca855458fda2",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/trees/eec5aa31d8e73fe12d2b79503f03ca855458fda2"
+        },
+        "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/commits/2ee15d19924fed4e7d3e62f84820fb8e359f729f",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/karlis-vagalis/kompi/commit/2ee15d19924fed4e7d3e62f84820fb8e359f729f",
+      "node_id": "C_kwDOV4gCI9oAKDJlZTE1ZDE5OTI0ZmVkNGU3ZDNlNjJmODQ4MjBmYjhlMzU5ZjcyOWY",
+      "parents": [
+        {
+          "html_url": "https://github.com/karlis-vagalis/kompi/commit/c36abaf6fbcbda88e7d246b5a99241a5076377a6",
+          "sha": "c36abaf6fbcbda88e7d246b5a99241a5076377a6",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/c36abaf6fbcbda88e7d246b5a99241a5076377a6"
+        }
+      ],
+      "sha": "2ee15d19924fed4e7d3e62f84820fb8e359f729f",
+      "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/2ee15d19924fed4e7d3e62f84820fb8e359f729f"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/c36abaf6fbcbda88e7d246b5a99241a5076377a6/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T09:23:52Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T09:24:34Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "message": "Replace affected Web Push and SQLite dependencies and drop unused heapless backend",
+        "tree": {
+          "sha": "94a3e0a9848e619f7450c7fc241d80d23dec9858",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/trees/94a3e0a9848e619f7450c7fc241d80d23dec9858"
+        },
+        "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/commits/c36abaf6fbcbda88e7d246b5a99241a5076377a6",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/karlis-vagalis/kompi/commit/c36abaf6fbcbda88e7d246b5a99241a5076377a6",
+      "node_id": "C_kwDOV4gCI9oAKGMzNmFiYWY2ZmJjYmRhODhlN2QyNDZiNWE5OTI0MWE1MDc2Mzc3YTY",
+      "parents": [
+        {
+          "html_url": "https://github.com/karlis-vagalis/kompi/commit/765711fb57057bde11ab357042166793576cd722",
+          "sha": "765711fb57057bde11ab357042166793576cd722",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/765711fb57057bde11ab357042166793576cd722"
+        }
+      ],
+      "sha": "c36abaf6fbcbda88e7d246b5a99241a5076377a6",
+      "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/c36abaf6fbcbda88e7d246b5a99241a5076377a6"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/765711fb57057bde11ab357042166793576cd722/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T09:23:43Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T09:23:43Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "message": "docs: show demo chats and paired computers in both themes",
+        "tree": {
+          "sha": "67e728b9669555cafdd7112c2cdaf23c00cc3f0e",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/trees/67e728b9669555cafdd7112c2cdaf23c00cc3f0e"
+        },
+        "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/commits/765711fb57057bde11ab357042166793576cd722",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/karlis-vagalis/kompi/commit/765711fb57057bde11ab357042166793576cd722",
+      "node_id": "C_kwDOV4gCI9oAKDc2NTcxMWZiNTcwNTdiZGUxMWFiMzU3MDQyMTY2NzkzNTc2Y2Q3MjI",
+      "parents": [
+        {
+          "html_url": "https://github.com/karlis-vagalis/kompi/commit/4d3d10503c687148e1bf3267bde5b363dbf76d2d",
+          "sha": "4d3d10503c687148e1bf3267bde5b363dbf76d2d",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/4d3d10503c687148e1bf3267bde5b363dbf76d2d"
+        }
+      ],
+      "sha": "765711fb57057bde11ab357042166793576cd722",
+      "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/765711fb57057bde11ab357042166793576cd722"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/4d3d10503c687148e1bf3267bde5b363dbf76d2d/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T09:19:15Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T09:19:15Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "message": "docs: explain how paired devices connect with iroh",
+        "tree": {
+          "sha": "a2e5c863bb943addee35ab9dd628eb1b4db54b39",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/trees/a2e5c863bb943addee35ab9dd628eb1b4db54b39"
+        },
+        "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/commits/4d3d10503c687148e1bf3267bde5b363dbf76d2d",
+        "verification": {
+          "payload": "tree a2e5c863bb943addee35ab9dd628eb1b4db54b39\nparent 7477a3de13c106b222f0fae8e20fd8abd1e36c71\nauthor karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795425555 +0100\ncommitter karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795425555 +0100\n\ndocs: explain how paired devices connect with iroh\n",
+          "reason": "valid",
+          "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgBy0cIkV3xFnMcb0yDkvNqNBVW5\nEKsrx6GJ9LtWkJ1bEAAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\nAAAAQFPD8F4TF0tnQmz/nIsbZGbcCR5wc/Fq/RSv7byrKBavq05roslWJHuefu1muDdP5r\nAnwoVDbrfblbcifuj5uA4=\n-----END SSH SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-23T09:19:29Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/karlis-vagalis/kompi/commit/4d3d10503c687148e1bf3267bde5b363dbf76d2d",
+      "node_id": "C_kwDOV4gCI9oAKDRkM2QxMDUwM2M2ODcxNDhlMWJmMzI2N2JkZTViMzYzZGJmNzZkMmQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/karlis-vagalis/kompi/commit/7477a3de13c106b222f0fae8e20fd8abd1e36c71",
+          "sha": "7477a3de13c106b222f0fae8e20fd8abd1e36c71",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/7477a3de13c106b222f0fae8e20fd8abd1e36c71"
+        }
+      ],
+      "sha": "4d3d10503c687148e1bf3267bde5b363dbf76d2d",
+      "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/4d3d10503c687148e1bf3267bde5b363dbf76d2d"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/7477a3de13c106b222f0fae8e20fd8abd1e36c71/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T09:18:55Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T09:18:55Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "message": "Bind binary release approval to the reviewed commit and APK version",
+        "tree": {
+          "sha": "ca6e42a41ea105a1d167670c865c51c2978da87a",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/trees/ca6e42a41ea105a1d167670c865c51c2978da87a"
+        },
+        "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/commits/7477a3de13c106b222f0fae8e20fd8abd1e36c71",
+        "verification": {
+          "payload": "tree ca6e42a41ea105a1d167670c865c51c2978da87a\nparent 64aadd5aa5adadd418f54e1c977583770a8e798c\nauthor karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795425535 +0100\ncommitter karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795425535 +0100\n\nBind binary release approval to the reviewed commit and APK version\n",
+          "reason": "valid",
+          "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgBy0cIkV3xFnMcb0yDkvNqNBVW5\nEKsrx6GJ9LtWkJ1bEAAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\nAAAAQBpOVjUHj4rbOQ7bibgEdsCYlguLfo2B2GmztmHFK3x3bBOwOfTncHRZQvudhtsTkk\np7drpMNExARF8KuFnLCgY=\n-----END SSH SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-23T09:18:57Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/karlis-vagalis/kompi/commit/7477a3de13c106b222f0fae8e20fd8abd1e36c71",
+      "node_id": "C_kwDOV4gCI9oAKDc0NzdhM2RlMTNjMTA2YjIyMmYwZmFlOGUyMGZkOGFiZDFlMzZjNzE",
+      "parents": [
+        {
+          "html_url": "https://github.com/karlis-vagalis/kompi/commit/64aadd5aa5adadd418f54e1c977583770a8e798c",
+          "sha": "64aadd5aa5adadd418f54e1c977583770a8e798c",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/64aadd5aa5adadd418f54e1c977583770a8e798c"
+        }
+      ],
+      "sha": "7477a3de13c106b222f0fae8e20fd8abd1e36c71",
+      "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/7477a3de13c106b222f0fae8e20fd8abd1e36c71"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/64aadd5aa5adadd418f54e1c977583770a8e798c/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T09:16:53Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T09:16:53Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "message": "Use hosted Android SDK tools and exercise release packaging on main",
+        "tree": {
+          "sha": "6860aa277c92a731731c91207d97923ecd108a05",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/trees/6860aa277c92a731731c91207d97923ecd108a05"
+        },
+        "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/commits/64aadd5aa5adadd418f54e1c977583770a8e798c",
+        "verification": {
+          "payload": "tree 6860aa277c92a731731c91207d97923ecd108a05\nparent 4eae076303c21c240bd894caf70577e1c2542880\nauthor karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795425413 +0100\ncommitter karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795425413 +0100\n\nUse hosted Android SDK tools and exercise release packaging on main\n",
+          "reason": "valid",
+          "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgBy0cIkV3xFnMcb0yDkvNqNBVW5\nEKsrx6GJ9LtWkJ1bEAAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\nAAAAQLmAs+3b+mrK9ifGwIxat1Oo54uEqV4l5KVaDEQRWuq3HWHLTYQ1rgdCz3bQv6aPcy\n5LtqltX0EGFVR8Hw7HbQQ=\n-----END SSH SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-23T09:16:56Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/karlis-vagalis/kompi/commit/64aadd5aa5adadd418f54e1c977583770a8e798c",
+      "node_id": "C_kwDOV4gCI9oAKDY0YWFkZDVhYTVhZGFkZDQxOGY1NGUxYzk3NzU4Mzc3MGE4ZTc5OGM",
+      "parents": [
+        {
+          "html_url": "https://github.com/karlis-vagalis/kompi/commit/4eae076303c21c240bd894caf70577e1c2542880",
+          "sha": "4eae076303c21c240bd894caf70577e1c2542880",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/4eae076303c21c240bd894caf70577e1c2542880"
+        }
+      ],
+      "sha": "64aadd5aa5adadd418f54e1c977583770a8e798c",
+      "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/64aadd5aa5adadd418f54e1c977583770a8e798c"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/4eae076303c21c240bd894caf70577e1c2542880/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T09:16:42Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T09:16:42Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "message": "docs: explain direct APK installation from GitHub Releases",
+        "tree": {
+          "sha": "e4f66fc6ada245cf5fb2965883125e8012aa2579",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/trees/e4f66fc6ada245cf5fb2965883125e8012aa2579"
+        },
+        "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/commits/4eae076303c21c240bd894caf70577e1c2542880",
+        "verification": {
+          "payload": "tree e4f66fc6ada245cf5fb2965883125e8012aa2579\nparent 4bc985ba256dca28d41e4fd75fa3fb49a4b087ac\nauthor karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795425402 +0100\ncommitter karlis-vagalis <102755415+karlis-vagalis@users.noreply.github.com> 1795425402 +0100\n\ndocs: explain direct APK installation from GitHub Releases\n",
+          "reason": "valid",
+          "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgBy0cIkV3xFnMcb0yDkvNqNBVW5\nEKsrx6GJ9LtWkJ1bEAAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\nAAAAQCF2xIXOFzo/aZVhc+6GKFTot3FBpqyJs9HXUmDtOF7PoxrVPUG/B3tJPiMCJ8ZvWB\nxP8OrPhApXDLSgA9LJSgI=\n-----END SSH SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-23T09:16:45Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/karlis-vagalis/kompi/commit/4eae076303c21c240bd894caf70577e1c2542880",
+      "node_id": "C_kwDOV4gCI9oAKDRlYWUwNzYzMDNjMjFjMjQwYmQ4OTRjYWY3MDU3N2UxYzI1NDI4ODA",
+      "parents": [
+        {
+          "html_url": "https://github.com/karlis-vagalis/kompi/commit/4bc985ba256dca28d41e4fd75fa3fb49a4b087ac",
+          "sha": "4bc985ba256dca28d41e4fd75fa3fb49a4b087ac",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/4bc985ba256dca28d41e4fd75fa3fb49a4b087ac"
+        }
+      ],
+      "sha": "4eae076303c21c240bd894caf70577e1c2542880",
+      "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/4eae076303c21c240bd894caf70577e1c2542880"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/4bc985ba256dca28d41e4fd75fa3fb49a4b087ac/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T09:11:17Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T09:11:17Z",
+          "email": "102755415+karlis-vagalis@users.noreply.github.com",
+          "name": "karlis-vagalis"
+        },
+        "message": "Initial public release of Kompi",
+        "tree": {
+          "sha": "3a7a271c6aff8ee3e7a79906643a40dee4017e4d",
+          "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/trees/3a7a271c6aff8ee3e7a79906643a40dee4017e4d"
+        },
+        "url": "https://api.github.com/repos/karlis-vagalis/kompi/git/commits/4bc985ba256dca28d41e4fd75fa3fb49a4b087ac",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102755415?v=4",
+        "events_url": "https://api.github.com/users/karlis-vagalis/events{/privacy}",
+        "followers_url": "https://api.github.com/users/karlis-vagalis/followers",
+        "following_url": "https://api.github.com/users/karlis-vagalis/following{/other_user}",
+        "gists_url": "https://api.github.com/users/karlis-vagalis/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/karlis-vagalis",
+        "id": 102755415,
+        "login": "karlis-vagalis",
+        "node_id": "U_kgDOBh_sVw",
+        "organizations_url": "https://api.github.com/users/karlis-vagalis/orgs",
+        "received_events_url": "https://api.github.com/users/karlis-vagalis/received_events",
+        "repos_url": "https://api.github.com/users/karlis-vagalis/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/karlis-vagalis/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/karlis-vagalis/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/karlis-vagalis",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/karlis-vagalis/kompi/commit/4bc985ba256dca28d41e4fd75fa3fb49a4b087ac",
+      "node_id": "C_kwDOV4gCI9oAKDRiYzk4NWJhMjU2ZGNhMjhkNDFlNGZkNzVmYTNmYjQ5YTRiMDg3YWM",
+      "parents": [],
+      "sha": "4bc985ba256dca28d41e4fd75fa3fb49a4b087ac",
+      "url": "https://api.github.com/repos/karlis-vagalis/kompi/commits/4bc985ba256dca28d41e4fd75fa3fb49a4b087ac"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

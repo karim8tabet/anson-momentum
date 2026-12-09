@@ -1,0 +1,1558 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+        "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+        "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/apps/github-actions",
+        "id": 41898282,
+        "login": "github-actions[bot]",
+        "node_id": "MDM6Qm90NDE4OTgyODI=",
+        "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+        "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+        "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+        "type": "Bot",
+        "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/sao-coding/sightline/commits/6ad83f101074f70a89cb330e3051b42abfcfa46d/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T13:25:47Z",
+          "email": "41898282+github-actions[bot]@users.noreply.github.com",
+          "name": "github-actions[bot]"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T13:25:47Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "chore: release v0.2.0 (#4)\n\nCo-authored-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
+        "tree": {
+          "sha": "921175b737ff95a91750c924d6d1c0852cca504f",
+          "url": "https://api.github.com/repos/sao-coding/sightline/git/trees/921175b737ff95a91750c924d6d1c0852cca504f"
+        },
+        "url": "https://api.github.com/repos/sao-coding/sightline/git/commits/6ad83f101074f70a89cb330e3051b42abfcfa46d",
+        "verification": {
+          "payload": "tree 921175b737ff95a91750c924d6d1c0852cca504f\nparent 05229cd165b90e08a98c6d2ac796f9e70f908af4\nauthor github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com> 1795526747 +0800\ncommitter GitHub <noreply@github.com> 1795526747 +0800\n\nchore: release v0.2.0 (#4)\n\nCo-authored-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBZBbCRC1aQ7uu5UhlAAAQFMQAEqLLr2kKVkx5hQC9GQ0MIEK\nAKCkxPpMfSy3hoRkSENAnmKQx1UBkNtS7Y8eUs3BRTKUOvu8bemvl8s/aSHoQ+DR\nVjvM8oGc82tqutjQq9D7g9sxxwVd8Rj5oIgU5jDPbGarovn6QnvCDzMEELadWCYi\n1/3KK0/+Uu29fwyEuXPL55La4vl3X2OMHcbNQPchgEw/xUmt1S6CT1UC/ZALvXId\nZwiCjF1HBqCUIT45t4njfeoBL80ktVL+ZRsE1S98mMFdoL1kukUTaDjcFIS8pKY1\nbQ5Tq1mxtYR7XPFhRL886RLJ8lj6r3Jo0/jKKNRH5vHh4eI4d+U9fy9VHit8PMUv\n+Bgmdc1/6hDbsiMbb/7vCg9OBRTivOQEPUXgytOPIHSjOpLDCfhMTQzFGLXOmddN\n2lrpcSxF9EpXE2d4+P7izGctKBZISMN5lhp9Zl6gHjUFGdopE57W+M4gBFjJvovy\nkCViNM7ZL7Jm5MGm06eo3lDUulUlBDQsaZLj8n3v+Havv7PqeirVJ9bhTzPSy0sc\njoPpW5Zvycgc9wSH+4ldLNaeuEMb9Ju3N+xJoStUpact7/eTE6tIwfGPpx44+Vqe\nNGf1wDUELS3Bf9/SBNXofGeGDOW56OoHjR9jFlbs/bwa76M3Z1jJEwlaOjIPvWnb\n9v8mPuvTHZaYMcQSDvWW\n=8xOs\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-24T13:25:47Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/sao-coding/sightline/commit/6ad83f101074f70a89cb330e3051b42abfcfa46d",
+      "node_id": "C_kwDOV5EllNoAKDZhZDgzZjEwMTA3NGY3MGE4OWNiMzMwZTMwNTFiNDJhYmZjZmE0NmQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/sao-coding/sightline/commit/05229cd165b90e08a98c6d2ac796f9e70f908af4",
+          "sha": "05229cd165b90e08a98c6d2ac796f9e70f908af4",
+          "url": "https://api.github.com/repos/sao-coding/sightline/commits/05229cd165b90e08a98c6d2ac796f9e70f908af4"
+        }
+      ],
+      "sha": "6ad83f101074f70a89cb330e3051b42abfcfa46d",
+      "url": "https://api.github.com/repos/sao-coding/sightline/commits/6ad83f101074f70a89cb330e3051b42abfcfa46d"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58339015?v=4",
+        "events_url": "https://api.github.com/users/sao-coding/events{/privacy}",
+        "followers_url": "https://api.github.com/users/sao-coding/followers",
+        "following_url": "https://api.github.com/users/sao-coding/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sao-coding/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/sao-coding",
+        "id": 58339015,
+        "login": "sao-coding",
+        "node_id": "MDQ6VXNlcjU4MzM5MDE1",
+        "organizations_url": "https://api.github.com/users/sao-coding/orgs",
+        "received_events_url": "https://api.github.com/users/sao-coding/received_events",
+        "repos_url": "https://api.github.com/users/sao-coding/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/sao-coding/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sao-coding/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/sao-coding",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/sao-coding/sightline/commits/05229cd165b90e08a98c6d2ac796f9e70f908af4/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T13:22:04Z",
+          "email": "58339015+sao-coding@users.noreply.github.com",
+          "name": "sao-coding"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T13:22:04Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "docs: drop stale popup fallback note from rec changeset (#6)",
+        "tree": {
+          "sha": "85253751a42f220be1ab750b7de934e7a98649b0",
+          "url": "https://api.github.com/repos/sao-coding/sightline/git/trees/85253751a42f220be1ab750b7de934e7a98649b0"
+        },
+        "url": "https://api.github.com/repos/sao-coding/sightline/git/commits/05229cd165b90e08a98c6d2ac796f9e70f908af4",
+        "verification": {
+          "payload": "tree 85253751a42f220be1ab750b7de934e7a98649b0\nparent 2b3907d7a65855c45b7962bf87d0dee9968d4e68\nauthor sao-coding <58339015+sao-coding@users.noreply.github.com> 1795526524 +0800\ncommitter GitHub <noreply@github.com> 1795526524 +0800\n\ndocs: drop stale popup fallback note from rec changeset (#6)",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBY98CRC1aQ7uu5UhlAAANEkQAJix23SP4WCELoa8GOxcUn4F\nPEvWtQMWa4PDa9ofxmtyQBpVuSHEq4HWxnyEBOyhqhWSoIfxlLdwNsd8fI+esy+i\nOlUcjzzGg+Cr6eqE/PUMvM6jDqcIGjpc0GMsxKP2lQu6xmMhSBUQ5fZnew/dWvGK\ngFZ/6okGPsDS6OYrs3vY0bKbTcDoopx7HEFOxFhF+x+zD7XOWwtAE+hA39V1AGjt\nohIS+Qv2L/yWLmcvggJfZWgOuSOyWlwYbAPyk4KEOJT8n7YeIej/D7nc2jK+ZC6t\nB/OtDWugmGpYUIZZ+A4xsjrGGVhomkLRlTcGqEyCM/nYdjeYenviXh50rcMYfRX8\nO8KhnC6p2mlhD1lxElizl524npCqWKuj1IDhcRavpLxlKIhB6LjoAqhHIfewnKmv\nDZr53pX8V5F1gvqFNrxOUFT25SqrIk1MGh17PUHwE1QNpZ/E0aw8LdTFOcsiZiti\nHFQfzmjFp9IAc1UPw+mlg8E/DoTt8FYAcyC61bbyCrhpsObYQz/3A2c/D35+rAMY\ntslLzhebFOlyBuZS6R/epQPaGGU8I0QXlt6jYXuHQFUSXvS0YbxHNRRFqWOLnZWf\ncz9SeKjEsb1/7fO9x3LQBagREel8qvj3k8jLJ7g0RPkdezLy8OTH/RkU5JQhh14Y\nAOahZaZD+oa6ba2EtR+3\n=Auc6\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-24T13:22:05Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/sao-coding/sightline/commit/05229cd165b90e08a98c6d2ac796f9e70f908af4",
+      "node_id": "C_kwDOV5EllNoAKDA1MjI5Y2QxNjViOTBlMDhhOThjNmQyYWM3OTZmOWU3MGY5MDhhZjQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/sao-coding/sightline/commit/2b3907d7a65855c45b7962bf87d0dee9968d4e68",
+          "sha": "2b3907d7a65855c45b7962bf87d0dee9968d4e68",
+          "url": "https://api.github.com/repos/sao-coding/sightline/commits/2b3907d7a65855c45b7962bf87d0dee9968d4e68"
+        }
+      ],
+      "sha": "05229cd165b90e08a98c6d2ac796f9e70f908af4",
+      "url": "https://api.github.com/repos/sao-coding/sightline/commits/05229cd165b90e08a98c6d2ac796f9e70f908af4"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58339015?v=4",
+        "events_url": "https://api.github.com/users/sao-coding/events{/privacy}",
+        "followers_url": "https://api.github.com/users/sao-coding/followers",
+        "following_url": "https://api.github.com/users/sao-coding/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sao-coding/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/sao-coding",
+        "id": 58339015,
+        "login": "sao-coding",
+        "node_id": "MDQ6VXNlcjU4MzM5MDE1",
+        "organizations_url": "https://api.github.com/users/sao-coding/orgs",
+        "received_events_url": "https://api.github.com/users/sao-coding/received_events",
+        "repos_url": "https://api.github.com/users/sao-coding/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/sao-coding/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sao-coding/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/sao-coding",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/sao-coding/sightline/commits/2b3907d7a65855c45b7962bf87d0dee9968d4e68/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T13:17:47Z",
+          "email": "58339015+sao-coding@users.noreply.github.com",
+          "name": "sao-coding"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T13:17:47Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "ci: build the changelog from changesets only (#5)\n\nIgnore conventional commits in knope, run prepare-release on every push to main, fix stale changesets and document the flow.",
+        "tree": {
+          "sha": "333fe35d06f3a142e67baa64821b492ac6f03540",
+          "url": "https://api.github.com/repos/sao-coding/sightline/git/trees/333fe35d06f3a142e67baa64821b492ac6f03540"
+        },
+        "url": "https://api.github.com/repos/sao-coding/sightline/git/commits/2b3907d7a65855c45b7962bf87d0dee9968d4e68",
+        "verification": {
+          "payload": "tree 333fe35d06f3a142e67baa64821b492ac6f03540\nparent 083c365749815f9e6f5f443d4089a8f513d00b6e\nauthor sao-coding <58339015+sao-coding@users.noreply.github.com> 1795526267 +0800\ncommitter GitHub <noreply@github.com> 1795526267 +0800\n\nci: build the changelog from changesets only (#5)\n\nIgnore conventional commits in knope, run prepare-release on every push to main, fix stale changesets and document the flow.",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBY58CRC1aQ7uu5UhlAAAKC4QAGAFI07UD6LJx/mUwX2AJpTb\nZQxk3w7gjkYkXeR3Y+jZoBwY1Q24HQJW+8d4H31t/G2SsjkybEM7cr5ng3ZGBKM4\ncjqIYpxAbV23uCZqxDQNawIxBxxqJzQDjJCgjt/qD0B8AfC4GtSUTewDIwgU8EwY\njQYCt4no9nvjE1+6Uh6hHsh2cyIsE05vHFm861PUz2sRnjsUj4rmn7uOznIDWvzP\na5nfe+WRlWes7hjCaTdeIXN1VhP4IYHdNaU3jgCXbOecXxP0EGc/JGjWWEvIto1m\nzuQtPkdHdk1uy4stNdy0SCCVL2RTTMsv1zfpMmoFBwmQ917ImWQ+5QiV164bgrLr\n6hDspqXNs5sh+FS7+iqgqLgK1r3zbDmAYTVjzZ7elvYfvqrAh1vX+Ww05C97PQCS\nFbRAZW865gRRiU0PQbWn1WxtwPMKPPI5FnfLbd05xOWKa4IhYZzy8DHaSRgs6Ht3\nvCCEEttGvpJEgtET0eEZaxKCsWNS66hnECU0olrumD8HSVp5cmrCdpzZtpc+Cehs\nsZgVdxRJqsIwuw00JQntLcy9LqgvYTnw24Z2UcFmLqgDlMT6POWT5dMINqCnBc2Y\nTHOwpyZxl7ghGH4SKcJnF15dkpMrShlSEiRnLc3/jI5KS1iWSPvMNJPJGZjnQgJ/\nyRSiwAN4aGOr80jchbfb\n=6xbx\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-24T13:17:48Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/sao-coding/sightline/commit/2b3907d7a65855c45b7962bf87d0dee9968d4e68",
+      "node_id": "C_kwDOV5EllNoAKDJiMzkwN2Q3YTY1ODU1YzQ1Yjc5NjJiZjg3ZDBkZWU5OTY4ZDRlNjg",
+      "parents": [
+        {
+          "html_url": "https://github.com/sao-coding/sightline/commit/083c365749815f9e6f5f443d4089a8f513d00b6e",
+          "sha": "083c365749815f9e6f5f443d4089a8f513d00b6e",
+          "url": "https://api.github.com/repos/sao-coding/sightline/commits/083c365749815f9e6f5f443d4089a8f513d00b6e"
+        }
+      ],
+      "sha": "2b3907d7a65855c45b7962bf87d0dee9968d4e68",
+      "url": "https://api.github.com/repos/sao-coding/sightline/commits/2b3907d7a65855c45b7962bf87d0dee9968d4e68"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58339015?v=4",
+        "events_url": "https://api.github.com/users/sao-coding/events{/privacy}",
+        "followers_url": "https://api.github.com/users/sao-coding/followers",
+        "following_url": "https://api.github.com/users/sao-coding/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sao-coding/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/sao-coding",
+        "id": 58339015,
+        "login": "sao-coding",
+        "node_id": "MDQ6VXNlcjU4MzM5MDE1",
+        "organizations_url": "https://api.github.com/users/sao-coding/orgs",
+        "received_events_url": "https://api.github.com/users/sao-coding/received_events",
+        "repos_url": "https://api.github.com/users/sao-coding/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/sao-coding/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sao-coding/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/sao-coding",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/sao-coding/sightline/commits/083c365749815f9e6f5f443d4089a8f513d00b6e/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T12:53:53Z",
+          "email": "58339015+sao-coding@users.noreply.github.com",
+          "name": "sao-coding"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T12:53:53Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "ci: release through a pull request instead of pushing to main (#2)",
+        "tree": {
+          "sha": "4d2bda062ff6d271bfc3b96a26f235a23dd70c85",
+          "url": "https://api.github.com/repos/sao-coding/sightline/git/trees/4d2bda062ff6d271bfc3b96a26f235a23dd70c85"
+        },
+        "url": "https://api.github.com/repos/sao-coding/sightline/git/commits/083c365749815f9e6f5f443d4089a8f513d00b6e",
+        "verification": {
+          "payload": "tree 4d2bda062ff6d271bfc3b96a26f235a23dd70c85\nparent a8990b5afad39ffc0317c3ccfbf9d1c4ef79c31f\nauthor sao-coding <58339015+sao-coding@users.noreply.github.com> 1795524833 +0800\ncommitter GitHub <noreply@github.com> 1795524833 +0800\n\nci: release through a pull request instead of pushing to main (#2)",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBYjhCRC1aQ7uu5UhlAAA+DUQAHyRzL1sxWSOIIS6dk/MIAkS\ngfPvI4wRVr3Wt71uL/f1JBk7Uke5TBj6A+nRjs5qswwNjI5QPq6cDYf9+Pq9azHz\ns8Csil7adha9vvVHf0UgkJUrM3cFGhVJgEzg6Oe0vHRkVvL0IVEmIH6LvWEOBG7S\nU38frlKUg2H66gjO+i1s0arYVtyomo9Dnl4fS/N9Z8/ZxQgUyv/+DMPOueBmqF/+\nxFLYvdrBySAmsQKm5orgOfY/orNEJ1nxS5YNf8RCshLLiHa8FNbaJ/7RU95v83pF\nJ4b84GVJujJH8vr0nerWf7M7gxweUAqM4Zi5uzS2efktwYIIdqx7zCltd64eCCaY\nt0j4zo+OAQZqrYc7UFKRCKBjSKGngmbyLozxHW66ITjMEBQtjADohln+FHaI3TaA\nieV9Mk6kmECbvaeJ9tZ5tPrEK4rGp7itZkUWPYOSbbDE4F50E2/wNXP7eIdxY/Q4\n+GdRwCPkb3RsirU2fV1mNCq79DUltqj8wjYHQxCdtFhlYS1ePu/bduwVNndecyM2\n9+oIht0K4yBoHYBtnvaDjQsYFvKTafoLXrai1rJCmgiaaPeqUZUm57LeZxcj1ACQ\nVehkKNpRYTeDV8GSzTitXp4zRk3NXuefPrXE2hrgvzi4llNBTNc+ojlWLQiLtP77\neWp4KyA+t/BzvHbXS/Tp\n=cT3/\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-24T12:53:53Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/sao-coding/sightline/commit/083c365749815f9e6f5f443d4089a8f513d00b6e",
+      "node_id": "C_kwDOV5EllNoAKDA4M2MzNjU3NDk4MTVmOWU2ZjVmNDQzZDQwODlhOGY1MTNkMDBiNmU",
+      "parents": [
+        {
+          "html_url": "https://github.com/sao-coding/sightline/commit/a8990b5afad39ffc0317c3ccfbf9d1c4ef79c31f",
+          "sha": "a8990b5afad39ffc0317c3ccfbf9d1c4ef79c31f",
+          "url": "https://api.github.com/repos/sao-coding/sightline/commits/a8990b5afad39ffc0317c3ccfbf9d1c4ef79c31f"
+        }
+      ],
+      "sha": "083c365749815f9e6f5f443d4089a8f513d00b6e",
+      "url": "https://api.github.com/repos/sao-coding/sightline/commits/083c365749815f9e6f5f443d4089a8f513d00b6e"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58339015?v=4",
+        "events_url": "https://api.github.com/users/sao-coding/events{/privacy}",
+        "followers_url": "https://api.github.com/users/sao-coding/followers",
+        "following_url": "https://api.github.com/users/sao-coding/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sao-coding/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/sao-coding",
+        "id": 58339015,
+        "login": "sao-coding",
+        "node_id": "MDQ6VXNlcjU4MzM5MDE1",
+        "organizations_url": "https://api.github.com/users/sao-coding/orgs",
+        "received_events_url": "https://api.github.com/users/sao-coding/received_events",
+        "repos_url": "https://api.github.com/users/sao-coding/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/sao-coding/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sao-coding/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/sao-coding",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/sao-coding/sightline/commits/a8990b5afad39ffc0317c3ccfbf9d1c4ef79c31f/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T11:54:22Z",
+          "email": "jeter.nice@gmail.com",
+          "name": "sao-coding"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T11:54:22Z",
+          "email": "jeter.nice@gmail.com",
+          "name": "sao-coding"
+        },
+        "message": "chore: mark plain-code warnings as a breaking change",
+        "tree": {
+          "sha": "ef0689181ed2cded9c4b4e447ac71934e9b487c2",
+          "url": "https://api.github.com/repos/sao-coding/sightline/git/trees/ef0689181ed2cded9c4b4e447ac71934e9b487c2"
+        },
+        "url": "https://api.github.com/repos/sao-coding/sightline/git/commits/a8990b5afad39ffc0317c3ccfbf9d1c4ef79c31f",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58339015?v=4",
+        "events_url": "https://api.github.com/users/sao-coding/events{/privacy}",
+        "followers_url": "https://api.github.com/users/sao-coding/followers",
+        "following_url": "https://api.github.com/users/sao-coding/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sao-coding/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/sao-coding",
+        "id": 58339015,
+        "login": "sao-coding",
+        "node_id": "MDQ6VXNlcjU4MzM5MDE1",
+        "organizations_url": "https://api.github.com/users/sao-coding/orgs",
+        "received_events_url": "https://api.github.com/users/sao-coding/received_events",
+        "repos_url": "https://api.github.com/users/sao-coding/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/sao-coding/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sao-coding/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/sao-coding",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/sao-coding/sightline/commit/a8990b5afad39ffc0317c3ccfbf9d1c4ef79c31f",
+      "node_id": "C_kwDOV5EllNoAKGE4OTkwYjVhZmFkMzlmZmMwMzE3YzNjY2ZiZjlkMWM0ZWY3OWMzMWY",
+      "parents": [
+        {
+          "html_url": "https://github.com/sao-coding/sightline/commit/ce437b68bfa151450aeae9e85b2965f35a034875",
+          "sha": "ce437b68bfa151450aeae9e85b2965f35a034875",
+          "url": "https://api.github.com/repos/sao-coding/sightline/commits/ce437b68bfa151450aeae9e85b2965f35a034875"
+        }
+      ],
+      "sha": "a8990b5afad39ffc0317c3ccfbf9d1c4ef79c31f",
+      "url": "https://api.github.com/repos/sao-coding/sightline/commits/a8990b5afad39ffc0317c3ccfbf9d1c4ef79c31f"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58339015?v=4",
+        "events_url": "https://api.github.com/users/sao-coding/events{/privacy}",
+        "followers_url": "https://api.github.com/users/sao-coding/followers",
+        "following_url": "https://api.github.com/users/sao-coding/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sao-coding/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/sao-coding",
+        "id": 58339015,
+        "login": "sao-coding",
+        "node_id": "MDQ6VXNlcjU4MzM5MDE1",
+        "organizations_url": "https://api.github.com/users/sao-coding/orgs",
+        "received_events_url": "https://api.github.com/users/sao-coding/received_events",
+        "repos_url": "https://api.github.com/users/sao-coding/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/sao-coding/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sao-coding/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/sao-coding",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/sao-coding/sightline/commits/ce437b68bfa151450aeae9e85b2965f35a034875/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T11:20:29Z",
+          "email": "jeter.nice@gmail.com",
+          "name": "sao-coding"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T11:53:58Z",
+          "email": "jeter.nice@gmail.com",
+          "name": "sao-coding"
+        },
+        "message": "feat(rec): choose one capture source at start with --source, --pad and --cursor\n\n- --source auto|screen|window: auto records the window's screen rect\n  (menus, tooltips and popups included) unless another visible window above\n  the target overlaps its frame, then uses window capture; the source is\n  never switched mid-recording and is reported as source/source_reason\n- screen source follows a moving window with a fixed canvas (moved:true),\n  keeps the start size on resize (rec_window_resized) and logs coverage\n  changes in occlusion_events (rec_occlusion_changed)\n- --pad N records around the window for dropdowns that stick out; --cursor\n  includes the mouse cursor\n- replaces the old popups-detected-at-start behaviour for rec",
+        "tree": {
+          "sha": "cbc7ccf002f9c2a9f9dffdcd0b0dfc093e910f66",
+          "url": "https://api.github.com/repos/sao-coding/sightline/git/trees/cbc7ccf002f9c2a9f9dffdcd0b0dfc093e910f66"
+        },
+        "url": "https://api.github.com/repos/sao-coding/sightline/git/commits/ce437b68bfa151450aeae9e85b2965f35a034875",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58339015?v=4",
+        "events_url": "https://api.github.com/users/sao-coding/events{/privacy}",
+        "followers_url": "https://api.github.com/users/sao-coding/followers",
+        "following_url": "https://api.github.com/users/sao-coding/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sao-coding/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/sao-coding",
+        "id": 58339015,
+        "login": "sao-coding",
+        "node_id": "MDQ6VXNlcjU4MzM5MDE1",
+        "organizations_url": "https://api.github.com/users/sao-coding/orgs",
+        "received_events_url": "https://api.github.com/users/sao-coding/received_events",
+        "repos_url": "https://api.github.com/users/sao-coding/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/sao-coding/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sao-coding/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/sao-coding",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/sao-coding/sightline/commit/ce437b68bfa151450aeae9e85b2965f35a034875",
+      "node_id": "C_kwDOV5EllNoAKGNlNDM3YjY4YmZhMTUxNDUwYWVhZTllODViMjk2NWYzNWEwMzQ4NzU",
+      "parents": [
+        {
+          "html_url": "https://github.com/sao-coding/sightline/commit/6ef2525e5a128a3f929b4ed15cd47130688c3b66",
+          "sha": "6ef2525e5a128a3f929b4ed15cd47130688c3b66",
+          "url": "https://api.github.com/repos/sao-coding/sightline/commits/6ef2525e5a128a3f929b4ed15cd47130688c3b66"
+        }
+      ],
+      "sha": "ce437b68bfa151450aeae9e85b2965f35a034875",
+      "url": "https://api.github.com/repos/sao-coding/sightline/commits/ce437b68bfa151450aeae9e85b2965f35a034875"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58339015?v=4",
+        "events_url": "https://api.github.com/users/sao-coding/events{/privacy}",
+        "followers_url": "https://api.github.com/users/sao-coding/followers",
+        "following_url": "https://api.github.com/users/sao-coding/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sao-coding/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/sao-coding",
+        "id": 58339015,
+        "login": "sao-coding",
+        "node_id": "MDQ6VXNlcjU4MzM5MDE1",
+        "organizations_url": "https://api.github.com/users/sao-coding/orgs",
+        "received_events_url": "https://api.github.com/users/sao-coding/received_events",
+        "repos_url": "https://api.github.com/users/sao-coding/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/sao-coding/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sao-coding/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/sao-coding",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/sao-coding/sightline/commits/6ef2525e5a128a3f929b4ed15cd47130688c3b66/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T11:08:44Z",
+          "email": "jeter.nice@gmail.com",
+          "name": "sao-coding"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T11:53:57Z",
+          "email": "jeter.nice@gmail.com",
+          "name": "sao-coding"
+        },
+        "message": "fix: keep warnings as plain codes and move details into data\n\n- baseline_size_changed carries no JSON; sizes are data.baseline_size and\n  data.size\n- other_candidate_window is one warning with data.other_candidates\n- list_truncated, processes_exited_during_sampling and\n  access_denied_for_some_processes lose their trailing text; the denied\n  processes are in data.access_denied",
+        "tree": {
+          "sha": "41855b1bab5d8ba003ec20fb39275d2c464dab4d",
+          "url": "https://api.github.com/repos/sao-coding/sightline/git/trees/41855b1bab5d8ba003ec20fb39275d2c464dab4d"
+        },
+        "url": "https://api.github.com/repos/sao-coding/sightline/git/commits/6ef2525e5a128a3f929b4ed15cd47130688c3b66",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58339015?v=4",
+        "events_url": "https://api.github.com/users/sao-coding/events{/privacy}",
+        "followers_url": "https://api.github.com/users/sao-coding/followers",
+        "following_url": "https://api.github.com/users/sao-coding/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sao-coding/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/sao-coding",
+        "id": 58339015,
+        "login": "sao-coding",
+        "node_id": "MDQ6VXNlcjU4MzM5MDE1",
+        "organizations_url": "https://api.github.com/users/sao-coding/orgs",
+        "received_events_url": "https://api.github.com/users/sao-coding/received_events",
+        "repos_url": "https://api.github.com/users/sao-coding/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/sao-coding/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sao-coding/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/sao-coding",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/sao-coding/sightline/commit/6ef2525e5a128a3f929b4ed15cd47130688c3b66",
+      "node_id": "C_kwDOV5EllNoAKDZlZjI1MjVlNWExMjhhM2Y5MjliNGVkMTVjZDQ3MTMwNjg4YzNiNjY",
+      "parents": [
+        {
+          "html_url": "https://github.com/sao-coding/sightline/commit/8436e2f856668ed3b875adac95422c54747b5806",
+          "sha": "8436e2f856668ed3b875adac95422c54747b5806",
+          "url": "https://api.github.com/repos/sao-coding/sightline/commits/8436e2f856668ed3b875adac95422c54747b5806"
+        }
+      ],
+      "sha": "6ef2525e5a128a3f929b4ed15cd47130688c3b66",
+      "url": "https://api.github.com/repos/sao-coding/sightline/commits/6ef2525e5a128a3f929b4ed15cd47130688c3b66"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58339015?v=4",
+        "events_url": "https://api.github.com/users/sao-coding/events{/privacy}",
+        "followers_url": "https://api.github.com/users/sao-coding/followers",
+        "following_url": "https://api.github.com/users/sao-coding/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sao-coding/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/sao-coding",
+        "id": 58339015,
+        "login": "sao-coding",
+        "node_id": "MDQ6VXNlcjU4MzM5MDE1",
+        "organizations_url": "https://api.github.com/users/sao-coding/orgs",
+        "received_events_url": "https://api.github.com/users/sao-coding/received_events",
+        "repos_url": "https://api.github.com/users/sao-coding/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/sao-coding/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sao-coding/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/sao-coding",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/sao-coding/sightline/commits/8436e2f856668ed3b875adac95422c54747b5806/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T10:23:21Z",
+          "email": "jeter.nice@gmail.com",
+          "name": "sao-coding"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T11:53:57Z",
+          "email": "jeter.nice@gmail.com",
+          "name": "sao-coding"
+        },
+        "message": "fix(wait): treat a changed window size as a change with --baseline\n\n- when the window (or --crop result) has another pixel size than the\n  baseline, shot/wait --baseline report changed:true and the warning\n  baseline_size_changed {baseline, now}, then settle as usual\n- different target kind, different --crop, missing file and foreign images\n  without a sidecar stay INVALID_ARGS, as does a --crop outside the window",
+        "tree": {
+          "sha": "4f53ef98d26e92d14fd944001365e885c920bfe1",
+          "url": "https://api.github.com/repos/sao-coding/sightline/git/trees/4f53ef98d26e92d14fd944001365e885c920bfe1"
+        },
+        "url": "https://api.github.com/repos/sao-coding/sightline/git/commits/8436e2f856668ed3b875adac95422c54747b5806",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58339015?v=4",
+        "events_url": "https://api.github.com/users/sao-coding/events{/privacy}",
+        "followers_url": "https://api.github.com/users/sao-coding/followers",
+        "following_url": "https://api.github.com/users/sao-coding/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sao-coding/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/sao-coding",
+        "id": 58339015,
+        "login": "sao-coding",
+        "node_id": "MDQ6VXNlcjU4MzM5MDE1",
+        "organizations_url": "https://api.github.com/users/sao-coding/orgs",
+        "received_events_url": "https://api.github.com/users/sao-coding/received_events",
+        "repos_url": "https://api.github.com/users/sao-coding/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/sao-coding/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sao-coding/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/sao-coding",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/sao-coding/sightline/commit/8436e2f856668ed3b875adac95422c54747b5806",
+      "node_id": "C_kwDOV5EllNoAKDg0MzZlMmY4NTY2NjhlZDNiODc1YWRhYzk1NDIyYzU0NzQ3YjU4MDY",
+      "parents": [
+        {
+          "html_url": "https://github.com/sao-coding/sightline/commit/67b1668c93c4fad93dbad4a54566ae00a9d5a7b1",
+          "sha": "67b1668c93c4fad93dbad4a54566ae00a9d5a7b1",
+          "url": "https://api.github.com/repos/sao-coding/sightline/commits/67b1668c93c4fad93dbad4a54566ae00a9d5a7b1"
+        }
+      ],
+      "sha": "8436e2f856668ed3b875adac95422c54747b5806",
+      "url": "https://api.github.com/repos/sao-coding/sightline/commits/8436e2f856668ed3b875adac95422c54747b5806"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58339015?v=4",
+        "events_url": "https://api.github.com/users/sao-coding/events{/privacy}",
+        "followers_url": "https://api.github.com/users/sao-coding/followers",
+        "following_url": "https://api.github.com/users/sao-coding/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sao-coding/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/sao-coding",
+        "id": 58339015,
+        "login": "sao-coding",
+        "node_id": "MDQ6VXNlcjU4MzM5MDE1",
+        "organizations_url": "https://api.github.com/users/sao-coding/orgs",
+        "received_events_url": "https://api.github.com/users/sao-coding/received_events",
+        "repos_url": "https://api.github.com/users/sao-coding/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/sao-coding/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sao-coding/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/sao-coding",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/sao-coding/sightline/commits/67b1668c93c4fad93dbad4a54566ae00a9d5a7b1/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T06:56:32Z",
+          "email": "jeter.nice@gmail.com",
+          "name": "sao-coding"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T11:53:57Z",
+          "email": "jeter.nice@gmail.com",
+          "name": "sao-coding"
+        },
+        "message": "feat(rec): record a window or region to an animated GIF\n\n- sight rec blocks for --duration (or --until-settled) while a sampler polls\n  the shared capture sessions at --fps and an encoder thread streams a GIF\n  with the gif crate; identical frames extend the previous frame's delay\n- output carries the same maps_to and formulas as shot; --keyframes N saves\n  PNG stills of the biggest changes and lists them with t_ms\n- capture.rs gains a reusable Session and region_parts; shot.rs splits\n  plan_window out of capture_window so rec shares the popup fallback",
+        "tree": {
+          "sha": "74131f7944918f479b7f58e89a1148a853a252af",
+          "url": "https://api.github.com/repos/sao-coding/sightline/git/trees/74131f7944918f479b7f58e89a1148a853a252af"
+        },
+        "url": "https://api.github.com/repos/sao-coding/sightline/git/commits/67b1668c93c4fad93dbad4a54566ae00a9d5a7b1",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58339015?v=4",
+        "events_url": "https://api.github.com/users/sao-coding/events{/privacy}",
+        "followers_url": "https://api.github.com/users/sao-coding/followers",
+        "following_url": "https://api.github.com/users/sao-coding/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sao-coding/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/sao-coding",
+        "id": 58339015,
+        "login": "sao-coding",
+        "node_id": "MDQ6VXNlcjU4MzM5MDE1",
+        "organizations_url": "https://api.github.com/users/sao-coding/orgs",
+        "received_events_url": "https://api.github.com/users/sao-coding/received_events",
+        "repos_url": "https://api.github.com/users/sao-coding/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/sao-coding/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sao-coding/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/sao-coding",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/sao-coding/sightline/commit/67b1668c93c4fad93dbad4a54566ae00a9d5a7b1",
+      "node_id": "C_kwDOV5EllNoAKDY3YjE2NjhjOTNjNGZhZDkzZGJhZDRhNTQ1NjZhZTAwYTlkNWE3YjE",
+      "parents": [
+        {
+          "html_url": "https://github.com/sao-coding/sightline/commit/a39d4da8788294d37ceeb19b0abacb512f229304",
+          "sha": "a39d4da8788294d37ceeb19b0abacb512f229304",
+          "url": "https://api.github.com/repos/sao-coding/sightline/commits/a39d4da8788294d37ceeb19b0abacb512f229304"
+        }
+      ],
+      "sha": "67b1668c93c4fad93dbad4a54566ae00a9d5a7b1",
+      "url": "https://api.github.com/repos/sao-coding/sightline/commits/67b1668c93c4fad93dbad4a54566ae00a9d5a7b1"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58339015?v=4",
+        "events_url": "https://api.github.com/users/sao-coding/events{/privacy}",
+        "followers_url": "https://api.github.com/users/sao-coding/followers",
+        "following_url": "https://api.github.com/users/sao-coding/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sao-coding/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/sao-coding",
+        "id": 58339015,
+        "login": "sao-coding",
+        "node_id": "MDQ6VXNlcjU4MzM5MDE1",
+        "organizations_url": "https://api.github.com/users/sao-coding/orgs",
+        "received_events_url": "https://api.github.com/users/sao-coding/received_events",
+        "repos_url": "https://api.github.com/users/sao-coding/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/sao-coding/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sao-coding/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/sao-coding",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/sao-coding/sightline/commits/a39d4da8788294d37ceeb19b0abacb512f229304/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T06:47:11Z",
+          "email": "jeter.nice@gmail.com",
+          "name": "sao-coding"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T11:53:56Z",
+          "email": "jeter.nice@gmail.com",
+          "name": "sao-coding"
+        },
+        "message": "feat(wait): add --baseline to compare against an earlier shot\n\n- shot/wait --baseline <image> uses a previous shot instead of the first\n  frame, so a change finished before sight started is still detected\n- every shot writes a <name>.sight.json sidecar (target, crop, source and\n  saved size, format); mismatches are INVALID_ARGS with a hint\n- JPEG and downscaled baselines compare exactly by replaying the same\n  resize and JPEG encode on live frames",
+        "tree": {
+          "sha": "d8c1c1d758545ba52fd151f35934f40cb4110d7f",
+          "url": "https://api.github.com/repos/sao-coding/sightline/git/trees/d8c1c1d758545ba52fd151f35934f40cb4110d7f"
+        },
+        "url": "https://api.github.com/repos/sao-coding/sightline/git/commits/a39d4da8788294d37ceeb19b0abacb512f229304",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58339015?v=4",
+        "events_url": "https://api.github.com/users/sao-coding/events{/privacy}",
+        "followers_url": "https://api.github.com/users/sao-coding/followers",
+        "following_url": "https://api.github.com/users/sao-coding/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sao-coding/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/sao-coding",
+        "id": 58339015,
+        "login": "sao-coding",
+        "node_id": "MDQ6VXNlcjU4MzM5MDE1",
+        "organizations_url": "https://api.github.com/users/sao-coding/orgs",
+        "received_events_url": "https://api.github.com/users/sao-coding/received_events",
+        "repos_url": "https://api.github.com/users/sao-coding/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/sao-coding/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sao-coding/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/sao-coding",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/sao-coding/sightline/commit/a39d4da8788294d37ceeb19b0abacb512f229304",
+      "node_id": "C_kwDOV5EllNoAKGEzOWQ0ZGE4Nzg4Mjk0ZDM3Y2VlYjE5YjBhYmFjYjUxMmYyMjkzMDQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/sao-coding/sightline/commit/d6634f1f80f488708a3dc64460c1b3e0769e55be",
+          "sha": "d6634f1f80f488708a3dc64460c1b3e0769e55be",
+          "url": "https://api.github.com/repos/sao-coding/sightline/commits/d6634f1f80f488708a3dc64460c1b3e0769e55be"
+        }
+      ],
+      "sha": "a39d4da8788294d37ceeb19b0abacb512f229304",
+      "url": "https://api.github.com/repos/sao-coding/sightline/commits/a39d4da8788294d37ceeb19b0abacb512f229304"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58339015?v=4",
+        "events_url": "https://api.github.com/users/sao-coding/events{/privacy}",
+        "followers_url": "https://api.github.com/users/sao-coding/followers",
+        "following_url": "https://api.github.com/users/sao-coding/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sao-coding/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/sao-coding",
+        "id": 58339015,
+        "login": "sao-coding",
+        "node_id": "MDQ6VXNlcjU4MzM5MDE1",
+        "organizations_url": "https://api.github.com/users/sao-coding/orgs",
+        "received_events_url": "https://api.github.com/users/sao-coding/received_events",
+        "repos_url": "https://api.github.com/users/sao-coding/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/sao-coding/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sao-coding/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/sao-coding",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/sao-coding/sightline/commits/d6634f1f80f488708a3dc64460c1b3e0769e55be/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T06:34:49Z",
+          "email": "jeter.nice@gmail.com",
+          "name": "sao-coding"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T11:53:56Z",
+          "email": "jeter.nice@gmail.com",
+          "name": "sao-coding"
+        },
+        "message": "feat(shot): change-aware settle, window-relative crop and window coordinate formulas\n\n- shot --expect-change and the new wait command take the first frame as a\n  baseline, wait for >= --min-change-px differing pixels, then settle; both\n  phases share --timeout and a miss is TIMEOUT with changed:false\n- --crop x,y,w,h is relative to the window's DWM frame, applied before\n  --scale/--max-edge, translated for the popup screen-capture fallback\n- window shots add window{frame,client,client_offset}, formula_window and\n  formula_client next to the screen formula\n- capture sessions per monitor now run concurrently and share one change signal\n- document the new flags, fields and that --max-edge 0 disables downscaling",
+        "tree": {
+          "sha": "836f0d05551ec79baa9a5f0d18beadf214f1fc11",
+          "url": "https://api.github.com/repos/sao-coding/sightline/git/trees/836f0d05551ec79baa9a5f0d18beadf214f1fc11"
+        },
+        "url": "https://api.github.com/repos/sao-coding/sightline/git/commits/d6634f1f80f488708a3dc64460c1b3e0769e55be",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58339015?v=4",
+        "events_url": "https://api.github.com/users/sao-coding/events{/privacy}",
+        "followers_url": "https://api.github.com/users/sao-coding/followers",
+        "following_url": "https://api.github.com/users/sao-coding/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sao-coding/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/sao-coding",
+        "id": 58339015,
+        "login": "sao-coding",
+        "node_id": "MDQ6VXNlcjU4MzM5MDE1",
+        "organizations_url": "https://api.github.com/users/sao-coding/orgs",
+        "received_events_url": "https://api.github.com/users/sao-coding/received_events",
+        "repos_url": "https://api.github.com/users/sao-coding/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/sao-coding/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sao-coding/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/sao-coding",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/sao-coding/sightline/commit/d6634f1f80f488708a3dc64460c1b3e0769e55be",
+      "node_id": "C_kwDOV5EllNoAKGQ2NjM0ZjFmODBmNDg4NzA4YTNkYzY0NDYwYzFiM2UwNzY5ZTU1YmU",
+      "parents": [
+        {
+          "html_url": "https://github.com/sao-coding/sightline/commit/0fb2ffab8159ed2cc397963eaebb1f5b61c42f91",
+          "sha": "0fb2ffab8159ed2cc397963eaebb1f5b61c42f91",
+          "url": "https://api.github.com/repos/sao-coding/sightline/commits/0fb2ffab8159ed2cc397963eaebb1f5b61c42f91"
+        }
+      ],
+      "sha": "d6634f1f80f488708a3dc64460c1b3e0769e55be",
+      "url": "https://api.github.com/repos/sao-coding/sightline/commits/d6634f1f80f488708a3dc64460c1b3e0769e55be"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58339015?v=4",
+        "events_url": "https://api.github.com/users/sao-coding/events{/privacy}",
+        "followers_url": "https://api.github.com/users/sao-coding/followers",
+        "following_url": "https://api.github.com/users/sao-coding/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sao-coding/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/sao-coding",
+        "id": 58339015,
+        "login": "sao-coding",
+        "node_id": "MDQ6VXNlcjU4MzM5MDE1",
+        "organizations_url": "https://api.github.com/users/sao-coding/orgs",
+        "received_events_url": "https://api.github.com/users/sao-coding/received_events",
+        "repos_url": "https://api.github.com/users/sao-coding/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/sao-coding/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sao-coding/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/sao-coding",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/sao-coding/sightline/commits/0fb2ffab8159ed2cc397963eaebb1f5b61c42f91/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T11:06:42Z",
+          "email": "58339015+sao-coding@users.noreply.github.com",
+          "name": "sao-coding"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T11:06:42Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "docs: add contributing, security policy, issue and PR templates, dependabot (#1)",
+        "tree": {
+          "sha": "220f36d58480480256a80315e3417351a38bd247",
+          "url": "https://api.github.com/repos/sao-coding/sightline/git/trees/220f36d58480480256a80315e3417351a38bd247"
+        },
+        "url": "https://api.github.com/repos/sao-coding/sightline/git/commits/0fb2ffab8159ed2cc397963eaebb1f5b61c42f91",
+        "verification": {
+          "payload": "tree 220f36d58480480256a80315e3417351a38bd247\nparent 410f4186979e1a219ae1ea6274b1f922073ceef3\nauthor sao-coding <58339015+sao-coding@users.noreply.github.com> 1795518402 +0800\ncommitter GitHub <noreply@github.com> 1795518402 +0800\n\ndocs: add contributing, security policy, issue and PR templates, dependabot (#1)",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBW/CCRC1aQ7uu5UhlAAAB2QQAIQdv6S0fGN9y5jhDmH3IUWG\nhGfpzNfFuNYjmzYYvzOP1JO3sVhSk7jDKgslyH+sSoY5A9KKLZYBXE3qq93Dfyy/\nYK2uJCJTStH2tQw/FxjylpJKW8+rARIC/FxNl0fF7P9QZ2GEWw6rke+URClvvjFO\nm3nzst14Xw9VQFR57wZKN7EpGyxPwXZxn8h+gkqKYYQManGNL5Y9I/05SIaPTjHK\nlwYXlDE187f5i3PFt/J1NZrE2ByLPziwVsxCARb4izteoZwjxTQXBYr7MTOxEwmk\nI7Ip3mGwF8w0s6S896dJOkMi5DlgOAUsCmfzcnANf5JkAyX5auxxxL6nYvXBO00Q\n8x8YQLAhBradRq0sdyfI1OThDYGC3DqEwM2/B7hSEmt+7ClD1VVWYeUoMvIf+tBl\nNyVOEajQG+s6xhZYwHfoiZBw6lIomSJ1x6hAyf6pEcVY4uwGinyB4bflWux5r2C5\n4Sr2xhQNEbhBKOCqjmNuSKNyt6cS7/BD5xO4WYenqK2nc0klh5CEqH7Ffkfe0l2n\nq6/Kp0aSueJnaW3Z6K4USIAkYC57FyzkfL6SZHSRvbOhin3c0n7wjVdJCwEzQzQc\n8Bo58y5k52iU0Fl8sKDPrCJsPFe4kKZJ/8eXezYkekTQX+hbe98Bhyy6sQGUr2id\nW0WzMGDe9/z5IwyWbNm4\n=Zxgq\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-24T11:06:43Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/sao-coding/sightline/commit/0fb2ffab8159ed2cc397963eaebb1f5b61c42f91",
+      "node_id": "C_kwDOV5EllNoAKDBmYjJmZmFiODE1OWVkMmNjMzk3OTYzZWFlYmIxZjViNjFjNDJmOTE",
+      "parents": [
+        {
+          "html_url": "https://github.com/sao-coding/sightline/commit/410f4186979e1a219ae1ea6274b1f922073ceef3",
+          "sha": "410f4186979e1a219ae1ea6274b1f922073ceef3",
+          "url": "https://api.github.com/repos/sao-coding/sightline/commits/410f4186979e1a219ae1ea6274b1f922073ceef3"
+        }
+      ],
+      "sha": "0fb2ffab8159ed2cc397963eaebb1f5b61c42f91",
+      "url": "https://api.github.com/repos/sao-coding/sightline/commits/0fb2ffab8159ed2cc397963eaebb1f5b61c42f91"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58339015?v=4",
+        "events_url": "https://api.github.com/users/sao-coding/events{/privacy}",
+        "followers_url": "https://api.github.com/users/sao-coding/followers",
+        "following_url": "https://api.github.com/users/sao-coding/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sao-coding/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/sao-coding",
+        "id": 58339015,
+        "login": "sao-coding",
+        "node_id": "MDQ6VXNlcjU4MzM5MDE1",
+        "organizations_url": "https://api.github.com/users/sao-coding/orgs",
+        "received_events_url": "https://api.github.com/users/sao-coding/received_events",
+        "repos_url": "https://api.github.com/users/sao-coding/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/sao-coding/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sao-coding/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/sao-coding",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/sao-coding/sightline/commits/410f4186979e1a219ae1ea6274b1f922073ceef3/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T18:20:00Z",
+          "email": "jeter.nice@gmail.com",
+          "name": "sao-coding"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T18:20:00Z",
+          "email": "jeter.nice@gmail.com",
+          "name": "sao-coding"
+        },
+        "message": "fix(install): configure via env vars, no scriptblock one-liners",
+        "tree": {
+          "sha": "3d5678a2e5652c38a44431c28abb9b1cb10019eb",
+          "url": "https://api.github.com/repos/sao-coding/sightline/git/trees/3d5678a2e5652c38a44431c28abb9b1cb10019eb"
+        },
+        "url": "https://api.github.com/repos/sao-coding/sightline/git/commits/410f4186979e1a219ae1ea6274b1f922073ceef3",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58339015?v=4",
+        "events_url": "https://api.github.com/users/sao-coding/events{/privacy}",
+        "followers_url": "https://api.github.com/users/sao-coding/followers",
+        "following_url": "https://api.github.com/users/sao-coding/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sao-coding/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/sao-coding",
+        "id": 58339015,
+        "login": "sao-coding",
+        "node_id": "MDQ6VXNlcjU4MzM5MDE1",
+        "organizations_url": "https://api.github.com/users/sao-coding/orgs",
+        "received_events_url": "https://api.github.com/users/sao-coding/received_events",
+        "repos_url": "https://api.github.com/users/sao-coding/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/sao-coding/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sao-coding/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/sao-coding",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/sao-coding/sightline/commit/410f4186979e1a219ae1ea6274b1f922073ceef3",
+      "node_id": "C_kwDOV5EllNoAKDQxMGY0MTg2OTc5ZTFhMjE5YWUxZWE2Mjc0YjFmOTIyMDczY2VlZjM",
+      "parents": [
+        {
+          "html_url": "https://github.com/sao-coding/sightline/commit/af909502fbedebe1dcb284e45852abfe74619275",
+          "sha": "af909502fbedebe1dcb284e45852abfe74619275",
+          "url": "https://api.github.com/repos/sao-coding/sightline/commits/af909502fbedebe1dcb284e45852abfe74619275"
+        }
+      ],
+      "sha": "410f4186979e1a219ae1ea6274b1f922073ceef3",
+      "url": "https://api.github.com/repos/sao-coding/sightline/commits/410f4186979e1a219ae1ea6274b1f922073ceef3"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58339015?v=4",
+        "events_url": "https://api.github.com/users/sao-coding/events{/privacy}",
+        "followers_url": "https://api.github.com/users/sao-coding/followers",
+        "following_url": "https://api.github.com/users/sao-coding/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sao-coding/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/sao-coding",
+        "id": 58339015,
+        "login": "sao-coding",
+        "node_id": "MDQ6VXNlcjU4MzM5MDE1",
+        "organizations_url": "https://api.github.com/users/sao-coding/orgs",
+        "received_events_url": "https://api.github.com/users/sao-coding/received_events",
+        "repos_url": "https://api.github.com/users/sao-coding/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/sao-coding/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sao-coding/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/sao-coding",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/sao-coding/sightline/commits/af909502fbedebe1dcb284e45852abfe74619275/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T18:15:32Z",
+          "email": "jeter.nice@gmail.com",
+          "name": "sao-coding"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T18:15:32Z",
+          "email": "jeter.nice@gmail.com",
+          "name": "sao-coding"
+        },
+        "message": "ci: title releases vX.Y.Z and add install notes",
+        "tree": {
+          "sha": "dec5d2db37e074a29d233854a6a0a3d176154e1f",
+          "url": "https://api.github.com/repos/sao-coding/sightline/git/trees/dec5d2db37e074a29d233854a6a0a3d176154e1f"
+        },
+        "url": "https://api.github.com/repos/sao-coding/sightline/git/commits/af909502fbedebe1dcb284e45852abfe74619275",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58339015?v=4",
+        "events_url": "https://api.github.com/users/sao-coding/events{/privacy}",
+        "followers_url": "https://api.github.com/users/sao-coding/followers",
+        "following_url": "https://api.github.com/users/sao-coding/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sao-coding/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/sao-coding",
+        "id": 58339015,
+        "login": "sao-coding",
+        "node_id": "MDQ6VXNlcjU4MzM5MDE1",
+        "organizations_url": "https://api.github.com/users/sao-coding/orgs",
+        "received_events_url": "https://api.github.com/users/sao-coding/received_events",
+        "repos_url": "https://api.github.com/users/sao-coding/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/sao-coding/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sao-coding/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/sao-coding",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/sao-coding/sightline/commit/af909502fbedebe1dcb284e45852abfe74619275",
+      "node_id": "C_kwDOV5EllNoAKGFmOTA5NTAyZmJlZGViZTFkY2IyODRlNDU4NTJhYmZlNzQ2MTkyNzU",
+      "parents": [
+        {
+          "html_url": "https://github.com/sao-coding/sightline/commit/d6b3209dd438468c611806a4c0284efc903ec244",
+          "sha": "d6b3209dd438468c611806a4c0284efc903ec244",
+          "url": "https://api.github.com/repos/sao-coding/sightline/commits/d6b3209dd438468c611806a4c0284efc903ec244"
+        }
+      ],
+      "sha": "af909502fbedebe1dcb284e45852abfe74619275",
+      "url": "https://api.github.com/repos/sao-coding/sightline/commits/af909502fbedebe1dcb284e45852abfe74619275"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58339015?v=4",
+        "events_url": "https://api.github.com/users/sao-coding/events{/privacy}",
+        "followers_url": "https://api.github.com/users/sao-coding/followers",
+        "following_url": "https://api.github.com/users/sao-coding/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sao-coding/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/sao-coding",
+        "id": 58339015,
+        "login": "sao-coding",
+        "node_id": "MDQ6VXNlcjU4MzM5MDE1",
+        "organizations_url": "https://api.github.com/users/sao-coding/orgs",
+        "received_events_url": "https://api.github.com/users/sao-coding/received_events",
+        "repos_url": "https://api.github.com/users/sao-coding/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/sao-coding/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sao-coding/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/sao-coding",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/sao-coding/sightline/commits/d6b3209dd438468c611806a4c0284efc903ec244/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T18:12:12Z",
+          "email": "jeter.nice@gmail.com",
+          "name": "sao-coding"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T18:12:12Z",
+          "email": "jeter.nice@gmail.com",
+          "name": "sao-coding"
+        },
+        "message": "fix(install): release tags are prefixed with v",
+        "tree": {
+          "sha": "0601135845046c154921e849b278d701eceb8005",
+          "url": "https://api.github.com/repos/sao-coding/sightline/git/trees/0601135845046c154921e849b278d701eceb8005"
+        },
+        "url": "https://api.github.com/repos/sao-coding/sightline/git/commits/d6b3209dd438468c611806a4c0284efc903ec244",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58339015?v=4",
+        "events_url": "https://api.github.com/users/sao-coding/events{/privacy}",
+        "followers_url": "https://api.github.com/users/sao-coding/followers",
+        "following_url": "https://api.github.com/users/sao-coding/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sao-coding/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/sao-coding",
+        "id": 58339015,
+        "login": "sao-coding",
+        "node_id": "MDQ6VXNlcjU4MzM5MDE1",
+        "organizations_url": "https://api.github.com/users/sao-coding/orgs",
+        "received_events_url": "https://api.github.com/users/sao-coding/received_events",
+        "repos_url": "https://api.github.com/users/sao-coding/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/sao-coding/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sao-coding/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/sao-coding",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/sao-coding/sightline/commit/d6b3209dd438468c611806a4c0284efc903ec244",
+      "node_id": "C_kwDOV5EllNoAKGQ2YjMyMDlkZDQzODQ2OGM2MTE4MDZhNGMwMjg0ZWZjOTAzZWMyNDQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/sao-coding/sightline/commit/91f2047c9f373093c1140e55613931e39df8b863",
+          "sha": "91f2047c9f373093c1140e55613931e39df8b863",
+          "url": "https://api.github.com/repos/sao-coding/sightline/commits/91f2047c9f373093c1140e55613931e39df8b863"
+        }
+      ],
+      "sha": "d6b3209dd438468c611806a4c0284efc903ec244",
+      "url": "https://api.github.com/repos/sao-coding/sightline/commits/d6b3209dd438468c611806a4c0284efc903ec244"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+        "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+        "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/apps/github-actions",
+        "id": 41898282,
+        "login": "github-actions[bot]",
+        "node_id": "MDM6Qm90NDE4OTgyODI=",
+        "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+        "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+        "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+        "type": "Bot",
+        "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/sao-coding/sightline/commits/91f2047c9f373093c1140e55613931e39df8b863/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T18:09:21Z",
+          "email": "41898282+github-actions[bot]@users.noreply.github.com",
+          "name": "github-actions[bot]"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T18:09:21Z",
+          "email": "41898282+github-actions[bot]@users.noreply.github.com",
+          "name": "github-actions[bot]"
+        },
+        "message": "chore: release 0.1.0",
+        "tree": {
+          "sha": "caa3bb1bf7b4b6dc924bc8a63c579f02d9ff4bde",
+          "url": "https://api.github.com/repos/sao-coding/sightline/git/trees/caa3bb1bf7b4b6dc924bc8a63c579f02d9ff4bde"
+        },
+        "url": "https://api.github.com/repos/sao-coding/sightline/git/commits/91f2047c9f373093c1140e55613931e39df8b863",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+        "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+        "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/apps/github-actions",
+        "id": 41898282,
+        "login": "github-actions[bot]",
+        "node_id": "MDM6Qm90NDE4OTgyODI=",
+        "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+        "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+        "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+        "type": "Bot",
+        "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/sao-coding/sightline/commit/91f2047c9f373093c1140e55613931e39df8b863",
+      "node_id": "C_kwDOV5EllNoAKDkxZjIwNDdjOWYzNzMwOTNjMTE0MGU1NTYxMzkzMWUzOWRmOGI4NjM",
+      "parents": [
+        {
+          "html_url": "https://github.com/sao-coding/sightline/commit/b10d3727c6d49de7efdf7f532417fdd69689aca9",
+          "sha": "b10d3727c6d49de7efdf7f532417fdd69689aca9",
+          "url": "https://api.github.com/repos/sao-coding/sightline/commits/b10d3727c6d49de7efdf7f532417fdd69689aca9"
+        }
+      ],
+      "sha": "91f2047c9f373093c1140e55613931e39df8b863",
+      "url": "https://api.github.com/repos/sao-coding/sightline/commits/91f2047c9f373093c1140e55613931e39df8b863"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58339015?v=4",
+        "events_url": "https://api.github.com/users/sao-coding/events{/privacy}",
+        "followers_url": "https://api.github.com/users/sao-coding/followers",
+        "following_url": "https://api.github.com/users/sao-coding/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sao-coding/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/sao-coding",
+        "id": 58339015,
+        "login": "sao-coding",
+        "node_id": "MDQ6VXNlcjU4MzM5MDE1",
+        "organizations_url": "https://api.github.com/users/sao-coding/orgs",
+        "received_events_url": "https://api.github.com/users/sao-coding/received_events",
+        "repos_url": "https://api.github.com/users/sao-coding/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/sao-coding/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sao-coding/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/sao-coding",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/sao-coding/sightline/commits/b10d3727c6d49de7efdf7f532417fdd69689aca9/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T18:08:42Z",
+          "email": "jeter.nice@gmail.com",
+          "name": "sao-coding"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T18:08:42Z",
+          "email": "jeter.nice@gmail.com",
+          "name": "sao-coding"
+        },
+        "message": "ci: fix release version bump and cargo update",
+        "tree": {
+          "sha": "e520069f086cefe6507e0986243d30c161976b1f",
+          "url": "https://api.github.com/repos/sao-coding/sightline/git/trees/e520069f086cefe6507e0986243d30c161976b1f"
+        },
+        "url": "https://api.github.com/repos/sao-coding/sightline/git/commits/b10d3727c6d49de7efdf7f532417fdd69689aca9",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58339015?v=4",
+        "events_url": "https://api.github.com/users/sao-coding/events{/privacy}",
+        "followers_url": "https://api.github.com/users/sao-coding/followers",
+        "following_url": "https://api.github.com/users/sao-coding/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sao-coding/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/sao-coding",
+        "id": 58339015,
+        "login": "sao-coding",
+        "node_id": "MDQ6VXNlcjU4MzM5MDE1",
+        "organizations_url": "https://api.github.com/users/sao-coding/orgs",
+        "received_events_url": "https://api.github.com/users/sao-coding/received_events",
+        "repos_url": "https://api.github.com/users/sao-coding/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/sao-coding/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sao-coding/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/sao-coding",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/sao-coding/sightline/commit/b10d3727c6d49de7efdf7f532417fdd69689aca9",
+      "node_id": "C_kwDOV5EllNoAKGIxMGQzNzI3YzZkNDlkZTdlZmRmN2Y1MzI0MTdmZGQ2OTY4OWFjYTk",
+      "parents": [
+        {
+          "html_url": "https://github.com/sao-coding/sightline/commit/e055983398f9b7279880dd5294fe6793666ca226",
+          "sha": "e055983398f9b7279880dd5294fe6793666ca226",
+          "url": "https://api.github.com/repos/sao-coding/sightline/commits/e055983398f9b7279880dd5294fe6793666ca226"
+        }
+      ],
+      "sha": "b10d3727c6d49de7efdf7f532417fdd69689aca9",
+      "url": "https://api.github.com/repos/sao-coding/sightline/commits/b10d3727c6d49de7efdf7f532417fdd69689aca9"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58339015?v=4",
+        "events_url": "https://api.github.com/users/sao-coding/events{/privacy}",
+        "followers_url": "https://api.github.com/users/sao-coding/followers",
+        "following_url": "https://api.github.com/users/sao-coding/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sao-coding/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/sao-coding",
+        "id": 58339015,
+        "login": "sao-coding",
+        "node_id": "MDQ6VXNlcjU4MzM5MDE1",
+        "organizations_url": "https://api.github.com/users/sao-coding/orgs",
+        "received_events_url": "https://api.github.com/users/sao-coding/received_events",
+        "repos_url": "https://api.github.com/users/sao-coding/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/sao-coding/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sao-coding/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/sao-coding",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/sao-coding/sightline/commits/e055983398f9b7279880dd5294fe6793666ca226/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T18:07:50Z",
+          "email": "jeter.nice@gmail.com",
+          "name": "sao-coding"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T18:07:50Z",
+          "email": "jeter.nice@gmail.com",
+          "name": "sao-coding"
+        },
+        "message": "ci: install knope from release binary on Windows runner",
+        "tree": {
+          "sha": "a8e7b34fc4b359dc46fac5b81a7ca019a5035e0b",
+          "url": "https://api.github.com/repos/sao-coding/sightline/git/trees/a8e7b34fc4b359dc46fac5b81a7ca019a5035e0b"
+        },
+        "url": "https://api.github.com/repos/sao-coding/sightline/git/commits/e055983398f9b7279880dd5294fe6793666ca226",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58339015?v=4",
+        "events_url": "https://api.github.com/users/sao-coding/events{/privacy}",
+        "followers_url": "https://api.github.com/users/sao-coding/followers",
+        "following_url": "https://api.github.com/users/sao-coding/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sao-coding/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/sao-coding",
+        "id": 58339015,
+        "login": "sao-coding",
+        "node_id": "MDQ6VXNlcjU4MzM5MDE1",
+        "organizations_url": "https://api.github.com/users/sao-coding/orgs",
+        "received_events_url": "https://api.github.com/users/sao-coding/received_events",
+        "repos_url": "https://api.github.com/users/sao-coding/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/sao-coding/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sao-coding/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/sao-coding",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/sao-coding/sightline/commit/e055983398f9b7279880dd5294fe6793666ca226",
+      "node_id": "C_kwDOV5EllNoAKGUwNTU5ODMzOThmOWI3Mjc5ODgwZGQ1Mjk0ZmU2NzkzNjY2Y2EyMjY",
+      "parents": [
+        {
+          "html_url": "https://github.com/sao-coding/sightline/commit/2dc25b66ba5f4c6967c135c1fef227f2abafe322",
+          "sha": "2dc25b66ba5f4c6967c135c1fef227f2abafe322",
+          "url": "https://api.github.com/repos/sao-coding/sightline/commits/2dc25b66ba5f4c6967c135c1fef227f2abafe322"
+        }
+      ],
+      "sha": "e055983398f9b7279880dd5294fe6793666ca226",
+      "url": "https://api.github.com/repos/sao-coding/sightline/commits/e055983398f9b7279880dd5294fe6793666ca226"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58339015?v=4",
+        "events_url": "https://api.github.com/users/sao-coding/events{/privacy}",
+        "followers_url": "https://api.github.com/users/sao-coding/followers",
+        "following_url": "https://api.github.com/users/sao-coding/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sao-coding/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/sao-coding",
+        "id": 58339015,
+        "login": "sao-coding",
+        "node_id": "MDQ6VXNlcjU4MzM5MDE1",
+        "organizations_url": "https://api.github.com/users/sao-coding/orgs",
+        "received_events_url": "https://api.github.com/users/sao-coding/received_events",
+        "repos_url": "https://api.github.com/users/sao-coding/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/sao-coding/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sao-coding/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/sao-coding",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/sao-coding/sightline/commits/2dc25b66ba5f4c6967c135c1fef227f2abafe322/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T18:05:12Z",
+          "email": "jeter.nice@gmail.com",
+          "name": "sao-coding"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T18:05:12Z",
+          "email": "jeter.nice@gmail.com",
+          "name": "sao-coding"
+        },
+        "message": "feat: initial project setup",
+        "tree": {
+          "sha": "941a2a3a72e3f975a69ef874770b2b483571fece",
+          "url": "https://api.github.com/repos/sao-coding/sightline/git/trees/941a2a3a72e3f975a69ef874770b2b483571fece"
+        },
+        "url": "https://api.github.com/repos/sao-coding/sightline/git/commits/2dc25b66ba5f4c6967c135c1fef227f2abafe322",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58339015?v=4",
+        "events_url": "https://api.github.com/users/sao-coding/events{/privacy}",
+        "followers_url": "https://api.github.com/users/sao-coding/followers",
+        "following_url": "https://api.github.com/users/sao-coding/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sao-coding/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/sao-coding",
+        "id": 58339015,
+        "login": "sao-coding",
+        "node_id": "MDQ6VXNlcjU4MzM5MDE1",
+        "organizations_url": "https://api.github.com/users/sao-coding/orgs",
+        "received_events_url": "https://api.github.com/users/sao-coding/received_events",
+        "repos_url": "https://api.github.com/users/sao-coding/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/sao-coding/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sao-coding/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/sao-coding",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/sao-coding/sightline/commit/2dc25b66ba5f4c6967c135c1fef227f2abafe322",
+      "node_id": "C_kwDOV5EllNoAKDJkYzI1YjY2YmE1ZjRjNjk2N2MxMzVjMWZlZjIyN2YyYWJhZmUzMjI",
+      "parents": [],
+      "sha": "2dc25b66ba5f4c6967c135c1fef227f2abafe322",
+      "url": "https://api.github.com/repos/sao-coding/sightline/commits/2dc25b66ba5f4c6967c135c1fef227f2abafe322"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

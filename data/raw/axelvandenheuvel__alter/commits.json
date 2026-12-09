@@ -1,0 +1,498 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/112589455?v=4",
+        "events_url": "https://api.github.com/users/AxelVandenHeuvel/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AxelVandenHeuvel/followers",
+        "following_url": "https://api.github.com/users/AxelVandenHeuvel/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AxelVandenHeuvel/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AxelVandenHeuvel",
+        "id": 112589455,
+        "login": "AxelVandenHeuvel",
+        "node_id": "U_kgDOBrX6jw",
+        "organizations_url": "https://api.github.com/users/AxelVandenHeuvel/orgs",
+        "received_events_url": "https://api.github.com/users/AxelVandenHeuvel/received_events",
+        "repos_url": "https://api.github.com/users/AxelVandenHeuvel/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AxelVandenHeuvel/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AxelVandenHeuvel/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AxelVandenHeuvel",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/AxelVandenHeuvel/alter/commits/b0e31b52d85b3eb63a08e11dc2dd77c99c59be44/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-07T19:10:05Z",
+          "email": "112589455+AxelVandenHeuvel@users.noreply.github.com",
+          "name": "Axel Vandenheuvel"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-07T19:10:05Z",
+          "email": "112589455+AxelVandenHeuvel@users.noreply.github.com",
+          "name": "Axel Vandenheuvel"
+        },
+        "message": "Rules for every site: on a kind of page, a built-in action\n\nSettings has a rule builder, \"On [kind of page], [action]\", with no key and no\nrequest to Claude. Kinds: every page, articles, recipes, product pages, video\npages, search results, and forums, recognized from the data pages declare and\na few signs on the page. Actions: dark mode (skipped on sites that are dark\nalready), the reader and recipe views, larger text, reduced motion, stopping\nautoplay, and hiding comments or pop-ups. A change saved on a site wins over\nthe rules, and each rule can be turned off on one site from the panel there.\n\nRules need access to every site; while one is on, the page agent runs\neverywhere, but Alter keeps no data from sites it wasn't given one by one.\nOpen tabs pick rules up without a reload.\n\nThe recipe view opens as soon as a page's recipe data arrives, usually before\nthe page shows, and a note says the reader view is on its way while an\narticle loads.\n\nAlso fixed: the CSS safety check rejected scroll-behavior and\noverscroll-behavior, and the page background was read as white on dark pages\nshorter than the window.",
+        "tree": {
+          "sha": "1187113c40a81d3793852c1298682c8c5bff414b",
+          "url": "https://api.github.com/repos/AxelVandenHeuvel/alter/git/trees/1187113c40a81d3793852c1298682c8c5bff414b"
+        },
+        "url": "https://api.github.com/repos/AxelVandenHeuvel/alter/git/commits/b0e31b52d85b3eb63a08e11dc2dd77c99c59be44",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/112589455?v=4",
+        "events_url": "https://api.github.com/users/AxelVandenHeuvel/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AxelVandenHeuvel/followers",
+        "following_url": "https://api.github.com/users/AxelVandenHeuvel/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AxelVandenHeuvel/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AxelVandenHeuvel",
+        "id": 112589455,
+        "login": "AxelVandenHeuvel",
+        "node_id": "U_kgDOBrX6jw",
+        "organizations_url": "https://api.github.com/users/AxelVandenHeuvel/orgs",
+        "received_events_url": "https://api.github.com/users/AxelVandenHeuvel/received_events",
+        "repos_url": "https://api.github.com/users/AxelVandenHeuvel/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AxelVandenHeuvel/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AxelVandenHeuvel/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AxelVandenHeuvel",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/AxelVandenHeuvel/alter/commit/b0e31b52d85b3eb63a08e11dc2dd77c99c59be44",
+      "node_id": "C_kwDOV1sYDtoAKGIwZTMxYjUyZDg1YjNlYjYzYTA4ZTExZGMyZGQ3N2M5OWM1OWJlNDQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/AxelVandenHeuvel/alter/commit/df9f919c0e46e8a219279c65180bf5d81d53223c",
+          "sha": "df9f919c0e46e8a219279c65180bf5d81d53223c",
+          "url": "https://api.github.com/repos/AxelVandenHeuvel/alter/commits/df9f919c0e46e8a219279c65180bf5d81d53223c"
+        }
+      ],
+      "sha": "b0e31b52d85b3eb63a08e11dc2dd77c99c59be44",
+      "url": "https://api.github.com/repos/AxelVandenHeuvel/alter/commits/b0e31b52d85b3eb63a08e11dc2dd77c99c59be44"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/112589455?v=4",
+        "events_url": "https://api.github.com/users/AxelVandenHeuvel/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AxelVandenHeuvel/followers",
+        "following_url": "https://api.github.com/users/AxelVandenHeuvel/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AxelVandenHeuvel/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AxelVandenHeuvel",
+        "id": 112589455,
+        "login": "AxelVandenHeuvel",
+        "node_id": "U_kgDOBrX6jw",
+        "organizations_url": "https://api.github.com/users/AxelVandenHeuvel/orgs",
+        "received_events_url": "https://api.github.com/users/AxelVandenHeuvel/received_events",
+        "repos_url": "https://api.github.com/users/AxelVandenHeuvel/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AxelVandenHeuvel/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AxelVandenHeuvel/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AxelVandenHeuvel",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/AxelVandenHeuvel/alter/commits/df9f919c0e46e8a219279c65180bf5d81d53223c/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-05T22:05:16Z",
+          "email": "112589455+AxelVandenHeuvel@users.noreply.github.com",
+          "name": "Axel Vandenheuvel"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-05T22:05:16Z",
+          "email": "112589455+AxelVandenHeuvel@users.noreply.github.com",
+          "name": "Axel Vandenheuvel"
+        },
+        "message": "Presets for X: ads, trends and news, Who to follow, Grok, and Premium\n\n- Five ready-made changes for x.com (and twitter.com), checked on the live\n  site. X translates its labels, so they hook into its test ids, links, and\n  the Grok icon instead.\n- An e2e fixture shaped like X's home page, and unit tests for its hosts.\n- X needs a sign-in to show its timeline, so its presets are checked by hand\n  before a release. Reddit waits: it blocks automated browsers.",
+        "tree": {
+          "sha": "6e5cc0b83715beaf9a08d56a18b027afbecda148",
+          "url": "https://api.github.com/repos/AxelVandenHeuvel/alter/git/trees/6e5cc0b83715beaf9a08d56a18b027afbecda148"
+        },
+        "url": "https://api.github.com/repos/AxelVandenHeuvel/alter/git/commits/df9f919c0e46e8a219279c65180bf5d81d53223c",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/112589455?v=4",
+        "events_url": "https://api.github.com/users/AxelVandenHeuvel/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AxelVandenHeuvel/followers",
+        "following_url": "https://api.github.com/users/AxelVandenHeuvel/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AxelVandenHeuvel/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AxelVandenHeuvel",
+        "id": 112589455,
+        "login": "AxelVandenHeuvel",
+        "node_id": "U_kgDOBrX6jw",
+        "organizations_url": "https://api.github.com/users/AxelVandenHeuvel/orgs",
+        "received_events_url": "https://api.github.com/users/AxelVandenHeuvel/received_events",
+        "repos_url": "https://api.github.com/users/AxelVandenHeuvel/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AxelVandenHeuvel/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AxelVandenHeuvel/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AxelVandenHeuvel",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/AxelVandenHeuvel/alter/commit/df9f919c0e46e8a219279c65180bf5d81d53223c",
+      "node_id": "C_kwDOV1sYDtoAKGRmOWY5MTljMGU0NmU4YTIxOTI3OWM2NTE4MGJmNWQ4MWQ1MzIyM2M",
+      "parents": [
+        {
+          "html_url": "https://github.com/AxelVandenHeuvel/alter/commit/61a127bb9620450dab70b5c8fdc02d015b1b35f0",
+          "sha": "61a127bb9620450dab70b5c8fdc02d015b1b35f0",
+          "url": "https://api.github.com/repos/AxelVandenHeuvel/alter/commits/61a127bb9620450dab70b5c8fdc02d015b1b35f0"
+        }
+      ],
+      "sha": "df9f919c0e46e8a219279c65180bf5d81d53223c",
+      "url": "https://api.github.com/repos/AxelVandenHeuvel/alter/commits/df9f919c0e46e8a219279c65180bf5d81d53223c"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/112589455?v=4",
+        "events_url": "https://api.github.com/users/AxelVandenHeuvel/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AxelVandenHeuvel/followers",
+        "following_url": "https://api.github.com/users/AxelVandenHeuvel/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AxelVandenHeuvel/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AxelVandenHeuvel",
+        "id": 112589455,
+        "login": "AxelVandenHeuvel",
+        "node_id": "U_kgDOBrX6jw",
+        "organizations_url": "https://api.github.com/users/AxelVandenHeuvel/orgs",
+        "received_events_url": "https://api.github.com/users/AxelVandenHeuvel/received_events",
+        "repos_url": "https://api.github.com/users/AxelVandenHeuvel/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AxelVandenHeuvel/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AxelVandenHeuvel/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AxelVandenHeuvel",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/AxelVandenHeuvel/alter/commits/61a127bb9620450dab70b5c8fdc02d015b1b35f0/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-05T21:47:31Z",
+          "email": "112589455+AxelVandenHeuvel@users.noreply.github.com",
+          "name": "Axel Vandenheuvel"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-05T21:47:31Z",
+          "email": "112589455+AxelVandenHeuvel@users.noreply.github.com",
+          "name": "Axel Vandenheuvel"
+        },
+        "message": "Presets: ready-made changes for YouTube and Google, usable without a key\n\n- Ready-made changes are saved as ordinary changes that remember which\n  preset they came from. A new release refreshes saved copies when a preset's\n  version goes up; revising one through chat makes it your own.\n- YouTube: hide Shorts, the home feed, related videos, end screens, and\n  comments. Google: hide AI Overviews (and AI Mode) and People also ask.\n- Without a key, the panel offers the site's presets plus a built-in Dark\n  mode, Reader view, or Recipe view that fits the page, with the key form\n  in a \"Describe your own changes\" card.\n- The page-specific suggestions under the defaults are gone.\n- npm run check:presets checks the selectors against the real sites.",
+        "tree": {
+          "sha": "5cc49274661a0a49002946a419e4e3a2b91ebfee",
+          "url": "https://api.github.com/repos/AxelVandenHeuvel/alter/git/trees/5cc49274661a0a49002946a419e4e3a2b91ebfee"
+        },
+        "url": "https://api.github.com/repos/AxelVandenHeuvel/alter/git/commits/61a127bb9620450dab70b5c8fdc02d015b1b35f0",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/112589455?v=4",
+        "events_url": "https://api.github.com/users/AxelVandenHeuvel/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AxelVandenHeuvel/followers",
+        "following_url": "https://api.github.com/users/AxelVandenHeuvel/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AxelVandenHeuvel/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AxelVandenHeuvel",
+        "id": 112589455,
+        "login": "AxelVandenHeuvel",
+        "node_id": "U_kgDOBrX6jw",
+        "organizations_url": "https://api.github.com/users/AxelVandenHeuvel/orgs",
+        "received_events_url": "https://api.github.com/users/AxelVandenHeuvel/received_events",
+        "repos_url": "https://api.github.com/users/AxelVandenHeuvel/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AxelVandenHeuvel/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AxelVandenHeuvel/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AxelVandenHeuvel",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/AxelVandenHeuvel/alter/commit/61a127bb9620450dab70b5c8fdc02d015b1b35f0",
+      "node_id": "C_kwDOV1sYDtoAKDYxYTEyN2JiOTYyMDQ1MGRhYjcwYjVjOGZkYzAyZDAxNWIxYjM1ZjA",
+      "parents": [
+        {
+          "html_url": "https://github.com/AxelVandenHeuvel/alter/commit/b553d0ffa6bd0de951961f91ce58cbd5bb7bc0b5",
+          "sha": "b553d0ffa6bd0de951961f91ce58cbd5bb7bc0b5",
+          "url": "https://api.github.com/repos/AxelVandenHeuvel/alter/commits/b553d0ffa6bd0de951961f91ce58cbd5bb7bc0b5"
+        }
+      ],
+      "sha": "61a127bb9620450dab70b5c8fdc02d015b1b35f0",
+      "url": "https://api.github.com/repos/AxelVandenHeuvel/alter/commits/61a127bb9620450dab70b5c8fdc02d015b1b35f0"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/112589455?v=4",
+        "events_url": "https://api.github.com/users/AxelVandenHeuvel/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AxelVandenHeuvel/followers",
+        "following_url": "https://api.github.com/users/AxelVandenHeuvel/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AxelVandenHeuvel/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AxelVandenHeuvel",
+        "id": 112589455,
+        "login": "AxelVandenHeuvel",
+        "node_id": "U_kgDOBrX6jw",
+        "organizations_url": "https://api.github.com/users/AxelVandenHeuvel/orgs",
+        "received_events_url": "https://api.github.com/users/AxelVandenHeuvel/received_events",
+        "repos_url": "https://api.github.com/users/AxelVandenHeuvel/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AxelVandenHeuvel/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AxelVandenHeuvel/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AxelVandenHeuvel",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/AxelVandenHeuvel/alter/commits/b553d0ffa6bd0de951961f91ce58cbd5bb7bc0b5/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-04T23:17:43Z",
+          "email": "112589455+AxelVandenHeuvel@users.noreply.github.com",
+          "name": "Axel Vandenheuvel"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-04T23:17:43Z",
+          "email": "112589455+AxelVandenHeuvel@users.noreply.github.com",
+          "name": "Axel Vandenheuvel"
+        },
+        "message": "Roadmap: ideas to set Alter apart, and what we learned about local models",
+        "tree": {
+          "sha": "e645a0cbaa7e10eca5f5dd45a6984a5cafd931d7",
+          "url": "https://api.github.com/repos/AxelVandenHeuvel/alter/git/trees/e645a0cbaa7e10eca5f5dd45a6984a5cafd931d7"
+        },
+        "url": "https://api.github.com/repos/AxelVandenHeuvel/alter/git/commits/b553d0ffa6bd0de951961f91ce58cbd5bb7bc0b5",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/112589455?v=4",
+        "events_url": "https://api.github.com/users/AxelVandenHeuvel/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AxelVandenHeuvel/followers",
+        "following_url": "https://api.github.com/users/AxelVandenHeuvel/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AxelVandenHeuvel/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AxelVandenHeuvel",
+        "id": 112589455,
+        "login": "AxelVandenHeuvel",
+        "node_id": "U_kgDOBrX6jw",
+        "organizations_url": "https://api.github.com/users/AxelVandenHeuvel/orgs",
+        "received_events_url": "https://api.github.com/users/AxelVandenHeuvel/received_events",
+        "repos_url": "https://api.github.com/users/AxelVandenHeuvel/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AxelVandenHeuvel/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AxelVandenHeuvel/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AxelVandenHeuvel",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/AxelVandenHeuvel/alter/commit/b553d0ffa6bd0de951961f91ce58cbd5bb7bc0b5",
+      "node_id": "C_kwDOV1sYDtoAKGI1NTNkMGZmYTZiZDBkZTk1MTk2MWY5MWNlNThjYmQ1YmI3YmMwYjU",
+      "parents": [
+        {
+          "html_url": "https://github.com/AxelVandenHeuvel/alter/commit/42a28154601719ea49cc6ff2380a3373714b510a",
+          "sha": "42a28154601719ea49cc6ff2380a3373714b510a",
+          "url": "https://api.github.com/repos/AxelVandenHeuvel/alter/commits/42a28154601719ea49cc6ff2380a3373714b510a"
+        }
+      ],
+      "sha": "b553d0ffa6bd0de951961f91ce58cbd5bb7bc0b5",
+      "url": "https://api.github.com/repos/AxelVandenHeuvel/alter/commits/b553d0ffa6bd0de951961f91ce58cbd5bb7bc0b5"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/112589455?v=4",
+        "events_url": "https://api.github.com/users/AxelVandenHeuvel/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AxelVandenHeuvel/followers",
+        "following_url": "https://api.github.com/users/AxelVandenHeuvel/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AxelVandenHeuvel/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AxelVandenHeuvel",
+        "id": 112589455,
+        "login": "AxelVandenHeuvel",
+        "node_id": "U_kgDOBrX6jw",
+        "organizations_url": "https://api.github.com/users/AxelVandenHeuvel/orgs",
+        "received_events_url": "https://api.github.com/users/AxelVandenHeuvel/received_events",
+        "repos_url": "https://api.github.com/users/AxelVandenHeuvel/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AxelVandenHeuvel/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AxelVandenHeuvel/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AxelVandenHeuvel",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/AxelVandenHeuvel/alter/commits/42a28154601719ea49cc6ff2380a3373714b510a/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-04T23:17:43Z",
+          "email": "112589455+AxelVandenHeuvel@users.noreply.github.com",
+          "name": "Axel Vandenheuvel"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-04T23:17:43Z",
+          "email": "112589455+AxelVandenHeuvel@users.noreply.github.com",
+          "name": "Axel Vandenheuvel"
+        },
+        "message": "Defaults: your own requests for every site, Haiku as the default model\n\n- Defaults: a list of requests you make on many sites, preloaded with four\n  removable starters. They sit at the top of the empty state, stay a click\n  away as chips above the message box during a conversation, and are edited\n  in Settings. Page-specific suggestions now sit under them as \"For this page\".\n- Haiku 5.5 is the default model and Opus is no longer offered; a stored\n  Opus choice falls back to Haiku. Sonnet's hint says it costs up to 20x.\n- Sonnet 5.5's cache-read price is $0.10 per million tokens, not $0.20.",
+        "tree": {
+          "sha": "113e6fe38a381b94fb61b0c978e06858567ecc31",
+          "url": "https://api.github.com/repos/AxelVandenHeuvel/alter/git/trees/113e6fe38a381b94fb61b0c978e06858567ecc31"
+        },
+        "url": "https://api.github.com/repos/AxelVandenHeuvel/alter/git/commits/42a28154601719ea49cc6ff2380a3373714b510a",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/112589455?v=4",
+        "events_url": "https://api.github.com/users/AxelVandenHeuvel/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AxelVandenHeuvel/followers",
+        "following_url": "https://api.github.com/users/AxelVandenHeuvel/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AxelVandenHeuvel/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AxelVandenHeuvel",
+        "id": 112589455,
+        "login": "AxelVandenHeuvel",
+        "node_id": "U_kgDOBrX6jw",
+        "organizations_url": "https://api.github.com/users/AxelVandenHeuvel/orgs",
+        "received_events_url": "https://api.github.com/users/AxelVandenHeuvel/received_events",
+        "repos_url": "https://api.github.com/users/AxelVandenHeuvel/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AxelVandenHeuvel/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AxelVandenHeuvel/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AxelVandenHeuvel",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/AxelVandenHeuvel/alter/commit/42a28154601719ea49cc6ff2380a3373714b510a",
+      "node_id": "C_kwDOV1sYDtoAKDQyYTI4MTU0NjAxNzE5ZWE0OWNjNmZmMjM4MGEzMzczNzE0YjUxMGE",
+      "parents": [
+        {
+          "html_url": "https://github.com/AxelVandenHeuvel/alter/commit/3a7559e46487ee275d5b42a4d58cf2eb3ead9097",
+          "sha": "3a7559e46487ee275d5b42a4d58cf2eb3ead9097",
+          "url": "https://api.github.com/repos/AxelVandenHeuvel/alter/commits/3a7559e46487ee275d5b42a4d58cf2eb3ead9097"
+        }
+      ],
+      "sha": "42a28154601719ea49cc6ff2380a3373714b510a",
+      "url": "https://api.github.com/repos/AxelVandenHeuvel/alter/commits/42a28154601719ea49cc6ff2380a3373714b510a"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/112589455?v=4",
+        "events_url": "https://api.github.com/users/AxelVandenHeuvel/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AxelVandenHeuvel/followers",
+        "following_url": "https://api.github.com/users/AxelVandenHeuvel/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AxelVandenHeuvel/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AxelVandenHeuvel",
+        "id": 112589455,
+        "login": "AxelVandenHeuvel",
+        "node_id": "U_kgDOBrX6jw",
+        "organizations_url": "https://api.github.com/users/AxelVandenHeuvel/orgs",
+        "received_events_url": "https://api.github.com/users/AxelVandenHeuvel/received_events",
+        "repos_url": "https://api.github.com/users/AxelVandenHeuvel/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AxelVandenHeuvel/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AxelVandenHeuvel/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AxelVandenHeuvel",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/AxelVandenHeuvel/alter/commits/3a7559e46487ee275d5b42a4d58cf2eb3ead9097/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-03T19:29:49Z",
+          "email": "112589455+AxelVandenHeuvel@users.noreply.github.com",
+          "name": "Axel Vandenheuvel"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-03T19:29:49Z",
+          "email": "112589455+AxelVandenHeuvel@users.noreply.github.com",
+          "name": "Axel Vandenheuvel"
+        },
+        "message": "Unit tests: give the stripped iframe inline content so happy-dom doesn't log a load error",
+        "tree": {
+          "sha": "6bb7800cbcc9de016ab2498e0b8f7e7ceeaf2a62",
+          "url": "https://api.github.com/repos/AxelVandenHeuvel/alter/git/trees/6bb7800cbcc9de016ab2498e0b8f7e7ceeaf2a62"
+        },
+        "url": "https://api.github.com/repos/AxelVandenHeuvel/alter/git/commits/3a7559e46487ee275d5b42a4d58cf2eb3ead9097",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/112589455?v=4",
+        "events_url": "https://api.github.com/users/AxelVandenHeuvel/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AxelVandenHeuvel/followers",
+        "following_url": "https://api.github.com/users/AxelVandenHeuvel/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AxelVandenHeuvel/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AxelVandenHeuvel",
+        "id": 112589455,
+        "login": "AxelVandenHeuvel",
+        "node_id": "U_kgDOBrX6jw",
+        "organizations_url": "https://api.github.com/users/AxelVandenHeuvel/orgs",
+        "received_events_url": "https://api.github.com/users/AxelVandenHeuvel/received_events",
+        "repos_url": "https://api.github.com/users/AxelVandenHeuvel/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AxelVandenHeuvel/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AxelVandenHeuvel/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AxelVandenHeuvel",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/AxelVandenHeuvel/alter/commit/3a7559e46487ee275d5b42a4d58cf2eb3ead9097",
+      "node_id": "C_kwDOV1sYDtoAKDNhNzU1OWU0NjQ4N2VlMjc1ZDViNDJhNGQ1OGNmMmViM2VhZDkwOTc",
+      "parents": [
+        {
+          "html_url": "https://github.com/AxelVandenHeuvel/alter/commit/18e0006c963b4d50a1a5825fc071e2d1a02096c6",
+          "sha": "18e0006c963b4d50a1a5825fc071e2d1a02096c6",
+          "url": "https://api.github.com/repos/AxelVandenHeuvel/alter/commits/18e0006c963b4d50a1a5825fc071e2d1a02096c6"
+        }
+      ],
+      "sha": "3a7559e46487ee275d5b42a4d58cf2eb3ead9097",
+      "url": "https://api.github.com/repos/AxelVandenHeuvel/alter/commits/3a7559e46487ee275d5b42a4d58cf2eb3ead9097"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

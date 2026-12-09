@@ -1,0 +1,87 @@
+{
+  "body": [
+    {
+      "active_lock_reason": null,
+      "assignee": null,
+      "assignees": [],
+      "author_association": "NONE",
+      "body": "Nice project.  I needed to be able to boot from uboot on SPI ROM and from an NVME partition.  The following patch solved it for me.\nIt's from DeepSeek, and got me how it works, but I thought I'd share in case you are interested.\n```\ndiff --git a/src/rk3588-stubs.c b/src/rk3588-stubs.c\nindex b0a8098..524c407 100644\n--- a/src/rk3588-stubs.c\n+++ b/src/rk3588-stubs.c\n@@ -2201,8 +2201,9 @@ void rk3588_create_stub_regions(MemoryRegion *sysmem, DeviceState *gic)\n     for (int i = 0; i < ARRAY_SIZE(rk_stub_blocks); i++) {\n         const RkStubBlock *b = &rk_stub_blocks[i];\n \n-        if (rk3588_real_bootrom_mode && b->base == 0xfe2b0000) {\n-            continue; /* BootROM mode uses the actual SFC address. */\n+        if ((rk3588_real_bootrom_mode || rk3588_boot_from_mtd) &&\n+            b->base == 0xfe2b0000) {\n+            continue; /* Real ROM / SPI boot uses the actual SFC model. */\n         }\n         MemoryRegion *mr = g_new(MemoryRegion, 1);\n         RkStub *s = g_new0(RkStub, 1);\ndiff --git a/src/rk3588-stubs.h b/src/rk3588-stubs.h\nindex 7de7235..14d623f 100644\n--- a/src/rk3588-stubs.h\n+++ b/src/rk3588-stubs.h\n@@ -20,6 +20,9 @@ extern bool rk3588_atf_mode;\n extern bool rk3588_pmusram_remapped;\n /* Enable the experimental BootROM's virtual secure OTP. */\n extern bool rk3588_real_bootrom_mode;\n+/* Bootrom-lite idbloader came from -drive if=mtd: the SFC model owns\n+   0xfe2b0000, so skip the storage stub there (same as real-bootrom mode). */\n+extern bool rk3588_boot_from_mtd;\n /* Experimental VDEC0 power-domain and restricted decoder behavior. */\n extern bool rk3588_vdec0_power;\n \ndiff --git a/src/rk3588-vdec.c b/src/rk3588-vdec.c\nindex c659946..1391792 100644\n--- a/src/rk3588-vdec.c\n+++ b/src/rk3588-vdec.c\n@@ -473,8 +473,9 @@ static void rk_vdec_init(Object *obj)\n \n static void rk_vdec_finalize(Object *obj)\n {\n-    RkVdecState *s = RK3588_VDEC(obj);\n #if RK_VDEC_HAVE_AV_HEADERS\n+    RkVdecState *s = RK3588_VDEC(obj);\n+\n     rk_vdec_session_clear(s);\n #endif\n }\ndiff --git a/src/rk3588.c b/src/rk3588.c\nindex a429b99..c15f408 100644\n--- a/src/rk3588.c\n+++ b/src/rk3588.c\n@@ -282,11 +282,16 @@ static hwaddr rk3588_atf_fdt;   /* 0 = no -dtb was given */\n  * through the controller.  Returns true if the card holds a v2 header.\n  */\n static uint8_t *rk3588_v2_ddr_buf, *rk3588_v2_os_buf;\n+/* Set when the bootrom-lite idbloader came from the SPI flash (if=mtd). */\n+bool rk3588_boot_from_mtd;\n \n-static void rk3588_parse_v2_from_sd(void)\n+/* BROM boot-source identifier, written by the real ROM before the SPL. */\n+#define RK3588_BROM_BOOTSOURCE_ADDR  (RK3588_SRAM_BASE + 0x10)\n+#define RK3588_BROM_BOOTSOURCE_SPINOR 3\n+\n+static void rk3588_parse_v2_from_blk(BlockBackend *blk, const char *what,\n+                                     bool mtd)\n {\n-    DriveInfo *di = drive_get(IF_SD, 0, 0);\n-    BlockBackend *blk = di ? blk_by_legacy_dinfo(di) : NULL;\n     struct RkV2Header hdr;\n     int64_t cap;\n     uint64_t ddr_end, os_end;\n@@ -299,7 +304,7 @@ static void rk3588_parse_v2_from_sd(void)\n         return;\n     }\n     if (hdr.signature != RK3588_V2_MAGIC || hdr.n_images != 2) {\n-        return; /* no idbloader on the card: plain boot */\n+        return; /* no idbloader there: plain boot */\n     }\n \n     rk3588_v2_ddr_off = RK3588_V2_HEADER_OFF + (hwaddr)hdr.images[0].offset * 512;\n@@ -313,7 +318,7 @@ static void rk3588_parse_v2_from_sd(void)\n         rk3588_v2_ddr_len > RK3588_SRAM_SIZE - 0x1000 ||\n         os_end > cap || ddr_end > cap ||\n         rk3588_v2_os_len > RK3588_RAM_BELOW_DEVICES) {\n-        error_report(\"rk3588: malformed idbloader on SD card\");\n+        error_report(\"rk3588: malformed idbloader on %s\", what);\n         exit(1);\n     }\n \n@@ -323,21 +328,45 @@ static void rk3588_parse_v2_from_sd(void)\n                   rk3588_v2_ddr_buf, 0) < 0 ||\n         blk_pread(blk, rk3588_v2_os_off, rk3588_v2_os_len,\n                   rk3588_v2_os_buf, 0) < 0) {\n-        error_report(\"rk3588: could not read idbloader from SD card\");\n+        error_report(\"rk3588: could not read idbloader from %s\", what);\n         exit(1);\n     }\n \n-    error_report(\"rk3588: v2 idbloader on SD: tpl@%lx+%lx spl@%lx+%lx\",\n+    error_report(\"rk3588: v2 idbloader on %s: tpl@%lx+%lx spl@%lx+%lx\",\n+                 what,\n                  (unsigned long)rk3588_v2_ddr_off,\n                  (unsigned long)rk3588_v2_ddr_len,\n                  (unsigned long)rk3588_v2_os_off,\n                  (unsigned long)rk3588_v2_os_len);\n     rk3588_bootrom_lite = true;\n+    rk3588_boot_from_mtd = mtd;\n     if (!rk3588_bl33_explicit) {\n         rk3588_bl33_base = RK3588_SD_BL33_BASE;\n     }\n }\n \n+static void rk3588_parse_v2_from_sd(void)\n+{\n+    DriveInfo *di = drive_get(IF_SD, 0, 0);\n+\n+    rk3588_parse_v2_from_blk(di ? blk_by_legacy_dinfo(di) : NULL, \"SD card\",\n+                             false);\n+}\n+\n+/*\n+ * SPI NOR boot: the flash image carries the same RKNS idbloader header at\n+ * 0x8000 (Rockchip's SPI layout), with u-boot.itb at 0x60000.  Only used\n+ * when the SD unit has no idbloader; the SFC is then modelled so the SPL\n+ * can read the FIT from the same flash.\n+ */\n+static void rk3588_parse_v2_from_mtd(void)\n+{\n+    DriveInfo *di = drive_get(IF_MTD, 0, 0);\n+\n+    rk3588_parse_v2_from_blk(di ? blk_by_legacy_dinfo(di) : NULL, \"SPI flash\",\n+                             true);\n+}\n+\n static void rk3588_parse_v2_header(MachineState *ms)\n {\n     struct RkV2Header hdr;\n@@ -347,6 +376,9 @@ static void rk3588_parse_v2_header(MachineState *ms)\n \n     if (!ms->firmware) {\n         rk3588_parse_v2_from_sd();\n+        if (!rk3588_bootrom_lite) {\n+            rk3588_parse_v2_from_mtd();\n+        }\n         return;\n     }\n     fn = qemu_find_file(QEMU_FILE_TYPE_BIOS, ms->firmware);\n@@ -423,6 +455,17 @@ static uint64_t rk3588_bootrom_ret_read(void *opaque, hwaddr off,\n \n     if (!rk3588_spl_staged) {\n         rk3588_spl_staged = true;\n+        if (rk3588_boot_from_mtd) {\n+            /*\n+             * The real ROM leaves the boot source at 0xff000010 for the\n+             * SPL (CFG_IRAM_BASE + 0x10); the DDR blob may clobber it,\n+             * so write it now, just before entering the SPL.\n+             */\n+            uint32_t src = RK3588_BROM_BOOTSOURCE_SPINOR;\n+\n+            physical_memory_write(RK3588_BROM_BOOTSOURCE_ADDR, &src,\n+                                  sizeof(src));\n+        }\n         physical_memory_write(0, rk3588_spl_shadow, rk3588_spl_len);\n         cpu->env.xregs[0] = RK3588_BOOTDATA;\n         cpu->env.xregs[1] = 8;\n@@ -1412,6 +1455,99 @@ static void rk3588_load_firmware(MachineState *ms, uint64_t max_size)\n     g_free(data);\n }\n \n+/*\n+ * U-Boot 2024.10's DesignWare PCIe driver always uses the \"iATU unroll\"\n+ * register layout (drivers/pci/pcie_dw_common.c): the ATU block sits at\n+ * DBI + 0x300000 and region N's registers are at +N*0x200 with CTRL1 at\n+ * +0x00, CTRL2 at +0x04, LOWER_BASE at +0x08 ... (pcie_dw_common.h).\n+ * The stock QEMU DWC model keeps the older single-set layout at\n+ * DBI + 0x900, so expose a tiny translating window at the RK3588 TRM\n+ * address (0xa41000000 + 0x300000) that selects the model viewport and\n+ * forwards each unroll register to its model counterpart.  Without this,\n+ * U-Boot's ATU writes land in the pcie-dbi stub and the outbound config\n+ * window (0xf4000000) is never mapped, aborting on the first config read.\n+ */\n+#define RK3588_PCIE_DBI_BASE        0xa41000000ULL\n+#define RK3588_PCIE_ATU_BASE        (RK3588_PCIE_DBI_BASE + 0x300000)\n+#define RK3588_PCIE_ATU_WIN_SIZE    0x800\n+\n+struct Rk3588PcieAtu {\n+    MemoryRegion iomem;\n+    MemoryRegion *dbi;\n+};\n+typedef struct Rk3588PcieAtu Rk3588PcieAtu;\n+\n+/* unroll register offset -> QEMU DWC model register offset (0x900 block) */\n+static uint16_t rk3588_pcie_atu_dbi_off(hwaddr reg)\n+{\n+    switch (reg) {\n+    case 0x00: return 0x904;  /* REGION_CTRL1 */\n+    case 0x04: return 0x908;  /* REGION_CTRL2 */\n+    case 0x08: return 0x90c;  /* LOWER_BASE */\n+    case 0x0c: return 0x910;  /* UPPER_BASE */\n+    case 0x10: return 0x914;  /* LIMIT */\n+    case 0x14: return 0x918;  /* LOWER_TARGET */\n+    case 0x18: return 0x91c;  /* UPPER_TARGET */\n+    default:   return 0;      /* UPPER_LIMIT is not modelled (32-bit limit) */\n+    }\n+}\n+\n+static uint64_t rk3588_pcie_atu_read(void *opaque, hwaddr off, unsigned size)\n+{\n+    Rk3588PcieAtu *s = opaque;\n+    uint32_t region = (off >> 9) & 3;\n+    uint16_t dbi_off = rk3588_pcie_atu_dbi_off(off & 0x1ff);\n+    uint64_t val = 0;\n+\n+    if (size != 4 || !dbi_off) {\n+        return 0;\n+    }\n+    memory_region_dispatch_write(s->dbi, 0x900, region,\n+                                 size_memop(4) | MO_LE,\n+                                 MEMTXATTRS_UNSPECIFIED);\n+    memory_region_dispatch_read(s->dbi, dbi_off, &val,\n+                                size_memop(4) | MO_LE,\n+                                MEMTXATTRS_UNSPECIFIED);\n+    return val;\n+}\n+\n+static void rk3588_pcie_atu_write(void *opaque, hwaddr off, uint64_t val,\n+                                  unsigned size)\n+{\n+    Rk3588PcieAtu *s = opaque;\n+    uint32_t region = (off >> 9) & 3;\n+    uint16_t dbi_off = rk3588_pcie_atu_dbi_off(off & 0x1ff);\n+\n+    if (size != 4 || !dbi_off) {\n+        return;\n+    }\n+    memory_region_dispatch_write(s->dbi, 0x900, region,\n+                                 size_memop(4) | MO_LE,\n+                                 MEMTXATTRS_UNSPECIFIED);\n+    memory_region_dispatch_write(s->dbi, dbi_off, val,\n+                                 size_memop(4) | MO_LE,\n+                                 MEMTXATTRS_UNSPECIFIED);\n+}\n+\n+static const MemoryRegionOps rk3588_pcie_atu_ops = {\n+    .read = rk3588_pcie_atu_read,\n+    .write = rk3588_pcie_atu_write,\n+    .valid = { .min_access_size = 4, .max_access_size = 4 },\n+    .impl = { .min_access_size = 4, .max_access_size = 4 },\n+    .endianness = DEVICE_LITTLE_ENDIAN,\n+};\n+\n+static void rk3588_create_pcie_atu(MemoryRegion *dbi)\n+{\n+    Rk3588PcieAtu *s = g_new0(Rk3588PcieAtu, 1);\n+\n+    s->dbi = dbi;\n+    memory_region_init_io(&s->iomem, NULL, &rk3588_pcie_atu_ops, s,\n+                          \"rk3588-pcie-atu-unroll\", RK3588_PCIE_ATU_WIN_SIZE);\n+    memory_region_add_subregion_overlap(get_system_memory(),\n+                                        RK3588_PCIE_ATU_BASE, &s->iomem, 2);\n+}\n+\n static void rk3588_init(MachineState *ms)\n {\n     MemoryRegion *sysmem = get_system_memory();\n@@ -1574,7 +1710,7 @@ static void rk3588_init(MachineState *ms)\n         rk3588_create_virtio_gpu(gic);\n     }\n     rk3588_create_stub_regions(get_system_memory(), gic);\n-    if (rk3588_bootrom) {\n+    if (rk3588_bootrom || rk3588_boot_from_mtd) {\n         rk3588_create_sfc();\n     }\n     if (rk3588_pcie_experimental) {\n@@ -1588,6 +1724,13 @@ static void rk3588_init(MachineState *ms)\n         sysbus_realize_and_unref(sbd, &error_fatal);\n         memory_region_add_subregion_overlap(get_system_memory(), 0xa41000000ULL,\n                                             sysbus_mmio_get_region(sbd, 0), 1);\n+        /*\n+         * U-Boot's DWC driver uses the iATU-unroll layout at\n+         * DBI + 0x300000 (the RK3588 TRM address); translate it to the\n+         * generic QEMU DWC model's 0x900 block.  See\n+         * rk3588_create_pcie_atu() above.\n+         */\n+        rk3588_create_pcie_atu(sysbus_mmio_get_region(sbd, 0));\n         object_property_set_link(OBJECT(smmu), \"primary-bus\",\n                                  OBJECT(PCI_HOST_BRIDGE(pcie)->bus), &error_fatal);\n         object_property_set_link(OBJECT(smmu), \"memory\",\n```",
+      "closed_at": null,
+      "closed_by": null,
+      "comments": 0,
+      "comments_url": "https://api.github.com/repos/petabyt/clanker-rkqemu/issues/1/comments",
+      "created_at": "2026-11-30T02:36:55Z",
+      "events_url": "https://api.github.com/repos/petabyt/clanker-rkqemu/issues/1/events",
+      "html_url": "https://github.com/petabyt/clanker-rkqemu/issues/1",
+      "id": 6687628797,
+      "issue_dependencies_summary": {
+        "blocked_by": 0,
+        "blocking": 0,
+        "total_blocked_by": 0,
+        "total_blocking": 0
+      },
+      "issue_field_values": [],
+      "labels": [],
+      "labels_url": "https://api.github.com/repos/petabyt/clanker-rkqemu/issues/1/labels{/name}",
+      "locked": false,
+      "milestone": null,
+      "node_id": "I_kwDOVIaCKc8AAAABjp0d_Q",
+      "number": 1,
+      "performed_via_github_app": null,
+      "pinned_comment": null,
+      "reactions": {
+        "+1": 0,
+        "-1": 0,
+        "confused": 0,
+        "eyes": 0,
+        "heart": 0,
+        "hooray": 0,
+        "laugh": 0,
+        "rocket": 0,
+        "total_count": 0,
+        "url": "https://api.github.com/repos/petabyt/clanker-rkqemu/issues/1/reactions"
+      },
+      "repository_url": "https://api.github.com/repos/petabyt/clanker-rkqemu",
+      "state": "open",
+      "state_reason": null,
+      "status": {
+        "category": "backlog",
+        "id": 2,
+        "name": "Backlog"
+      },
+      "sub_issues_summary": {
+        "completed": 0,
+        "percent_completed": 0,
+        "total": 0
+      },
+      "timeline_url": "https://api.github.com/repos/petabyt/clanker-rkqemu/issues/1/timeline",
+      "title": "Enable booting from emulated SPI ROM and NVME",
+      "type": null,
+      "updated_at": "2026-11-30T02:36:55Z",
+      "url": "https://api.github.com/repos/petabyt/clanker-rkqemu/issues/1",
+      "user": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/3126449?v=4",
+        "events_url": "https://api.github.com/users/PhracturedBlue/events{/privacy}",
+        "followers_url": "https://api.github.com/users/PhracturedBlue/followers",
+        "following_url": "https://api.github.com/users/PhracturedBlue/following{/other_user}",
+        "gists_url": "https://api.github.com/users/PhracturedBlue/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/PhracturedBlue",
+        "id": 3126449,
+        "login": "PhracturedBlue",
+        "node_id": "MDQ6VXNlcjMxMjY0NDk=",
+        "organizations_url": "https://api.github.com/users/PhracturedBlue/orgs",
+        "received_events_url": "https://api.github.com/users/PhracturedBlue/received_events",
+        "repos_url": "https://api.github.com/users/PhracturedBlue/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/PhracturedBlue/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/PhracturedBlue/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/PhracturedBlue",
+        "user_view_type": "public"
+      }
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

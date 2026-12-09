@@ -1,0 +1,1757 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51327412?v=4",
+        "events_url": "https://api.github.com/users/penielny/events{/privacy}",
+        "followers_url": "https://api.github.com/users/penielny/followers",
+        "following_url": "https://api.github.com/users/penielny/following{/other_user}",
+        "gists_url": "https://api.github.com/users/penielny/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/penielny",
+        "id": 51327412,
+        "login": "penielny",
+        "node_id": "MDQ6VXNlcjUxMzI3NDEy",
+        "organizations_url": "https://api.github.com/users/penielny/orgs",
+        "received_events_url": "https://api.github.com/users/penielny/received_events",
+        "repos_url": "https://api.github.com/users/penielny/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/penielny/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/penielny/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/penielny",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/penielny/selenia/commits/4347c6bfa01713fa30bab68942455c8633b20a8a/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T11:40:25Z",
+          "email": "penielnyinaku@gmail.com",
+          "name": "Peniel Nyinaku"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T11:40:25Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Merge pull request #6 from penielny/release-0.3.1\n\nBump version to 0.3.1",
+        "tree": {
+          "sha": "f34dd6adb3d34a9a12a70e7bd985e19bc697ff96",
+          "url": "https://api.github.com/repos/penielny/selenia/git/trees/f34dd6adb3d34a9a12a70e7bd985e19bc697ff96"
+        },
+        "url": "https://api.github.com/repos/penielny/selenia/git/commits/4347c6bfa01713fa30bab68942455c8633b20a8a",
+        "verification": {
+          "payload": "tree f34dd6adb3d34a9a12a70e7bd985e19bc697ff96\nparent e3577eae28e926b5f3992fa46c7aa8b1ab1c651f\nparent cff2903edcbc9db9ef67c8182ce360ed89cfab7a\nauthor Peniel Nyinaku <penielnyinaku@gmail.com> 1795693225 +0000\ncommitter GitHub <noreply@github.com> 1795693225 +0000\n\nMerge pull request #6 from penielny/release-0.3.1\n\nBump version to 0.3.1",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCBqpCRC1aQ7uu5UhlAAABywQABnmGPIVWtkZbsvMVUDkepZk\nCP5l0qtQ2orokTJ8TUam4pOM0qLPjCQawBx7uibyC5SknN67fBA24Pf4mZ0Tke6X\n1AlcvwdYd8yTF3W8mj4+gixpQYGibFfiL6CXmS+isy9tzvDOnJv/Yya6iUqPquhN\nVjp8wu4oKOBT4xrtYl6ksa9oHDDenCLKHynJ1TqSIbGgniTEH1XKGe8EHr+A9fr2\ndugUkeyrTLgaWUElJYk4MufCPm0XQaK5HHZSzb5QEpnR9S5MQ9K+FqHVmoR8GcpU\nTgCbQyrJj9y2XlTVpXPimZNZzspoys99V+ZpOeh60ky3YvYfv4G8C2zkGOi2rIr6\nOHyN+sJuJ7wnTCPWi6ZmVGsfuQ1rhFcPLqdUhnJutIGnBmB3wPhpX9Sz9yXJMNd0\nsNSyqKSTmZ0yHCGUfhWW105Vp1tZeWd4isFGKcgVWxk10SD/QAYACcj9Foe4G/Ge\nYN0faiuhoeb5nM1xKjHiWQhFJICywH5pug8FTVkul2oXdM7Igo435/t5pEDH/pLS\n85sdb/5FzKpuwqBDIGYQP5gR4gd+5zuwjVIn3ciAwEEhAG3gTLak13cBHfdvO8jB\n7WQop9RWA2QM8gNL6+YonxuUGFGVxpDAFogPi8t3yBVAp0tt8cqMNNn+pVZmqpvg\nHfdkpoSDV+S0MG8KGJYp\n=eIX8\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-26T11:40:25Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/penielny/selenia/commit/4347c6bfa01713fa30bab68942455c8633b20a8a",
+      "node_id": "C_kwDOPDwYMdoAKDQzNDdjNmJmYTAxNzEzZmEzMGJhYjY4OTQyNDU1Yzg2MzNiMjBhOGE",
+      "parents": [
+        {
+          "html_url": "https://github.com/penielny/selenia/commit/e3577eae28e926b5f3992fa46c7aa8b1ab1c651f",
+          "sha": "e3577eae28e926b5f3992fa46c7aa8b1ab1c651f",
+          "url": "https://api.github.com/repos/penielny/selenia/commits/e3577eae28e926b5f3992fa46c7aa8b1ab1c651f"
+        },
+        {
+          "html_url": "https://github.com/penielny/selenia/commit/cff2903edcbc9db9ef67c8182ce360ed89cfab7a",
+          "sha": "cff2903edcbc9db9ef67c8182ce360ed89cfab7a",
+          "url": "https://api.github.com/repos/penielny/selenia/commits/cff2903edcbc9db9ef67c8182ce360ed89cfab7a"
+        }
+      ],
+      "sha": "4347c6bfa01713fa30bab68942455c8633b20a8a",
+      "url": "https://api.github.com/repos/penielny/selenia/commits/4347c6bfa01713fa30bab68942455c8633b20a8a"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51327412?v=4",
+        "events_url": "https://api.github.com/users/penielny/events{/privacy}",
+        "followers_url": "https://api.github.com/users/penielny/followers",
+        "following_url": "https://api.github.com/users/penielny/following{/other_user}",
+        "gists_url": "https://api.github.com/users/penielny/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/penielny",
+        "id": 51327412,
+        "login": "penielny",
+        "node_id": "MDQ6VXNlcjUxMzI3NDEy",
+        "organizations_url": "https://api.github.com/users/penielny/orgs",
+        "received_events_url": "https://api.github.com/users/penielny/received_events",
+        "repos_url": "https://api.github.com/users/penielny/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/penielny/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/penielny/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/penielny",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/penielny/selenia/commits/cff2903edcbc9db9ef67c8182ce360ed89cfab7a/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T11:38:05Z",
+          "email": "penielnyinaku@gmail.com",
+          "name": "penielny"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T11:38:05Z",
+          "email": "penielnyinaku@gmail.com",
+          "name": "penielny"
+        },
+        "message": "Bump version to 0.3.1\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "f34dd6adb3d34a9a12a70e7bd985e19bc697ff96",
+          "url": "https://api.github.com/repos/penielny/selenia/git/trees/f34dd6adb3d34a9a12a70e7bd985e19bc697ff96"
+        },
+        "url": "https://api.github.com/repos/penielny/selenia/git/commits/cff2903edcbc9db9ef67c8182ce360ed89cfab7a",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51327412?v=4",
+        "events_url": "https://api.github.com/users/penielny/events{/privacy}",
+        "followers_url": "https://api.github.com/users/penielny/followers",
+        "following_url": "https://api.github.com/users/penielny/following{/other_user}",
+        "gists_url": "https://api.github.com/users/penielny/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/penielny",
+        "id": 51327412,
+        "login": "penielny",
+        "node_id": "MDQ6VXNlcjUxMzI3NDEy",
+        "organizations_url": "https://api.github.com/users/penielny/orgs",
+        "received_events_url": "https://api.github.com/users/penielny/received_events",
+        "repos_url": "https://api.github.com/users/penielny/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/penielny/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/penielny/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/penielny",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/penielny/selenia/commit/cff2903edcbc9db9ef67c8182ce360ed89cfab7a",
+      "node_id": "C_kwDOPDwYMdoAKGNmZjI5MDNlZGNiYzlkYjllZjY3YzgxODJjZTM2MGVkODljZmFiN2E",
+      "parents": [
+        {
+          "html_url": "https://github.com/penielny/selenia/commit/e3577eae28e926b5f3992fa46c7aa8b1ab1c651f",
+          "sha": "e3577eae28e926b5f3992fa46c7aa8b1ab1c651f",
+          "url": "https://api.github.com/repos/penielny/selenia/commits/e3577eae28e926b5f3992fa46c7aa8b1ab1c651f"
+        }
+      ],
+      "sha": "cff2903edcbc9db9ef67c8182ce360ed89cfab7a",
+      "url": "https://api.github.com/repos/penielny/selenia/commits/cff2903edcbc9db9ef67c8182ce360ed89cfab7a"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51327412?v=4",
+        "events_url": "https://api.github.com/users/penielny/events{/privacy}",
+        "followers_url": "https://api.github.com/users/penielny/followers",
+        "following_url": "https://api.github.com/users/penielny/following{/other_user}",
+        "gists_url": "https://api.github.com/users/penielny/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/penielny",
+        "id": 51327412,
+        "login": "penielny",
+        "node_id": "MDQ6VXNlcjUxMzI3NDEy",
+        "organizations_url": "https://api.github.com/users/penielny/orgs",
+        "received_events_url": "https://api.github.com/users/penielny/received_events",
+        "repos_url": "https://api.github.com/users/penielny/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/penielny/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/penielny/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/penielny",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/penielny/selenia/commits/e3577eae28e926b5f3992fa46c7aa8b1ab1c651f/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T11:36:29Z",
+          "email": "penielnyinaku@gmail.com",
+          "name": "Peniel Nyinaku"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T11:36:29Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Merge pull request #5 from penielny/improve-readme-packaging\n\nAdd LICENSE, PyPI metadata, test CI and a README demo",
+        "tree": {
+          "sha": "0f618a388432465afff346e78b1c7962ad2b01d5",
+          "url": "https://api.github.com/repos/penielny/selenia/git/trees/0f618a388432465afff346e78b1c7962ad2b01d5"
+        },
+        "url": "https://api.github.com/repos/penielny/selenia/git/commits/e3577eae28e926b5f3992fa46c7aa8b1ab1c651f",
+        "verification": {
+          "payload": "tree 0f618a388432465afff346e78b1c7962ad2b01d5\nparent d408c7c89c9874fb67f741f6dc2961e31ce0eafb\nparent 12ada176ab406baa89585731767ee0991d187760\nauthor Peniel Nyinaku <penielnyinaku@gmail.com> 1795692989 +0000\ncommitter GitHub <noreply@github.com> 1795692989 +0000\n\nMerge pull request #5 from penielny/improve-readme-packaging\n\nAdd LICENSE, PyPI metadata, test CI and a README demo",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCBm9CRC1aQ7uu5UhlAAAc8YQAGuljbYgCyKfGZnTDSmnByOs\nNrJebyXDAnlW4ocyzvRMh0QF7hjTpCm1nHmfCGqDfVZidUiIW2oylVTJGIfEy4WP\ne0GmmblC2JWsozj1WhBddi3SfR6bH5k+jjxIy2yB3i45YwArGHThRrqLuoh3rZi9\notTWA+S02iuJ4N5xfbMkG1J9v84fDTH8n2W0UBkmeTN4+zGoPvnLqJg46UPIHutK\n6zRQDjFTdNWOYx2joSNARRWIwCfxbIX0qdkySW4E8q9wcK1CCuVk/TePL4VKlRoE\n4aswfdDM0MjqLEVLd8ElmUSymw8WQKkJKazmLatOX8mEIkyPT9NbQMdBdVrZu4ls\np7t46/Pps88UsJWvSoS1crD+GkBxRnzXRgWpF3knynAV+teVM+MhPzZoTbMQQ9y1\n7my506OFO+5gCFoQ8ug7eJE0Mh5sfVCR7WirNHHhV/HDXch8t5FwX7lxEvlc38SC\nadTNkLvm7yg7GrIOAbYUIBBvkCSkcLuWY9kgg0EpQEQxJX7xStaq0l4oDGNgNU/7\nrAErJa8nomRgwTxOasovMoqXAEx0Ijn4kbONoB3yX8ZHTZ7WWRh3+DeZBLLo6FfE\nJMWA37tXIDAKFXEQZhw7H0cZN5JuZqSWLXbfZednbv0lYY7K7KP/eOK6x5WXvCTd\n7rRyj6SYtvG/2LzyMuwW\n=dqs3\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-26T11:36:29Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/penielny/selenia/commit/e3577eae28e926b5f3992fa46c7aa8b1ab1c651f",
+      "node_id": "C_kwDOPDwYMdoAKGUzNTc3ZWFlMjhlOTI2YjVmMzk5MmZhNDZjN2FhOGIxYWIxYzY1MWY",
+      "parents": [
+        {
+          "html_url": "https://github.com/penielny/selenia/commit/d408c7c89c9874fb67f741f6dc2961e31ce0eafb",
+          "sha": "d408c7c89c9874fb67f741f6dc2961e31ce0eafb",
+          "url": "https://api.github.com/repos/penielny/selenia/commits/d408c7c89c9874fb67f741f6dc2961e31ce0eafb"
+        },
+        {
+          "html_url": "https://github.com/penielny/selenia/commit/12ada176ab406baa89585731767ee0991d187760",
+          "sha": "12ada176ab406baa89585731767ee0991d187760",
+          "url": "https://api.github.com/repos/penielny/selenia/commits/12ada176ab406baa89585731767ee0991d187760"
+        }
+      ],
+      "sha": "e3577eae28e926b5f3992fa46c7aa8b1ab1c651f",
+      "url": "https://api.github.com/repos/penielny/selenia/commits/e3577eae28e926b5f3992fa46c7aa8b1ab1c651f"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51327412?v=4",
+        "events_url": "https://api.github.com/users/penielny/events{/privacy}",
+        "followers_url": "https://api.github.com/users/penielny/followers",
+        "following_url": "https://api.github.com/users/penielny/following{/other_user}",
+        "gists_url": "https://api.github.com/users/penielny/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/penielny",
+        "id": 51327412,
+        "login": "penielny",
+        "node_id": "MDQ6VXNlcjUxMzI3NDEy",
+        "organizations_url": "https://api.github.com/users/penielny/orgs",
+        "received_events_url": "https://api.github.com/users/penielny/received_events",
+        "repos_url": "https://api.github.com/users/penielny/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/penielny/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/penielny/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/penielny",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/penielny/selenia/commits/12ada176ab406baa89585731767ee0991d187760/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T11:33:43Z",
+          "email": "penielnyinaku@gmail.com",
+          "name": "penielny"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T11:33:43Z",
+          "email": "penielnyinaku@gmail.com",
+          "name": "penielny"
+        },
+        "message": "Show the demo GIF on every branch; fix relative links on PyPI\n\nThe README now uses a relative path for the GIF, so GitHub renders it on\nany branch. setup.py rewrites relative image and link paths to main when\nbuilding the PyPI description, where relative paths don't resolve.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "0f618a388432465afff346e78b1c7962ad2b01d5",
+          "url": "https://api.github.com/repos/penielny/selenia/git/trees/0f618a388432465afff346e78b1c7962ad2b01d5"
+        },
+        "url": "https://api.github.com/repos/penielny/selenia/git/commits/12ada176ab406baa89585731767ee0991d187760",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51327412?v=4",
+        "events_url": "https://api.github.com/users/penielny/events{/privacy}",
+        "followers_url": "https://api.github.com/users/penielny/followers",
+        "following_url": "https://api.github.com/users/penielny/following{/other_user}",
+        "gists_url": "https://api.github.com/users/penielny/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/penielny",
+        "id": 51327412,
+        "login": "penielny",
+        "node_id": "MDQ6VXNlcjUxMzI3NDEy",
+        "organizations_url": "https://api.github.com/users/penielny/orgs",
+        "received_events_url": "https://api.github.com/users/penielny/received_events",
+        "repos_url": "https://api.github.com/users/penielny/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/penielny/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/penielny/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/penielny",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/penielny/selenia/commit/12ada176ab406baa89585731767ee0991d187760",
+      "node_id": "C_kwDOPDwYMdoAKDEyYWRhMTc2YWI0MDZiYWE4OTU4NTczMTc2N2VlMDk5MWQxODc3NjA",
+      "parents": [
+        {
+          "html_url": "https://github.com/penielny/selenia/commit/d9630c384e963f3ac6410544aeaa373641d1ca54",
+          "sha": "d9630c384e963f3ac6410544aeaa373641d1ca54",
+          "url": "https://api.github.com/repos/penielny/selenia/commits/d9630c384e963f3ac6410544aeaa373641d1ca54"
+        }
+      ],
+      "sha": "12ada176ab406baa89585731767ee0991d187760",
+      "url": "https://api.github.com/repos/penielny/selenia/commits/12ada176ab406baa89585731767ee0991d187760"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51327412?v=4",
+        "events_url": "https://api.github.com/users/penielny/events{/privacy}",
+        "followers_url": "https://api.github.com/users/penielny/followers",
+        "following_url": "https://api.github.com/users/penielny/following{/other_user}",
+        "gists_url": "https://api.github.com/users/penielny/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/penielny",
+        "id": 51327412,
+        "login": "penielny",
+        "node_id": "MDQ6VXNlcjUxMzI3NDEy",
+        "organizations_url": "https://api.github.com/users/penielny/orgs",
+        "received_events_url": "https://api.github.com/users/penielny/received_events",
+        "repos_url": "https://api.github.com/users/penielny/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/penielny/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/penielny/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/penielny",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/penielny/selenia/commits/d9630c384e963f3ac6410544aeaa373641d1ca54/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T11:26:57Z",
+          "email": "penielnyinaku@gmail.com",
+          "name": "penielny"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T11:26:57Z",
+          "email": "penielnyinaku@gmail.com",
+          "name": "penielny"
+        },
+        "message": "Test on Python 3.10, 3.12 and 3.13; require Python >= 3.10\n\nGitHub's Ubuntu 26.04 runners no longer provide Python 3.9, which is past\nend of life, so it can't be tested in CI.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "c35c0d18ea1dd31eac644c468163a8b41f7a5d5d",
+          "url": "https://api.github.com/repos/penielny/selenia/git/trees/c35c0d18ea1dd31eac644c468163a8b41f7a5d5d"
+        },
+        "url": "https://api.github.com/repos/penielny/selenia/git/commits/d9630c384e963f3ac6410544aeaa373641d1ca54",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51327412?v=4",
+        "events_url": "https://api.github.com/users/penielny/events{/privacy}",
+        "followers_url": "https://api.github.com/users/penielny/followers",
+        "following_url": "https://api.github.com/users/penielny/following{/other_user}",
+        "gists_url": "https://api.github.com/users/penielny/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/penielny",
+        "id": 51327412,
+        "login": "penielny",
+        "node_id": "MDQ6VXNlcjUxMzI3NDEy",
+        "organizations_url": "https://api.github.com/users/penielny/orgs",
+        "received_events_url": "https://api.github.com/users/penielny/received_events",
+        "repos_url": "https://api.github.com/users/penielny/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/penielny/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/penielny/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/penielny",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/penielny/selenia/commit/d9630c384e963f3ac6410544aeaa373641d1ca54",
+      "node_id": "C_kwDOPDwYMdoAKGQ5NjMwYzM4NGU5NjNmM2FjNjQxMDU0NGFlYWEzNzM2NDFkMWNhNTQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/penielny/selenia/commit/afebc135533ad884dd13624dcf3a806dcc4cf14d",
+          "sha": "afebc135533ad884dd13624dcf3a806dcc4cf14d",
+          "url": "https://api.github.com/repos/penielny/selenia/commits/afebc135533ad884dd13624dcf3a806dcc4cf14d"
+        }
+      ],
+      "sha": "d9630c384e963f3ac6410544aeaa373641d1ca54",
+      "url": "https://api.github.com/repos/penielny/selenia/commits/d9630c384e963f3ac6410544aeaa373641d1ca54"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51327412?v=4",
+        "events_url": "https://api.github.com/users/penielny/events{/privacy}",
+        "followers_url": "https://api.github.com/users/penielny/followers",
+        "following_url": "https://api.github.com/users/penielny/following{/other_user}",
+        "gists_url": "https://api.github.com/users/penielny/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/penielny",
+        "id": 51327412,
+        "login": "penielny",
+        "node_id": "MDQ6VXNlcjUxMzI3NDEy",
+        "organizations_url": "https://api.github.com/users/penielny/orgs",
+        "received_events_url": "https://api.github.com/users/penielny/received_events",
+        "repos_url": "https://api.github.com/users/penielny/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/penielny/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/penielny/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/penielny",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/penielny/selenia/commits/afebc135533ad884dd13624dcf3a806dcc4cf14d/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T11:21:32Z",
+          "email": "penielnyinaku@gmail.com",
+          "name": "penielny"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T11:21:32Z",
+          "email": "penielnyinaku@gmail.com",
+          "name": "penielny"
+        },
+        "message": "Add LICENSE, PyPI metadata, test CI and a README demo\n\n- LICENSE: add the MIT license file the README already referred to.\n- setup.py: homepage, project_urls, license, keywords and classifiers so\n  the PyPI page links back to GitHub and shows up in searches; require\n  Python >= 3.9; keep tests, training and examples out of the package.\n- CI: run the tests on Python 3.9, 3.11 and 3.13 for every push and pull\n  request, with the published model downloaded so the end-to-end browser\n  tests run too.\n- README: badges, a demo GIF of a real login test, measured accuracy\n  (89.4% top-1 on held-out sites) and latency (~20-35 ms per find), and a\n  comparison with LLM agents and hand-written locators.\n- .gitignore: keep the local GIF generator out of the repo.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "40a9a058aec72363dce3d6069ff32a9349a51296",
+          "url": "https://api.github.com/repos/penielny/selenia/git/trees/40a9a058aec72363dce3d6069ff32a9349a51296"
+        },
+        "url": "https://api.github.com/repos/penielny/selenia/git/commits/afebc135533ad884dd13624dcf3a806dcc4cf14d",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51327412?v=4",
+        "events_url": "https://api.github.com/users/penielny/events{/privacy}",
+        "followers_url": "https://api.github.com/users/penielny/followers",
+        "following_url": "https://api.github.com/users/penielny/following{/other_user}",
+        "gists_url": "https://api.github.com/users/penielny/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/penielny",
+        "id": 51327412,
+        "login": "penielny",
+        "node_id": "MDQ6VXNlcjUxMzI3NDEy",
+        "organizations_url": "https://api.github.com/users/penielny/orgs",
+        "received_events_url": "https://api.github.com/users/penielny/received_events",
+        "repos_url": "https://api.github.com/users/penielny/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/penielny/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/penielny/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/penielny",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/penielny/selenia/commit/afebc135533ad884dd13624dcf3a806dcc4cf14d",
+      "node_id": "C_kwDOPDwYMdoAKGFmZWJjMTM1NTMzYWQ4ODRkZDEzNjI0ZGNmM2E4MDZkY2M0Y2YxNGQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/penielny/selenia/commit/d408c7c89c9874fb67f741f6dc2961e31ce0eafb",
+          "sha": "d408c7c89c9874fb67f741f6dc2961e31ce0eafb",
+          "url": "https://api.github.com/repos/penielny/selenia/commits/d408c7c89c9874fb67f741f6dc2961e31ce0eafb"
+        }
+      ],
+      "sha": "afebc135533ad884dd13624dcf3a806dcc4cf14d",
+      "url": "https://api.github.com/repos/penielny/selenia/commits/afebc135533ad884dd13624dcf3a806dcc4cf14d"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51327412?v=4",
+        "events_url": "https://api.github.com/users/penielny/events{/privacy}",
+        "followers_url": "https://api.github.com/users/penielny/followers",
+        "following_url": "https://api.github.com/users/penielny/following{/other_user}",
+        "gists_url": "https://api.github.com/users/penielny/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/penielny",
+        "id": 51327412,
+        "login": "penielny",
+        "node_id": "MDQ6VXNlcjUxMzI3NDEy",
+        "organizations_url": "https://api.github.com/users/penielny/orgs",
+        "received_events_url": "https://api.github.com/users/penielny/received_events",
+        "repos_url": "https://api.github.com/users/penielny/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/penielny/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/penielny/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/penielny",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/penielny/selenia/commits/d408c7c89c9874fb67f741f6dc2961e31ce0eafb/comments",
+      "commit": {
+        "author": {
+          "date": "2026-10-13T20:19:39Z",
+          "email": "penielnyinaku@gmail.com",
+          "name": "Peniel Nyinaku"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-10-13T20:19:39Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Merge pull request #4 from penielny/add-examples\n\nAdd runnable examples",
+        "tree": {
+          "sha": "2cc3722028fa8aa201a389ba7f3eca5553e97d6c",
+          "url": "https://api.github.com/repos/penielny/selenia/git/trees/2cc3722028fa8aa201a389ba7f3eca5553e97d6c"
+        },
+        "url": "https://api.github.com/repos/penielny/selenia/git/commits/d408c7c89c9874fb67f741f6dc2961e31ce0eafb",
+        "verification": {
+          "payload": "tree 2cc3722028fa8aa201a389ba7f3eca5553e97d6c\nparent 7a929d44373f57d9fc03f7a652be430b32a1c4c9\nparent 9b326833760f8fc69b892e1665650928081fc73a\nauthor Peniel Nyinaku <penielnyinaku@gmail.com> 1791922779 +0000\ncommitter GitHub <noreply@github.com> 1791922779 +0000\n\nMerge pull request #4 from penielny/add-examples\n\nAdd runnable examples",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJqzpJbCRC1aQ7uu5UhlAAA2voQAJaSuGFRz4n/JL9pFz/Tbz2T\n/uIlOGbWxkGY5YlW3QHez4AhR6+xjOT8DHyMjbu/lZYyAp1V28u+UTh4G7lQFltw\n7IxkMcurzfE4tOdf4XymEHhy3OIwliowX8q7FvHhdMom6lyF1p/JmV3o24jN+2IS\nG9j6aGh6WwBwmcZ5TOzKQKWTt5OWqPJluA/sNyGC+cBSQjKHIc6jQAHS6FFvMwP9\nCOTtJCwyzqR/rymCSXfkK0nacNQEx8jPak8CBzhJJcDhO05tEjBwP30wATV/t/bO\nqaRZS/nzx50OIrHsAifsRZpZjAljWYdt1XZ2YHifyqGYM3+bw20gg4rGoCOK6bWv\nkKWI9bD8CWDajT4BxHiVK6uIcsGMcMuHXxjpcUPnBKxiLE8qYiXU8WXaKjPrbrbQ\nZgDL1IubNEy103Md2Alkhk8SewBXI3Wo8SAxB4u32k6eCgoMvbLulqs8aGgcW6MR\nrW8oVOOgQiE3XXEIJv71w43tdkfdIj28uLmZU8cE0xzDw8nWmfqfpImeWKUkBUeF\n1/Qaz3B8PrN5lbar6JNDx5WxGixVB5URGM+04nJ7ArIbEdg8xLPxTSKxePJI1fyQ\n3h8XDheMKCmxwSpj5Mfd6DjAGd496qHqGtjS62lGenzqKA+Hu4YEmln6RnXyifw0\njDSXFM3HSQk8LltN1U2O\n=Sb2Q\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-10-13T20:19:40Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/penielny/selenia/commit/d408c7c89c9874fb67f741f6dc2961e31ce0eafb",
+      "node_id": "C_kwDOPDwYMdoAKGQ0MDhjN2M4OWM5ODc0ZmI2N2Y3NDFmNmRjMjk2MWUzMWNlMGVhZmI",
+      "parents": [
+        {
+          "html_url": "https://github.com/penielny/selenia/commit/7a929d44373f57d9fc03f7a652be430b32a1c4c9",
+          "sha": "7a929d44373f57d9fc03f7a652be430b32a1c4c9",
+          "url": "https://api.github.com/repos/penielny/selenia/commits/7a929d44373f57d9fc03f7a652be430b32a1c4c9"
+        },
+        {
+          "html_url": "https://github.com/penielny/selenia/commit/9b326833760f8fc69b892e1665650928081fc73a",
+          "sha": "9b326833760f8fc69b892e1665650928081fc73a",
+          "url": "https://api.github.com/repos/penielny/selenia/commits/9b326833760f8fc69b892e1665650928081fc73a"
+        }
+      ],
+      "sha": "d408c7c89c9874fb67f741f6dc2961e31ce0eafb",
+      "url": "https://api.github.com/repos/penielny/selenia/commits/d408c7c89c9874fb67f741f6dc2961e31ce0eafb"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51327412?v=4",
+        "events_url": "https://api.github.com/users/penielny/events{/privacy}",
+        "followers_url": "https://api.github.com/users/penielny/followers",
+        "following_url": "https://api.github.com/users/penielny/following{/other_user}",
+        "gists_url": "https://api.github.com/users/penielny/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/penielny",
+        "id": 51327412,
+        "login": "penielny",
+        "node_id": "MDQ6VXNlcjUxMzI3NDEy",
+        "organizations_url": "https://api.github.com/users/penielny/orgs",
+        "received_events_url": "https://api.github.com/users/penielny/received_events",
+        "repos_url": "https://api.github.com/users/penielny/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/penielny/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/penielny/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/penielny",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/penielny/selenia/commits/9b326833760f8fc69b892e1665650928081fc73a/comments",
+      "commit": {
+        "author": {
+          "date": "2026-10-13T20:08:37Z",
+          "email": "penielnyinaku@gmail.com",
+          "name": "penielny"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-10-13T20:08:37Z",
+          "email": "penielnyinaku@gmail.com",
+          "name": "penielny"
+        },
+        "message": "Add runnable examples\n\nFour scripts and a pytest suite against saucedemo.com: a quickstart login,\na full checkout flow, handling no-match and ambiguous descriptions, and\nfind_all. The examples README covers how to run them and how to word\ndescriptions.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "2cc3722028fa8aa201a389ba7f3eca5553e97d6c",
+          "url": "https://api.github.com/repos/penielny/selenia/git/trees/2cc3722028fa8aa201a389ba7f3eca5553e97d6c"
+        },
+        "url": "https://api.github.com/repos/penielny/selenia/git/commits/9b326833760f8fc69b892e1665650928081fc73a",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51327412?v=4",
+        "events_url": "https://api.github.com/users/penielny/events{/privacy}",
+        "followers_url": "https://api.github.com/users/penielny/followers",
+        "following_url": "https://api.github.com/users/penielny/following{/other_user}",
+        "gists_url": "https://api.github.com/users/penielny/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/penielny",
+        "id": 51327412,
+        "login": "penielny",
+        "node_id": "MDQ6VXNlcjUxMzI3NDEy",
+        "organizations_url": "https://api.github.com/users/penielny/orgs",
+        "received_events_url": "https://api.github.com/users/penielny/received_events",
+        "repos_url": "https://api.github.com/users/penielny/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/penielny/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/penielny/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/penielny",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/penielny/selenia/commit/9b326833760f8fc69b892e1665650928081fc73a",
+      "node_id": "C_kwDOPDwYMdoAKDliMzI2ODMzNzYwZjhmYzY5Yjg5MmUxNjY1NjUwOTI4MDgxZmM3M2E",
+      "parents": [
+        {
+          "html_url": "https://github.com/penielny/selenia/commit/7a929d44373f57d9fc03f7a652be430b32a1c4c9",
+          "sha": "7a929d44373f57d9fc03f7a652be430b32a1c4c9",
+          "url": "https://api.github.com/repos/penielny/selenia/commits/7a929d44373f57d9fc03f7a652be430b32a1c4c9"
+        }
+      ],
+      "sha": "9b326833760f8fc69b892e1665650928081fc73a",
+      "url": "https://api.github.com/repos/penielny/selenia/commits/9b326833760f8fc69b892e1665650928081fc73a"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51327412?v=4",
+        "events_url": "https://api.github.com/users/penielny/events{/privacy}",
+        "followers_url": "https://api.github.com/users/penielny/followers",
+        "following_url": "https://api.github.com/users/penielny/following{/other_user}",
+        "gists_url": "https://api.github.com/users/penielny/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/penielny",
+        "id": 51327412,
+        "login": "penielny",
+        "node_id": "MDQ6VXNlcjUxMzI3NDEy",
+        "organizations_url": "https://api.github.com/users/penielny/orgs",
+        "received_events_url": "https://api.github.com/users/penielny/received_events",
+        "repos_url": "https://api.github.com/users/penielny/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/penielny/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/penielny/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/penielny",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/penielny/selenia/commits/7a929d44373f57d9fc03f7a652be430b32a1c4c9/comments",
+      "commit": {
+        "author": {
+          "date": "2026-10-13T16:53:46Z",
+          "email": "penielnyinaku@gmail.com",
+          "name": "Peniel Nyinaku"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-10-13T16:53:46Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Merge pull request #3 from penielny/release-0.3.0\n\nBump version to 0.3.0",
+        "tree": {
+          "sha": "fb0d310c3fcc848125c7fb1b68d2177dac505cdd",
+          "url": "https://api.github.com/repos/penielny/selenia/git/trees/fb0d310c3fcc848125c7fb1b68d2177dac505cdd"
+        },
+        "url": "https://api.github.com/repos/penielny/selenia/git/commits/7a929d44373f57d9fc03f7a652be430b32a1c4c9",
+        "verification": {
+          "payload": "tree fb0d310c3fcc848125c7fb1b68d2177dac505cdd\nparent 8c68861616a8618d9b5d5441f8b5a9259d71e15b\nparent 228e07dad3dc7d2144777f8c03f97270359bf979\nauthor Peniel Nyinaku <penielnyinaku@gmail.com> 1791910426 +0000\ncommitter GitHub <noreply@github.com> 1791910426 +0000\n\nMerge pull request #3 from penielny/release-0.3.0\n\nBump version to 0.3.0",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJqzmIaCRC1aQ7uu5UhlAAAHHEQABv32s6ZmS09IgmuBgLHXSmg\nEAUiWhmQECg7XHOVRuUTESBdMyyPoSjG9E0sKiNHfIXr9xk5sgtygW56AiSxy4oc\nU8bKRM1GolAr+CRRxMCXob0ENzxgs0s5K9uzfZvZWpqR9qcWYynK6+hCif4m6i8s\nwrpSI5OTqHYyt9Awjv8rH5bcNmB0H4BS9QDSpTP71H5RIG5gi4/LN0L3yfAZ1FRh\nJWwcoaiSF0tJNPb6BRuDzeqoWlNO85/KluYq43W/yZxc2sAaGxLBUzlGCmzN59Yq\np0ZzQf3v5GvwV46K40UT1xNM0Smar6BzJ70RMgVlvWqXccQShvXIzHh9a7EMemGU\nvk1XXpIH/0nso0awVA7v8gUXWSktVhmmwoBkzKq49SUZ83bZXM/nwzVhtGv9ohYT\njV4UbBND+N79rEVwx3kN3XT10EsRvxKGt7kREbI/HzeRitqENJxK+oI/IfMgwkUX\nhku6UcKIn1mu5zblCzkLwGu0Nyyb3/bsr1tULObrHwAGBUfUW2jd/lv+ksuYVf6l\nD4WB8SxxQK7HNDyT6AxX+Vflt6y+RVDoEFotYGewxtBw1in99achUBXUKDxWnVop\nZKZZkW/+PcEd3lKXeB3YhFGDU0Lgf+QsM/4Y0cLt1q5NxIheX5QmZW0c6UqRNnt9\nPrIpsYWU8NOzsJAEHJ+C\n=pJdv\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-10-13T16:53:47Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/penielny/selenia/commit/7a929d44373f57d9fc03f7a652be430b32a1c4c9",
+      "node_id": "C_kwDOPDwYMdoAKDdhOTI5ZDQ0MzczZjU3ZDlmYzAzZjdhNjUyYmU0MzBiMzJhMWM0Yzk",
+      "parents": [
+        {
+          "html_url": "https://github.com/penielny/selenia/commit/8c68861616a8618d9b5d5441f8b5a9259d71e15b",
+          "sha": "8c68861616a8618d9b5d5441f8b5a9259d71e15b",
+          "url": "https://api.github.com/repos/penielny/selenia/commits/8c68861616a8618d9b5d5441f8b5a9259d71e15b"
+        },
+        {
+          "html_url": "https://github.com/penielny/selenia/commit/228e07dad3dc7d2144777f8c03f97270359bf979",
+          "sha": "228e07dad3dc7d2144777f8c03f97270359bf979",
+          "url": "https://api.github.com/repos/penielny/selenia/commits/228e07dad3dc7d2144777f8c03f97270359bf979"
+        }
+      ],
+      "sha": "7a929d44373f57d9fc03f7a652be430b32a1c4c9",
+      "url": "https://api.github.com/repos/penielny/selenia/commits/7a929d44373f57d9fc03f7a652be430b32a1c4c9"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51327412?v=4",
+        "events_url": "https://api.github.com/users/penielny/events{/privacy}",
+        "followers_url": "https://api.github.com/users/penielny/followers",
+        "following_url": "https://api.github.com/users/penielny/following{/other_user}",
+        "gists_url": "https://api.github.com/users/penielny/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/penielny",
+        "id": 51327412,
+        "login": "penielny",
+        "node_id": "MDQ6VXNlcjUxMzI3NDEy",
+        "organizations_url": "https://api.github.com/users/penielny/orgs",
+        "received_events_url": "https://api.github.com/users/penielny/received_events",
+        "repos_url": "https://api.github.com/users/penielny/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/penielny/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/penielny/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/penielny",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/penielny/selenia/commits/228e07dad3dc7d2144777f8c03f97270359bf979/comments",
+      "commit": {
+        "author": {
+          "date": "2026-10-13T16:52:19Z",
+          "email": "penielnyinaku@gmail.com",
+          "name": "penielny"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-10-13T16:52:19Z",
+          "email": "penielnyinaku@gmail.com",
+          "name": "penielny"
+        },
+        "message": "Bump version to 0.3.0\n\nThe Ollama clients were removed in favour of the local model, which is a\nbreaking change for anyone importing them.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "fb0d310c3fcc848125c7fb1b68d2177dac505cdd",
+          "url": "https://api.github.com/repos/penielny/selenia/git/trees/fb0d310c3fcc848125c7fb1b68d2177dac505cdd"
+        },
+        "url": "https://api.github.com/repos/penielny/selenia/git/commits/228e07dad3dc7d2144777f8c03f97270359bf979",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51327412?v=4",
+        "events_url": "https://api.github.com/users/penielny/events{/privacy}",
+        "followers_url": "https://api.github.com/users/penielny/followers",
+        "following_url": "https://api.github.com/users/penielny/following{/other_user}",
+        "gists_url": "https://api.github.com/users/penielny/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/penielny",
+        "id": 51327412,
+        "login": "penielny",
+        "node_id": "MDQ6VXNlcjUxMzI3NDEy",
+        "organizations_url": "https://api.github.com/users/penielny/orgs",
+        "received_events_url": "https://api.github.com/users/penielny/received_events",
+        "repos_url": "https://api.github.com/users/penielny/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/penielny/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/penielny/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/penielny",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/penielny/selenia/commit/228e07dad3dc7d2144777f8c03f97270359bf979",
+      "node_id": "C_kwDOPDwYMdoAKDIyOGUwN2RhZDNkYzdkMjE0NDc3N2Y4YzAzZjk3MjcwMzU5YmY5Nzk",
+      "parents": [
+        {
+          "html_url": "https://github.com/penielny/selenia/commit/8c68861616a8618d9b5d5441f8b5a9259d71e15b",
+          "sha": "8c68861616a8618d9b5d5441f8b5a9259d71e15b",
+          "url": "https://api.github.com/repos/penielny/selenia/commits/8c68861616a8618d9b5d5441f8b5a9259d71e15b"
+        }
+      ],
+      "sha": "228e07dad3dc7d2144777f8c03f97270359bf979",
+      "url": "https://api.github.com/repos/penielny/selenia/commits/228e07dad3dc7d2144777f8c03f97270359bf979"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51327412?v=4",
+        "events_url": "https://api.github.com/users/penielny/events{/privacy}",
+        "followers_url": "https://api.github.com/users/penielny/followers",
+        "following_url": "https://api.github.com/users/penielny/following{/other_user}",
+        "gists_url": "https://api.github.com/users/penielny/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/penielny",
+        "id": 51327412,
+        "login": "penielny",
+        "node_id": "MDQ6VXNlcjUxMzI3NDEy",
+        "organizations_url": "https://api.github.com/users/penielny/orgs",
+        "received_events_url": "https://api.github.com/users/penielny/received_events",
+        "repos_url": "https://api.github.com/users/penielny/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/penielny/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/penielny/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/penielny",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/penielny/selenia/commits/8c68861616a8618d9b5d5441f8b5a9259d71e15b/comments",
+      "commit": {
+        "author": {
+          "date": "2026-10-13T16:45:46Z",
+          "email": "penielnyinaku@gmail.com",
+          "name": "Peniel Nyinaku"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-10-13T16:45:46Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Merge pull request #2 from penielny/add-training-kit\n\nReplace the Ollama clients with a local element-ranking model",
+        "tree": {
+          "sha": "df98ee10e5322b98f33c85b8d2cddfb9ae8c1dbb",
+          "url": "https://api.github.com/repos/penielny/selenia/git/trees/df98ee10e5322b98f33c85b8d2cddfb9ae8c1dbb"
+        },
+        "url": "https://api.github.com/repos/penielny/selenia/git/commits/8c68861616a8618d9b5d5441f8b5a9259d71e15b",
+        "verification": {
+          "payload": "tree df98ee10e5322b98f33c85b8d2cddfb9ae8c1dbb\nparent fcd5df96bcb79ed5bd88cbb41a96116f733fcb83\nparent 187e61cccb9afb6f70389d84dc0d19fdac5377a4\nauthor Peniel Nyinaku <penielnyinaku@gmail.com> 1791909946 +0000\ncommitter GitHub <noreply@github.com> 1791909946 +0000\n\nMerge pull request #2 from penielny/add-training-kit\n\nReplace the Ollama clients with a local element-ranking model",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJqzmA6CRC1aQ7uu5UhlAAAMxQQAKIckblflUvBWVVuPcrS6A3E\n5ZytpettPZFJcC5e5IpAVSPUP/gh/ysIJodktGXsErX0mrl/Jjoy78h+9wI2mdkJ\nhpqf5aqGqm585h0OuCGUetG13i2+0EhJCv39Qgf/agrifZt+9gHE9/tceCHMyxTM\njElUEOidoOIUv2caZBjNWQ7IWWwD6dDa7cxSp3A0ZcB4uz0zQpTkW0HwibBe+U6k\nVJ98wyVjtaBXstEIYmTb4OZfrbBmnz/liiOrWwerO2WlK10Lzz0pB/7QJoMnJqXK\n3t8h2VlrgxdHy+my+dtG38V9kxAhz+G5A/hVKnNje5ZQHfYHTz4IEh99k5wALXnZ\nk2Ki1PZC4PedmId1V+9RE05LN4yzcFFz0PdWzScu5jBsHGuLHQ03Z+wf09AwuOvv\nZ/8A9OiJerVMan39clL0i4RK+BTYDayMkHTgLyW4vqbYi5OwYiRufqGIWAiGYBoB\nSaS66xkOsZ/IBNptB6Fq0UHN0iKwCeM8vjb+x0IW2oaGSo2NOnt9fJ/RQMaLPepe\nHDUBXGKmD7CgLtbytjudbw6tlsAAH15IvG9P49pMfMxDKhBl7RoC2y7psnIB2ABc\nC4kf04rHPv3ZzCMf7m4wEpSx1JNRhFk74V4A39uA3pHcemA38ciZUURqX9N9JyKh\nQv/posUGI2EzM2OkND40\n=5P13\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-10-13T16:45:46Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/penielny/selenia/commit/8c68861616a8618d9b5d5441f8b5a9259d71e15b",
+      "node_id": "C_kwDOPDwYMdoAKDhjNjg4NjE2MTZhODYxOGQ5YjVkNTQ0MWY4YjVhOTI1OWQ3MWUxNWI",
+      "parents": [
+        {
+          "html_url": "https://github.com/penielny/selenia/commit/fcd5df96bcb79ed5bd88cbb41a96116f733fcb83",
+          "sha": "fcd5df96bcb79ed5bd88cbb41a96116f733fcb83",
+          "url": "https://api.github.com/repos/penielny/selenia/commits/fcd5df96bcb79ed5bd88cbb41a96116f733fcb83"
+        },
+        {
+          "html_url": "https://github.com/penielny/selenia/commit/187e61cccb9afb6f70389d84dc0d19fdac5377a4",
+          "sha": "187e61cccb9afb6f70389d84dc0d19fdac5377a4",
+          "url": "https://api.github.com/repos/penielny/selenia/commits/187e61cccb9afb6f70389d84dc0d19fdac5377a4"
+        }
+      ],
+      "sha": "8c68861616a8618d9b5d5441f8b5a9259d71e15b",
+      "url": "https://api.github.com/repos/penielny/selenia/commits/8c68861616a8618d9b5d5441f8b5a9259d71e15b"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51327412?v=4",
+        "events_url": "https://api.github.com/users/penielny/events{/privacy}",
+        "followers_url": "https://api.github.com/users/penielny/followers",
+        "following_url": "https://api.github.com/users/penielny/following{/other_user}",
+        "gists_url": "https://api.github.com/users/penielny/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/penielny",
+        "id": 51327412,
+        "login": "penielny",
+        "node_id": "MDQ6VXNlcjUxMzI3NDEy",
+        "organizations_url": "https://api.github.com/users/penielny/orgs",
+        "received_events_url": "https://api.github.com/users/penielny/received_events",
+        "repos_url": "https://api.github.com/users/penielny/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/penielny/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/penielny/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/penielny",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/penielny/selenia/commits/187e61cccb9afb6f70389d84dc0d19fdac5377a4/comments",
+      "commit": {
+        "author": {
+          "date": "2026-10-13T16:44:06Z",
+          "email": "penielnyinaku@gmail.com",
+          "name": "penielny"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-10-13T16:44:06Z",
+          "email": "penielnyinaku@gmail.com",
+          "name": "penielny"
+        },
+        "message": "Replace the Ollama clients with the local element-ranking model\n\nSelenia now scores the page's real elements with the fine-tuned ONNX model\ninstead of asking an LLM to write an XPath.\n\n- LocalRanker lists candidates, scores them, and returns the best one. It\n  raises NoSuchElementException when the best score is under min_score or\n  the runner-up is within min_margin. Works inside open shadow DOM.\n- The model is downloaded from a GitHub release on first use, cached in\n  ~/.cache/selenia and checked against a pinned SHA-256. model_dir or\n  SELENIA_MODEL_DIR uses a local model instead.\n- OllamaClient and OllamaServerClient are removed (breaking), along with\n  the requests and ollama dependencies.\n- The publish workflow skips releases tagged model-*, which only carry\n  model files.\n- Tests for the ranker, features, model download and a real-browser suite\n  against a local page.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "df98ee10e5322b98f33c85b8d2cddfb9ae8c1dbb",
+          "url": "https://api.github.com/repos/penielny/selenia/git/trees/df98ee10e5322b98f33c85b8d2cddfb9ae8c1dbb"
+        },
+        "url": "https://api.github.com/repos/penielny/selenia/git/commits/187e61cccb9afb6f70389d84dc0d19fdac5377a4",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51327412?v=4",
+        "events_url": "https://api.github.com/users/penielny/events{/privacy}",
+        "followers_url": "https://api.github.com/users/penielny/followers",
+        "following_url": "https://api.github.com/users/penielny/following{/other_user}",
+        "gists_url": "https://api.github.com/users/penielny/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/penielny",
+        "id": 51327412,
+        "login": "penielny",
+        "node_id": "MDQ6VXNlcjUxMzI3NDEy",
+        "organizations_url": "https://api.github.com/users/penielny/orgs",
+        "received_events_url": "https://api.github.com/users/penielny/received_events",
+        "repos_url": "https://api.github.com/users/penielny/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/penielny/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/penielny/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/penielny",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/penielny/selenia/commit/187e61cccb9afb6f70389d84dc0d19fdac5377a4",
+      "node_id": "C_kwDOPDwYMdoAKDE4N2U2MWNjY2I5YWZiNmY3MDM4OWQ4NGRjMGQxOWZkYWM1Mzc3YTQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/penielny/selenia/commit/20f0c53cb8cc071bd235e6ae12cfea6d66bd76dd",
+          "sha": "20f0c53cb8cc071bd235e6ae12cfea6d66bd76dd",
+          "url": "https://api.github.com/repos/penielny/selenia/commits/20f0c53cb8cc071bd235e6ae12cfea6d66bd76dd"
+        }
+      ],
+      "sha": "187e61cccb9afb6f70389d84dc0d19fdac5377a4",
+      "url": "https://api.github.com/repos/penielny/selenia/commits/187e61cccb9afb6f70389d84dc0d19fdac5377a4"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51327412?v=4",
+        "events_url": "https://api.github.com/users/penielny/events{/privacy}",
+        "followers_url": "https://api.github.com/users/penielny/followers",
+        "following_url": "https://api.github.com/users/penielny/following{/other_user}",
+        "gists_url": "https://api.github.com/users/penielny/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/penielny",
+        "id": 51327412,
+        "login": "penielny",
+        "node_id": "MDQ6VXNlcjUxMzI3NDEy",
+        "organizations_url": "https://api.github.com/users/penielny/orgs",
+        "received_events_url": "https://api.github.com/users/penielny/received_events",
+        "repos_url": "https://api.github.com/users/penielny/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/penielny/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/penielny/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/penielny",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/penielny/selenia/commits/20f0c53cb8cc071bd235e6ae12cfea6d66bd76dd/comments",
+      "commit": {
+        "author": {
+          "date": "2026-10-13T16:44:06Z",
+          "email": "penielnyinaku@gmail.com",
+          "name": "penielny"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-10-13T16:44:06Z",
+          "email": "penielnyinaku@gmail.com",
+          "name": "penielny"
+        },
+        "message": "Harden page collection; add collected pages, labels and tryout scripts\n\n- collect.py skips certificate warnings, Cloudflare checks and blank pages\n  instead of saving them, stops Chrome upgrading http:// to https://, and\n  prints one-line failures.\n- urls.txt: uitestingplayground over http (its certificate is for another\n  host), drop the dead gatling URLs and the bot-walled npm page.\n- data/pages.jsonl (161 pages) and data/labels.jsonl (493 descriptions).\n- try_model.py and demo_spotify.py to try the trained model on live pages.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "44e60d0dddd9794afe30164c75bdc0e177382d23",
+          "url": "https://api.github.com/repos/penielny/selenia/git/trees/44e60d0dddd9794afe30164c75bdc0e177382d23"
+        },
+        "url": "https://api.github.com/repos/penielny/selenia/git/commits/20f0c53cb8cc071bd235e6ae12cfea6d66bd76dd",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51327412?v=4",
+        "events_url": "https://api.github.com/users/penielny/events{/privacy}",
+        "followers_url": "https://api.github.com/users/penielny/followers",
+        "following_url": "https://api.github.com/users/penielny/following{/other_user}",
+        "gists_url": "https://api.github.com/users/penielny/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/penielny",
+        "id": 51327412,
+        "login": "penielny",
+        "node_id": "MDQ6VXNlcjUxMzI3NDEy",
+        "organizations_url": "https://api.github.com/users/penielny/orgs",
+        "received_events_url": "https://api.github.com/users/penielny/received_events",
+        "repos_url": "https://api.github.com/users/penielny/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/penielny/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/penielny/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/penielny",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/penielny/selenia/commit/20f0c53cb8cc071bd235e6ae12cfea6d66bd76dd",
+      "node_id": "C_kwDOPDwYMdoAKDIwZjBjNTNjYjhjYzA3MWJkMjM1ZTZhZTEyY2ZlYTZkNjZiZDc2ZGQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/penielny/selenia/commit/1e6715d2cdb19265276c2feb1d63ee540dccfa3e",
+          "sha": "1e6715d2cdb19265276c2feb1d63ee540dccfa3e",
+          "url": "https://api.github.com/repos/penielny/selenia/commits/1e6715d2cdb19265276c2feb1d63ee540dccfa3e"
+        }
+      ],
+      "sha": "20f0c53cb8cc071bd235e6ae12cfea6d66bd76dd",
+      "url": "https://api.github.com/repos/penielny/selenia/commits/20f0c53cb8cc071bd235e6ae12cfea6d66bd76dd"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/81847?v=4",
+        "events_url": "https://api.github.com/users/claude/events{/privacy}",
+        "followers_url": "https://api.github.com/users/claude/followers",
+        "following_url": "https://api.github.com/users/claude/following{/other_user}",
+        "gists_url": "https://api.github.com/users/claude/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/claude",
+        "id": 81847,
+        "login": "claude",
+        "node_id": "MDQ6VXNlcjgxODQ3",
+        "organizations_url": "https://api.github.com/users/claude/orgs",
+        "received_events_url": "https://api.github.com/users/claude/received_events",
+        "repos_url": "https://api.github.com/users/claude/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/claude/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/claude/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/claude",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/penielny/selenia/commits/1e6715d2cdb19265276c2feb1d63ee540dccfa3e/comments",
+      "commit": {
+        "author": {
+          "date": "2026-10-13T13:06:01Z",
+          "email": "noreply@anthropic.com",
+          "name": "Claude"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-10-13T13:06:01Z",
+          "email": "noreply@anthropic.com",
+          "name": "Claude"
+        },
+        "message": "Add starter page list and login/click flows; split eval by site\n\n- urls.txt: ~140 pages across 30 sites (practice sites, SPAs, real-world)\n- collect_flows.py: snapshots screens behind demo logins and interactions\n- collect.py: stable URL page ids, skip already-collected URLs, no id clashes\n- make_dataset.py: hold out whole sites by default (--split-by, --eval-sites),\n  write data/eval_pages.txt\n- label.py: --pages-list to label held-out pages; exit cleanly on Ctrl+D/C\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_012ajWP5TKq9hXXo23KQqfSa",
+        "tree": {
+          "sha": "0559475210816d9712fe031782c5777a88b8b518",
+          "url": "https://api.github.com/repos/penielny/selenia/git/trees/0559475210816d9712fe031782c5777a88b8b518"
+        },
+        "url": "https://api.github.com/repos/penielny/selenia/git/commits/1e6715d2cdb19265276c2feb1d63ee540dccfa3e",
+        "verification": {
+          "payload": "tree 0559475210816d9712fe031782c5777a88b8b518\nparent 438376defa770a1fe1ff4d030552087f3f67784b\nauthor Claude <noreply@anthropic.com> 1791896761 +0000\ncommitter Claude <noreply@anthropic.com> 1791896761 +0000\n\nAdd starter page list and login/click flows; split eval by site\n\n- urls.txt: ~140 pages across 30 sites (practice sites, SPAs, real-world)\n- collect_flows.py: snapshots screens behind demo logins and interactions\n- collect.py: stable URL page ids, skip already-collected URLs, no id clashes\n- make_dataset.py: hold out whole sites by default (--split-by, --eval-sites),\n  write data/eval_pages.txt\n- label.py: --pages-list to label held-out pages; exit cleanly on Ctrl+D/C\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_012ajWP5TKq9hXXo23KQqfSa\n",
+          "reason": "valid",
+          "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgrLzsfFISF4by8Q+FKz27YpkK1USsBB+m\namu1QkJnbDsAAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5AAAAQNwEYowd\n0d9swoa3LMx+5bAgvcOtXsEVl57C68pgCxuZ1fp6E+kHj5EeZeTSpC4lReJHUln/JZCeXP5lNu41\nCgo=\n-----END SSH SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-10-13T13:06:10Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/81847?v=4",
+        "events_url": "https://api.github.com/users/claude/events{/privacy}",
+        "followers_url": "https://api.github.com/users/claude/followers",
+        "following_url": "https://api.github.com/users/claude/following{/other_user}",
+        "gists_url": "https://api.github.com/users/claude/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/claude",
+        "id": 81847,
+        "login": "claude",
+        "node_id": "MDQ6VXNlcjgxODQ3",
+        "organizations_url": "https://api.github.com/users/claude/orgs",
+        "received_events_url": "https://api.github.com/users/claude/received_events",
+        "repos_url": "https://api.github.com/users/claude/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/claude/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/claude/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/claude",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/penielny/selenia/commit/1e6715d2cdb19265276c2feb1d63ee540dccfa3e",
+      "node_id": "C_kwDOPDwYMdoAKDFlNjcxNWQyY2RiMTkyNjUyNzZjMmZlYjFkNjNlZTU0MGRjY2ZhM2U",
+      "parents": [
+        {
+          "html_url": "https://github.com/penielny/selenia/commit/438376defa770a1fe1ff4d030552087f3f67784b",
+          "sha": "438376defa770a1fe1ff4d030552087f3f67784b",
+          "url": "https://api.github.com/repos/penielny/selenia/commits/438376defa770a1fe1ff4d030552087f3f67784b"
+        }
+      ],
+      "sha": "1e6715d2cdb19265276c2feb1d63ee540dccfa3e",
+      "url": "https://api.github.com/repos/penielny/selenia/commits/1e6715d2cdb19265276c2feb1d63ee540dccfa3e"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51327412?v=4",
+        "events_url": "https://api.github.com/users/penielny/events{/privacy}",
+        "followers_url": "https://api.github.com/users/penielny/followers",
+        "following_url": "https://api.github.com/users/penielny/following{/other_user}",
+        "gists_url": "https://api.github.com/users/penielny/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/penielny",
+        "id": 51327412,
+        "login": "penielny",
+        "node_id": "MDQ6VXNlcjUxMzI3NDEy",
+        "organizations_url": "https://api.github.com/users/penielny/orgs",
+        "received_events_url": "https://api.github.com/users/penielny/received_events",
+        "repos_url": "https://api.github.com/users/penielny/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/penielny/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/penielny/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/penielny",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/penielny/selenia/commits/fcd5df96bcb79ed5bd88cbb41a96116f733fcb83/comments",
+      "commit": {
+        "author": {
+          "date": "2026-10-13T12:43:01Z",
+          "email": "penielnyinaku@gmail.com",
+          "name": "Peniel Nyinaku"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-10-13T12:43:01Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Merge pull request #1 from penielny/add-training-kit\n\nAdd fine-tuning kit for a small CPU element-ranking model",
+        "tree": {
+          "sha": "66acf3257dd170ffab37ee493f665f9b9b6387ca",
+          "url": "https://api.github.com/repos/penielny/selenia/git/trees/66acf3257dd170ffab37ee493f665f9b9b6387ca"
+        },
+        "url": "https://api.github.com/repos/penielny/selenia/git/commits/fcd5df96bcb79ed5bd88cbb41a96116f733fcb83",
+        "verification": {
+          "payload": "tree 66acf3257dd170ffab37ee493f665f9b9b6387ca\nparent 3cfc7baeb6e23542f25b92609514f62a830190ce\nparent 438376defa770a1fe1ff4d030552087f3f67784b\nauthor Peniel Nyinaku <penielnyinaku@gmail.com> 1791895381 +0000\ncommitter GitHub <noreply@github.com> 1791895381 +0000\n\nMerge pull request #1 from penielny/add-training-kit\n\nAdd fine-tuning kit for a small CPU element-ranking model",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJqzidVCRC1aQ7uu5UhlAAAcn8QADqhkf8lN8YGkTWW8C2xXWfM\nNK0X8pRc3e3iddhOvm3Tdjl9GeUVSJ6YXInD/Z8zCpdexn0+pUh7tmMgZNIZ/wN1\nGsSFLj0V7Eh/zchpRSb1akxbxbJI8CDJOnQfYZDbAH0awoEEUSloZhPt6q5Rh58X\n8T2N+IFeGOFtkNmVtJYVFdYFTqcCKZMAyE+Mji05dKAbSpj/ZorzN/4Tyd6wEXkL\nwVqyPo5xcv+qBwwLFO2lAsOz6G6pZxyG/rO9sL8Q2Gcwxe5jvya9t1tkNTqjPc0A\nTrd+9H4dvdT49zTI4oAp44ycxNl01EII2f6LF5QC3DFUO4x+Mn52XcOjJ7sre2Ko\nDDZgHCH5Q/vLaQq7hYYivCOgDorKu2x+uHv4BOLeO3bfObxpxQU9VVWhfR5dEWP/\n5heAnqnEVygD/0MY3p2PbKrUMUP7nFlAVxbELi/vmwayWxICh0PS8ULBuEwZcezi\nfET6pVYw6kQm7pC+fm/Uty/yJfVMj8AinIz7SQlZxiYPHZT0dM7jZYCaIZL6Qh/+\nQ1Cco51jP7cLIxKzTU+K4Txfd46LCfBQk0Wg9jys95ozKxZwyoEpRDaTLmn/aDwd\nm2fB6QBp2po6V5mIJxknDL3iTpFbeZLj54bpp/6cq6Ba5fBY7nG+Nzd1VDN2AD35\noCc0pd5WVN44WimM2fvY\n=AdX2\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-10-13T12:43:02Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/penielny/selenia/commit/fcd5df96bcb79ed5bd88cbb41a96116f733fcb83",
+      "node_id": "C_kwDOPDwYMdoAKGZjZDVkZjk2YmNiNzllZDViZDg4Y2JiNDFhOTYxMTZmNzMzZmNiODM",
+      "parents": [
+        {
+          "html_url": "https://github.com/penielny/selenia/commit/3cfc7baeb6e23542f25b92609514f62a830190ce",
+          "sha": "3cfc7baeb6e23542f25b92609514f62a830190ce",
+          "url": "https://api.github.com/repos/penielny/selenia/commits/3cfc7baeb6e23542f25b92609514f62a830190ce"
+        },
+        {
+          "html_url": "https://github.com/penielny/selenia/commit/438376defa770a1fe1ff4d030552087f3f67784b",
+          "sha": "438376defa770a1fe1ff4d030552087f3f67784b",
+          "url": "https://api.github.com/repos/penielny/selenia/commits/438376defa770a1fe1ff4d030552087f3f67784b"
+        }
+      ],
+      "sha": "fcd5df96bcb79ed5bd88cbb41a96116f733fcb83",
+      "url": "https://api.github.com/repos/penielny/selenia/commits/fcd5df96bcb79ed5bd88cbb41a96116f733fcb83"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/81847?v=4",
+        "events_url": "https://api.github.com/users/claude/events{/privacy}",
+        "followers_url": "https://api.github.com/users/claude/followers",
+        "following_url": "https://api.github.com/users/claude/following{/other_user}",
+        "gists_url": "https://api.github.com/users/claude/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/claude",
+        "id": 81847,
+        "login": "claude",
+        "node_id": "MDQ6VXNlcjgxODQ3",
+        "organizations_url": "https://api.github.com/users/claude/orgs",
+        "received_events_url": "https://api.github.com/users/claude/received_events",
+        "repos_url": "https://api.github.com/users/claude/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/claude/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/claude/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/claude",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/penielny/selenia/commits/438376defa770a1fe1ff4d030552087f3f67784b/comments",
+      "commit": {
+        "author": {
+          "date": "2026-10-13T12:29:18Z",
+          "email": "noreply@anthropic.com",
+          "name": "Claude"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-10-13T12:38:28Z",
+          "email": "noreply@anthropic.com",
+          "name": "Claude"
+        },
+        "message": "Add fine-tuning kit for a small CPU element-ranking model\n\nReplaces the LLM XPath call with a MiniLM-L-6 cross-encoder that scores\nthe page's real elements: collection (incl. shadow DOM), labelling,\nsynthetic data, training, int8 ONNX export and a torch-free scorer.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_012ajWP5TKq9hXXo23KQqfSa",
+        "tree": {
+          "sha": "66acf3257dd170ffab37ee493f665f9b9b6387ca",
+          "url": "https://api.github.com/repos/penielny/selenia/git/trees/66acf3257dd170ffab37ee493f665f9b9b6387ca"
+        },
+        "url": "https://api.github.com/repos/penielny/selenia/git/commits/438376defa770a1fe1ff4d030552087f3f67784b",
+        "verification": {
+          "payload": "tree 66acf3257dd170ffab37ee493f665f9b9b6387ca\nparent 3cfc7baeb6e23542f25b92609514f62a830190ce\nauthor Claude <noreply@anthropic.com> 1791894558 +0000\ncommitter Claude <noreply@anthropic.com> 1791895108 +0000\n\nAdd fine-tuning kit for a small CPU element-ranking model\n\nReplaces the LLM XPath call with a MiniLM-L-6 cross-encoder that scores\nthe page's real elements: collection (incl. shadow DOM), labelling,\nsynthetic data, training, int8 ONNX export and a torch-free scorer.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_012ajWP5TKq9hXXo23KQqfSa\n",
+          "reason": "valid",
+          "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgrLzsfFISF4by8Q+FKz27YpkK1USsBB+m\namu1QkJnbDsAAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5AAAAQP7tHxPd\n6cAhSV2q39FdwZzZ/GuRkz5DxarrtEIJZe6b/qsXWUAbZjWzuG0abGN6olkYSdLFgPZ3McY4ml/N\nsgk=\n-----END SSH SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-10-13T12:40:27Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/81847?v=4",
+        "events_url": "https://api.github.com/users/claude/events{/privacy}",
+        "followers_url": "https://api.github.com/users/claude/followers",
+        "following_url": "https://api.github.com/users/claude/following{/other_user}",
+        "gists_url": "https://api.github.com/users/claude/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/claude",
+        "id": 81847,
+        "login": "claude",
+        "node_id": "MDQ6VXNlcjgxODQ3",
+        "organizations_url": "https://api.github.com/users/claude/orgs",
+        "received_events_url": "https://api.github.com/users/claude/received_events",
+        "repos_url": "https://api.github.com/users/claude/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/claude/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/claude/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/claude",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/penielny/selenia/commit/438376defa770a1fe1ff4d030552087f3f67784b",
+      "node_id": "C_kwDOPDwYMdoAKDQzODM3NmRlZmE3NzBhMWZlMWZmNGQwMzA1NTIwODdmM2Y2Nzc4NGI",
+      "parents": [
+        {
+          "html_url": "https://github.com/penielny/selenia/commit/3cfc7baeb6e23542f25b92609514f62a830190ce",
+          "sha": "3cfc7baeb6e23542f25b92609514f62a830190ce",
+          "url": "https://api.github.com/repos/penielny/selenia/commits/3cfc7baeb6e23542f25b92609514f62a830190ce"
+        }
+      ],
+      "sha": "438376defa770a1fe1ff4d030552087f3f67784b",
+      "url": "https://api.github.com/repos/penielny/selenia/commits/438376defa770a1fe1ff4d030552087f3f67784b"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51327412?v=4",
+        "events_url": "https://api.github.com/users/penielny/events{/privacy}",
+        "followers_url": "https://api.github.com/users/penielny/followers",
+        "following_url": "https://api.github.com/users/penielny/following{/other_user}",
+        "gists_url": "https://api.github.com/users/penielny/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/penielny",
+        "id": 51327412,
+        "login": "penielny",
+        "node_id": "MDQ6VXNlcjUxMzI3NDEy",
+        "organizations_url": "https://api.github.com/users/penielny/orgs",
+        "received_events_url": "https://api.github.com/users/penielny/received_events",
+        "repos_url": "https://api.github.com/users/penielny/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/penielny/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/penielny/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/penielny",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/penielny/selenia/commits/3cfc7baeb6e23542f25b92609514f62a830190ce/comments",
+      "commit": {
+        "author": {
+          "date": "2025-06-29T12:09:00Z",
+          "email": "penielnyinaku@gmail.com",
+          "name": "penielny"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2025-06-29T12:09:00Z",
+          "email": "penielnyinaku@gmail.com",
+          "name": "penielny"
+        },
+        "message": "fix: update version to 0.2.0 and add long description from README",
+        "tree": {
+          "sha": "1621acc220aa4a77cce0ca9ed22b8eeb89716d02",
+          "url": "https://api.github.com/repos/penielny/selenia/git/trees/1621acc220aa4a77cce0ca9ed22b8eeb89716d02"
+        },
+        "url": "https://api.github.com/repos/penielny/selenia/git/commits/3cfc7baeb6e23542f25b92609514f62a830190ce",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51327412?v=4",
+        "events_url": "https://api.github.com/users/penielny/events{/privacy}",
+        "followers_url": "https://api.github.com/users/penielny/followers",
+        "following_url": "https://api.github.com/users/penielny/following{/other_user}",
+        "gists_url": "https://api.github.com/users/penielny/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/penielny",
+        "id": 51327412,
+        "login": "penielny",
+        "node_id": "MDQ6VXNlcjUxMzI3NDEy",
+        "organizations_url": "https://api.github.com/users/penielny/orgs",
+        "received_events_url": "https://api.github.com/users/penielny/received_events",
+        "repos_url": "https://api.github.com/users/penielny/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/penielny/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/penielny/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/penielny",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/penielny/selenia/commit/3cfc7baeb6e23542f25b92609514f62a830190ce",
+      "node_id": "C_kwDOPDwYMdoAKDNjZmM3YmFlYjZlMjM1NDJmMjViOTI2MDk1MTRmNjJhODMwMTkwY2U",
+      "parents": [
+        {
+          "html_url": "https://github.com/penielny/selenia/commit/c0fc988c7bf47507219d1cc4ec174b9948398e17",
+          "sha": "c0fc988c7bf47507219d1cc4ec174b9948398e17",
+          "url": "https://api.github.com/repos/penielny/selenia/commits/c0fc988c7bf47507219d1cc4ec174b9948398e17"
+        }
+      ],
+      "sha": "3cfc7baeb6e23542f25b92609514f62a830190ce",
+      "url": "https://api.github.com/repos/penielny/selenia/commits/3cfc7baeb6e23542f25b92609514f62a830190ce"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51327412?v=4",
+        "events_url": "https://api.github.com/users/penielny/events{/privacy}",
+        "followers_url": "https://api.github.com/users/penielny/followers",
+        "following_url": "https://api.github.com/users/penielny/following{/other_user}",
+        "gists_url": "https://api.github.com/users/penielny/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/penielny",
+        "id": 51327412,
+        "login": "penielny",
+        "node_id": "MDQ6VXNlcjUxMzI3NDEy",
+        "organizations_url": "https://api.github.com/users/penielny/orgs",
+        "received_events_url": "https://api.github.com/users/penielny/received_events",
+        "repos_url": "https://api.github.com/users/penielny/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/penielny/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/penielny/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/penielny",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/penielny/selenia/commits/c0fc988c7bf47507219d1cc4ec174b9948398e17/comments",
+      "commit": {
+        "author": {
+          "date": "2025-06-29T11:50:02Z",
+          "email": "penielnyinaku@gmail.com",
+          "name": "penielny"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2025-06-29T11:50:02Z",
+          "email": "penielnyinaku@gmail.com",
+          "name": "penielny"
+        },
+        "message": "Merge branch 'main' of https://github.com/penielny/selenia",
+        "tree": {
+          "sha": "7795717491a57a4d3e0c265d84ebdaacce23a1fd",
+          "url": "https://api.github.com/repos/penielny/selenia/git/trees/7795717491a57a4d3e0c265d84ebdaacce23a1fd"
+        },
+        "url": "https://api.github.com/repos/penielny/selenia/git/commits/c0fc988c7bf47507219d1cc4ec174b9948398e17",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51327412?v=4",
+        "events_url": "https://api.github.com/users/penielny/events{/privacy}",
+        "followers_url": "https://api.github.com/users/penielny/followers",
+        "following_url": "https://api.github.com/users/penielny/following{/other_user}",
+        "gists_url": "https://api.github.com/users/penielny/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/penielny",
+        "id": 51327412,
+        "login": "penielny",
+        "node_id": "MDQ6VXNlcjUxMzI3NDEy",
+        "organizations_url": "https://api.github.com/users/penielny/orgs",
+        "received_events_url": "https://api.github.com/users/penielny/received_events",
+        "repos_url": "https://api.github.com/users/penielny/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/penielny/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/penielny/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/penielny",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/penielny/selenia/commit/c0fc988c7bf47507219d1cc4ec174b9948398e17",
+      "node_id": "C_kwDOPDwYMdoAKGMwZmM5ODhjN2JmNDc1MDcyMTlkMWNjNGVjMTc0Yjk5NDgzOThlMTc",
+      "parents": [
+        {
+          "html_url": "https://github.com/penielny/selenia/commit/e067ded0535d1cb3f3a3d5c088e2545719c52672",
+          "sha": "e067ded0535d1cb3f3a3d5c088e2545719c52672",
+          "url": "https://api.github.com/repos/penielny/selenia/commits/e067ded0535d1cb3f3a3d5c088e2545719c52672"
+        },
+        {
+          "html_url": "https://github.com/penielny/selenia/commit/beb2b1075db35e95ebcc0a596aaee41f472c0c1c",
+          "sha": "beb2b1075db35e95ebcc0a596aaee41f472c0c1c",
+          "url": "https://api.github.com/repos/penielny/selenia/commits/beb2b1075db35e95ebcc0a596aaee41f472c0c1c"
+        }
+      ],
+      "sha": "c0fc988c7bf47507219d1cc4ec174b9948398e17",
+      "url": "https://api.github.com/repos/penielny/selenia/commits/c0fc988c7bf47507219d1cc4ec174b9948398e17"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51327412?v=4",
+        "events_url": "https://api.github.com/users/penielny/events{/privacy}",
+        "followers_url": "https://api.github.com/users/penielny/followers",
+        "following_url": "https://api.github.com/users/penielny/following{/other_user}",
+        "gists_url": "https://api.github.com/users/penielny/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/penielny",
+        "id": 51327412,
+        "login": "penielny",
+        "node_id": "MDQ6VXNlcjUxMzI3NDEy",
+        "organizations_url": "https://api.github.com/users/penielny/orgs",
+        "received_events_url": "https://api.github.com/users/penielny/received_events",
+        "repos_url": "https://api.github.com/users/penielny/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/penielny/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/penielny/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/penielny",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/penielny/selenia/commits/e067ded0535d1cb3f3a3d5c088e2545719c52672/comments",
+      "commit": {
+        "author": {
+          "date": "2025-06-29T11:49:58Z",
+          "email": "penielnyinaku@gmail.com",
+          "name": "penielny"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2025-06-29T11:49:58Z",
+          "email": "penielnyinaku@gmail.com",
+          "name": "penielny"
+        },
+        "message": "fix: update example to specify 'top bar' in element search description",
+        "tree": {
+          "sha": "001b1d9a92ea32b3e6eecb063cf088f9d328cbeb",
+          "url": "https://api.github.com/repos/penielny/selenia/git/trees/001b1d9a92ea32b3e6eecb063cf088f9d328cbeb"
+        },
+        "url": "https://api.github.com/repos/penielny/selenia/git/commits/e067ded0535d1cb3f3a3d5c088e2545719c52672",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51327412?v=4",
+        "events_url": "https://api.github.com/users/penielny/events{/privacy}",
+        "followers_url": "https://api.github.com/users/penielny/followers",
+        "following_url": "https://api.github.com/users/penielny/following{/other_user}",
+        "gists_url": "https://api.github.com/users/penielny/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/penielny",
+        "id": 51327412,
+        "login": "penielny",
+        "node_id": "MDQ6VXNlcjUxMzI3NDEy",
+        "organizations_url": "https://api.github.com/users/penielny/orgs",
+        "received_events_url": "https://api.github.com/users/penielny/received_events",
+        "repos_url": "https://api.github.com/users/penielny/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/penielny/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/penielny/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/penielny",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/penielny/selenia/commit/e067ded0535d1cb3f3a3d5c088e2545719c52672",
+      "node_id": "C_kwDOPDwYMdoAKGUwNjdkZWQwNTM1ZDFjYjNmM2EzZDVjMDg4ZTI1NDU3MTljNTI2NzI",
+      "parents": [
+        {
+          "html_url": "https://github.com/penielny/selenia/commit/324da48c5ef66708420c2f3bd0b2b3aa16b89f9e",
+          "sha": "324da48c5ef66708420c2f3bd0b2b3aa16b89f9e",
+          "url": "https://api.github.com/repos/penielny/selenia/commits/324da48c5ef66708420c2f3bd0b2b3aa16b89f9e"
+        }
+      ],
+      "sha": "e067ded0535d1cb3f3a3d5c088e2545719c52672",
+      "url": "https://api.github.com/repos/penielny/selenia/commits/e067ded0535d1cb3f3a3d5c088e2545719c52672"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51327412?v=4",
+        "events_url": "https://api.github.com/users/penielny/events{/privacy}",
+        "followers_url": "https://api.github.com/users/penielny/followers",
+        "following_url": "https://api.github.com/users/penielny/following{/other_user}",
+        "gists_url": "https://api.github.com/users/penielny/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/penielny",
+        "id": 51327412,
+        "login": "penielny",
+        "node_id": "MDQ6VXNlcjUxMzI3NDEy",
+        "organizations_url": "https://api.github.com/users/penielny/orgs",
+        "received_events_url": "https://api.github.com/users/penielny/received_events",
+        "repos_url": "https://api.github.com/users/penielny/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/penielny/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/penielny/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/penielny",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/penielny/selenia/commits/beb2b1075db35e95ebcc0a596aaee41f472c0c1c/comments",
+      "commit": {
+        "author": {
+          "date": "2025-06-29T11:43:49Z",
+          "email": "penielnyinaku@gmail.com",
+          "name": "Peniel Nyinaku"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2025-06-29T11:43:49Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Create python-publish.yml",
+        "tree": {
+          "sha": "84d6617054f5d56aee15f090e58d1d2791b44411",
+          "url": "https://api.github.com/repos/penielny/selenia/git/trees/84d6617054f5d56aee15f090e58d1d2791b44411"
+        },
+        "url": "https://api.github.com/repos/penielny/selenia/git/commits/beb2b1075db35e95ebcc0a596aaee41f472c0c1c",
+        "verification": {
+          "payload": "tree 84d6617054f5d56aee15f090e58d1d2791b44411\nparent 324da48c5ef66708420c2f3bd0b2b3aa16b89f9e\nauthor Peniel Nyinaku <penielnyinaku@gmail.com> 1751197429 +0000\ncommitter GitHub <noreply@github.com> 1751197429 +0000\n\nCreate python-publish.yml",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJoYSb1CRC1aQ7uu5UhlAAAK3cQABRF5VxzKg7vTPRmp6dgcOLu\nQgQxK7Ulc6mbSb0gh/w3RtqZASvnUPZPy1xGfNmXqs+BbVapHCref5vFYUfhSXPn\nb11iyM8Wl7DiuPrXuTZtgH5F/s3L6r99S8g3hUebhFfGIFpxeBK2q+I1ESkJ+kh/\njWkPXZRpz9+AuSo7KILYWaIKAdZwDmpRe7EJE1fCv2Pjoli9K4GkIaHsutXiHolp\nR7cj3ORlHdMHgPy3/XlS2aKXeCiEE01WXc+Hwj0ishvlsSTKl8LGKX8BBbTY91rx\nf1NbcjIY9NXpCZ2wpnJBiDKHDI1ULaXAfvTCUscfuZpEOtZlLWfY86h+XxPk0ALB\nZvf5q+tXcmT/hAzYympQJE0uSCzPL6dXhmWolJ8QpOoffnHPlWAsPP3VuHu5JXLg\n5ymOTwYnIZmPxbQOxXmE0lfkXgXzgGWWJmcNvs3YsdA6fg7oSS1MUm2oetFhha8B\nHjD/5k5ZCtVSgEAwy6BipgKUEem575zrAd0MmOHigUbVH5Vqtfn0auwdchYctzyY\nWnW8DcP75MAACIT0Pa0XZOwddN/pG1gnZM4E99N8Rv6YvswOlqJYgmjN2RRu7L3Q\nbt9/lhw9efhGXqO11AaZhZFGuaFbwnF9hA5kIekmpOVJsiJSxBdvwey6/DBm4orT\n4UMAo+iz0w4N8okAJ1lQ\n=GFl6\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2025-06-29T11:43:49Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/penielny/selenia/commit/beb2b1075db35e95ebcc0a596aaee41f472c0c1c",
+      "node_id": "C_kwDOPDwYMdoAKGJlYjJiMTA3NWRiMzVlOTVlYmNjMGE1OTZhYWVlNDFmNDcyYzBjMWM",
+      "parents": [
+        {
+          "html_url": "https://github.com/penielny/selenia/commit/324da48c5ef66708420c2f3bd0b2b3aa16b89f9e",
+          "sha": "324da48c5ef66708420c2f3bd0b2b3aa16b89f9e",
+          "url": "https://api.github.com/repos/penielny/selenia/commits/324da48c5ef66708420c2f3bd0b2b3aa16b89f9e"
+        }
+      ],
+      "sha": "beb2b1075db35e95ebcc0a596aaee41f472c0c1c",
+      "url": "https://api.github.com/repos/penielny/selenia/commits/beb2b1075db35e95ebcc0a596aaee41f472c0c1c"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51327412?v=4",
+        "events_url": "https://api.github.com/users/penielny/events{/privacy}",
+        "followers_url": "https://api.github.com/users/penielny/followers",
+        "following_url": "https://api.github.com/users/penielny/following{/other_user}",
+        "gists_url": "https://api.github.com/users/penielny/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/penielny",
+        "id": 51327412,
+        "login": "penielny",
+        "node_id": "MDQ6VXNlcjUxMzI3NDEy",
+        "organizations_url": "https://api.github.com/users/penielny/orgs",
+        "received_events_url": "https://api.github.com/users/penielny/received_events",
+        "repos_url": "https://api.github.com/users/penielny/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/penielny/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/penielny/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/penielny",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/penielny/selenia/commits/324da48c5ef66708420c2f3bd0b2b3aa16b89f9e/comments",
+      "commit": {
+        "author": {
+          "date": "2025-06-29T11:08:53Z",
+          "email": "penielnyinaku@gmail.com",
+          "name": "penielny"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2025-06-29T11:08:53Z",
+          "email": "penielnyinaku@gmail.com",
+          "name": "penielny"
+        },
+        "message": "Initial commit: Add Selenia project with core functionality, README, and configuration files",
+        "tree": {
+          "sha": "b4c880b621f14ce96e3ea9ebe54774e43e5dfab3",
+          "url": "https://api.github.com/repos/penielny/selenia/git/trees/b4c880b621f14ce96e3ea9ebe54774e43e5dfab3"
+        },
+        "url": "https://api.github.com/repos/penielny/selenia/git/commits/324da48c5ef66708420c2f3bd0b2b3aa16b89f9e",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51327412?v=4",
+        "events_url": "https://api.github.com/users/penielny/events{/privacy}",
+        "followers_url": "https://api.github.com/users/penielny/followers",
+        "following_url": "https://api.github.com/users/penielny/following{/other_user}",
+        "gists_url": "https://api.github.com/users/penielny/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/penielny",
+        "id": 51327412,
+        "login": "penielny",
+        "node_id": "MDQ6VXNlcjUxMzI3NDEy",
+        "organizations_url": "https://api.github.com/users/penielny/orgs",
+        "received_events_url": "https://api.github.com/users/penielny/received_events",
+        "repos_url": "https://api.github.com/users/penielny/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/penielny/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/penielny/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/penielny",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/penielny/selenia/commit/324da48c5ef66708420c2f3bd0b2b3aa16b89f9e",
+      "node_id": "C_kwDOPDwYMdoAKDMyNGRhNDhjNWVmNjY3MDg0MjBjMmYzYmQwYjJiM2FhMTZiODlmOWU",
+      "parents": [],
+      "sha": "324da48c5ef66708420c2f3bd0b2b3aa16b89f9e",
+      "url": "https://api.github.com/repos/penielny/selenia/commits/324da48c5ef66708420c2f3bd0b2b3aa16b89f9e"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

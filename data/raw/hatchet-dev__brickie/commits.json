@@ -1,0 +1,88 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/1763885?v=4",
+        "events_url": "https://api.github.com/users/mnafees/events{/privacy}",
+        "followers_url": "https://api.github.com/users/mnafees/followers",
+        "following_url": "https://api.github.com/users/mnafees/following{/other_user}",
+        "gists_url": "https://api.github.com/users/mnafees/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/mnafees",
+        "id": 1763885,
+        "login": "mnafees",
+        "node_id": "MDQ6VXNlcjE3NjM4ODU=",
+        "organizations_url": "https://api.github.com/users/mnafees/orgs",
+        "received_events_url": "https://api.github.com/users/mnafees/received_events",
+        "repos_url": "https://api.github.com/users/mnafees/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/mnafees/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/mnafees/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/mnafees",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/hatchet-dev/brickie/commits/8bb6a983a9b724d400f54cb85056ede33bc10f76/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T16:37:32Z",
+          "email": "hello@mnafees.me",
+          "name": "Mohammed Nafees"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T16:37:32Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "rewrite readme (#22)",
+        "tree": {
+          "sha": "abfb1acbfdab1519acddcc6163c4ee07bd6b1156",
+          "url": "https://api.github.com/repos/hatchet-dev/brickie/git/trees/abfb1acbfdab1519acddcc6163c4ee07bd6b1156"
+        },
+        "url": "https://api.github.com/repos/hatchet-dev/brickie/git/commits/8bb6a983a9b724d400f54cb85056ede33bc10f76",
+        "verification": {
+          "payload": "tree abfb1acbfdab1519acddcc6163c4ee07bd6b1156\nparent e36f15fec90e1ec5fd3d7d633f0ffa71a27633e1\nauthor Mohammed Nafees <hello@mnafees.me> 1795538252 +0100\ncommitter GitHub <noreply@github.com> 1795538252 +0100\n\nrewrite readme (#22)",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBb1MCRC1aQ7uu5UhlAAAXtQQAFIl5g/dzmActkLhwSxKRfDw\ngKWOqucZJpREdpZla8O7eXlOj4TjvcC575O3hXcVCA72KaTkC04E1ERxvA3VatSj\nozkj5/DJqY0GGTxZHdcJ3Lo0qhxbBjTUyXTUajpWFsV2Hfrv3agIyVIW0VB9763S\nDm2paoc16cF+cLk6ch/ktsCIQ7l7pC5/NzYN79rB3PAaiMBZ5r9H5OzaVnO5jWTA\nlixwLiAp3sSmQT5AmX4zgm5H0BiQBRZHJcrefC0Pgp5y0yaYjRxaAhF/xZJWF1ql\nFl1qoAGgVkQ0t9ODp8T7ATaZQE+BIYeqlQOitZidD1rhVBlL81XU4zGgcXLgZcha\nWH3DnxltWGRc6WB3rfpin/VzONsHxeBKxIK4rqeVf9z8B5fw+nT+h91PNME7zycp\nuFwOBYzOIAtJX1mIkDMuYP+TlfQJLsS5Ptd+s+sfugqqOUDV36Sun9mWtdAryC/c\nO6HFRV2D3e99X2SMm9C2x34pJEMM26W8OMm6RkzKmUhNLuqIxGaPIkWAUnow/UO+\nP7gXOVgy+u7s4NWsZuyfE7L1QCb7VnUhHkzgwjPDkbCpb6bfu8WVGoODdnzHWMnO\nJ8X2v3TBfsd81/Y4TV5/iu2ma65TcQmdhCgGF0yCsfcqER3j8b62LXll66r0mS0W\nXTiOn9ulXJn845jB653g\n=DERb\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-24T16:37:33Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/hatchet-dev/brickie/commit/8bb6a983a9b724d400f54cb85056ede33bc10f76",
+      "node_id": "C_kwDOUHLwzNoAKDhiYjZhOTgzYTliNzI0ZDQwMGY1NGNiODUwNTZlZGUzM2JjMTBmNzY",
+      "parents": [
+        {
+          "html_url": "https://github.com/hatchet-dev/brickie/commit/e36f15fec90e1ec5fd3d7d633f0ffa71a27633e1",
+          "sha": "e36f15fec90e1ec5fd3d7d633f0ffa71a27633e1",
+          "url": "https://api.github.com/repos/hatchet-dev/brickie/commits/e36f15fec90e1ec5fd3d7d633f0ffa71a27633e1"
+        }
+      ],
+      "sha": "8bb6a983a9b724d400f54cb85056ede33bc10f76",
+      "url": "https://api.github.com/repos/hatchet-dev/brickie/commits/8bb6a983a9b724d400f54cb85056ede33bc10f76"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

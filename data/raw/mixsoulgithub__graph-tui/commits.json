@@ -1,0 +1,216 @@
+{
+  "body": [
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/mixsoulgithub/graph-tui/commits/c58f2b1cf575556432b78c830614081c8449a58a/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-03T17:20:56Z",
+          "email": "Zane@zeiss-central-factory",
+          "name": "Zane"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-03T17:20:56Z",
+          "email": "Zane@zeiss-central-factory",
+          "name": "Zane"
+        },
+        "message": "release: 0.22.0\n\n### Changed\n\n- guard unsaved changes, add the vim-style write/quit verbs (quit)\n\n### Fixed\n\n- an unnamed group takes the default ink (colour)",
+        "tree": {
+          "sha": "5bea26be3025be2ea2e8937128725931a24cddd6",
+          "url": "https://api.github.com/repos/mixsoulgithub/graph-tui/git/trees/5bea26be3025be2ea2e8937128725931a24cddd6"
+        },
+        "url": "https://api.github.com/repos/mixsoulgithub/graph-tui/git/commits/c58f2b1cf575556432b78c830614081c8449a58a",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/mixsoulgithub/graph-tui/commit/c58f2b1cf575556432b78c830614081c8449a58a",
+      "node_id": "C_kwDOVeNBwNoAKGM1OGYyYjFjZjU3NTU1NjQzMmI3OGM4MzA2MTQwODFjODQ0OWE1OGE",
+      "parents": [
+        {
+          "html_url": "https://github.com/mixsoulgithub/graph-tui/commit/a0a58975e8e0f49835d8ea827a7b3cb3a613d807",
+          "sha": "a0a58975e8e0f49835d8ea827a7b3cb3a613d807",
+          "url": "https://api.github.com/repos/mixsoulgithub/graph-tui/commits/a0a58975e8e0f49835d8ea827a7b3cb3a613d807"
+        }
+      ],
+      "sha": "c58f2b1cf575556432b78c830614081c8449a58a",
+      "url": "https://api.github.com/repos/mixsoulgithub/graph-tui/commits/c58f2b1cf575556432b78c830614081c8449a58a"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/mixsoulgithub/graph-tui/commits/a0a58975e8e0f49835d8ea827a7b3cb3a613d807/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-03T17:20:13Z",
+          "email": "Zane@zeiss-central-factory",
+          "name": "Zane"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-03T17:20:13Z",
+          "email": "Zane@zeiss-central-factory",
+          "name": "Zane"
+        },
+        "message": "fix(colour): an unnamed group takes the default ink\n\n- connecting two plain nodes turned them blue: a document needs at least one group so\n  edges have somewhere to belong, and that structural group carried the palette's first\n  colour (#4c8ef8); group membership is derived from edges, so the new edge and both\n  endpoints were painted in it (`--no-config`; a config `edge_color`/`text_color` had\n  masked it)\n- an unnamed group is structural, so it now takes `model::INK` (the default white) and\n  paints nothing: `Graph::group` assigns INK when the label is empty, `Document::scratch`\n  and the import default group use it too; labelled groups keep their palette colour\n- a colourless `.dot` / `.canvas` import therefore stays monochrome instead of taking\n  palette colours; exports write the same ink out, so round trips stay stable\n- docs/format.md spells out the rule; test `scratch_edges_and_their_boxes_stay_white`\n  and the dot test renamed to `edge_without_color_stays_on_the_ink`",
+        "tree": {
+          "sha": "292414545c68290024e2802d114b70a042aa31cb",
+          "url": "https://api.github.com/repos/mixsoulgithub/graph-tui/git/trees/292414545c68290024e2802d114b70a042aa31cb"
+        },
+        "url": "https://api.github.com/repos/mixsoulgithub/graph-tui/git/commits/a0a58975e8e0f49835d8ea827a7b3cb3a613d807",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/mixsoulgithub/graph-tui/commit/a0a58975e8e0f49835d8ea827a7b3cb3a613d807",
+      "node_id": "C_kwDOVeNBwNoAKGEwYTU4OTc1ZThlMGY0OTgzNWQ4ZWE4MjdhN2IzY2IzYTYxM2Q4MDc",
+      "parents": [
+        {
+          "html_url": "https://github.com/mixsoulgithub/graph-tui/commit/45aef5008cd9896dcb6300473ae7daa96601e383",
+          "sha": "45aef5008cd9896dcb6300473ae7daa96601e383",
+          "url": "https://api.github.com/repos/mixsoulgithub/graph-tui/commits/45aef5008cd9896dcb6300473ae7daa96601e383"
+        }
+      ],
+      "sha": "a0a58975e8e0f49835d8ea827a7b3cb3a613d807",
+      "url": "https://api.github.com/repos/mixsoulgithub/graph-tui/commits/a0a58975e8e0f49835d8ea827a7b3cb3a613d807"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/mixsoulgithub/graph-tui/commits/45aef5008cd9896dcb6300473ae7daa96601e383/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-03T17:19:02Z",
+          "email": "Zane@zeiss-central-factory",
+          "name": "Zane"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-03T17:19:02Z",
+          "email": "Zane@zeiss-central-factory",
+          "name": "Zane"
+        },
+        "message": "feature(menu): configurable menu_colors and a custom colour line\n\n- `[prefs] menu_colors`: comma-separated `#rrggbb`, 0-14 entries, default\n  `#ffffff,#7f7f7f,#414141,#cd0000,#00cd00,#4c8ef8,#f0e442`; empty means no colours,\n  duplicates / bad entries / more than 14 are config errors; printed by `--print-config`\n- colour menus now list the configured colours first (`01 #rrggbb` with a swatch, the\n  current value marked `*`), then `custom…`, then the tail item `auto` (or `none` for\n  fill / backgrounds); the old order had `auto` on top and hard-coded the model palette\n- `custom…` is a `MenuAction::Input` action, never a colour: selecting it writes nothing,\n  Enter restores the menu-open picture and opens the bottom line prefixed `{verb} #`\n  (`nodecolor #`, `edgecolor #`, `fill #`, ...)\n- typing previews live: the first valid `#rrggbb` paints the same scope, further edits\n  update it, invalid or empty text falls back to the menu-open colours, all without an\n  undo step and without touching cursor, pick, selection or layer\n- Enter commits exactly one undo step; an invalid Enter keeps the line open and says\n  `custom color needs #rrggbb`; Esc restores and closes; nothing is prefilled\n- the input line prefix became dynamic (`prompt_prefix -> String`) shared by the renderer\n  and the real-cursor placement, so the cursor cannot drift by a cell\n- `custom…` is not written to the menu memory, so reopening never lands on it\n- docs/config.md and docs/keybindings.md describe the key, the 0-14 range, the ordering\n  and the comment rule (`#rrggbb` followed by a comma is a value, not a comment)\n- tests: parse bounds/duplicates/empty list/print round trip, config-driven rows, live\n  preview and commit/Esc/invalid Enter, one undo for a custom colour on a selection,\n  background menus ending with `none`, and the existing menu tests moved to the new order",
+        "tree": {
+          "sha": "a53f2acc8049be7203e20b20dd09436b75c56ff2",
+          "url": "https://api.github.com/repos/mixsoulgithub/graph-tui/git/trees/a53f2acc8049be7203e20b20dd09436b75c56ff2"
+        },
+        "url": "https://api.github.com/repos/mixsoulgithub/graph-tui/git/commits/45aef5008cd9896dcb6300473ae7daa96601e383",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/mixsoulgithub/graph-tui/commit/45aef5008cd9896dcb6300473ae7daa96601e383",
+      "node_id": "C_kwDOVeNBwNoAKDQ1YWVmNTAwOGNkOTg5NmRjYjYzMDA0NzNhZTdkYWE5NjYwMWUzODM",
+      "parents": [
+        {
+          "html_url": "https://github.com/mixsoulgithub/graph-tui/commit/6a6ba1d2b779d5c749989f803bea07f3fb5d93a5",
+          "sha": "6a6ba1d2b779d5c749989f803bea07f3fb5d93a5",
+          "url": "https://api.github.com/repos/mixsoulgithub/graph-tui/commits/6a6ba1d2b779d5c749989f803bea07f3fb5d93a5"
+        }
+      ],
+      "sha": "45aef5008cd9896dcb6300473ae7daa96601e383",
+      "url": "https://api.github.com/repos/mixsoulgithub/graph-tui/commits/45aef5008cd9896dcb6300473ae7daa96601e383"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/mixsoulgithub/graph-tui/commits/6a6ba1d2b779d5c749989f803bea07f3fb5d93a5/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T03:30:05Z",
+          "email": "Zane@zeiss-central-factory",
+          "name": "Zane"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T03:30:05Z",
+          "email": "Zane@zeiss-central-factory",
+          "name": "Zane"
+        },
+        "message": "docs(readme) refine the readme doc",
+        "tree": {
+          "sha": "4a2c701bbe1f52488bd6692316b3a9f86951dcb4",
+          "url": "https://api.github.com/repos/mixsoulgithub/graph-tui/git/trees/4a2c701bbe1f52488bd6692316b3a9f86951dcb4"
+        },
+        "url": "https://api.github.com/repos/mixsoulgithub/graph-tui/git/commits/6a6ba1d2b779d5c749989f803bea07f3fb5d93a5",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/mixsoulgithub/graph-tui/commit/6a6ba1d2b779d5c749989f803bea07f3fb5d93a5",
+      "node_id": "C_kwDOVeNBwNoAKDZhNmJhMWQyYjc3OWQ1Yzc0OTk4OWY4MDNiZWEwN2YzZmI1ZDkzYTU",
+      "parents": [
+        {
+          "html_url": "https://github.com/mixsoulgithub/graph-tui/commit/f0663bc4844ac0c8e92eeac1d938bcab675636ef",
+          "sha": "f0663bc4844ac0c8e92eeac1d938bcab675636ef",
+          "url": "https://api.github.com/repos/mixsoulgithub/graph-tui/commits/f0663bc4844ac0c8e92eeac1d938bcab675636ef"
+        }
+      ],
+      "sha": "6a6ba1d2b779d5c749989f803bea07f3fb5d93a5",
+      "url": "https://api.github.com/repos/mixsoulgithub/graph-tui/commits/6a6ba1d2b779d5c749989f803bea07f3fb5d93a5"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/mixsoulgithub/graph-tui/commits/f0663bc4844ac0c8e92eeac1d938bcab675636ef/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T02:51:01Z",
+          "email": "Zane@zeiss-central-factory",
+          "name": "Zane"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T02:58:55Z",
+          "email": "Zane@zeiss-central-factory",
+          "name": "Zane"
+        },
+        "message": "change(quit): guard unsaved changes, add the vim-style write/quit verbs\n\n- `:q` / `:quit` / `:qa` refuse while any buffer is dirty, parked tabs included, and\n  the status line names the way out (`有未保存的改动::q! 丢弃后退出,或 :w 存盘`);\n  `:q!` / `:quit!` / `:qa!` quit and discard\n- `:wq` saves the current buffer but refuses when another tab is still dirty (vim's\n  E37) and points at `:wqa` / `:wq!`; `:wq!` saves this buffer and quits, dropping the\n  others\n- `:wa` writes every dirty buffer and stays (the current tab first, then parked ones\n  through the normal save path, returning to the tab you were on); `:wqa` does the same\n  and quits once nothing failed\n- the `?` overlay's `:q` row (both languages) and docs/keybindings.md spell out the\n  family; clean documents and empty scratch buffers quit as before\n- tests: dirty buffer refuses `:q` / `:qa` and `:q!` discards, a dirty parked tab blocks\n  `:q`, `:wq` stops for another dirty tab where `:wq!` quits, `:wa` from a background\n  tab saves both files, `:wqa` saves and quits",
+        "tree": {
+          "sha": "fe8fae762dad831638dff5f06f85fc23083132fd",
+          "url": "https://api.github.com/repos/mixsoulgithub/graph-tui/git/trees/fe8fae762dad831638dff5f06f85fc23083132fd"
+        },
+        "url": "https://api.github.com/repos/mixsoulgithub/graph-tui/git/commits/f0663bc4844ac0c8e92eeac1d938bcab675636ef",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/mixsoulgithub/graph-tui/commit/f0663bc4844ac0c8e92eeac1d938bcab675636ef",
+      "node_id": "C_kwDOVeNBwNoAKGYwNjYzYmM0ODQ0YWMwYzhlOTJlZWFjMWQ5MzhiY2FiNjc1NjM2ZWY",
+      "parents": [
+        {
+          "html_url": "https://github.com/mixsoulgithub/graph-tui/commit/deea2c7746511ef1fd0bd262573e73e839365f77",
+          "sha": "deea2c7746511ef1fd0bd262573e73e839365f77",
+          "url": "https://api.github.com/repos/mixsoulgithub/graph-tui/commits/deea2c7746511ef1fd0bd262573e73e839365f77"
+        }
+      ],
+      "sha": "f0663bc4844ac0c8e92eeac1d938bcab675636ef",
+      "url": "https://api.github.com/repos/mixsoulgithub/graph-tui/commits/f0663bc4844ac0c8e92eeac1d938bcab675636ef"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

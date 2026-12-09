@@ -1,0 +1,908 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102103650?v=4",
+        "events_url": "https://api.github.com/users/Marvinviverge/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Marvinviverge/followers",
+        "following_url": "https://api.github.com/users/Marvinviverge/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Marvinviverge/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Marvinviverge",
+        "id": 102103650,
+        "login": "Marvinviverge",
+        "node_id": "U_kgDOBhX6Yg",
+        "organizations_url": "https://api.github.com/users/Marvinviverge/orgs",
+        "received_events_url": "https://api.github.com/users/Marvinviverge/received_events",
+        "repos_url": "https://api.github.com/users/Marvinviverge/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Marvinviverge/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Marvinviverge/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Marvinviverge",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Marvinviverge/virtum/commits/c66cc65740f99ed1ab91ecf408884561a77b7137/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-04T20:04:07Z",
+          "email": "102103650+Marvinviverge@users.noreply.github.com",
+          "name": "Marvinviverge"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-04T21:38:05Z",
+          "email": "102103650+Marvinviverge@users.noreply.github.com",
+          "name": "Marvinviverge"
+        },
+        "message": "Regrouper tout le code libvirt dans le moteur (#34)\n\nFin de la migration vers la couche hyperviseur : tout le code propre à libvirt rejoint src/hypervisor/libvirt/, sans changement de logique.\n\n- libvirt.rs, libvirt_access.rs et ownership.rs deviennent domain.rs, access.rs et ownership.rs du moteur ; la bibliothèque ne les expose plus.\n- lab_network.rs, mounts.rs et port_forward.rs sont séparés : la partie libvirt va dans network.rs, shares.rs et ports.rs.\n- Trois fonctions jamais appelées sont retirées ; trois autres, réservées aux tests, passent sous #[cfg(test)].\n- Le garde-fou ne connaît plus que le dossier du moteur.\n- SECURITY.md et CHANGELOG suivent les nouveaux chemins.\n\nSigned-off-by: Marvin Viverge <102103650+Marvinviverge@users.noreply.github.com>",
+        "tree": {
+          "sha": "cb9299806c92864ca90d248949d1a37426d57392",
+          "url": "https://api.github.com/repos/Marvinviverge/virtum/git/trees/cb9299806c92864ca90d248949d1a37426d57392"
+        },
+        "url": "https://api.github.com/repos/Marvinviverge/virtum/git/commits/c66cc65740f99ed1ab91ecf408884561a77b7137",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102103650?v=4",
+        "events_url": "https://api.github.com/users/Marvinviverge/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Marvinviverge/followers",
+        "following_url": "https://api.github.com/users/Marvinviverge/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Marvinviverge/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Marvinviverge",
+        "id": 102103650,
+        "login": "Marvinviverge",
+        "node_id": "U_kgDOBhX6Yg",
+        "organizations_url": "https://api.github.com/users/Marvinviverge/orgs",
+        "received_events_url": "https://api.github.com/users/Marvinviverge/received_events",
+        "repos_url": "https://api.github.com/users/Marvinviverge/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Marvinviverge/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Marvinviverge/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Marvinviverge",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Marvinviverge/virtum/commit/c66cc65740f99ed1ab91ecf408884561a77b7137",
+      "node_id": "C_kwDOVyUb8toAKGM2NmNjNjU3NDBmOTllZDFhYjkxZWNmNDA4ODg0NTYxYTc3YjcxMzc",
+      "parents": [
+        {
+          "html_url": "https://github.com/Marvinviverge/virtum/commit/e52ecedb5f927d1b70139af00ef1bd8fb7eebabc",
+          "sha": "e52ecedb5f927d1b70139af00ef1bd8fb7eebabc",
+          "url": "https://api.github.com/repos/Marvinviverge/virtum/commits/e52ecedb5f927d1b70139af00ef1bd8fb7eebabc"
+        }
+      ],
+      "sha": "c66cc65740f99ed1ab91ecf408884561a77b7137",
+      "url": "https://api.github.com/repos/Marvinviverge/virtum/commits/c66cc65740f99ed1ab91ecf408884561a77b7137"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102103650?v=4",
+        "events_url": "https://api.github.com/users/Marvinviverge/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Marvinviverge/followers",
+        "following_url": "https://api.github.com/users/Marvinviverge/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Marvinviverge/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Marvinviverge",
+        "id": 102103650,
+        "login": "Marvinviverge",
+        "node_id": "U_kgDOBhX6Yg",
+        "organizations_url": "https://api.github.com/users/Marvinviverge/orgs",
+        "received_events_url": "https://api.github.com/users/Marvinviverge/received_events",
+        "repos_url": "https://api.github.com/users/Marvinviverge/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Marvinviverge/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Marvinviverge/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Marvinviverge",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Marvinviverge/virtum/commits/e52ecedb5f927d1b70139af00ef1bd8fb7eebabc/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-02T21:28:52Z",
+          "email": "102103650+Marvinviverge@users.noreply.github.com",
+          "name": "Marvinviverge"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-04T21:38:05Z",
+          "email": "102103650+Marvinviverge@users.noreply.github.com",
+          "name": "Marvinviverge"
+        },
+        "message": "Faire passer le diagnostic par la couche hyperviseur et compiler sur macOS (#33)\n\nLe diagnostic (virtum doctor) passe par la couche hyperviseur : les contrôles propres à libvirt rejoignent le moteur libvirt. Une CI macOS vérifie que Virtum compile hors de Linux (moteur Unsupported).\n\n- Corriger le calcul de l'espace libre sous macOS (types de statvfs).\n- Ne compiler le moteur libvirt que sous Linux.\n\nSigned-off-by: Marvin Viverge <102103650+Marvinviverge@users.noreply.github.com>",
+        "tree": {
+          "sha": "92537cdc13c7ad71502ee1cda5de958b98800d10",
+          "url": "https://api.github.com/repos/Marvinviverge/virtum/git/trees/92537cdc13c7ad71502ee1cda5de958b98800d10"
+        },
+        "url": "https://api.github.com/repos/Marvinviverge/virtum/git/commits/e52ecedb5f927d1b70139af00ef1bd8fb7eebabc",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102103650?v=4",
+        "events_url": "https://api.github.com/users/Marvinviverge/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Marvinviverge/followers",
+        "following_url": "https://api.github.com/users/Marvinviverge/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Marvinviverge/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Marvinviverge",
+        "id": 102103650,
+        "login": "Marvinviverge",
+        "node_id": "U_kgDOBhX6Yg",
+        "organizations_url": "https://api.github.com/users/Marvinviverge/orgs",
+        "received_events_url": "https://api.github.com/users/Marvinviverge/received_events",
+        "repos_url": "https://api.github.com/users/Marvinviverge/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Marvinviverge/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Marvinviverge/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Marvinviverge",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Marvinviverge/virtum/commit/e52ecedb5f927d1b70139af00ef1bd8fb7eebabc",
+      "node_id": "C_kwDOVyUb8toAKGU1MmVjZWRiNWY5MjdkMWI3MDEzOWFmMDBlZjFiZDhmYjdlZWJhYmM",
+      "parents": [
+        {
+          "html_url": "https://github.com/Marvinviverge/virtum/commit/48ab1f8c686fac11f30ee703d49b2160957137ed",
+          "sha": "48ab1f8c686fac11f30ee703d49b2160957137ed",
+          "url": "https://api.github.com/repos/Marvinviverge/virtum/commits/48ab1f8c686fac11f30ee703d49b2160957137ed"
+        }
+      ],
+      "sha": "e52ecedb5f927d1b70139af00ef1bd8fb7eebabc",
+      "url": "https://api.github.com/repos/Marvinviverge/virtum/commits/e52ecedb5f927d1b70139af00ef1bd8fb7eebabc"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102103650?v=4",
+        "events_url": "https://api.github.com/users/Marvinviverge/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Marvinviverge/followers",
+        "following_url": "https://api.github.com/users/Marvinviverge/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Marvinviverge/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Marvinviverge",
+        "id": 102103650,
+        "login": "Marvinviverge",
+        "node_id": "U_kgDOBhX6Yg",
+        "organizations_url": "https://api.github.com/users/Marvinviverge/orgs",
+        "received_events_url": "https://api.github.com/users/Marvinviverge/received_events",
+        "repos_url": "https://api.github.com/users/Marvinviverge/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Marvinviverge/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Marvinviverge/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Marvinviverge",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Marvinviverge/virtum/commits/48ab1f8c686fac11f30ee703d49b2160957137ed/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-01T22:24:03Z",
+          "email": "102103650+Marvinviverge@users.noreply.github.com",
+          "name": "Marvinviverge"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-04T21:38:05Z",
+          "email": "102103650+Marvinviverge@users.noreply.github.com",
+          "name": "Marvinviverge"
+        },
+        "message": "Faire passer la définition des VM, les partages et les ports par la couche hyperviseur (#32)\n\nQuatrième étape de la couche hyperviseur. Aucun changement visible pour\nl'utilisateur.\n\n- Contrat Hypervisor étendu :\n  - définition des VM : description neutre (VmSpec, Nic, ShareSpec),\n    écriture et réécriture de la définition (Definition), réseaux\n    enregistrés, déclaration au moteur (avec ou sans remplacement),\n    droits d'accès aux fichiers de l'instance, pistes en cas d'échec\n    du démarrage ;\n  - dossiers partagés : refus avant création, préparation (virtiofsd),\n    arrêt ;\n  - ports redirigés : démarrage et arrêt (socat).\n- vm.rs ne connaît plus ni XML libvirt ni virtiofsd ni socat :\n  build_domain_spec devient build_vm_spec et produit un VmSpec. lab.rs\n  et lab_diff.rs passent aussi par le contrat pour les partages et les\n  ports.\n- Le moteur libvirt délègue au code existant (libvirt.rs,\n  libvirt_access.rs, mounts.rs, port_forward.rs), sans le modifier.\n- tests/hypervisor_boundary.rs interdit aussi les fonctions de mounts\n  qui pilotent virtiofsd et bubblewrap et celles de port_forward qui\n  lancent socat ; vm.rs n'y figure plus. Restent doctor.rs et plan.rs.\n- Faux moteur : définitions, partages (refusables) et redirections en\n  mémoire. Nouveaux tests : description d'une VM, réseaux repris au\n  redémarrage, nettoyage après un `run` raté (VM d'un autre Virtum\n  épargnée), partages et ports du faux moteur.\n\nTests : cargo fmt, clippy -D warnings, cargo test (243 tests + tests\nd'intégration), cargo audit ; make smoke-lab ; sorties de `ps -a` et\n`plan` (français et anglais, lab avec partages) identiques à develop ;\nlab avec un partage en lecture seule et un en écriture (lecture OK,\nécriture refusée, fichier écrit par la VM visible sur l'hôte) ; apply\nqui ajoute un partage ; stop puis start (partages et MAC conservés) ;\nplus aucun virtiofsd ni socat après `down --destroy`.\n\nSigned-off-by: marvin <102103650+Marvinviverge@users.noreply.github.com>",
+        "tree": {
+          "sha": "232d1e5ffc6151e39933b545f3a6dde979d0f797",
+          "url": "https://api.github.com/repos/Marvinviverge/virtum/git/trees/232d1e5ffc6151e39933b545f3a6dde979d0f797"
+        },
+        "url": "https://api.github.com/repos/Marvinviverge/virtum/git/commits/48ab1f8c686fac11f30ee703d49b2160957137ed",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102103650?v=4",
+        "events_url": "https://api.github.com/users/Marvinviverge/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Marvinviverge/followers",
+        "following_url": "https://api.github.com/users/Marvinviverge/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Marvinviverge/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Marvinviverge",
+        "id": 102103650,
+        "login": "Marvinviverge",
+        "node_id": "U_kgDOBhX6Yg",
+        "organizations_url": "https://api.github.com/users/Marvinviverge/orgs",
+        "received_events_url": "https://api.github.com/users/Marvinviverge/received_events",
+        "repos_url": "https://api.github.com/users/Marvinviverge/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Marvinviverge/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Marvinviverge/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Marvinviverge",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Marvinviverge/virtum/commit/48ab1f8c686fac11f30ee703d49b2160957137ed",
+      "node_id": "C_kwDOVyUb8toAKDQ4YWIxZjhjNjg2ZmFjMTFmMzBlZTcwM2Q0OWIyMTYwOTU3MTM3ZWQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/Marvinviverge/virtum/commit/43a1a99f7e3a55f8871118708d0953de21132132",
+          "sha": "43a1a99f7e3a55f8871118708d0953de21132132",
+          "url": "https://api.github.com/repos/Marvinviverge/virtum/commits/43a1a99f7e3a55f8871118708d0953de21132132"
+        }
+      ],
+      "sha": "48ab1f8c686fac11f30ee703d49b2160957137ed",
+      "url": "https://api.github.com/repos/Marvinviverge/virtum/commits/48ab1f8c686fac11f30ee703d49b2160957137ed"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102103650?v=4",
+        "events_url": "https://api.github.com/users/Marvinviverge/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Marvinviverge/followers",
+        "following_url": "https://api.github.com/users/Marvinviverge/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Marvinviverge/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Marvinviverge",
+        "id": 102103650,
+        "login": "Marvinviverge",
+        "node_id": "U_kgDOBhX6Yg",
+        "organizations_url": "https://api.github.com/users/Marvinviverge/orgs",
+        "received_events_url": "https://api.github.com/users/Marvinviverge/received_events",
+        "repos_url": "https://api.github.com/users/Marvinviverge/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Marvinviverge/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Marvinviverge/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Marvinviverge",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Marvinviverge/virtum/commits/43a1a99f7e3a55f8871118708d0953de21132132/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-01T21:33:27Z",
+          "email": "102103650+Marvinviverge@users.noreply.github.com",
+          "name": "Marvinviverge"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-04T21:38:05Z",
+          "email": "102103650+Marvinviverge@users.noreply.github.com",
+          "name": "Marvinviverge"
+        },
+        "message": "Faire passer les disques, les instantanés, les images et cloud-init par la couche hyperviseur (#31)\n\nTroisième étape de la couche hyperviseur. Aucun changement visible pour\nl'utilisateur sur un hôte x86_64.\n\n- Contrat Hypervisor étendu : taille, création, agrandissement et image\n  de base d'un disque ; instantanés (liste et place occupée, création,\n  restauration, suppression) ; format d'une image (ImageInfo) ; droits\n  de l'image de base ; disque d'amorçage cloud-init (build_seed).\n- Le code qui lance qemu-img et cloud-localds est déplacé, sans\n  changement, de disk.rs, snapshot.rs, images.rs et cloud_init.rs vers\n  src/hypervisor/libvirt/disk.rs, avec ses tests. Le moteur libvirt\n  devient un dossier (src/hypervisor/libvirt/).\n- disk.rs garde la taille des disques (`disk_size:`, libellés, contrôle\n  par rapport à l'image de base) ; snapshot.rs garde les noms et\n  l'orchestration ; DiskInfo devient un type commun.\n- cow_disk_has_backing_file, inutilisé, est retiré.\n- Catalogue d'images : chaque image porte une architecture (amd64\n  seulement). Sur un hôte d'une autre architecture, `os:` produit un\n  message clair au lieu de télécharger une image amd64.\n- tests/prepare_instance_assets.rs ne crée plus le disque ni l'ISO :\n  c'est interne au moteur, couvert par les tests de\n  src/hypervisor/libvirt/disk.rs.\n- Faux moteur : disques en mémoire (taille, image de base,\n  instantanés).\n- tests/hypervisor_boundary.rs : tout src/hypervisor/libvirt/ fait\n  partie du moteur ; cloud_init, disk, images, snapshot et lab_diff ne\n  figurent plus dans la liste à migrer.\n\nTests : cargo fmt, clippy -D warnings, cargo test (239 tests + tests\nd'intégration), cargo audit ; make smoke-lab ; sorties de `ps -a`,\n`plan` (français et anglais) et `snapshot ls` identiques à develop ;\ninstantané de lab (page nginx supprimée : 403, restauration : 200,\nsuppression) ; apply qui agrandit un disque de 20G à 25G (partition\nétendue dans la VM) ; `virtum run --disk-size 12G`.\n\nSigned-off-by: marvin <102103650+Marvinviverge@users.noreply.github.com>",
+        "tree": {
+          "sha": "88b515709c4bf7520c0425720878b02c30f35675",
+          "url": "https://api.github.com/repos/Marvinviverge/virtum/git/trees/88b515709c4bf7520c0425720878b02c30f35675"
+        },
+        "url": "https://api.github.com/repos/Marvinviverge/virtum/git/commits/43a1a99f7e3a55f8871118708d0953de21132132",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102103650?v=4",
+        "events_url": "https://api.github.com/users/Marvinviverge/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Marvinviverge/followers",
+        "following_url": "https://api.github.com/users/Marvinviverge/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Marvinviverge/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Marvinviverge",
+        "id": 102103650,
+        "login": "Marvinviverge",
+        "node_id": "U_kgDOBhX6Yg",
+        "organizations_url": "https://api.github.com/users/Marvinviverge/orgs",
+        "received_events_url": "https://api.github.com/users/Marvinviverge/received_events",
+        "repos_url": "https://api.github.com/users/Marvinviverge/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Marvinviverge/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Marvinviverge/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Marvinviverge",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Marvinviverge/virtum/commit/43a1a99f7e3a55f8871118708d0953de21132132",
+      "node_id": "C_kwDOVyUb8toAKDQzYTFhOTlmN2UzYTU1Zjg4NzExMTg3MDhkMDk1M2RlMjExMzIxMzI",
+      "parents": [
+        {
+          "html_url": "https://github.com/Marvinviverge/virtum/commit/e1adb622e6943377a8a449c814f60addd08432a2",
+          "sha": "e1adb622e6943377a8a449c814f60addd08432a2",
+          "url": "https://api.github.com/repos/Marvinviverge/virtum/commits/e1adb622e6943377a8a449c814f60addd08432a2"
+        }
+      ],
+      "sha": "43a1a99f7e3a55f8871118708d0953de21132132",
+      "url": "https://api.github.com/repos/Marvinviverge/virtum/commits/43a1a99f7e3a55f8871118708d0953de21132132"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102103650?v=4",
+        "events_url": "https://api.github.com/users/Marvinviverge/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Marvinviverge/followers",
+        "following_url": "https://api.github.com/users/Marvinviverge/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Marvinviverge/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Marvinviverge",
+        "id": 102103650,
+        "login": "Marvinviverge",
+        "node_id": "U_kgDOBhX6Yg",
+        "organizations_url": "https://api.github.com/users/Marvinviverge/orgs",
+        "received_events_url": "https://api.github.com/users/Marvinviverge/received_events",
+        "repos_url": "https://api.github.com/users/Marvinviverge/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Marvinviverge/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Marvinviverge/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Marvinviverge",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Marvinviverge/virtum/commits/e1adb622e6943377a8a449c814f60addd08432a2/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-01T20:47:38Z",
+          "email": "102103650+Marvinviverge@users.noreply.github.com",
+          "name": "Marvinviverge"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-04T21:38:05Z",
+          "email": "102103650+Marvinviverge@users.noreply.github.com",
+          "name": "Marvinviverge"
+        },
+        "message": "Faire passer le réseau, l'adresse IP et l'appartenance des VM par la couche hyperviseur (#30)\n\nDeuxième étape de la couche hyperviseur. Aucun changement visible pour\nl'utilisateur.\n\n- Contrat Hypervisor étendu : démarrage et arrêt propre ; appartenance\n  d'une VM à cet état Virtum (is_ours, ensure_ours, foreign_owner) ;\n  réseau des labs (création, suppression, état, sous-réseau,\n  chevauchements) ; baux et réservations DHCP ; MAC de la carte ;\n  recherche de l'adresse IP (ip_candidates, guest_agent_ip,\n  ip_troubleshooting).\n- ip_candidates renvoie les adresses dans l'ordre de confiance, calculées\n  au fur et à mesure : vm.rs garde le choix de l'adresse utilisable et\n  l'attente des baux neufs (LeaseWatch), le moteur libvirt garde ses\n  sources (domifaddr, agent, baux, voisins ARP).\n- Migrés : démarrage, arrêt, destruction et nettoyage dans vm.rs ;\n  réseau et appartenance dans lab, lab_diff et plan ; ssh.rs.\n- L'adresse de l'ancien mode SLIRP passe dans metadata.rs\n  (LEGACY_SLIRP_GUEST_IPV4) : c'est une valeur d'anciens metadata.json,\n  pas une notion de libvirt.\n- Reste dans vm.rs : la définition des VM (XML, partages), prévue avec\n  la migration des partages.\n- Le moteur Unsupported est compilé aussi pour les tests, pour rester\n  vérifié sur Linux. Le faux moteur gère réseaux, baux, réservations,\n  MAC, adresses candidates et propriétaire.\n- tests/hypervisor_boundary.rs interdit aussi les fonctions de\n  lab_network qui interrogent libvirt ; lab, lab_diff et ssh n'y\n  figurent plus.\n\nTests : cargo fmt, clippy -D warnings, cargo test (236 tests + tests\nd'intégration), cargo audit ; make smoke-lab ; sorties de `ps`,\n`ps -a` et `plan` (français et anglais) identiques à develop ;\n`virtum run`, `stop`, `start`, `destroy` d'une VM seule (IP retrouvée\nsur le réseau default) ; lab avec `subnet:` et `ip:` (réservation\nposée au up, retirée par apply, réseau supprimé au down).\n\nSigned-off-by: marvin <102103650+Marvinviverge@users.noreply.github.com>",
+        "tree": {
+          "sha": "0970a3d71b1e9ff0b1564c5b695fd317ccde20b7",
+          "url": "https://api.github.com/repos/Marvinviverge/virtum/git/trees/0970a3d71b1e9ff0b1564c5b695fd317ccde20b7"
+        },
+        "url": "https://api.github.com/repos/Marvinviverge/virtum/git/commits/e1adb622e6943377a8a449c814f60addd08432a2",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102103650?v=4",
+        "events_url": "https://api.github.com/users/Marvinviverge/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Marvinviverge/followers",
+        "following_url": "https://api.github.com/users/Marvinviverge/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Marvinviverge/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Marvinviverge",
+        "id": 102103650,
+        "login": "Marvinviverge",
+        "node_id": "U_kgDOBhX6Yg",
+        "organizations_url": "https://api.github.com/users/Marvinviverge/orgs",
+        "received_events_url": "https://api.github.com/users/Marvinviverge/received_events",
+        "repos_url": "https://api.github.com/users/Marvinviverge/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Marvinviverge/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Marvinviverge/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Marvinviverge",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Marvinviverge/virtum/commit/e1adb622e6943377a8a449c814f60addd08432a2",
+      "node_id": "C_kwDOVyUb8toAKGUxYWRiNjIyZTY5NDMzNzdhOGE0NDljODE0ZjYwYWRkZDA4NDMyYTI",
+      "parents": [
+        {
+          "html_url": "https://github.com/Marvinviverge/virtum/commit/55afcd43cb01b8989b99919c9e159770ce14bdbf",
+          "sha": "55afcd43cb01b8989b99919c9e159770ce14bdbf",
+          "url": "https://api.github.com/repos/Marvinviverge/virtum/commits/55afcd43cb01b8989b99919c9e159770ce14bdbf"
+        }
+      ],
+      "sha": "e1adb622e6943377a8a449c814f60addd08432a2",
+      "url": "https://api.github.com/repos/Marvinviverge/virtum/commits/e1adb622e6943377a8a449c814f60addd08432a2"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102103650?v=4",
+        "events_url": "https://api.github.com/users/Marvinviverge/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Marvinviverge/followers",
+        "following_url": "https://api.github.com/users/Marvinviverge/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Marvinviverge/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Marvinviverge",
+        "id": 102103650,
+        "login": "Marvinviverge",
+        "node_id": "U_kgDOBhX6Yg",
+        "organizations_url": "https://api.github.com/users/Marvinviverge/orgs",
+        "received_events_url": "https://api.github.com/users/Marvinviverge/received_events",
+        "repos_url": "https://api.github.com/users/Marvinviverge/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Marvinviverge/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Marvinviverge/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Marvinviverge",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Marvinviverge/virtum/commits/55afcd43cb01b8989b99919c9e159770ce14bdbf/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-01T06:39:34Z",
+          "email": "102103650+Marvinviverge@users.noreply.github.com",
+          "name": "Marvinviverge"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-04T21:38:05Z",
+          "email": "102103650+Marvinviverge@users.noreply.github.com",
+          "name": "Marvinviverge"
+        },
+        "message": "Ajouter la couche hyperviseur : état et cycle de vie des VM (#29)\n\nPremière étape pour isoler libvirt derrière un contrat interne\n(src/hypervisor/), dont un autre moteur (macOS) pourra fournir une\ndeuxième implémentation. Aucun changement visible pour l'utilisateur.\n\n- Contrat Hypervisor : existence et état des VM, arrêt brutal,\n  suppression, démarrage au boot, RAM et vCPU. VmState garde les\n  libellés de libvirt affichés par `virtum ps`.\n- Moteur Libvirt : délègue au code existant, sans le modifier. Hors de\n  Linux, un moteur Unsupported refuse chaque opération avec un message\n  clair.\n- ps, inventory, plan, et le cycle de vie de lab et lab_diff passent\n  par hypervisor::current().\n- FakeHypervisor (tests seulement) : VM en mémoire, actif pour le fil\n  du test. Tests de ps, inventory et de la dérive RAM/vCPU d'apply.\n- tests/hypervisor_boundary.rs : seul le moteur libvirt appelle virsh,\n  qemu-img, virtiofsd, bwrap, socat, cloud-localds ou les modules\n  libvirt ; ce qui reste à migrer est listé par fichier.\n- Les contrôles qui parcourent src/ (traductions, appels à virsh)\n  descendent dans les sous-dossiers.\n\nTests : cargo fmt, clippy -D warnings, cargo test (231 tests + tests\nd'intégration), cargo audit ; make smoke-lab sur Ubuntu 24.04 ; sorties\nde `ps`, `ps -a` et `plan` (français et anglais) identiques à develop ;\napply d'un changement de RAM et vCPU sur une VM arrêtée puis en marche.\n\nSigned-off-by: marvin <102103650+Marvinviverge@users.noreply.github.com>",
+        "tree": {
+          "sha": "acd2ee28982a98fb621c9f03f12d82a5158e7499",
+          "url": "https://api.github.com/repos/Marvinviverge/virtum/git/trees/acd2ee28982a98fb621c9f03f12d82a5158e7499"
+        },
+        "url": "https://api.github.com/repos/Marvinviverge/virtum/git/commits/55afcd43cb01b8989b99919c9e159770ce14bdbf",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102103650?v=4",
+        "events_url": "https://api.github.com/users/Marvinviverge/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Marvinviverge/followers",
+        "following_url": "https://api.github.com/users/Marvinviverge/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Marvinviverge/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Marvinviverge",
+        "id": 102103650,
+        "login": "Marvinviverge",
+        "node_id": "U_kgDOBhX6Yg",
+        "organizations_url": "https://api.github.com/users/Marvinviverge/orgs",
+        "received_events_url": "https://api.github.com/users/Marvinviverge/received_events",
+        "repos_url": "https://api.github.com/users/Marvinviverge/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Marvinviverge/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Marvinviverge/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Marvinviverge",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Marvinviverge/virtum/commit/55afcd43cb01b8989b99919c9e159770ce14bdbf",
+      "node_id": "C_kwDOVyUb8toAKDU1YWZjZDQzY2IwMWI4OTg5Yjk5OTE5YzllMTU5NzcwY2UxNGJkYmY",
+      "parents": [
+        {
+          "html_url": "https://github.com/Marvinviverge/virtum/commit/b62ac43f6888d25ec50963895913eeadbf3309e8",
+          "sha": "b62ac43f6888d25ec50963895913eeadbf3309e8",
+          "url": "https://api.github.com/repos/Marvinviverge/virtum/commits/b62ac43f6888d25ec50963895913eeadbf3309e8"
+        }
+      ],
+      "sha": "55afcd43cb01b8989b99919c9e159770ce14bdbf",
+      "url": "https://api.github.com/repos/Marvinviverge/virtum/commits/55afcd43cb01b8989b99919c9e159770ce14bdbf"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102103650?v=4",
+        "events_url": "https://api.github.com/users/Marvinviverge/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Marvinviverge/followers",
+        "following_url": "https://api.github.com/users/Marvinviverge/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Marvinviverge/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Marvinviverge",
+        "id": 102103650,
+        "login": "Marvinviverge",
+        "node_id": "U_kgDOBhX6Yg",
+        "organizations_url": "https://api.github.com/users/Marvinviverge/orgs",
+        "received_events_url": "https://api.github.com/users/Marvinviverge/received_events",
+        "repos_url": "https://api.github.com/users/Marvinviverge/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Marvinviverge/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Marvinviverge/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Marvinviverge",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Marvinviverge/virtum/commits/b62ac43f6888d25ec50963895913eeadbf3309e8/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T19:43:56Z",
+          "email": "102103650+Marvinviverge@users.noreply.github.com",
+          "name": "Marvinviverge"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T19:43:56Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Durcir la CI : paquets, scripts, liens et vraies VM (#27)\n\n* Durcir la CI : paquets, scripts, liens et vraies VM\n\nNouveaux jobs à chaque PR :\n- paquets : .deb et archive construits sur Ubuntu 22.04 comme en release, contenu vérifié, sommes de contrôle, glibc requise au plus 2.34 (ce qu'annonce le README) ;\n- scripts : shellcheck ;\n- docs : liens relatifs et ancres de la doc du dépôt (lychee, hors ligne) ;\n- vm : sur Ubuntu 22.04 et 24.04, le .deb de la PR installé comme le dit le README, puis scripts/ci-integration.sh avec de vraies VM KVM.\n\nscripts/ci-integration.sh reprend le protocole manuel sans interaction : doctor, VM seule (SSH à clé épinglée, stop, start, destroy), smoke-test-lab.sh, instantané de lab, dossiers partagés (ou refus clair quand virtiofsd manque). Le job Ubuntu 22.04 aurait détecté le type de machine pc-q35-7.2.\n\nSigned-off-by: marvin <102103650+Marvinviverge@users.noreply.github.com>\n\n* Vérifier les liens de la doc sans action externe\n\nlycheeverse/lychee-action n'est pas dans la liste des actions autorisées du dépôt (startup_failure). scripts/check-doc-links.py, sans dépendance, vérifie les liens relatifs et les ancres (calculées comme GitHub) des .md du dépôt.\n\nSigned-off-by: marvin <102103650+Marvinviverge@users.noreply.github.com>\n\n* Répondre aux confirmations sans yes dans le test d'intégration\n\nAvec set -o pipefail, « yes | virtum destroy » échoue : yes reçoit SIGPIPE quand virtum se termine. confirm() écrit trois « y » avec printf.\n\nSigned-off-by: marvin <102103650+Marvinviverge@users.noreply.github.com>\n\n* Diagnostiquer bubblewrap et virtiofsd dans le test d'intégration\n\nSur le runner Ubuntu 24.04, le socket virtiofsd n'apparaît pas (partage en lecture seule via bubblewrap), alors que tout fonctionne sur un poste Ubuntu 24.04. Le test affiche la version de virtiofsd, la restriction AppArmor des espaces de noms et le résultat de bwrap ; en cas d'échec, le job affiche les refus AppArmor.\n\nSigned-off-by: marvin <102103650+Marvinviverge@users.noreply.github.com>\n\n* Tester le refus clair des partages en lecture seule quand bubblewrap est bloqué\n\nTrois cas selon virtum doctor : partages indisponibles (refus attendu), lecture seule impossible (refus avant création, puis un partage rw doit fonctionner), ou partages complets (lecture seule imposée et rw visible sur l'hôte).\n\nSigned-off-by: marvin <102103650+Marvinviverge@users.noreply.github.com>\n\n* Sous-réseau explicite pour le lab rw du test d'intégration\n\nUn lab refusé laisse son réseau libvirt en place ; un sous-réseau calculé depuis le nom pourrait entrer en collision.\n\nSigned-off-by: marvin <102103650+Marvinviverge@users.noreply.github.com>\n\n* Décrire la CI dans le guide de contribution\n\nSigned-off-by: marvin <102103650+Marvinviverge@users.noreply.github.com>\n\n---------\n\nSigned-off-by: marvin <102103650+Marvinviverge@users.noreply.github.com>",
+        "tree": {
+          "sha": "ea79ed746326d240f3beaa7a6fcc99c269cc99c7",
+          "url": "https://api.github.com/repos/Marvinviverge/virtum/git/trees/ea79ed746326d240f3beaa7a6fcc99c269cc99c7"
+        },
+        "url": "https://api.github.com/repos/Marvinviverge/virtum/git/commits/b62ac43f6888d25ec50963895913eeadbf3309e8",
+        "verification": {
+          "payload": "tree ea79ed746326d240f3beaa7a6fcc99c269cc99c7\nparent cb707272b9814900f85c7c8d323380b682b776ef\nauthor Marvinviverge <102103650+Marvinviverge@users.noreply.github.com> 1795895036 +0100\ncommitter GitHub <noreply@github.com> 1795895036 +0100\n\nDurcir la CI : paquets, scripts, liens et vraies VM (#27)\n\n* Durcir la CI : paquets, scripts, liens et vraies VM\n\nNouveaux jobs à chaque PR :\n- paquets : .deb et archive construits sur Ubuntu 22.04 comme en release, contenu vérifié, sommes de contrôle, glibc requise au plus 2.34 (ce qu'annonce le README) ;\n- scripts : shellcheck ;\n- docs : liens relatifs et ancres de la doc du dépôt (lychee, hors ligne) ;\n- vm : sur Ubuntu 22.04 et 24.04, le .deb de la PR installé comme le dit le README, puis scripts/ci-integration.sh avec de vraies VM KVM.\n\nscripts/ci-integration.sh reprend le protocole manuel sans interaction : doctor, VM seule (SSH à clé épinglée, stop, start, destroy), smoke-test-lab.sh, instantané de lab, dossiers partagés (ou refus clair quand virtiofsd manque). Le job Ubuntu 22.04 aurait détecté le type de machine pc-q35-7.2.\n\nSigned-off-by: marvin <102103650+Marvinviverge@users.noreply.github.com>\n\n* Vérifier les liens de la doc sans action externe\n\nlycheeverse/lychee-action n'est pas dans la liste des actions autorisées du dépôt (startup_failure). scripts/check-doc-links.py, sans dépendance, vérifie les liens relatifs et les ancres (calculées comme GitHub) des .md du dépôt.\n\nSigned-off-by: marvin <102103650+Marvinviverge@users.noreply.github.com>\n\n* Répondre aux confirmations sans yes dans le test d'intégration\n\nAvec set -o pipefail, « yes | virtum destroy » échoue : yes reçoit SIGPIPE quand virtum se termine. confirm() écrit trois « y » avec printf.\n\nSigned-off-by: marvin <102103650+Marvinviverge@users.noreply.github.com>\n\n* Diagnostiquer bubblewrap et virtiofsd dans le test d'intégration\n\nSur le runner Ubuntu 24.04, le socket virtiofsd n'apparaît pas (partage en lecture seule via bubblewrap), alors que tout fonctionne sur un poste Ubuntu 24.04. Le test affiche la version de virtiofsd, la restriction AppArmor des espaces de noms et le résultat de bwrap ; en cas d'échec, le job affiche les refus AppArmor.\n\nSigned-off-by: marvin <102103650+Marvinviverge@users.noreply.github.com>\n\n* Tester le refus clair des partages en lecture seule quand bubblewrap est bloqué\n\nTrois cas selon virtum doctor : partages indisponibles (refus attendu), lecture seule impossible (refus avant création, puis un partage rw doit fonctionner), ou partages complets (lecture seule imposée et rw visible sur l'hôte).\n\nSigned-off-by: marvin <102103650+Marvinviverge@users.noreply.github.com>\n\n* Sous-réseau explicite pour le lab rw du test d'intégration\n\nUn lab refusé laisse son réseau libvirt en place ; un sous-réseau calculé depuis le nom pourrait entrer en collision.\n\nSigned-off-by: marvin <102103650+Marvinviverge@users.noreply.github.com>\n\n* Décrire la CI dans le guide de contribution\n\nSigned-off-by: marvin <102103650+Marvinviverge@users.noreply.github.com>\n\n---------\n\nSigned-off-by: marvin <102103650+Marvinviverge@users.noreply.github.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCy78CRC1aQ7uu5UhlAAAcXMQAGw/ZrRnx5mQr16CV3DFIt9S\nQ8DhQAbOO28LqdN0v/NG5+toReYIzncMih9gRwJbmbbcIfiLrg0VVCAQ6b7qisY+\naPcAXsltH0k7gZBaj59vA2lZoWByOzWjygf28RVk3Yo/OU/ltjE4xlH0eoVYbiFY\nnIkT3AZr6SALEZAVIxdZHk8in6/CZIM8vWi1t0/b1j2qaI+hTFrBPzUh4IukGEO+\nPFsvr5aNT61Gp0YAF7aioWsp9lf8l+4vvNPBnhnSOH07rokQpuyEmSmUdPNvKB6M\nwBOfX4HpLQ/oPIf66kE0eakVLkzw3TB3R9gSuQ55wtvz8SdyhGOflpXLNcYFzRe1\nd18lNpyXHeks72BYvcNrswxNFWVyET4ZR94q5aamvzgvaYqVaTFu8+AkU2SJ75Fs\n8gkEvwaHdxQT0D6gE1vjla8zY7vqpiOYyJ/5GV2Vxlzp0fuXO6jlHtcca7uoJ9eS\nZzj3zDORTBfDNph4DZwYGAtUYTAa5pUjCp9ynVrGDMt+ozQioL2jGPYkAdT/SXUj\nq6CgMgWThQSchx30QBUpU0+T9vETWLvNZbm59Tr03QxqV6NOgiA0gX8Uc3QhfKz4\nv99BUTU+Wh/OYnH1VmFwl4GBojmz9ZciQqWlreH9P3dG1177qfvDVwhh5tdnz9g2\ns007fWHsoQOwIwfGPxNv\n=/ORa\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-28T19:43:57Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Marvinviverge/virtum/commit/b62ac43f6888d25ec50963895913eeadbf3309e8",
+      "node_id": "C_kwDOVyUb8toAKGI2MmFjNDNmNjg4OGQyNWVjNTA5NjM4OTU5MTNlZWFkYmYzMzA5ZTg",
+      "parents": [
+        {
+          "html_url": "https://github.com/Marvinviverge/virtum/commit/cb707272b9814900f85c7c8d323380b682b776ef",
+          "sha": "cb707272b9814900f85c7c8d323380b682b776ef",
+          "url": "https://api.github.com/repos/Marvinviverge/virtum/commits/cb707272b9814900f85c7c8d323380b682b776ef"
+        }
+      ],
+      "sha": "b62ac43f6888d25ec50963895913eeadbf3309e8",
+      "url": "https://api.github.com/repos/Marvinviverge/virtum/commits/b62ac43f6888d25ec50963895913eeadbf3309e8"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102103650?v=4",
+        "events_url": "https://api.github.com/users/Marvinviverge/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Marvinviverge/followers",
+        "following_url": "https://api.github.com/users/Marvinviverge/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Marvinviverge/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Marvinviverge",
+        "id": 102103650,
+        "login": "Marvinviverge",
+        "node_id": "U_kgDOBhX6Yg",
+        "organizations_url": "https://api.github.com/users/Marvinviverge/orgs",
+        "received_events_url": "https://api.github.com/users/Marvinviverge/received_events",
+        "repos_url": "https://api.github.com/users/Marvinviverge/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Marvinviverge/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Marvinviverge/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Marvinviverge",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Marvinviverge/virtum/commits/cb707272b9814900f85c7c8d323380b682b776ef/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T19:38:02Z",
+          "email": "102103650+Marvinviverge@users.noreply.github.com",
+          "name": "Marvinviverge"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T19:38:02Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Démarrer les VM sur un QEMU antérieur à 7.2, et passer en 1.4.2 (#26)\n\n* Démarrer les VM sur un QEMU antérieur à 7.2, et passer en 1.4.2\n\nSur Ubuntu 22.04 (QEMU 6.2), aucune VM ne démarrait : le type de machine pc-q35-7.2 était figé depuis la v0.1. Les nouvelles VM demandent l'alias q35, que libvirt remplace par la version la plus récente du QEMU installé (pc-q35-6.2 sur Ubuntu 22.04, pc-q35-noble sur Ubuntu 24.04). Une VM existante garde le type de son config.xml, même après virtum apply.\n\nTests : 221 tests unitaires (dont le type de machine lu et conservé), clippy. Protocole complet sur Ubuntu 22.04 avec la 1.4.2 (tout passe, dossiers partagés refusés faute de virtiofsd). smoke-lab sur Ubuntu 24.04 ; les VM existantes gardent pc-q35-7.2.\nSigned-off-by: marvin <102103650+Marvinviverge@users.noreply.github.com>\n\n* Documenter Ubuntu 26.04 et les revérifications de la 1.4.2\n\nProtocole complet avec la 1.4.2 sur Ubuntu 26.04 (nouvel hôte validé), Debian 13, Fedora 45 et Arch Linux : tout passe comme avec la 1.4.1. Types de machine obtenus notés dans le CHANGELOG.\n\nSigned-off-by: marvin <102103650+Marvinviverge@users.noreply.github.com>\n\n* Recopier la fin du journal de virtiofsd dans le message d'erreur\n\nQuand le socket virtiofsd n'apparaît pas, le message renvoyait vers virtiofs-<volume>.log, supprimé avec le dossier de l'instance au nettoyage de la VM ratée. Les 12 dernières lignes non vides (lues dans les 8 derniers Kio, caractères de contrôle neutralisés) sont désormais dans le message. Test : log_tail.\n\nSigned-off-by: marvin <102103650+Marvinviverge@users.noreply.github.com>\n\n* Refuser clairement les partages en lecture seule quand bubblewrap est bloqué\n\nSur Ubuntu 24.04, virtiofsd 1.10 n'a pas --readonly et Virtum passe par bubblewrap ; dans une session normale, AppArmor (apparmor_restrict_unprivileged_userns) bloque bwrap (« setting up uid map: Permission denied ») et le partage échouait après 5 s. Trouvé par le job vm de la nouvelle CI ; les validations précédentes tournaient sous le profil AppArmor de Claude, qui autorise ces espaces de noms.\n\nread_only_backend essaie réellement bwrap ; ensure_read_only_possible refuse avant toute création ; doctor et le message disent « absent ou bloqué » et proposent un partage rw. README : limite sur Ubuntu 24.04.\n\nVérifié hors du profil de Claude (systemd-run --user) : doctor signale la limite, un partage en lecture seule est refusé en 1 s sans VM créée, un partage rw démarre.\n\nSigned-off-by: marvin <102103650+Marvinviverge@users.noreply.github.com>\n\n* Documenter l'option AppArmor pour la lecture seule sur Ubuntu 24.04\n\nSECURITY.md : pourquoi la lecture seule est impossible par défaut sur Ubuntu 24.04, le profil AppArmor qui autorise bubblewrap (testé sur Ubuntu 24.04.5 avec la 1.4.2 : bwrap bloqué sans profil, partage en lecture seule imposé avec, restriction rétablie après retrait), l'avertissement (tout programme et tout compte peut alors créer des espaces de noms utilisateur), le retour en arrière et les alternatives. README : renvoi vers cette section.\n\nSigned-off-by: marvin <102103650+Marvinviverge@users.noreply.github.com>\n\n* Donner à l'utilisateur de la VM l'UID et le GID du compte de l'hôte\n\nvirtiofsd transmet les UID et GID tels quels et tourne sous le compte de l'hôte. L'utilisateur de la VM avait toujours l'UID/GID 1000 : avec un autre compte (annuaire LDAP/AD, deuxième compte, CI), la VM ne pouvait ni lire les partages (fermés aux autres comptes) ni y créer de fichiers. Trouvé par le job vm de la CI (runner : UID 1001).\n\ncloud-init crée désormais le groupe et l'utilisateur dans bootcmd, avec l'UID et le GID de l'hôte (idempotent) ; le module users n'y ajoute que sudo et la clé SSH. Sauf root, comptes système et nobody, et groupe principal système.\n\nTests : guest_ids_for_host, user-data. Réel : VM Debian 13, comptes UID 1234567/GID 1001 et UID 2000123/GID 100 (users) : lecture seule imposée, écriture rw avec le bon propriétaire. Hôte UID 1000 : scripts/ci-integration.sh complet.\nSigned-off-by: marvin <102103650+Marvinviverge@users.noreply.github.com>\n\n* Mettre à jour le test de création de l'utilisateur de la VM\n\nL'utilisateur est désormais créé dans bootcmd avec l'UID et le GID de l'hôte : le test vérifie la commande useradd, plus la clé uid de la liste users.\n\nSigned-off-by: marvin <102103650+Marvinviverge@users.noreply.github.com>\n\n---------\n\nSigned-off-by: marvin <102103650+Marvinviverge@users.noreply.github.com>",
+        "tree": {
+          "sha": "0dab6549cd3a1b1bed0c5bee6603c0f3fe2edfe7",
+          "url": "https://api.github.com/repos/Marvinviverge/virtum/git/trees/0dab6549cd3a1b1bed0c5bee6603c0f3fe2edfe7"
+        },
+        "url": "https://api.github.com/repos/Marvinviverge/virtum/git/commits/cb707272b9814900f85c7c8d323380b682b776ef",
+        "verification": {
+          "payload": "tree 0dab6549cd3a1b1bed0c5bee6603c0f3fe2edfe7\nparent 3b354a49bf2a541ad8c8d52deafeecfdb3f7fe98\nauthor Marvinviverge <102103650+Marvinviverge@users.noreply.github.com> 1795894682 +0100\ncommitter GitHub <noreply@github.com> 1795894682 +0100\n\nDémarrer les VM sur un QEMU antérieur à 7.2, et passer en 1.4.2 (#26)\n\n* Démarrer les VM sur un QEMU antérieur à 7.2, et passer en 1.4.2\n\nSur Ubuntu 22.04 (QEMU 6.2), aucune VM ne démarrait : le type de machine pc-q35-7.2 était figé depuis la v0.1. Les nouvelles VM demandent l'alias q35, que libvirt remplace par la version la plus récente du QEMU installé (pc-q35-6.2 sur Ubuntu 22.04, pc-q35-noble sur Ubuntu 24.04). Une VM existante garde le type de son config.xml, même après virtum apply.\n\nTests : 221 tests unitaires (dont le type de machine lu et conservé), clippy. Protocole complet sur Ubuntu 22.04 avec la 1.4.2 (tout passe, dossiers partagés refusés faute de virtiofsd). smoke-lab sur Ubuntu 24.04 ; les VM existantes gardent pc-q35-7.2.\nSigned-off-by: marvin <102103650+Marvinviverge@users.noreply.github.com>\n\n* Documenter Ubuntu 26.04 et les revérifications de la 1.4.2\n\nProtocole complet avec la 1.4.2 sur Ubuntu 26.04 (nouvel hôte validé), Debian 13, Fedora 45 et Arch Linux : tout passe comme avec la 1.4.1. Types de machine obtenus notés dans le CHANGELOG.\n\nSigned-off-by: marvin <102103650+Marvinviverge@users.noreply.github.com>\n\n* Recopier la fin du journal de virtiofsd dans le message d'erreur\n\nQuand le socket virtiofsd n'apparaît pas, le message renvoyait vers virtiofs-<volume>.log, supprimé avec le dossier de l'instance au nettoyage de la VM ratée. Les 12 dernières lignes non vides (lues dans les 8 derniers Kio, caractères de contrôle neutralisés) sont désormais dans le message. Test : log_tail.\n\nSigned-off-by: marvin <102103650+Marvinviverge@users.noreply.github.com>\n\n* Refuser clairement les partages en lecture seule quand bubblewrap est bloqué\n\nSur Ubuntu 24.04, virtiofsd 1.10 n'a pas --readonly et Virtum passe par bubblewrap ; dans une session normale, AppArmor (apparmor_restrict_unprivileged_userns) bloque bwrap (« setting up uid map: Permission denied ») et le partage échouait après 5 s. Trouvé par le job vm de la nouvelle CI ; les validations précédentes tournaient sous le profil AppArmor de Claude, qui autorise ces espaces de noms.\n\nread_only_backend essaie réellement bwrap ; ensure_read_only_possible refuse avant toute création ; doctor et le message disent « absent ou bloqué » et proposent un partage rw. README : limite sur Ubuntu 24.04.\n\nVérifié hors du profil de Claude (systemd-run --user) : doctor signale la limite, un partage en lecture seule est refusé en 1 s sans VM créée, un partage rw démarre.\n\nSigned-off-by: marvin <102103650+Marvinviverge@users.noreply.github.com>\n\n* Documenter l'option AppArmor pour la lecture seule sur Ubuntu 24.04\n\nSECURITY.md : pourquoi la lecture seule est impossible par défaut sur Ubuntu 24.04, le profil AppArmor qui autorise bubblewrap (testé sur Ubuntu 24.04.5 avec la 1.4.2 : bwrap bloqué sans profil, partage en lecture seule imposé avec, restriction rétablie après retrait), l'avertissement (tout programme et tout compte peut alors créer des espaces de noms utilisateur), le retour en arrière et les alternatives. README : renvoi vers cette section.\n\nSigned-off-by: marvin <102103650+Marvinviverge@users.noreply.github.com>\n\n* Donner à l'utilisateur de la VM l'UID et le GID du compte de l'hôte\n\nvirtiofsd transmet les UID et GID tels quels et tourne sous le compte de l'hôte. L'utilisateur de la VM avait toujours l'UID/GID 1000 : avec un autre compte (annuaire LDAP/AD, deuxième compte, CI), la VM ne pouvait ni lire les partages (fermés aux autres comptes) ni y créer de fichiers. Trouvé par le job vm de la CI (runner : UID 1001).\n\ncloud-init crée désormais le groupe et l'utilisateur dans bootcmd, avec l'UID et le GID de l'hôte (idempotent) ; le module users n'y ajoute que sudo et la clé SSH. Sauf root, comptes système et nobody, et groupe principal système.\n\nTests : guest_ids_for_host, user-data. Réel : VM Debian 13, comptes UID 1234567/GID 1001 et UID 2000123/GID 100 (users) : lecture seule imposée, écriture rw avec le bon propriétaire. Hôte UID 1000 : scripts/ci-integration.sh complet.\nSigned-off-by: marvin <102103650+Marvinviverge@users.noreply.github.com>\n\n* Mettre à jour le test de création de l'utilisateur de la VM\n\nL'utilisateur est désormais créé dans bootcmd avec l'UID et le GID de l'hôte : le test vérifie la commande useradd, plus la clé uid de la liste users.\n\nSigned-off-by: marvin <102103650+Marvinviverge@users.noreply.github.com>\n\n---------\n\nSigned-off-by: marvin <102103650+Marvinviverge@users.noreply.github.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCy2aCRC1aQ7uu5UhlAAACxEQACstAEZYTrEqZth5Vnjx+RGJ\nyYlQMLTzB5El94hfB0Q0PsKeMDFuKNQS8PgsJEPANomJXLMZ0bkKCqkqZ+z3i3iH\npDm1S/lKzyFX+jVaRXwUklay02JEbmBzwMvOrtmW4teZGU1TKDgD8/rcEYvVHD4A\nXVzlrN7jnXAyaBZwvpB3jYoyiJGQQNG4RKC4kgBR4pQmkKrsrgLyFwPRpk1uJq5K\nd1DvPtdiAaHG68aYkQZeCvvMnycNQraskdJPvN92CHvg1hPzYHgt62LRWcOvweL3\nsBUN5wLp7hwR5eo7BNk2R2JuJTcMGbWY4VEs9rtfC/n3xETA8v55u4yVONc6OUtE\nccWCyb+8AsGiTXCz8dmi/gBc39N7bfs5uSGrAU3wqaRhvZQYug4IdZQHITwTtRw/\nyhv5qyegj/2ywaLLjpFpzl6xZYjVuFBGbu8SBTR4PGDlfP5x0LMoaOJzKP2nzxLm\n/eybjuSJFLdWpUFZbVzpUfIr5VGF4auDT66Y5JSd7Rn+expSfPohfatVY7t75y4/\nJI62cXF/bSCC6Dt8Vhd0TzMZx1WpKYLY2X4Jod4A1pl9E+5CJvgeIsxg05acAET6\nRKg1Od4ILWMcYf0GAX4jpRkLt/n4mocfsqpXtWTH4T1IzF3THbF13ZvG0F1U30tc\ndchgolMs8enwOCoi5YMM\n=qY5X\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-28T19:38:02Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Marvinviverge/virtum/commit/cb707272b9814900f85c7c8d323380b682b776ef",
+      "node_id": "C_kwDOVyUb8toAKGNiNzA3MjcyYjk4MTQ5MDBmODVjN2M4ZDMyMzM4MGI2ODJiNzc2ZWY",
+      "parents": [
+        {
+          "html_url": "https://github.com/Marvinviverge/virtum/commit/3b354a49bf2a541ad8c8d52deafeecfdb3f7fe98",
+          "sha": "3b354a49bf2a541ad8c8d52deafeecfdb3f7fe98",
+          "url": "https://api.github.com/repos/Marvinviverge/virtum/commits/3b354a49bf2a541ad8c8d52deafeecfdb3f7fe98"
+        }
+      ],
+      "sha": "cb707272b9814900f85c7c8d323380b682b776ef",
+      "url": "https://api.github.com/repos/Marvinviverge/virtum/commits/cb707272b9814900f85c7c8d323380b682b776ef"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102103650?v=4",
+        "events_url": "https://api.github.com/users/Marvinviverge/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Marvinviverge/followers",
+        "following_url": "https://api.github.com/users/Marvinviverge/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Marvinviverge/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Marvinviverge",
+        "id": 102103650,
+        "login": "Marvinviverge",
+        "node_id": "U_kgDOBhX6Yg",
+        "organizations_url": "https://api.github.com/users/Marvinviverge/orgs",
+        "received_events_url": "https://api.github.com/users/Marvinviverge/received_events",
+        "repos_url": "https://api.github.com/users/Marvinviverge/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Marvinviverge/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Marvinviverge/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Marvinviverge",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Marvinviverge/virtum/commits/3b354a49bf2a541ad8c8d52deafeecfdb3f7fe98/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T19:36:13Z",
+          "email": "102103650+Marvinviverge@users.noreply.github.com",
+          "name": "Marvinviverge"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T19:36:13Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Passer le guide de contribution par défaut en anglais (#25)\n\nL'onglet « Contributing » de GitHub ouvre CONTRIBUTING.md, qui était en français. Comme pour le README : CONTRIBUTING.md en anglais, la version française dans CONTRIBUTING.fr.md (git mv, contenu inchangé). Liens mis à jour (README, modèle de PR, archive de release).\n\nSigned-off-by: marvin <102103650+Marvinviverge@users.noreply.github.com>",
+        "tree": {
+          "sha": "49d1383fbf5292e79291341cf3e5fc1d57689c34",
+          "url": "https://api.github.com/repos/Marvinviverge/virtum/git/trees/49d1383fbf5292e79291341cf3e5fc1d57689c34"
+        },
+        "url": "https://api.github.com/repos/Marvinviverge/virtum/git/commits/3b354a49bf2a541ad8c8d52deafeecfdb3f7fe98",
+        "verification": {
+          "payload": "tree 49d1383fbf5292e79291341cf3e5fc1d57689c34\nparent 04961a36d4c972b17b6b2f3302e4f7ad25074af1\nauthor Marvinviverge <102103650+Marvinviverge@users.noreply.github.com> 1795894573 +0100\ncommitter GitHub <noreply@github.com> 1795894573 +0100\n\nPasser le guide de contribution par défaut en anglais (#25)\n\nL'onglet « Contributing » de GitHub ouvre CONTRIBUTING.md, qui était en français. Comme pour le README : CONTRIBUTING.md en anglais, la version française dans CONTRIBUTING.fr.md (git mv, contenu inchangé). Liens mis à jour (README, modèle de PR, archive de release).\n\nSigned-off-by: marvin <102103650+Marvinviverge@users.noreply.github.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCy0uCRC1aQ7uu5UhlAAAmRcQAFZKSKIAm6TlG8KuxqSYTaW5\nN6raEzCVizhpp8xPUNisrjdAX1BPoAfPpYXyEMzBjQqVqeAKPEkSItlkXc5W77e7\nhHLH7rAZq3vm0IRcTn0U6IV9tsrrB37Ux5L4EecVmwkfkAVOmU5/guQY56UTaiGy\njBPuFlt5ZCm8LZ/cJeuR5RRDKrFsX0raIpdm70PjttS1JA7mOUs55/wGQrtw45Ta\nrUUZKkSyCr9IjjRBNCjd8VhoYDwe9y3mv53cyUaFQ+EfDavQ9vaT067/gvdWRT58\ntJWGQQ93Uj3Hs6MDpKb424XVWAYeXREpuML8RvNyh3AGGID8XpOb5Hhroo7HqlYN\n9dKIKp/5foocO+gfaVYLXuh9p5XiVt7+kGB6h5xYfGTZw9VHOyM830xfTocWjgFN\nleDmrfKffh6SLjoxJaghW6QBPhLT50fyIJ2IBIZUU1U7BnQ539Fd8r576/Junukk\naE9/hGpDTKDNZuUuNWs1y+sxm+GUmd6lp2Jl/Jww/MAsTAam72Uq43ED0wPTI8IQ\nCqhX1f1TAi/9Sx2m2+NA1kg65ogpgkGeOqFQqBnjtX3BAm2bfQLvAauQcgVKMay3\nwkevNIFq7eRQOopiYxdTMoQJXVsmg14z8pINxghPLnlJexFpDFefNX3kCaJATfOv\nuR161z22wUj7eWYRhgAC\n=hXz8\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-28T19:36:14Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Marvinviverge/virtum/commit/3b354a49bf2a541ad8c8d52deafeecfdb3f7fe98",
+      "node_id": "C_kwDOVyUb8toAKDNiMzU0YTQ5YmYyYTU0MWFkOGM4ZDUyZGVhZmVlY2ZkYjNmN2ZlOTg",
+      "parents": [
+        {
+          "html_url": "https://github.com/Marvinviverge/virtum/commit/04961a36d4c972b17b6b2f3302e4f7ad25074af1",
+          "sha": "04961a36d4c972b17b6b2f3302e4f7ad25074af1",
+          "url": "https://api.github.com/repos/Marvinviverge/virtum/commits/04961a36d4c972b17b6b2f3302e4f7ad25074af1"
+        }
+      ],
+      "sha": "3b354a49bf2a541ad8c8d52deafeecfdb3f7fe98",
+      "url": "https://api.github.com/repos/Marvinviverge/virtum/commits/3b354a49bf2a541ad8c8d52deafeecfdb3f7fe98"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102103650?v=4",
+        "events_url": "https://api.github.com/users/Marvinviverge/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Marvinviverge/followers",
+        "following_url": "https://api.github.com/users/Marvinviverge/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Marvinviverge/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Marvinviverge",
+        "id": 102103650,
+        "login": "Marvinviverge",
+        "node_id": "U_kgDOBhX6Yg",
+        "organizations_url": "https://api.github.com/users/Marvinviverge/orgs",
+        "received_events_url": "https://api.github.com/users/Marvinviverge/received_events",
+        "repos_url": "https://api.github.com/users/Marvinviverge/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Marvinviverge/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Marvinviverge/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Marvinviverge",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Marvinviverge/virtum/commits/04961a36d4c972b17b6b2f3302e4f7ad25074af1/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T12:40:27Z",
+          "email": "102103650+Marvinviverge@users.noreply.github.com",
+          "name": "Marvinviverge"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T12:40:27Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Ajouter une bannière et des badges en tête du README (#24)\n\nBannière (logo, slogan, Virtumfile et terminal) en clair et en sombre, choisie par GitHub selon le thème du visiteur, en anglais et en français (assets/readme/). Liens vers le site, la documentation, le téléchargement, le changelog et l'autre langue. Badges : version, CI, licence, plateforme, Rust. Le modèle de la bannière est dans le dépôt virtum.dev (scripts/visuels/readme-hero.html).\n\nSigned-off-by: marvin <102103650+Marvinviverge@users.noreply.github.com>",
+        "tree": {
+          "sha": "4a4a12c33ae974130a9f3315576e95b8c99edbf1",
+          "url": "https://api.github.com/repos/Marvinviverge/virtum/git/trees/4a4a12c33ae974130a9f3315576e95b8c99edbf1"
+        },
+        "url": "https://api.github.com/repos/Marvinviverge/virtum/git/commits/04961a36d4c972b17b6b2f3302e4f7ad25074af1",
+        "verification": {
+          "payload": "tree 4a4a12c33ae974130a9f3315576e95b8c99edbf1\nparent 901378d1f4e3987a1762dc2b1e7f109df5d107b4\nauthor Marvinviverge <102103650+Marvinviverge@users.noreply.github.com> 1795869627 +0100\ncommitter GitHub <noreply@github.com> 1795869627 +0100\n\nAjouter une bannière et des badges en tête du README (#24)\n\nBannière (logo, slogan, Virtumfile et terminal) en clair et en sombre, choisie par GitHub selon le thème du visiteur, en anglais et en français (assets/readme/). Liens vers le site, la documentation, le téléchargement, le changelog et l'autre langue. Badges : version, CI, licence, plateforme, Rust. Le modèle de la bannière est dans le dépôt virtum.dev (scripts/visuels/readme-hero.html).\n\nSigned-off-by: marvin <102103650+Marvinviverge@users.noreply.github.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCsu7CRC1aQ7uu5UhlAAAubcQAGP6c/Tm112bLwBFZ2D6EXX4\ni4vEQaP+1VM6OcLAsgOXRcHrgyBgshrhBGe+daWyC6FzQZ0AV2iODmD+nHlhTI9l\n04i0pDSz/bTpKE4yFKyyZcpcId2nt29Ox5d5N7+BoSMrHL5+ak3nz56OEe99w1iW\nNpGomhCsmJ/JVNJDcIC6a/2B/VPCwHrxy10Kbo1pHMwlguo/xHEtJK9jG5MRMzle\nQbeGNwy3xbF2+NDIa6r9vFeUNrrXFV755cLtORTPtWK4GTsVV5r9Pk1YYUXPB+Vq\nD0/N4YogXj0Io0eYCgNKeasl3uKs+hmRAhL++am/XHxPKm5pTxy/RZbvV1/ciJEI\nl+qoAhqmleANboN7l0bFma0cwCIqI6hwYUJt+/z8VUmRIDcCcr5kMTwVW/05AEA1\n+Yu9JBP9uS3yqfI0JiDeO58THfd3TP3N72+6SWJcOXvozgcWq966cEN+KyQEUFSu\nqL81851rK6nXsAMTfrOsoFjwbWGL1ReS4Aoat5SlKfXmLifDUKM2n4YT86iaik0H\nUAhNna7O9il6e2siDcR9dFIUwdpo8FeQDoYEI707PSRWTxXI3ezxcDxu4xvl0ZLN\nNFYXUOfYO62hQMf6ejgka6PsIBPBRRVoIfqBpG0I1MV0elnN51OqN+/ceOrnXudc\nXxAqQbAcDircmCj5agbe\n=r8yd\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-28T12:40:27Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Marvinviverge/virtum/commit/04961a36d4c972b17b6b2f3302e4f7ad25074af1",
+      "node_id": "C_kwDOVyUb8toAKDA0OTYxYTM2ZDRjOTcyYjE3YjZiMmYzMzAyZTRmN2FkMjUwNzRhZjE",
+      "parents": [
+        {
+          "html_url": "https://github.com/Marvinviverge/virtum/commit/901378d1f4e3987a1762dc2b1e7f109df5d107b4",
+          "sha": "901378d1f4e3987a1762dc2b1e7f109df5d107b4",
+          "url": "https://api.github.com/repos/Marvinviverge/virtum/commits/901378d1f4e3987a1762dc2b1e7f109df5d107b4"
+        }
+      ],
+      "sha": "04961a36d4c972b17b6b2f3302e4f7ad25074af1",
+      "url": "https://api.github.com/repos/Marvinviverge/virtum/commits/04961a36d4c972b17b6b2f3302e4f7ad25074af1"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/102103650?v=4",
+        "events_url": "https://api.github.com/users/Marvinviverge/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Marvinviverge/followers",
+        "following_url": "https://api.github.com/users/Marvinviverge/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Marvinviverge/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Marvinviverge",
+        "id": 102103650,
+        "login": "Marvinviverge",
+        "node_id": "U_kgDOBhX6Yg",
+        "organizations_url": "https://api.github.com/users/Marvinviverge/orgs",
+        "received_events_url": "https://api.github.com/users/Marvinviverge/received_events",
+        "repos_url": "https://api.github.com/users/Marvinviverge/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Marvinviverge/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Marvinviverge/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Marvinviverge",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Marvinviverge/virtum/commits/901378d1f4e3987a1762dc2b1e7f109df5d107b4/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T12:26:02Z",
+          "email": "102103650+Marvinviverge@users.noreply.github.com",
+          "name": "Marvinviverge"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T12:26:02Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Ajouter un code de conduite et un modèle de pull request (#23)\n\nLes deux éléments manquants des Community Standards de GitHub. Code de conduite court, rédigé pour le projet, en anglais (CODE_OF_CONDUCT.md, détecté par GitHub) et en français ; signalements à contact@virtum.dev, déjà publiée dans la doc. Modèle de PR bilingue : quoi et pourquoi, tests, et les vérifications de CONTRIBUTING (make check, smoke-lab, test de régression, messages tr!, doc, DCO). CONTRIBUTING renvoie au code de conduite.\n\nSigned-off-by: marvin <102103650+Marvinviverge@users.noreply.github.com>",
+        "tree": {
+          "sha": "27dc9dbb9600362bcf0ab579d979b2a1db17b03a",
+          "url": "https://api.github.com/repos/Marvinviverge/virtum/git/trees/27dc9dbb9600362bcf0ab579d979b2a1db17b03a"
+        },
+        "url": "https://api.github.com/repos/Marvinviverge/virtum/git/commits/901378d1f4e3987a1762dc2b1e7f109df5d107b4",
+        "verification": {
+          "payload": "tree 27dc9dbb9600362bcf0ab579d979b2a1db17b03a\nparent b99a397c14b8a8b8dff8e403a3909ad10ce7b225\nauthor Marvinviverge <102103650+Marvinviverge@users.noreply.github.com> 1795868762 +0100\ncommitter GitHub <noreply@github.com> 1795868762 +0100\n\nAjouter un code de conduite et un modèle de pull request (#23)\n\nLes deux éléments manquants des Community Standards de GitHub. Code de conduite court, rédigé pour le projet, en anglais (CODE_OF_CONDUCT.md, détecté par GitHub) et en français ; signalements à contact@virtum.dev, déjà publiée dans la doc. Modèle de PR bilingue : quoi et pourquoi, tests, et les vérifications de CONTRIBUTING (make check, smoke-lab, test de régression, messages tr!, doc, DCO). CONTRIBUTING renvoie au code de conduite.\n\nSigned-off-by: marvin <102103650+Marvinviverge@users.noreply.github.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCshaCRC1aQ7uu5UhlAAABN0QAAdJI8xOseu/KQVUFS3lPc8M\nXIA4LIDvlwXitdegKiRbhLoxPg7apq744QATs17cXRs5vJ9TwGCVQcCuvwjaZiMc\nf54ybeNtu0YlhB4o0KIe7/1HPcG/VXSN/UiIr51nczWrzvnBoO12i9cKdeXK5RWd\nC3Fjn0+UMrP4n0zm6OGmDWdA7q6VNvxIpDtiYQ2OSXaUjb0HfJ/Y+Lk1n+AA/1r/\n1mQMGWrMYOZ+4opgzg5zeOa6xBbloXaivWjYVShmMQhA+a+ybgsDaYVk+S7RfCEo\nYVSjnxCyi9FQOmp2BKYsOd9lB5iGNY4PYXd7QT2RUSbzIp/igw519gh70RNvQfv3\nYnmRF3vYYsLAkJM+dR8+Eg3+KZSeZXieM6BIeUVBITDxvoLUHlHrFJTOuin5nqns\nG9ENexME+9+rXgnGE7rsoXmxDyAyQGk1ELYhZRZPhows+k9Mb1Un0LtGgaEWfguP\nDnOSnj7wTvJ4EOxXk1D/YLUOn2rrtB5nevQK8CIr4ifKwSAkcVhge1Nk4MO56HMJ\nKv3CfXuWCWFeMPzt+jqnddxet+UF96NyDAvuRFy+ow/lXU7/ZjZigY+XcWnqll1q\n7VSBqzEAdMAugGpDaSm6XZcRjfs4CktbFKsgjChm0/QnpKNRWPMZsIIXpdxgkUtb\nwTU3dzM3wecgVwOhzS9T\n=/Rc2\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-28T12:26:03Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Marvinviverge/virtum/commit/901378d1f4e3987a1762dc2b1e7f109df5d107b4",
+      "node_id": "C_kwDOVyUb8toAKDkwMTM3OGQxZjRlMzk4N2ExNzYyZGMyYjFlN2YxMDlkZjVkMTA3YjQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/Marvinviverge/virtum/commit/b99a397c14b8a8b8dff8e403a3909ad10ce7b225",
+          "sha": "b99a397c14b8a8b8dff8e403a3909ad10ce7b225",
+          "url": "https://api.github.com/repos/Marvinviverge/virtum/commits/b99a397c14b8a8b8dff8e403a3909ad10ce7b225"
+        }
+      ],
+      "sha": "901378d1f4e3987a1762dc2b1e7f109df5d107b4",
+      "url": "https://api.github.com/repos/Marvinviverge/virtum/commits/901378d1f4e3987a1762dc2b1e7f109df5d107b4"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

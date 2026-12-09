@@ -1,0 +1,82 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/61893883?v=4",
+        "events_url": "https://api.github.com/users/gary23w/events{/privacy}",
+        "followers_url": "https://api.github.com/users/gary23w/followers",
+        "following_url": "https://api.github.com/users/gary23w/following{/other_user}",
+        "gists_url": "https://api.github.com/users/gary23w/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/gary23w",
+        "id": 61893883,
+        "login": "gary23w",
+        "node_id": "MDQ6VXNlcjYxODkzODgz",
+        "organizations_url": "https://api.github.com/users/gary23w/orgs",
+        "received_events_url": "https://api.github.com/users/gary23w/received_events",
+        "repos_url": "https://api.github.com/users/gary23w/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/gary23w/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/gary23w/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/gary23w",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/gary23w/f-ck_data_brokers/commits/24f0d3c68904f6378bf60cdcf9029e850d85bd75/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T18:35:01Z",
+          "email": "61893883+gary23w@users.noreply.github.com",
+          "name": "gary23w"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T18:35:01Z",
+          "email": "61893883+gary23w@users.noreply.github.com",
+          "name": "gary23w"
+        },
+        "message": "Initial release of f*ck_data_brokers\n\nA single-file Python tool, with no dependencies, that helps a person make\ndata brokers delete their personal information.\n\n- Imports the public California data broker registry (625 brokers).\n- Writes deletion and opt-out letters that cite the law where the person\n  lives: CCPA, other US state laws, PIPEDA, Quebec Law 25, GDPR and UK GDPR.\n- Sends from the person's own free mailbox, or produces a send page with\n  one button per letter that needs no setup.\n- Reads broker replies, explains them, and writes the answer to send.\n- Hands over the broker's own form and the values to paste when a broker\n  insists on a web form. No CAPTCHA is bypassed.\n- Writes one reminder for a broker past its deadline, one final notice for\n  a broker that refuses twice, and names the regulator that takes complaints.\n- Runs as a menu for people without AI, and as an MCP server for people\n  with it.\n\nIncludes 14 tests, a bundled copy of the broker list, and a weekly GitHub\nActions job that refreshes that copy from the registry.\n\nEverything stays on the person's own computer. The tool never sends a street\naddress, a date of birth or an identity document.",
+        "tree": {
+          "sha": "9d6a655683a4a80b5554348b83e3e84871d02816",
+          "url": "https://api.github.com/repos/gary23w/f-ck_data_brokers/git/trees/9d6a655683a4a80b5554348b83e3e84871d02816"
+        },
+        "url": "https://api.github.com/repos/gary23w/f-ck_data_brokers/git/commits/24f0d3c68904f6378bf60cdcf9029e850d85bd75",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/61893883?v=4",
+        "events_url": "https://api.github.com/users/gary23w/events{/privacy}",
+        "followers_url": "https://api.github.com/users/gary23w/followers",
+        "following_url": "https://api.github.com/users/gary23w/following{/other_user}",
+        "gists_url": "https://api.github.com/users/gary23w/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/gary23w",
+        "id": 61893883,
+        "login": "gary23w",
+        "node_id": "MDQ6VXNlcjYxODkzODgz",
+        "organizations_url": "https://api.github.com/users/gary23w/orgs",
+        "received_events_url": "https://api.github.com/users/gary23w/received_events",
+        "repos_url": "https://api.github.com/users/gary23w/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/gary23w/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/gary23w/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/gary23w",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/gary23w/f-ck_data_brokers/commit/24f0d3c68904f6378bf60cdcf9029e850d85bd75",
+      "node_id": "C_kwDOV9PUotoAKDI0ZjBkM2M2ODkwNGY2Mzc4YmY2MGNkY2Y5MDI5ZTg1MGQ4NWJkNzU",
+      "parents": [],
+      "sha": "24f0d3c68904f6378bf60cdcf9029e850d85bd75",
+      "url": "https://api.github.com/repos/gary23w/f-ck_data_brokers/commits/24f0d3c68904f6378bf60cdcf9029e850d85bd75"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

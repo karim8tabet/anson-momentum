@@ -1,0 +1,15 @@
+{
+  "attempts": [
+    "HTTP 429",
+    "{\"description\":\"Dyncord is a Rust library that provides a high‑level, axum‑style API for building Discord bots.\",\"verdict\":\"inflated\",\"rationale\":\"The project shows zero external engagement: no outside contributors, issues, PRs, forks, commits, or releases, and its star_decay is 0.0, meaning it received no stars after the launch surge. This lack of community activity indicates the launch attention is unlikely to translate into durable adoption.\",\"confidence\":\"high\"}"
+  ],
+  "model": "openai/gpt-oss-120b",
+  "prompt": "horizon_days: None\ncohort: existing\nrepo_age_days: 264\nstars_before: 10\nhn_points: 2\nhn_comments: 0\nstars_early: 1\nstars_late: 0\nstar_decay: 0.0\noutside_people: 0\noutside_issues: 0\noutside_prs: 0\noutside_prs_merged: 0\noutside_contributors: 0\nforks_new: 0\ncommits: 0\nactive_days: 0\nreleases_new: 0\ntopics: ['discord', 'discord-bot', 'rust']\nlanguage: Rust\nOutside issue/PR titles:\nREADME:\n# Dyncord\n\n[Discord Server](https://discord.gg/S79Xn5rCU7) ·\n[GitHub Repository](https://github.com/Nekidev/dyncord) · [Documentation](https://docs.rs/dyncord)\n\nDyncord is a Rust library for building Discord bots with an axum-like API.\n\nTwilight is a Rust library for interacting with the Discord API. It however does not provide a\nhigh-level API and utilities to build bots, so you have to build your own framework on top of\nit. Dyncord is a library that provides those high-level APIs and utilities to build bots,\nhiding the low-level details of the Discord API to provide a more pleasant DX for Discord bot\ndevelopers.\n\nWhy \"dyncord\"? Because I expected it to use a lot of `dyn` internally. Ironically, it ended up\nusing very little `dyn`.\n\n# Quick Overview\n\nA minimal bot using Dyncord looks like this:\n\n```rust\nuse dyncord::{Bot, Intents};\nuse dyncord::commands::Command;\nuse dyncord::commands::prefixed::context::PrefixedContext;\n\n#[tokio::main]\nasync fn main() {\n    let bot = Bot::new(())\n        .intents(Intents::GUILD_MESSAGES)\n        .intents(Intents::MESSAGE_CONTENT)\n        .with_prefix(\">\")\n        .command(Command::prefixed(\"hello\", hello));\n\n    bot.run(\"your-token\").await.unwrap();\n}\n\nasync fn hello(ctx: PrefixedContext) {\n    ctx.send(\"Hello, world!\").await.unwrap();\n}\n```\n\nThen on Discord, just send `>hello` in a channel the bot has access to and it will reply with\n`Hello, world!`.\n\nTaking arguments is simple. Just add them to the handler function:\n\n```rust\nasync fn hell\nHN comments:",
+  "prompt_sha256": "389ca1182d8c5f6bc7768376a29ce8c0241c7a4cfa8e49ce8e1255c0acfece32",
+  "result": {
+    "confidence": "high",
+    "description": "Dyncord is a Rust library that provides a high‑level, axum‑style API for building Discord bots.",
+    "rationale": "The project shows zero external engagement: no outside contributors, issues, PRs, forks, commits, or releases, and its star_decay is 0.0, meaning it received no stars after the launch surge. This lack of community activity indicates the launch attention is unlikely to translate into durable adoption.",
+    "verdict": "inflated"
+  }
+}

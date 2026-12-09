@@ -1,0 +1,48 @@
+{
+  "body": [
+    {
+      "assets": [],
+      "assets_url": "https://api.github.com/repos/edan-ais/agentkey/releases/457396435/assets",
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/197718739?v=4",
+        "events_url": "https://api.github.com/users/edan-ais/events{/privacy}",
+        "followers_url": "https://api.github.com/users/edan-ais/followers",
+        "following_url": "https://api.github.com/users/edan-ais/following{/other_user}",
+        "gists_url": "https://api.github.com/users/edan-ais/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/edan-ais",
+        "id": 197718739,
+        "login": "edan-ais",
+        "node_id": "U_kgDOC8jy0w",
+        "organizations_url": "https://api.github.com/users/edan-ais/orgs",
+        "received_events_url": "https://api.github.com/users/edan-ais/received_events",
+        "repos_url": "https://api.github.com/users/edan-ais/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/edan-ais/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/edan-ais/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/edan-ais",
+        "user_view_type": "public"
+      },
+      "body": "## tryagentkey 0.5.6\r\n\r\n```sh\r\nnpm install tryagentkey\r\nnpx tryagentkey\r\n```\r\n\r\n- Adds instruction setup for coding agents in the local SDK. Setup writes instructions a coding agent can follow to connect AgentKey to your project.\r\n- Builds on 0.5.5: existing-browser adapters for Playwright, Puppeteer and trusted framework hosts. See [releases/SDK-0.5.5.md](releases/SDK-0.5.5.md) for its limits.\r\n\r\nLimits: setup still ends with a step that connects AgentKey to your agent. Tests do not cover every site or browser. Try a throwaway login first. See the [README](README.md) and [SECURITY.md](SECURITY.md).\r\n\r\nApache-2.0.",
+      "created_at": "2026-11-24T18:48:07Z",
+      "draft": false,
+      "html_url": "https://github.com/edan-ais/agentkey/releases/tag/v0.5.6",
+      "id": 457396435,
+      "immutable": false,
+      "name": "tryagentkey 0.5.6",
+      "node_id": "RE_kwDOV47fkM4bQ1DT",
+      "prerelease": false,
+      "published_at": "2026-11-24T22:11:21Z",
+      "tag_name": "v0.5.6",
+      "tarball_url": "https://api.github.com/repos/edan-ais/agentkey/tarball/v0.5.6",
+      "target_commitish": "b0cebf7e2333cf6c7fc67d102606f355b68f66fb",
+      "updated_at": "2026-11-24T22:11:21Z",
+      "upload_url": "https://uploads.github.com/repos/edan-ais/agentkey/releases/457396435/assets{?name,label}",
+      "url": "https://api.github.com/repos/edan-ais/agentkey/releases/457396435",
+      "zipball_url": "https://api.github.com/repos/edan-ais/agentkey/zipball/v0.5.6"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

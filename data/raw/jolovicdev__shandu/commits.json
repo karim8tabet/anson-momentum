@@ -1,0 +1,3127 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/jolovicdev/shandu/commits/546ced328869cfe695c98eddba80a3622c852c5a/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-08T08:28:34Z",
+          "email": "dusan.jolovic@proton.me",
+          "name": "Dušan Jolović"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-08T08:28:34Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Merge pull request #31 from jolovicdev/feat/4.0.1\n\nRelease 4.0.1",
+        "tree": {
+          "sha": "f784a2706ceb0cd409e4cffa0edf58933b83db1e",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/git/trees/f784a2706ceb0cd409e4cffa0edf58933b83db1e"
+        },
+        "url": "https://api.github.com/repos/jolovicdev/shandu/git/commits/546ced328869cfe695c98eddba80a3622c852c5a",
+        "verification": {
+          "payload": "tree f784a2706ceb0cd409e4cffa0edf58933b83db1e\nparent 04f1504b04368d8499ce0feaf3ed993ef2f1d83a\nparent 7109d65bf130b379697081f55435fc248dc5ae19\nauthor Dušan Jolović <dusan.jolovic@proton.me> 1796718514 +0100\ncommitter GitHub <noreply@github.com> 1796718514 +0100\n\nMerge pull request #31 from jolovicdev/feat/4.0.1\n\nRelease 4.0.1",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrF7+yCRC1aQ7uu5UhlAAAb3oQAC52XKuSkqmjykdRqN6moOQY\ncq+QIdrtUxHU8y3STSqQj26KmAH+nRRRxJyXCjGXdnbPo3J9W2fYiTJYCb16SLxj\nqwUByTXPhuQB7p/7v6P5cTlk7M1nmqew9hR1RiOFU63h6g/0eZWDPLTIEE32EvoE\nodMqL0xsQokGUqiog5Txq7vpvTRsAG5PyxMOmFUnIwtq7JLN6QXtyUTXLL3PBeem\nAKAI6kpOCLjCAtS1iPdmjRXs1aMwzHeIfiAezUbCLWiBnmWFevlsmyGm4VF0zlaN\n32r08a/BYa0i9wu6JdYl3KJKSe7Yfwq4Gj8kxg6MFmq0t0jg6qsFWuntnuDOSifF\ne2xdjC9TiMJPMVR7QVMumB+Njp/COTUt8SUEDw0CItLgB9V87WLURXlTVEejxDxX\n5BEsoLRjIOxCPzLD4GUsy+t/6bgc+x2cYAbCl+R/YFxu+R08gbSlOz3EzzsUcefw\ne/To/UKam4T33wBflOsCyrZKfKPNocdsE6q0GyW5vZxjuvbNk6dCQpXT6aRGRaT5\ny4IgrxQrYNJf1j2nuRtNkDYwMBybjmuKPm1NdIzI4j9cBHjzhAHOuvvrEqK6qKUm\nmUCB1ZlINuybHjU0Ai00V1P++BDNihkzYpUQvT1WGlJFQeIz0LHwmLxwHX5jD1iG\npkpe3eN+ngtsmIROqG8P\n=X7PN\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-12-08T08:28:34Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/jolovicdev/shandu/commit/546ced328869cfe695c98eddba80a3622c852c5a",
+      "node_id": "C_kwDON_h5ftoAKDU0NmNlZDMyODg2OWNmZTY5NWM5OGVkZGJhODBhMzYyMmM4NTJjNWE",
+      "parents": [
+        {
+          "html_url": "https://github.com/jolovicdev/shandu/commit/04f1504b04368d8499ce0feaf3ed993ef2f1d83a",
+          "sha": "04f1504b04368d8499ce0feaf3ed993ef2f1d83a",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/commits/04f1504b04368d8499ce0feaf3ed993ef2f1d83a"
+        },
+        {
+          "html_url": "https://github.com/jolovicdev/shandu/commit/7109d65bf130b379697081f55435fc248dc5ae19",
+          "sha": "7109d65bf130b379697081f55435fc248dc5ae19",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/commits/7109d65bf130b379697081f55435fc248dc5ae19"
+        }
+      ],
+      "sha": "546ced328869cfe695c98eddba80a3622c852c5a",
+      "url": "https://api.github.com/repos/jolovicdev/shandu/commits/546ced328869cfe695c98eddba80a3622c852c5a"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/jolovicdev/shandu/commits/7109d65bf130b379697081f55435fc248dc5ae19/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-08T08:27:07Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-08T08:27:07Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "message": "chore: bump version to 4.0.1",
+        "tree": {
+          "sha": "f784a2706ceb0cd409e4cffa0edf58933b83db1e",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/git/trees/f784a2706ceb0cd409e4cffa0edf58933b83db1e"
+        },
+        "url": "https://api.github.com/repos/jolovicdev/shandu/git/commits/7109d65bf130b379697081f55435fc248dc5ae19",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/jolovicdev/shandu/commit/7109d65bf130b379697081f55435fc248dc5ae19",
+      "node_id": "C_kwDON_h5ftoAKDcxMDlkNjViZjEzMGIzNzk2OTcwODFmNTU0MzVmYzI0OGRjNWFlMTk",
+      "parents": [
+        {
+          "html_url": "https://github.com/jolovicdev/shandu/commit/f910b8d0e77b78645c6bca23a6d0bbe78dbf2dd0",
+          "sha": "f910b8d0e77b78645c6bca23a6d0bbe78dbf2dd0",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/commits/f910b8d0e77b78645c6bca23a6d0bbe78dbf2dd0"
+        }
+      ],
+      "sha": "7109d65bf130b379697081f55435fc248dc5ae19",
+      "url": "https://api.github.com/repos/jolovicdev/shandu/commits/7109d65bf130b379697081f55435fc248dc5ae19"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/jolovicdev/shandu/commits/f910b8d0e77b78645c6bca23a6d0bbe78dbf2dd0/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-04T21:56:24Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-04T21:56:24Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "message": "fix: harden CLI, Rich output, Gradio UI, docs, and packaging\n\nKeep rewrite_task_label from double-replacing numeric or short task IDs. Filter placeholder API keys in shandu configure and Gradio Settings, clamp configure prompt defaults to valid ranges, start resumed pre-brief runs in the brief phase, strip blank --model values, and surface configured writer role models in shandu report headers and key-rejection hints. Sync clamped model/max_tokens back to the Gradio sidebar, guarantee event_queue sentinel delivery if engine.close() raises, guard empty exception messages, keep document.title intact during active runs, fix Rich fallback pluralization and aisearch source truncation, remove unused MANIFEST.in, and align docs.",
+        "tree": {
+          "sha": "76bf4ff8a63887db44ded34e861fbd743ed64dbd",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/git/trees/76bf4ff8a63887db44ded34e861fbd743ed64dbd"
+        },
+        "url": "https://api.github.com/repos/jolovicdev/shandu/git/commits/f910b8d0e77b78645c6bca23a6d0bbe78dbf2dd0",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/jolovicdev/shandu/commit/f910b8d0e77b78645c6bca23a6d0bbe78dbf2dd0",
+      "node_id": "C_kwDON_h5ftoAKGY5MTBiOGQwZTc3Yjc4NjQ1YzZiY2EyM2E2ZDBiYmU3OGRiZjJkZDA",
+      "parents": [
+        {
+          "html_url": "https://github.com/jolovicdev/shandu/commit/bcca2e7dec480c3af953dc437499b09d7217b887",
+          "sha": "bcca2e7dec480c3af953dc437499b09d7217b887",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/commits/bcca2e7dec480c3af953dc437499b09d7217b887"
+        }
+      ],
+      "sha": "f910b8d0e77b78645c6bca23a6d0bbe78dbf2dd0",
+      "url": "https://api.github.com/repos/jolovicdev/shandu/commits/f910b8d0e77b78645c6bca23a6d0bbe78dbf2dd0"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/jolovicdev/shandu/commits/bcca2e7dec480c3af953dc437499b09d7217b887/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-04T21:56:24Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-04T21:56:24Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "message": "fix: harden lead planner, subagent extraction, researcher claims, and citation matching\n\nFall back when the planner returns no tasks with continue_loop=True, pass today's date to planner/synthesizer/selector payloads, and distinguish empty-evidence stop reasons in synthesis fallback. Bind SearchSubagent's extraction semaphore per event loop, cancel sibling extraction tasks on ProviderRejectedError, and preserve hit published_at for candidate ranking. Discard failed/rejected URLs from ResearcherAgent's shared claimed set, add go/ne/or second-level labels to CitationAgent, and enforce exact arxiv.org host boundaries.",
+        "tree": {
+          "sha": "e77e28d846866fa3472095b63e1a2a512f8d05f7",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/git/trees/e77e28d846866fa3472095b63e1a2a512f8d05f7"
+        },
+        "url": "https://api.github.com/repos/jolovicdev/shandu/git/commits/bcca2e7dec480c3af953dc437499b09d7217b887",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/jolovicdev/shandu/commit/bcca2e7dec480c3af953dc437499b09d7217b887",
+      "node_id": "C_kwDON_h5ftoAKGJjY2EyZTdkZWM0ODBjM2FmOTUzZGM0Mzc0OTliMDlkNzIxN2I4ODc",
+      "parents": [
+        {
+          "html_url": "https://github.com/jolovicdev/shandu/commit/eea7c47ad20b8b334ea0ffd743c94bb75b506646",
+          "sha": "eea7c47ad20b8b334ea0ffd743c94bb75b506646",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/commits/eea7c47ad20b8b334ea0ffd743c94bb75b506646"
+        }
+      ],
+      "sha": "bcca2e7dec480c3af953dc437499b09d7217b887",
+      "url": "https://api.github.com/repos/jolovicdev/shandu/commits/bcca2e7dec480c3af953dc437499b09d7217b887"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/jolovicdev/shandu/commits/eea7c47ad20b8b334ea0ffd743c94bb75b506646/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-04T21:56:24Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-04T21:56:24Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "message": "fix: harden domain filters, scholarly queries, scraping, findings, and markdown rendering\n\nNormalize trailing dots and IDNA hosts in ResearchRequest domain filters, findings site grouping, and search host matching (including Unicode dot folding). Clean grouped site: operators and empty site tokens in scholarly search. Reject non-finite Retry-After values and invalid URL ports in scraping, close replaced aiohttp sessions across event-loop switches, skip empty scrape batches, keep short structured HTML pages in bs4 fallback, prefer explicit publication dates over arXiv stamps on non-LaTeXML pages, preserve DOCX paragraph/break spacing, and drop hostless links. Match en-dash citation ranges in provenance table columns, match blockquote depth on closing code fences across report, auditor, and GUI, and fix auditor code-span splitting, leading-marker spacing, and timeout messages.",
+        "tree": {
+          "sha": "fa955068dc20e4f2164e0f8f2973f5ef21c5f941",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/git/trees/fa955068dc20e4f2164e0f8f2973f5ef21c5f941"
+        },
+        "url": "https://api.github.com/repos/jolovicdev/shandu/git/commits/eea7c47ad20b8b334ea0ffd743c94bb75b506646",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/jolovicdev/shandu/commit/eea7c47ad20b8b334ea0ffd743c94bb75b506646",
+      "node_id": "C_kwDON_h5ftoAKGVlYTdjNDdhZDIwYjhiMzM0ZWEwZmZkNzQzYzk0YmI3NWI1MDY2NDY",
+      "parents": [
+        {
+          "html_url": "https://github.com/jolovicdev/shandu/commit/18cae7da85d95089071f715fb9a5707aea04ba6a",
+          "sha": "18cae7da85d95089071f715fb9a5707aea04ba6a",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/commits/18cae7da85d95089071f715fb9a5707aea04ba6a"
+        }
+      ],
+      "sha": "eea7c47ad20b8b334ea0ffd743c94bb75b506646",
+      "url": "https://api.github.com/repos/jolovicdev/shandu/commits/eea7c47ad20b8b334ea0ffd743c94bb75b506646"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/jolovicdev/shandu/commits/18cae7da85d95089071f715fb9a5707aea04ba6a/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-04T21:56:24Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-04T21:56:24Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "message": "fix: harden config API keys, bootstrap lifecycle, async runner, and orchestrator\n\nKeep saved API keys from leaking across providers on SHANDU_MODEL overrides or cross-model calls, and unset stale exported keys when clearing or switching providers. Pin RuntimeBootstrap instances for live ShanduEngine lifetimes so reset_bootstrap() cannot close an active Desk. Retrieve exceptions on cancelled AsyncRunner tasks, fail fast on invalid awaitables, unescape quotes in provider error JSON, validate rewrite_report() overrides, report report-stage resumes accurately, and retrieve all exceptions from parallel fatal task failures.",
+        "tree": {
+          "sha": "c7195b426599e30cc6ec5dc280964b4c1a2dd674",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/git/trees/c7195b426599e30cc6ec5dc280964b4c1a2dd674"
+        },
+        "url": "https://api.github.com/repos/jolovicdev/shandu/git/commits/18cae7da85d95089071f715fb9a5707aea04ba6a",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/jolovicdev/shandu/commit/18cae7da85d95089071f715fb9a5707aea04ba6a",
+      "node_id": "C_kwDON_h5ftoAKDE4Y2FlN2RhODVkOTUwODkwNzFmNzE1ZmI5YTU3MDdhZWEwNGJhNmE",
+      "parents": [
+        {
+          "html_url": "https://github.com/jolovicdev/shandu/commit/97767b6ddfe6919be385e1a762684afa45b50f43",
+          "sha": "97767b6ddfe6919be385e1a762684afa45b50f43",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/commits/97767b6ddfe6919be385e1a762684afa45b50f43"
+        }
+      ],
+      "sha": "18cae7da85d95089071f715fb9a5707aea04ba6a",
+      "url": "https://api.github.com/repos/jolovicdev/shandu/commits/18cae7da85d95089071f715fb9a5707aea04ba6a"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/jolovicdev/shandu/commits/97767b6ddfe6919be385e1a762684afa45b50f43/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T04:45:55Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T04:45:55Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "message": "fix: name the --model writer when report says the model is unknown\n\n`shandu report --model typo/x` failing on an unknown model told the user\nto check the model name with `shandu info`, which shows the configured\nmodel and not the one just typed. The fix now names the --model writer\nas well.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "a8c61b531e710dc4c375508747ff78f388d9bf42",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/git/trees/a8c61b531e710dc4c375508747ff78f388d9bf42"
+        },
+        "url": "https://api.github.com/repos/jolovicdev/shandu/git/commits/97767b6ddfe6919be385e1a762684afa45b50f43",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/jolovicdev/shandu/commit/97767b6ddfe6919be385e1a762684afa45b50f43",
+      "node_id": "C_kwDON_h5ftoAKDk3NzY3YjZkZGZlNjkxOWJlMzg1ZTFhNzYyNjg0YWZhNDViNTBmNDM",
+      "parents": [
+        {
+          "html_url": "https://github.com/jolovicdev/shandu/commit/02c6cf24bb28f628777974fc0b7f62eb50dc70f1",
+          "sha": "02c6cf24bb28f628777974fc0b7f62eb50dc70f1",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/commits/02c6cf24bb28f628777974fc0b7f62eb50dc70f1"
+        }
+      ],
+      "sha": "97767b6ddfe6919be385e1a762684afa45b50f43",
+      "url": "https://api.github.com/repos/jolovicdev/shandu/commits/97767b6ddfe6919be385e1a762684afa45b50f43"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/jolovicdev/shandu/commits/02c6cf24bb28f628777974fc0b7f62eb50dc70f1/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T04:44:19Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T04:44:19Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "message": "fix: keep code fenced in list items and quotes unlinked in the GUI\n\nThe report renderer now leaves a fence under a list item or in a block\nquote untouched, but the web GUI kept its own copy of the old fence\npattern. It turned subscripts in that code into citation links, so\n`cache = layers[1]` displayed as `layers[[1]](#ref-1)`. The GUI now\nuses the renderer's fence pattern.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "9dfae5dda55f63f91d5f48820f1e3807ac2f014a",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/git/trees/9dfae5dda55f63f91d5f48820f1e3807ac2f014a"
+        },
+        "url": "https://api.github.com/repos/jolovicdev/shandu/git/commits/02c6cf24bb28f628777974fc0b7f62eb50dc70f1",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/jolovicdev/shandu/commit/02c6cf24bb28f628777974fc0b7f62eb50dc70f1",
+      "node_id": "C_kwDON_h5ftoAKDAyYzZjZjI0YmIyOGY2Mjg3Nzc5NzRmYzBiN2Y2MmViNTBkYzcwZjE",
+      "parents": [
+        {
+          "html_url": "https://github.com/jolovicdev/shandu/commit/201ca312741aecc139f80f760843e1436fb9d3c3",
+          "sha": "201ca312741aecc139f80f760843e1436fb9d3c3",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/commits/201ca312741aecc139f80f760843e1436fb9d3c3"
+        }
+      ],
+      "sha": "02c6cf24bb28f628777974fc0b7f62eb50dc70f1",
+      "url": "https://api.github.com/repos/jolovicdev/shandu/commits/02c6cf24bb28f628777974fc0b7f62eb50dc70f1"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/jolovicdev/shandu/commits/201ca312741aecc139f80f760843e1436fb9d3c3/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T04:36:02Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T04:39:55Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "message": "docs: say that the lead agent decides when a fixed-policy run stops\n\nThe README said `--depth-policy fixed` runs every iteration, but a fixed\nrun stops when the lead agent's synthesis says to, and any run stops\nafter an iteration that finds no evidence, as `shandu run --help` and the\nGUI already say.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "0c515928feca95808f8be6d00078317268b15404",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/git/trees/0c515928feca95808f8be6d00078317268b15404"
+        },
+        "url": "https://api.github.com/repos/jolovicdev/shandu/git/commits/201ca312741aecc139f80f760843e1436fb9d3c3",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/jolovicdev/shandu/commit/201ca312741aecc139f80f760843e1436fb9d3c3",
+      "node_id": "C_kwDON_h5ftoAKDIwMWNhMzEyNzQxYWVjYzEzOWY4MGY3NjA4NDNlMTQzNmZiOWQzYzM",
+      "parents": [
+        {
+          "html_url": "https://github.com/jolovicdev/shandu/commit/e872a339d152a35696f681a0e647bdc77da510b9",
+          "sha": "e872a339d152a35696f681a0e647bdc77da510b9",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/commits/e872a339d152a35696f681a0e647bdc77da510b9"
+        }
+      ],
+      "sha": "201ca312741aecc139f80f760843e1436fb9d3c3",
+      "url": "https://api.github.com/repos/jolovicdev/shandu/commits/201ca312741aecc139f80f760843e1436fb9d3c3"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/jolovicdev/shandu/commits/e872a339d152a35696f681a0e647bdc77da510b9/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T04:35:48Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T04:39:55Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "message": "fix: keep whole event lines in logs written under FORCE_COLOR\n\nFORCE_COLOR, which CI sets to color its logs, makes Rich call a log file\na terminal, so each event line in the log was cut to the console width\nand lost its URL and query. Event lines are now cropped only on a\nterminal a person is watching, the check the live card and intro\nalready use. The crop test now stands in a real terminal for one.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "2b741f53b101cc30b3397689010214c2c60480b7",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/git/trees/2b741f53b101cc30b3397689010214c2c60480b7"
+        },
+        "url": "https://api.github.com/repos/jolovicdev/shandu/git/commits/e872a339d152a35696f681a0e647bdc77da510b9",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/jolovicdev/shandu/commit/e872a339d152a35696f681a0e647bdc77da510b9",
+      "node_id": "C_kwDON_h5ftoAKGU4NzJhMzM5ZDE1MmEzNTY5NmY2ODFhMGU2NDdiZGM3N2RhNTEwYjk",
+      "parents": [
+        {
+          "html_url": "https://github.com/jolovicdev/shandu/commit/bfac1810cc35034ca92e224f4b9a5abac94751f5",
+          "sha": "bfac1810cc35034ca92e224f4b9a5abac94751f5",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/commits/bfac1810cc35034ca92e224f4b9a5abac94751f5"
+        }
+      ],
+      "sha": "e872a339d152a35696f681a0e647bdc77da510b9",
+      "url": "https://api.github.com/repos/jolovicdev/shandu/commits/e872a339d152a35696f681a0e647bdc77da510b9"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/jolovicdev/shandu/commits/bfac1810cc35034ca92e224f4b9a5abac94751f5/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T04:34:26Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T04:39:55Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "message": "fix: count a resumed run's iterations from where it stopped\n\nWhile `shandu resume` planned the iteration after the last stored one,\nthe progress card said \"Iteration 1 of N\", because the first event of a\nresumed run carries no iteration number. The card now starts counting\nfrom the stored run's completed iterations.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "1086a97564babd4943b6310e8b7aae205283f4fe",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/git/trees/1086a97564babd4943b6310e8b7aae205283f4fe"
+        },
+        "url": "https://api.github.com/repos/jolovicdev/shandu/git/commits/bfac1810cc35034ca92e224f4b9a5abac94751f5",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/jolovicdev/shandu/commit/bfac1810cc35034ca92e224f4b9a5abac94751f5",
+      "node_id": "C_kwDON_h5ftoAKGJmYWMxODEwY2MzNTAzNGNhOTJlMjI0ZjRiOWE1YWJhYzk0NzUxZjU",
+      "parents": [
+        {
+          "html_url": "https://github.com/jolovicdev/shandu/commit/b74b3b4f9ea0524c3877430f55fe0fe4d3efd5ec",
+          "sha": "b74b3b4f9ea0524c3877430f55fe0fe4d3efd5ec",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/commits/b74b3b4f9ea0524c3877430f55fe0fe4d3efd5ec"
+        }
+      ],
+      "sha": "bfac1810cc35034ca92e224f4b9a5abac94751f5",
+      "url": "https://api.github.com/repos/jolovicdev/shandu/commits/bfac1810cc35034ca92e224f4b9a5abac94751f5"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/jolovicdev/shandu/commits/b74b3b4f9ea0524c3877430f55fe0fe4d3efd5ec/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T04:32:36Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T04:39:55Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "message": "fix: show the report steps only when the research loop really stops\n\nUnder the default adaptive policy the loop ignores the lead's stop_reason,\nyet the terminal progress card took any stop_reason as the end of\nresearch: it showed \"Writing the report\" with Cite active while the next\niteration was being planned, then jumped back to Research. The card now\nstops only on the iteration limit, the cost budget, or a fixed-policy\nlead that sets continue_loop to false.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "a4822141793c7fd6277eb9f458d876da3775e403",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/git/trees/a4822141793c7fd6277eb9f458d876da3775e403"
+        },
+        "url": "https://api.github.com/repos/jolovicdev/shandu/git/commits/b74b3b4f9ea0524c3877430f55fe0fe4d3efd5ec",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/jolovicdev/shandu/commit/b74b3b4f9ea0524c3877430f55fe0fe4d3efd5ec",
+      "node_id": "C_kwDON_h5ftoAKGI3NGIzYjRmOWVhMDUyNGMzODc3NDMwZjU1ZmUwZmU0ZDNlZmQ1ZWM",
+      "parents": [
+        {
+          "html_url": "https://github.com/jolovicdev/shandu/commit/5bfb0de06782f3d6827b78a3e289a0a12f4faede",
+          "sha": "5bfb0de06782f3d6827b78a3e289a0a12f4faede",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/commits/5bfb0de06782f3d6827b78a3e289a0a12f4faede"
+        }
+      ],
+      "sha": "b74b3b4f9ea0524c3877430f55fe0fe4d3efd5ec",
+      "url": "https://api.github.com/repos/jolovicdev/shandu/commits/b74b3b4f9ea0524c3877430f55fe0fe4d3efd5ec"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/jolovicdev/shandu/commits/5bfb0de06782f3d6827b78a3e289a0a12f4faede/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T04:31:02Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T04:39:55Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "message": "fix: name the writer model's key variable when report --model is rejected\n\nWhen `shandu report RUN --model openai/gpt-x` had its key rejected, the\nfix named the default model's variable (DEEPSEEK_API_KEY) instead of\nOPENAI_API_KEY, and the retry hint dropped --model and the other flags,\nso following it rewrote the report with the default model. The hint now\nnames the writer model's key variable, and the retry keeps every flag.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "adeec37445d92b6cb9fd08b9c31233031965d3b8",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/git/trees/adeec37445d92b6cb9fd08b9c31233031965d3b8"
+        },
+        "url": "https://api.github.com/repos/jolovicdev/shandu/git/commits/5bfb0de06782f3d6827b78a3e289a0a12f4faede",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/jolovicdev/shandu/commit/5bfb0de06782f3d6827b78a3e289a0a12f4faede",
+      "node_id": "C_kwDON_h5ftoAKDViZmIwZGUwNjc4MmYzZDY4MjdiNzhhM2UyODlhMGExMmY0ZmFlZGU",
+      "parents": [
+        {
+          "html_url": "https://github.com/jolovicdev/shandu/commit/938b06850e42ad325c12d7d0b4f1a2614a64de35",
+          "sha": "938b06850e42ad325c12d7d0b4f1a2614a64de35",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/commits/938b06850e42ad325c12d7d0b4f1a2614a64de35"
+        }
+      ],
+      "sha": "5bfb0de06782f3d6827b78a3e289a0a12f4faede",
+      "url": "https://api.github.com/repos/jolovicdev/shandu/commits/5bfb0de06782f3d6827b78a3e289a0a12f4faede"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/jolovicdev/shandu/commits/938b06850e42ad325c12d7d0b4f1a2614a64de35/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T04:29:05Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T04:39:55Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "message": "fix: report an unwritable --output as an error that names the stored report\n\nAn --output path that could not be written (a read-only folder, or a file\nwhere a folder should be) crashed run, resume, report and aisearch with a\ntraceback after the paid run had finished, and never said where the\nreport was kept. Writing the output now fails with a plain error that\nnames the stored report.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "15cdf735fe280c443836630226c00511e0466067",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/git/trees/15cdf735fe280c443836630226c00511e0466067"
+        },
+        "url": "https://api.github.com/repos/jolovicdev/shandu/git/commits/938b06850e42ad325c12d7d0b4f1a2614a64de35",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/jolovicdev/shandu/commit/938b06850e42ad325c12d7d0b4f1a2614a64de35",
+      "node_id": "C_kwDON_h5ftoAKDkzOGIwNjg1MGU0MmFkMzI1YzEyZDdkMGI0ZjFhMjYxNGE2NGRlMzU",
+      "parents": [
+        {
+          "html_url": "https://github.com/jolovicdev/shandu/commit/cbba0c66bfb6746a00355eb47b99d5bbce981ffb",
+          "sha": "cbba0c66bfb6746a00355eb47b99d5bbce981ffb",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/commits/cbba0c66bfb6746a00355eb47b99d5bbce981ffb"
+        }
+      ],
+      "sha": "938b06850e42ad325c12d7d0b4f1a2614a64de35",
+      "url": "https://api.github.com/repos/jolovicdev/shandu/commits/938b06850e42ad325c12d7d0b4f1a2614a64de35"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/jolovicdev/shandu/commits/cbba0c66bfb6746a00355eb47b99d5bbce981ffb/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T04:27:31Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T04:39:55Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "message": "fix: keep the saved config when cleaning a storage dir that holds it\n\nWith the storage dir set to ~/.shandu, `shandu clean` deleted config.json\nalong with the caches, taking the saved API key and settings, and\n`clean --all` removed the whole directory. Cleaning now skips the config\nfile, and --all refuses a storage dir that contains it.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "d9496a2ab834ce141ba0855915ddd0d6327d7590",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/git/trees/d9496a2ab834ce141ba0855915ddd0d6327d7590"
+        },
+        "url": "https://api.github.com/repos/jolovicdev/shandu/git/commits/cbba0c66bfb6746a00355eb47b99d5bbce981ffb",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/jolovicdev/shandu/commit/cbba0c66bfb6746a00355eb47b99d5bbce981ffb",
+      "node_id": "C_kwDON_h5ftoAKGNiYmEwYzY2YmZiNjc0NmEwMDM1NWViNDdiOTlkNWJiY2U5ODFmZmI",
+      "parents": [
+        {
+          "html_url": "https://github.com/jolovicdev/shandu/commit/6c55136b8f31a6ce1c050c2cd1a5b9dfb6c59428",
+          "sha": "6c55136b8f31a6ce1c050c2cd1a5b9dfb6c59428",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/commits/6c55136b8f31a6ce1c050c2cd1a5b9dfb6c59428"
+        }
+      ],
+      "sha": "cbba0c66bfb6746a00355eb47b99d5bbce981ffb",
+      "url": "https://api.github.com/repos/jolovicdev/shandu/commits/cbba0c66bfb6746a00355eb47b99d5bbce981ffb"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/jolovicdev/shandu/commits/6c55136b8f31a6ce1c050c2cd1a5b9dfb6c59428/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T04:36:53Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T04:39:55Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "message": "fix: keep scraping and searching when an engine runs on a new loop\n\nThe README has async callers await engine.run(request), so an engine\nawaited under asyncio.run twice drives its services from a second\nevent loop. Their HTTP sessions were already rebuilt per loop, but the\nscrape and search semaphores, the per-domain scrape semaphores, and the\nscholarly throttle lock stayed bound to the first loop that waited on\nthem. On the second run every fetch or search that had to wait raised\nRuntimeError, so pages came back as scrape failures and searches failed.\n\nEach of them is now created per running loop, as the sessions are;\nper-domain spacing, backoff, and the last provider call carry over.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "47f5a16c8f23d60f44169ad2faa3c6a53b6d40ba",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/git/trees/47f5a16c8f23d60f44169ad2faa3c6a53b6d40ba"
+        },
+        "url": "https://api.github.com/repos/jolovicdev/shandu/git/commits/6c55136b8f31a6ce1c050c2cd1a5b9dfb6c59428",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/jolovicdev/shandu/commit/6c55136b8f31a6ce1c050c2cd1a5b9dfb6c59428",
+      "node_id": "C_kwDON_h5ftoAKDZjNTUxMzZiOGYzMWE2Y2UxYzA1MGMyY2QxYTViOWRmYjZjNTk0Mjg",
+      "parents": [
+        {
+          "html_url": "https://github.com/jolovicdev/shandu/commit/c2fe250cc7b8fb99f9fad0e16650c4ee2d387055",
+          "sha": "c2fe250cc7b8fb99f9fad0e16650c4ee2d387055",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/commits/c2fe250cc7b8fb99f9fad0e16650c4ee2d387055"
+        }
+      ],
+      "sha": "6c55136b8f31a6ce1c050c2cd1a5b9dfb6c59428",
+      "url": "https://api.github.com/repos/jolovicdev/shandu/commits/6c55136b8f31a6ce1c050c2cd1a5b9dfb6c59428"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/jolovicdev/shandu/commits/c2fe250cc7b8fb99f9fad0e16650c4ee2d387055/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T04:34:07Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T04:39:55Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "message": "fix: hold domain filters for trailing-dot and Unicode hosts\n\nA result on bad.org. (with the trailing dot that names the same host)\nor on a Unicode host such as пример.рф never matched the site it is on,\nbecause sites are given in punycode. Such a page slipped past\n--exclude-domain and was dropped under --include-domain.\n\nHosts are now compared without the trailing dot and in punycode form.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "65513e93c8b7cce23ac9ccc5f20c2be774633a69",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/git/trees/65513e93c8b7cce23ac9ccc5f20c2be774633a69"
+        },
+        "url": "https://api.github.com/repos/jolovicdev/shandu/git/commits/c2fe250cc7b8fb99f9fad0e16650c4ee2d387055",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/jolovicdev/shandu/commit/c2fe250cc7b8fb99f9fad0e16650c4ee2d387055",
+      "node_id": "C_kwDON_h5ftoAKGMyZmUyNTBjYzdiOGZiOTlmOWZhZDBlMTY2NTBjNGVlMmQzODcwNTU",
+      "parents": [
+        {
+          "html_url": "https://github.com/jolovicdev/shandu/commit/064fa9d6593b72d7529f7a0a50bb2783966ee604",
+          "sha": "064fa9d6593b72d7529f7a0a50bb2783966ee604",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/commits/064fa9d6593b72d7529f7a0a50bb2783966ee604"
+        }
+      ],
+      "sha": "c2fe250cc7b8fb99f9fad0e16650c4ee2d387055",
+      "url": "https://api.github.com/repos/jolovicdev/shandu/commits/c2fe250cc7b8fb99f9fad0e16650c4ee2d387055"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/jolovicdev/shandu/commits/064fa9d6593b72d7529f7a0a50bb2783966ee604/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T04:32:53Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T04:39:55Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "message": "fix: route a paper query by its included sites only\n\nThe scholarly search read -site:pinterest.com as a site to search, so\na query excluding one site went to OpenAlex alone and sent it the\nstray \"-\" as a search term. A site followed by a closing parenthesis,\ncomma, or full stop, as in \"(site:nature.com OR site:arxiv.org)\", kept\nthat character and stopped matching, which dropped arXiv or PubMed.\n\n-site: is now stripped from the terms without choosing an index, and\ntrailing punctuation no longer sticks to the site.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "488fbe710f84e95bbc5abb1261d36eddc5c32258",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/git/trees/488fbe710f84e95bbc5abb1261d36eddc5c32258"
+        },
+        "url": "https://api.github.com/repos/jolovicdev/shandu/git/commits/064fa9d6593b72d7529f7a0a50bb2783966ee604",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/jolovicdev/shandu/commit/064fa9d6593b72d7529f7a0a50bb2783966ee604",
+      "node_id": "C_kwDON_h5ftoAKDA2NGZhOWQ2NTkzYjcyZDc1MjlmN2EwYTUwYmIyNzgzOTY2ZWU2MDQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/jolovicdev/shandu/commit/be3457198a94dc2b0899127c71cfc3cdea7059c7",
+          "sha": "be3457198a94dc2b0899127c71cfc3cdea7059c7",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/commits/be3457198a94dc2b0899127c71cfc3cdea7059c7"
+        }
+      ],
+      "sha": "064fa9d6593b72d7529f7a0a50bb2783966ee604",
+      "url": "https://api.github.com/repos/jolovicdev/shandu/commits/064fa9d6593b72d7529f7a0a50bb2783966ee604"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/jolovicdev/shandu/commits/be3457198a94dc2b0899127c71cfc3cdea7059c7/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T04:31:26Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T04:39:55Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "message": "fix: read a CSV as text when one field outgrows the CSV reader\n\nA field over the csv module's 128 KiB limit, or an unclosed quote that\nruns on to the end of a large file, raised csv.Error, and the whole\nfile was dropped as non_text_content although every row was readable.\n\nThe parse now falls back to the plain-text reader, so the rows still\nreach extraction.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "401e492588e5df5fe86d7cfa7ed3307763ce3f24",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/git/trees/401e492588e5df5fe86d7cfa7ed3307763ce3f24"
+        },
+        "url": "https://api.github.com/repos/jolovicdev/shandu/git/commits/be3457198a94dc2b0899127c71cfc3cdea7059c7",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/jolovicdev/shandu/commit/be3457198a94dc2b0899127c71cfc3cdea7059c7",
+      "node_id": "C_kwDON_h5ftoAKGJlMzQ1NzE5OGE5NGRjMmIwODk5MTI3YzcxY2ZjM2NkZWE3MDU5Yzc",
+      "parents": [
+        {
+          "html_url": "https://github.com/jolovicdev/shandu/commit/84ba3e15c3a6fe806ec41da22af76d4facd09dbb",
+          "sha": "84ba3e15c3a6fe806ec41da22af76d4facd09dbb",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/commits/84ba3e15c3a6fe806ec41da22af76d4facd09dbb"
+        }
+      ],
+      "sha": "be3457198a94dc2b0899127c71cfc3cdea7059c7",
+      "url": "https://api.github.com/repos/jolovicdev/shandu/commits/be3457198a94dc2b0899127c71cfc3cdea7059c7"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/jolovicdev/shandu/commits/84ba3e15c3a6fe806ec41da22af76d4facd09dbb/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T04:30:24Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T04:39:55Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "message": "fix: resolve a page's outbound links against its <base href>\n\nRelative links were joined to the page URL even when the page declared\na <base href>, as sites built with Angular do with <base href=\"/\">. The\nagentic researcher then followed links to pages that do not exist and\nlost the primary sources a page cites.\n\nLinks now resolve against the declared base, as a browser reads them;\nthe page's own host still decides which links are internal.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "c6e7e38b8c7c0ce63478aaf8b7a91c5b97996b79",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/git/trees/c6e7e38b8c7c0ce63478aaf8b7a91c5b97996b79"
+        },
+        "url": "https://api.github.com/repos/jolovicdev/shandu/git/commits/84ba3e15c3a6fe806ec41da22af76d4facd09dbb",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/jolovicdev/shandu/commit/84ba3e15c3a6fe806ec41da22af76d4facd09dbb",
+      "node_id": "C_kwDON_h5ftoAKDg0YmEzZTE1YzNhNmZlODA2ZWM0MWRhMjJhZjc2ZDRmYWNkMDlkYmI",
+      "parents": [
+        {
+          "html_url": "https://github.com/jolovicdev/shandu/commit/48c3c55d9d7e0c9d756d71c170d7659ca685f6f3",
+          "sha": "48c3c55d9d7e0c9d756d71c170d7659ca685f6f3",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/commits/48c3c55d9d7e0c9d756d71c170d7659ca685f6f3"
+        }
+      ],
+      "sha": "84ba3e15c3a6fe806ec41da22af76d4facd09dbb",
+      "url": "https://api.github.com/repos/jolovicdev/shandu/commits/84ba3e15c3a6fe806ec41da22af76d4facd09dbb"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/jolovicdev/shandu/commits/48c3c55d9d7e0c9d756d71c170d7659ca685f6f3/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T04:28:38Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T04:39:55Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "message": "fix: date a short page by its publication date, not a nearby date\n\nWhen trafilatura gives up on a short page, the fallback took the first\nJSON-LD node with any date, so a WebPage's modified date or an embedded\nvideo's upload date beat the article's publication date. It also missed\njournal pages' citation_publication_date, microdata's datePublished,\nand article:published_time given under name=, and fell to the first\n<time>, often a clock in the site header. --since then kept old pages\nas if they were current.\n\nJSON-LD is now searched across all nodes for the publication date\nbefore other dates, and those three tags are read before <time>.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "677a5f81da3f8a91c68cc53171e3b8b596434aee",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/git/trees/677a5f81da3f8a91c68cc53171e3b8b596434aee"
+        },
+        "url": "https://api.github.com/repos/jolovicdev/shandu/git/commits/48c3c55d9d7e0c9d756d71c170d7659ca685f6f3",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/jolovicdev/shandu/commit/48c3c55d9d7e0c9d756d71c170d7659ca685f6f3",
+      "node_id": "C_kwDON_h5ftoAKDQ4YzNjNTVkOWQ3ZTBjOWQ3NTZkNzFjMTcwZDc2NTljYTY4NWY2ZjM",
+      "parents": [
+        {
+          "html_url": "https://github.com/jolovicdev/shandu/commit/e141a986d10c50886bd16fdb0cc68882524d5dd9",
+          "sha": "e141a986d10c50886bd16fdb0cc68882524d5dd9",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/commits/e141a986d10c50886bd16fdb0cc68882524d5dd9"
+        }
+      ],
+      "sha": "48c3c55d9d7e0c9d756d71c170d7659ca685f6f3",
+      "url": "https://api.github.com/repos/jolovicdev/shandu/commits/48c3c55d9d7e0c9d756d71c170d7659ca685f6f3"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/jolovicdev/shandu/commits/e141a986d10c50886bd16fdb0cc68882524d5dd9/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T04:27:10Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T04:39:55Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "message": "fix: leave a page undated when only its copyright footer names a year\n\nTrafilatura's extensive date search read a footer such as \"© 2025\" as\n1 January 2025. A page with no date metadata was then dated to that\nday, so --since skipped it although undated pages are meant to stay,\nand the report showed a date the page never gave.\n\nTrafilatura now takes only dates the page states, with its date\nparameters built per call so the latest accepted date stays today.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "4c188f9641c313e50f103dc0e3a15836d1c88609",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/git/trees/4c188f9641c313e50f103dc0e3a15836d1c88609"
+        },
+        "url": "https://api.github.com/repos/jolovicdev/shandu/git/commits/e141a986d10c50886bd16fdb0cc68882524d5dd9",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/jolovicdev/shandu/commit/e141a986d10c50886bd16fdb0cc68882524d5dd9",
+      "node_id": "C_kwDON_h5ftoAKGUxNDFhOTg2ZDEwYzUwODg2YmQxNmZkYjBjYzY4ODgyNTI0ZDVkZDk",
+      "parents": [
+        {
+          "html_url": "https://github.com/jolovicdev/shandu/commit/4c166b38e7b495d6bd98acaaca43f1b22b111b3c",
+          "sha": "4c166b38e7b495d6bd98acaaca43f1b22b111b3c",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/commits/4c166b38e7b495d6bd98acaaca43f1b22b111b3c"
+        }
+      ],
+      "sha": "e141a986d10c50886bd16fdb0cc68882524d5dd9",
+      "url": "https://api.github.com/repos/jolovicdev/shandu/commits/e141a986d10c50886bd16fdb0cc68882524d5dd9"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/jolovicdev/shandu/commits/4c166b38e7b495d6bd98acaaca43f1b22b111b3c/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T04:36:07Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T04:39:55Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "message": "fix: keep a list item's table indented when its source column is dropped\n\nRewriting a table to drop its provenance column rebuilt every row from\ncolumn zero, so a table nested under a bullet moved out of its list\nitem and the list broke around it.\n\nRewritten rows now keep the table's original indentation.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "15dc2b597bff2259a688cc3d83f16442ee846a13",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/git/trees/15dc2b597bff2259a688cc3d83f16442ee846a13"
+        },
+        "url": "https://api.github.com/repos/jolovicdev/shandu/git/commits/4c166b38e7b495d6bd98acaaca43f1b22b111b3c",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/jolovicdev/shandu/commit/4c166b38e7b495d6bd98acaaca43f1b22b111b3c",
+      "node_id": "C_kwDON_h5ftoAKDRjMTY2YjM4ZTdiNDk1ZDZiZDk4YWNhYWNhNDNmMWIyMmIxMTFiM2M",
+      "parents": [
+        {
+          "html_url": "https://github.com/jolovicdev/shandu/commit/03cfecbd1c8c5da20c38d4ca98e75fb255a15dff",
+          "sha": "03cfecbd1c8c5da20c38d4ca98e75fb255a15dff",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/commits/03cfecbd1c8c5da20c38d4ca98e75fb255a15dff"
+        }
+      ],
+      "sha": "4c166b38e7b495d6bd98acaaca43f1b22b111b3c",
+      "url": "https://api.github.com/repos/jolovicdev/shandu/commits/4c166b38e7b495d6bd98acaaca43f1b22b111b3c"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/jolovicdev/shandu/commits/03cfecbd1c8c5da20c38d4ca98e75fb255a15dff/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T04:34:59Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T04:39:55Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "message": "fix: expand citation ranges such as [2-4] into individual markers\n\nA writer citing a range ([2-4] or [2–4]) left it in the report as\nprinted: it was neither checked against the ledger nor renumbered, so\nafter unused references dropped out it pointed at the wrong entries or\nat none, and the auditor never judged it.\n\nA range whose every number is a live citation now expands to [2][3][4]\nand renumbers like any marker. Any other range stays as printed, since\nit may be a numeric interval such as [0–1], as a group such as [0, 1]\nalready does.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "cc1b7694ed7fa0027fb7180ffe017dd78155ad65",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/git/trees/cc1b7694ed7fa0027fb7180ffe017dd78155ad65"
+        },
+        "url": "https://api.github.com/repos/jolovicdev/shandu/git/commits/03cfecbd1c8c5da20c38d4ca98e75fb255a15dff",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/jolovicdev/shandu/commit/03cfecbd1c8c5da20c38d4ca98e75fb255a15dff",
+      "node_id": "C_kwDON_h5ftoAKDAzY2ZlY2JkMWM4YzVkYTIwYzM4ZDRjYTk4ZTc1ZmIyNTVhMTVkZmY",
+      "parents": [
+        {
+          "html_url": "https://github.com/jolovicdev/shandu/commit/a42929fe768074a1d03115a7da897d156d1ec42c",
+          "sha": "a42929fe768074a1d03115a7da897d156d1ec42c",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/commits/a42929fe768074a1d03115a7da897d156d1ec42c"
+        }
+      ],
+      "sha": "03cfecbd1c8c5da20c38d4ca98e75fb255a15dff",
+      "url": "https://api.github.com/repos/jolovicdev/shandu/commits/03cfecbd1c8c5da20c38d4ca98e75fb255a15dff"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/jolovicdev/shandu/commits/a42929fe768074a1d03115a7da897d156d1ec42c/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T04:32:26Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T04:39:55Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "message": "fix: keep a table column named \"Source\" when it holds data\n\nAny column headed with a provenance word was dropped, whatever it held.\nA generation-mix table headed \"| Source | Share |\" lost its Wind,\nLignite, and Solar labels and kept only bare percentages.\n\nA provenance-named column is now dropped only when its cells carry a\ncitation marker or a link, which is what a column of sources holds; its\nmarkers still move into the row as before.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "344f2163eac77b9b605e84d7c47fa5a6926508ef",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/git/trees/344f2163eac77b9b605e84d7c47fa5a6926508ef"
+        },
+        "url": "https://api.github.com/repos/jolovicdev/shandu/git/commits/a42929fe768074a1d03115a7da897d156d1ec42c",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/jolovicdev/shandu/commit/a42929fe768074a1d03115a7da897d156d1ec42c",
+      "node_id": "C_kwDON_h5ftoAKGE0MjkyOWZlNzY4MDc0YTFkMDMxMTVhN2RhODk3ZDE1NmQxZWM0MmM",
+      "parents": [
+        {
+          "html_url": "https://github.com/jolovicdev/shandu/commit/a9021c811c5bb26beaf1631aac2165c11c285b6e",
+          "sha": "a9021c811c5bb26beaf1631aac2165c11c285b6e",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/commits/a9021c811c5bb26beaf1631aac2165c11c285b6e"
+        }
+      ],
+      "sha": "a42929fe768074a1d03115a7da897d156d1ec42c",
+      "url": "https://api.github.com/repos/jolovicdev/shandu/commits/a42929fe768074a1d03115a7da897d156d1ec42c"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/jolovicdev/shandu/commits/a9021c811c5bb26beaf1631aac2165c11c285b6e/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T04:30:44Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T04:39:55Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "message": "fix: leave code fenced inside list items and block quotes untouched\n\nA fence was recognised only with at most three leading spaces, so a\ncode block nested under a numbered step (indented four or more spaces)\nor inside a block quote was read as prose. The renderer dropped\n\"layers[0]\" to \"layers\", turned \"sizes = [1]\" into a live citation with\nits own reference entry, and the auditor sent the code line to be\njudged and could strip its brackets.\n\nFence lines may now carry any indentation and \">\" marks, and the\nauditor uses the renderer's fence pattern, so both passes agree on what\nis code.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "f2b4c1ce74dc2a89fbfdf35247381b1c12a81304",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/git/trees/f2b4c1ce74dc2a89fbfdf35247381b1c12a81304"
+        },
+        "url": "https://api.github.com/repos/jolovicdev/shandu/git/commits/a9021c811c5bb26beaf1631aac2165c11c285b6e",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/jolovicdev/shandu/commit/a9021c811c5bb26beaf1631aac2165c11c285b6e",
+      "node_id": "C_kwDON_h5ftoAKGE5MDIxYzgxMWM1YmIyNmJlYWYxNjMxYWFjMjE2NWMxMWMyODViNmU",
+      "parents": [
+        {
+          "html_url": "https://github.com/jolovicdev/shandu/commit/8117419e67a168aa5295e1388f896cea8a98e46c",
+          "sha": "8117419e67a168aa5295e1388f896cea8a98e46c",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/commits/8117419e67a168aa5295e1388f896cea8a98e46c"
+        }
+      ],
+      "sha": "a9021c811c5bb26beaf1631aac2165c11c285b6e",
+      "url": "https://api.github.com/repos/jolovicdev/shandu/commits/a9021c811c5bb26beaf1631aac2165c11c285b6e"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/jolovicdev/shandu/commits/8117419e67a168aa5295e1388f896cea8a98e46c/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T04:28:43Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T04:39:55Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "message": "fix: keep apart untitled documents that share a file name\n\nA page or PDF served without a title is named after its file, and the\nledger merged pages on one site that share a title. Two untitled PDFs\nin different folders, such as a company's 2022 and 2023\nannual-report.pdf, both read \"Annual report\", so they became one\nreference pointing at the first file while the claims could come from\nthe other.\n\nA title made from the address now earns no title keys. The address\nitself still merges an article's copies.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "fc905c5881a77f4b4633287749a672ce1d7cb410",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/git/trees/fc905c5881a77f4b4633287749a672ce1d7cb410"
+        },
+        "url": "https://api.github.com/repos/jolovicdev/shandu/git/commits/8117419e67a168aa5295e1388f896cea8a98e46c",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/jolovicdev/shandu/commit/8117419e67a168aa5295e1388f896cea8a98e46c",
+      "node_id": "C_kwDON_h5ftoAKDgxMTc0MTllNjdhMTY4YWE1Mjk1ZTEzODhmODk2Y2VhOGE5OGU0NmM",
+      "parents": [
+        {
+          "html_url": "https://github.com/jolovicdev/shandu/commit/00ca16cd60feffe154e75a14a4d6de3afa3090ba",
+          "sha": "00ca16cd60feffe154e75a14a4d6de3afa3090ba",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/commits/00ca16cd60feffe154e75a14a4d6de3afa3090ba"
+        }
+      ],
+      "sha": "8117419e67a168aa5295e1388f896cea8a98e46c",
+      "url": "https://api.github.com/repos/jolovicdev/shandu/commits/8117419e67a168aa5295e1388f896cea8a98e46c"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/jolovicdev/shandu/commits/00ca16cd60feffe154e75a14a4d6de3afa3090ba/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T04:27:27Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T04:39:55Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "message": "fix: merge every copy of a bioRxiv or medRxiv preprint into one reference\n\nbioRxiv and medRxiv serve a preprint at its DOI plus a version (\"v1\"),\nand its full text and PDF at that address plus \".full\" and \".full.pdf\".\nThe ledger read each of those as a different DOI, and two DOIs that\ndiffer keep works apart whatever their titles, so one preprint could\nfill three or four reference entries.\n\nThe \".full\" and \".abstract\" views are now stripped like \"/full\" and\n\".pdf\", and a 10.1101 DOI drops its version suffix, as arXiv ids do.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "19859167fbf30c8f3f94c6e5e9050d1dd6dce794",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/git/trees/19859167fbf30c8f3f94c6e5e9050d1dd6dce794"
+        },
+        "url": "https://api.github.com/repos/jolovicdev/shandu/git/commits/00ca16cd60feffe154e75a14a4d6de3afa3090ba",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/jolovicdev/shandu/commit/00ca16cd60feffe154e75a14a4d6de3afa3090ba",
+      "node_id": "C_kwDON_h5ftoAKDAwY2ExNmNkNjBmZWZmZTE1NGU3NWExNGE0ZDZkZTNhZmEzMDkwYmE",
+      "parents": [
+        {
+          "html_url": "https://github.com/jolovicdev/shandu/commit/1ac7b05f111a34946360964cb787d330e495d790",
+          "sha": "1ac7b05f111a34946360964cb787d330e495d790",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/commits/1ac7b05f111a34946360964cb787d330e495d790"
+        }
+      ],
+      "sha": "00ca16cd60feffe154e75a14a4d6de3afa3090ba",
+      "url": "https://api.github.com/repos/jolovicdev/shandu/commits/00ca16cd60feffe154e75a14a4d6de3afa3090ba"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/jolovicdev/shandu/commits/1ac7b05f111a34946360964cb787d330e495d790/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T04:25:58Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T04:25:58Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "message": "fix: a zero cost is not a priced call in the desk usage tracker\n\nLiteLLM reports a cost of zero for a model missing from its price\ntable. Run metering already treats that as no price, so a cost budget is\nreported as unenforced, but CostTracker counted it as a cost event, and\n`shandu inspect` on a model call claimed priced calls that had none.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "cb419d2206e4f6ee648bdf4f695a6bb7bc1cdd5f",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/git/trees/cb419d2206e4f6ee648bdf4f695a6bb7bc1cdd5f"
+        },
+        "url": "https://api.github.com/repos/jolovicdev/shandu/git/commits/1ac7b05f111a34946360964cb787d330e495d790",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/jolovicdev/shandu/commit/1ac7b05f111a34946360964cb787d330e495d790",
+      "node_id": "C_kwDON_h5ftoAKDFhYzdiMDVmMTExYTM0OTQ2MzYwOTY0Y2I3ODdkMzMwZTQ5NWQ3OTA",
+      "parents": [
+        {
+          "html_url": "https://github.com/jolovicdev/shandu/commit/0c0ced2106a34580ab9e15650de399294eee4c1c",
+          "sha": "0c0ced2106a34580ab9e15650de399294eee4c1c",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/commits/0c0ced2106a34580ab9e15650de399294eee4c1c"
+        }
+      ],
+      "sha": "1ac7b05f111a34946360964cb787d330e495d790",
+      "url": "https://api.github.com/repos/jolovicdev/shandu/commits/1ac7b05f111a34946360964cb787d330e495d790"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/jolovicdev/shandu/commits/0c0ced2106a34580ab9e15650de399294eee4c1c/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T04:23:49Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T04:23:49Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "message": "fix: keep verbatim quotes from pages written without spaces\n\nA quote under four words is rejected as proving nothing, and words were\ncounted by splitting on spaces. Chinese, Japanese, and Thai put no\nspaces between words, so a whole verbatim sentence counted as one word\nand every claim from those pages was dropped before the findings ledger\nand coverage matrix saw it.\n\nQuotes in those scripts are now measured in characters, eight being the\nequivalent of four words.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "454d7c6513aad0346e79e228a7791d72e98cd001",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/git/trees/454d7c6513aad0346e79e228a7791d72e98cd001"
+        },
+        "url": "https://api.github.com/repos/jolovicdev/shandu/git/commits/0c0ced2106a34580ab9e15650de399294eee4c1c",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/jolovicdev/shandu/commit/0c0ced2106a34580ab9e15650de399294eee4c1c",
+      "node_id": "C_kwDON_h5ftoAKDBjMGNlZDIxMDZhMzQ1ODBhYjllMTU2NTBkZTM5OTI5NGVlZTRjMWM",
+      "parents": [
+        {
+          "html_url": "https://github.com/jolovicdev/shandu/commit/a32ad03d2757ae0ebaa681dbf93c8d8eddc2ef18",
+          "sha": "a32ad03d2757ae0ebaa681dbf93c8d8eddc2ef18",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/commits/a32ad03d2757ae0ebaa681dbf93c8d8eddc2ef18"
+        }
+      ],
+      "sha": "0c0ced2106a34580ab9e15650de399294eee4c1c",
+      "url": "https://api.github.com/repos/jolovicdev/shandu/commits/0c0ced2106a34580ab9e15650de399294eee4c1c"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/jolovicdev/shandu/commits/a32ad03d2757ae0ebaa681dbf93c8d8eddc2ef18/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T04:22:50Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T04:22:50Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "message": "fix: count one organization's subdomains as one coverage site\n\nA sub-question is strong only with credible pages from two or more\nindependent sites, but the coverage matrix keyed sites by full host. An\narticle's PubMed abstract and its PMC full text, or a site's desktop and\nmobile pages, counted as two independent sources, so sub-questions were\nrated strong too early and the adaptive loop stopped researching them.\n\nSites are now counted by registrable domain (with country second levels\nsuch as co.uk, and hosting platforms such as github.io whose subdomains\nare separate sites). Findings still list the full hosts.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "df78e66122b47412d7d707a854287817f1fe0923",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/git/trees/df78e66122b47412d7d707a854287817f1fe0923"
+        },
+        "url": "https://api.github.com/repos/jolovicdev/shandu/git/commits/a32ad03d2757ae0ebaa681dbf93c8d8eddc2ef18",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/jolovicdev/shandu/commit/a32ad03d2757ae0ebaa681dbf93c8d8eddc2ef18",
+      "node_id": "C_kwDON_h5ftoAKGEzMmFkMDNkMjc1N2FlMGViYWE2ODFkYmY5M2M4ZDhlZGRjMmVmMTg",
+      "parents": [
+        {
+          "html_url": "https://github.com/jolovicdev/shandu/commit/7ba799a4820d102875a296bfcfd5fab258677cf7",
+          "sha": "7ba799a4820d102875a296bfcfd5fab258677cf7",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/commits/7ba799a4820d102875a296bfcfd5fab258677cf7"
+        }
+      ],
+      "sha": "a32ad03d2757ae0ebaa681dbf93c8d8eddc2ef18",
+      "url": "https://api.github.com/repos/jolovicdev/shandu/commits/a32ad03d2757ae0ebaa681dbf93c8d8eddc2ef18"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/jolovicdev/shandu/commits/7ba799a4820d102875a296bfcfd5fab258677cf7/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T04:21:47Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T04:21:47Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "message": "fix: read \"n't\" with a typographic apostrophe as a negation\n\nThe findings ledger keeps a claim apart from its negation, but the\nnegation pattern only knew the straight apostrophe. \"doesn’t\" (U+2019),\nas models and quoted pages often write it, went unnoticed, so on a long\nstatement the claim and its contradiction merged into one finding with\nboth pages counted as support.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "916668a875b77ce6bdcf57e5f3b8806e399b8977",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/git/trees/916668a875b77ce6bdcf57e5f3b8806e399b8977"
+        },
+        "url": "https://api.github.com/repos/jolovicdev/shandu/git/commits/7ba799a4820d102875a296bfcfd5fab258677cf7",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/jolovicdev/shandu/commit/7ba799a4820d102875a296bfcfd5fab258677cf7",
+      "node_id": "C_kwDON_h5ftoAKDdiYTc5OWE0ODIwZDEwMjg3NWEyOTZiZmNmZDVmYWIyNTg2NzdjZjc",
+      "parents": [
+        {
+          "html_url": "https://github.com/jolovicdev/shandu/commit/6a60b2b7467baa244afe8a044290bb15797c44ea",
+          "sha": "6a60b2b7467baa244afe8a044290bb15797c44ea",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/commits/6a60b2b7467baa244afe8a044290bb15797c44ea"
+        }
+      ],
+      "sha": "7ba799a4820d102875a296bfcfd5fab258677cf7",
+      "url": "https://api.github.com/repos/jolovicdev/shandu/commits/7ba799a4820d102875a296bfcfd5fab258677cf7"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/jolovicdev/shandu/commits/6a60b2b7467baa244afe8a044290bb15797c44ea/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T04:19:56Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T04:19:56Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "message": "fix: a cancel racing a finished run no longer errors on the loop\n\nWhen the caller cancelled the future (Ctrl-C, the GUI's Stop) after the\ncoroutine had finished but before _on_task_done resolved the future,\nset_result raised InvalidStateError inside the loop callback and asyncio\nprinted an \"Exception in callback\" traceback. The cancellation already\nstood; the error is now caught.\n\nFound by model checking AsyncRunner's cancel handshake with tlx; the\nfixed model also holds that cancel_and_wait's event is always set, only\nafter the coroutine has finished or been closed, and that a cancelled\nfuture never turns into a result.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "b9d28f43600c8a1c53149e7c36a241cd84295420",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/git/trees/b9d28f43600c8a1c53149e7c36a241cd84295420"
+        },
+        "url": "https://api.github.com/repos/jolovicdev/shandu/git/commits/6a60b2b7467baa244afe8a044290bb15797c44ea",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/jolovicdev/shandu/commit/6a60b2b7467baa244afe8a044290bb15797c44ea",
+      "node_id": "C_kwDON_h5ftoAKDZhNjBiMmI3NDY3YmFhMjQ0YWZlOGEwNDQyOTBiYjE1Nzk3YzQ0ZWE",
+      "parents": [
+        {
+          "html_url": "https://github.com/jolovicdev/shandu/commit/5b8ae66b2ca48b0917ee2fb33144586733b83316",
+          "sha": "5b8ae66b2ca48b0917ee2fb33144586733b83316",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/commits/5b8ae66b2ca48b0917ee2fb33144586733b83316"
+        }
+      ],
+      "sha": "6a60b2b7467baa244afe8a044290bb15797c44ea",
+      "url": "https://api.github.com/repos/jolovicdev/shandu/commits/6a60b2b7467baa244afe8a044290bb15797c44ea"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/jolovicdev/shandu/commits/5b8ae66b2ca48b0917ee2fb33144586733b83316/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T04:15:51Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T04:16:16Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "message": "fix: resuming a completed run returns it instead of rewriting it\n\n`shandu resume` on a run that had already completed went straight to\nthe report phase again: new citation, writer, and audit calls, and the\nstored report replaced by a different one. The README describes resume\nas continuing a stopped or failed run; a completed run with its report\non disk now comes back as stored, with a \"Run already completed\" event.\n`shandu report` still rewrites a report on request.\n\nSeen in the run-lifecycle model's counterexample trace.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "50dcd3f3159a226e5d5f4ebf228b95623edcfb69",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/git/trees/50dcd3f3159a226e5d5f4ebf228b95623edcfb69"
+        },
+        "url": "https://api.github.com/repos/jolovicdev/shandu/git/commits/5b8ae66b2ca48b0917ee2fb33144586733b83316",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/jolovicdev/shandu/commit/5b8ae66b2ca48b0917ee2fb33144586733b83316",
+      "node_id": "C_kwDON_h5ftoAKDViOGFlNjZiMmNhNDhiMDkxN2VlMmZiMzMxNDQ1ODY3MzNiODMzMTY",
+      "parents": [
+        {
+          "html_url": "https://github.com/jolovicdev/shandu/commit/f5eb1beab2147492c655dab606cdf64708a23721",
+          "sha": "f5eb1beab2147492c655dab606cdf64708a23721",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/commits/f5eb1beab2147492c655dab606cdf64708a23721"
+        }
+      ],
+      "sha": "5b8ae66b2ca48b0917ee2fb33144586733b83316",
+      "url": "https://api.github.com/repos/jolovicdev/shandu/commits/5b8ae66b2ca48b0917ee2fb33144586733b83316"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/jolovicdev/shandu/commits/f5eb1beab2147492c655dab606cdf64708a23721/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T04:14:56Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T04:16:16Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "message": "fix: store the loop's stop decision with its iteration\n\nThe decision to end research after an iteration lived only in memory\nbetween save_iteration and mark_research_done. A run interrupted in that\nwindow (a kill, or a cancel while an async progress callback awaits)\nresumed into an iteration the stored plan or synthesis had ruled out.\n\nThe decision is now computed before the iteration is saved and written\nin the same atomic iterations.json row, and from_stored treats a last\niteration that ended research as research done.\n\nFound by model checking the run lifecycle (crash at every store write,\nthen resume or rewrite) with tlx; the fixed model holds NoResearchPastStop\nover all 1.19M reachable states with up to three restarts.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "d0c77a4a52be53ff9b215cd52693ac14f0c04255",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/git/trees/d0c77a4a52be53ff9b215cd52693ac14f0c04255"
+        },
+        "url": "https://api.github.com/repos/jolovicdev/shandu/git/commits/f5eb1beab2147492c655dab606cdf64708a23721",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/jolovicdev/shandu/commit/f5eb1beab2147492c655dab606cdf64708a23721",
+      "node_id": "C_kwDON_h5ftoAKGY1ZWIxYmVhYjIxNDc0OTJjNjU1ZGFiNjA2Y2RmNjQ3MDhhMjM3MjE",
+      "parents": [
+        {
+          "html_url": "https://github.com/jolovicdev/shandu/commit/7e4c3b1ad1940df59ee8ff1e073528cb3e70e0d5",
+          "sha": "7e4c3b1ad1940df59ee8ff1e073528cb3e70e0d5",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/commits/7e4c3b1ad1940df59ee8ff1e073528cb3e70e0d5"
+        }
+      ],
+      "sha": "f5eb1beab2147492c655dab606cdf64708a23721",
+      "url": "https://api.github.com/repos/jolovicdev/shandu/commits/f5eb1beab2147492c655dab606cdf64708a23721"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/jolovicdev/shandu/commits/7e4c3b1ad1940df59ee8ff1e073528cb3e70e0d5/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-29T18:15:33Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-29T18:15:33Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "message": "fix: harden CLI, Rich UI, and Gradio frontend and remove duplication",
+        "tree": {
+          "sha": "107877450037b2053832f97a144e3d6600bdf409",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/git/trees/107877450037b2053832f97a144e3d6600bdf409"
+        },
+        "url": "https://api.github.com/repos/jolovicdev/shandu/git/commits/7e4c3b1ad1940df59ee8ff1e073528cb3e70e0d5",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/jolovicdev/shandu/commit/7e4c3b1ad1940df59ee8ff1e073528cb3e70e0d5",
+      "node_id": "C_kwDON_h5ftoAKDdlNGMzYjFhZDE5NDBkZjU5ZWU4ZmYxZTA3MzUyOGNiM2U3MGUwZDU",
+      "parents": [
+        {
+          "html_url": "https://github.com/jolovicdev/shandu/commit/43adce70b9fa4908997aecd9a78adda2977d489f",
+          "sha": "43adce70b9fa4908997aecd9a78adda2977d489f",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/commits/43adce70b9fa4908997aecd9a78adda2977d489f"
+        }
+      ],
+      "sha": "7e4c3b1ad1940df59ee8ff1e073528cb3e70e0d5",
+      "url": "https://api.github.com/repos/jolovicdev/shandu/commits/7e4c3b1ad1940df59ee8ff1e073528cb3e70e0d5"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/jolovicdev/shandu/commits/43adce70b9fa4908997aecd9a78adda2977d489f/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-29T18:08:30Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-29T18:08:30Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "message": "fix: harden scraping, search, findings, report rendering, and run store",
+        "tree": {
+          "sha": "260169d9c40a0eb5c18e81d998d6aceace1cf244",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/git/trees/260169d9c40a0eb5c18e81d998d6aceace1cf244"
+        },
+        "url": "https://api.github.com/repos/jolovicdev/shandu/git/commits/43adce70b9fa4908997aecd9a78adda2977d489f",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/jolovicdev/shandu/commit/43adce70b9fa4908997aecd9a78adda2977d489f",
+      "node_id": "C_kwDON_h5ftoAKDQzYWRjZTcwYjlmYTQ5MDg5OTdhZWNkOWE3OGFkZGEyOTc3ZDQ4OWY",
+      "parents": [
+        {
+          "html_url": "https://github.com/jolovicdev/shandu/commit/12589bb3e59e0a19af9fd168f39817617872e68b",
+          "sha": "12589bb3e59e0a19af9fd168f39817617872e68b",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/commits/12589bb3e59e0a19af9fd168f39817617872e68b"
+        }
+      ],
+      "sha": "43adce70b9fa4908997aecd9a78adda2977d489f",
+      "url": "https://api.github.com/repos/jolovicdev/shandu/commits/43adce70b9fa4908997aecd9a78adda2977d489f"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/jolovicdev/shandu/commits/12589bb3e59e0a19af9fd168f39817617872e68b/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-29T18:00:52Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-29T18:00:52Z",
+          "email": "184168873+jolovicdev@users.noreply.github.com",
+          "name": "jolovicdev"
+        },
+        "message": "fix: tighten runtime, config, agents, and orchestrator",
+        "tree": {
+          "sha": "d18648819987944a95e801d91f70eb17f10070aa",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/git/trees/d18648819987944a95e801d91f70eb17f10070aa"
+        },
+        "url": "https://api.github.com/repos/jolovicdev/shandu/git/commits/12589bb3e59e0a19af9fd168f39817617872e68b",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/184168873?v=4",
+        "events_url": "https://api.github.com/users/jolovicdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jolovicdev/followers",
+        "following_url": "https://api.github.com/users/jolovicdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jolovicdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jolovicdev",
+        "id": 184168873,
+        "login": "jolovicdev",
+        "node_id": "U_kgDOCvoxqQ",
+        "organizations_url": "https://api.github.com/users/jolovicdev/orgs",
+        "received_events_url": "https://api.github.com/users/jolovicdev/received_events",
+        "repos_url": "https://api.github.com/users/jolovicdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jolovicdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jolovicdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jolovicdev",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/jolovicdev/shandu/commit/12589bb3e59e0a19af9fd168f39817617872e68b",
+      "node_id": "C_kwDON_h5ftoAKDEyNTg5YmIzZTU5ZTBhMTlhZjlmZDE2OGYzOTgxNzYxNzg3MmU2OGI",
+      "parents": [
+        {
+          "html_url": "https://github.com/jolovicdev/shandu/commit/04f1504b04368d8499ce0feaf3ed993ef2f1d83a",
+          "sha": "04f1504b04368d8499ce0feaf3ed993ef2f1d83a",
+          "url": "https://api.github.com/repos/jolovicdev/shandu/commits/04f1504b04368d8499ce0feaf3ed993ef2f1d83a"
+        }
+      ],
+      "sha": "12589bb3e59e0a19af9fd168f39817617872e68b",
+      "url": "https://api.github.com/repos/jolovicdev/shandu/commits/12589bb3e59e0a19af9fd168f39817617872e68b"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

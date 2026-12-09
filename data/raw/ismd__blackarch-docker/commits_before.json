@@ -1,0 +1,2952 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ismd/blackarch-docker/commits/6461e0c1dfcca8aeacf02271cfdebfe5e5f490be/comments",
+      "commit": {
+        "author": {
+          "date": "2026-10-25T10:31:32Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kostelei"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-10-25T10:31:32Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kostelei"
+        },
+        "message": "docs: update Docker run command example in README",
+        "tree": {
+          "sha": "3b06cb7ada35fec05b3b817d776201eb11bd918e",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/git/trees/3b06cb7ada35fec05b3b817d776201eb11bd918e"
+        },
+        "url": "https://api.github.com/repos/ismd/blackarch-docker/git/commits/6461e0c1dfcca8aeacf02271cfdebfe5e5f490be",
+        "verification": {
+          "payload": "tree 3b06cb7ada35fec05b3b817d776201eb11bd918e\nparent d66d3e586d5fa659fee83b94ea29b8dcc514479e\nauthor Vladimir Kostelei <github@ismd.dev> 1792924292 +0100\ncommitter Vladimir Kostelei <github@ismd.dev> 1792924292 +0100\n\ndocs: update Docker run command example in README\n",
+          "reason": "valid",
+          "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgdX8frjg/h4uKPuH210r3UHswmg\nrIqIKBaqpnvTchXs4AAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\nAAAAQIEVyEr47OQJDVfMYB2/ug1ctVuEKo7B3rShWqPC97BVEwOPFSzgv4h4957KA0kqQM\nIbJcHFS041Vv6NDknzlA8=\n-----END SSH SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-10-25T10:31:41Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ismd/blackarch-docker/commit/6461e0c1dfcca8aeacf02271cfdebfe5e5f490be",
+      "node_id": "C_kwDOQ3nGMdoAKDY0NjFlMGMxZGZjY2E4YWVhY2YwMjI3MWNmZGViZmU1ZTVmNDkwYmU",
+      "parents": [
+        {
+          "html_url": "https://github.com/ismd/blackarch-docker/commit/d66d3e586d5fa659fee83b94ea29b8dcc514479e",
+          "sha": "d66d3e586d5fa659fee83b94ea29b8dcc514479e",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/d66d3e586d5fa659fee83b94ea29b8dcc514479e"
+        }
+      ],
+      "sha": "6461e0c1dfcca8aeacf02271cfdebfe5e5f490be",
+      "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/6461e0c1dfcca8aeacf02271cfdebfe5e5f490be"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ismd/blackarch-docker/commits/d66d3e586d5fa659fee83b94ea29b8dcc514479e/comments",
+      "commit": {
+        "author": {
+          "date": "2026-10-25T10:26:18Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kostelei"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-10-25T10:26:18Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kostelei"
+        },
+        "message": "build(dockerfile): add dev tools, preinstall nvim plugins, set EDITOR env\n\n- Add lua-language-server, shfmt, stylua, and tree-sitter-cli to image\n- Preinstall LazyVim plugins and Treesitter parsers, disable Mason\n- Remove hardcoded EDITOR from shell configs and set ENV EDITOR=nvim",
+        "tree": {
+          "sha": "4ee63d824c82c44a7cd3994874ce18348bb6a25f",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/git/trees/4ee63d824c82c44a7cd3994874ce18348bb6a25f"
+        },
+        "url": "https://api.github.com/repos/ismd/blackarch-docker/git/commits/d66d3e586d5fa659fee83b94ea29b8dcc514479e",
+        "verification": {
+          "payload": "tree 4ee63d824c82c44a7cd3994874ce18348bb6a25f\nparent ac86e9505210146c28f56b863b3e9f32c71d1dee\nauthor Vladimir Kostelei <github@ismd.dev> 1792923978 +0100\ncommitter Vladimir Kostelei <github@ismd.dev> 1792923978 +0100\n\nbuild(dockerfile): add dev tools, preinstall nvim plugins, set EDITOR env\n\n- Add lua-language-server, shfmt, stylua, and tree-sitter-cli to image\n- Preinstall LazyVim plugins and Treesitter parsers, disable Mason\n- Remove hardcoded EDITOR from shell configs and set ENV EDITOR=nvim\n",
+          "reason": "valid",
+          "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgdX8frjg/h4uKPuH210r3UHswmg\nrIqIKBaqpnvTchXs4AAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\nAAAAQP2S7sIQD3Ko+rYR+ZXtBqgT4sJSjQA9BFBHAksJOYI3zyOpL7cpIgSTyOLN5cluTT\nH9CuG0ElXP9765URFnzwE=\n-----END SSH SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-10-25T10:26:27Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ismd/blackarch-docker/commit/d66d3e586d5fa659fee83b94ea29b8dcc514479e",
+      "node_id": "C_kwDOQ3nGMdoAKGQ2NmQzZTU4NmQ1ZmE2NTlmZWU4M2I5NGVhMjliOGRjYzUxNDQ3OWU",
+      "parents": [
+        {
+          "html_url": "https://github.com/ismd/blackarch-docker/commit/ac86e9505210146c28f56b863b3e9f32c71d1dee",
+          "sha": "ac86e9505210146c28f56b863b3e9f32c71d1dee",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/ac86e9505210146c28f56b863b3e9f32c71d1dee"
+        }
+      ],
+      "sha": "d66d3e586d5fa659fee83b94ea29b8dcc514479e",
+      "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/d66d3e586d5fa659fee83b94ea29b8dcc514479e"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ismd/blackarch-docker/commits/ac86e9505210146c28f56b863b3e9f32c71d1dee/comments",
+      "commit": {
+        "author": {
+          "date": "2026-10-24T14:49:18Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kostelei"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-10-24T14:49:18Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kostelei"
+        },
+        "message": "ci(docker): add no-cache flag for scheduled Docker builds",
+        "tree": {
+          "sha": "3f224ded5fb823b9f49fde69fe6294d4739106ee",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/git/trees/3f224ded5fb823b9f49fde69fe6294d4739106ee"
+        },
+        "url": "https://api.github.com/repos/ismd/blackarch-docker/git/commits/ac86e9505210146c28f56b863b3e9f32c71d1dee",
+        "verification": {
+          "payload": "tree 3f224ded5fb823b9f49fde69fe6294d4739106ee\nparent 74c92ba2210deb46d956db35a4e90a1d74b229fb\nauthor Vladimir Kostelei <github@ismd.dev> 1792853358 +0200\ncommitter Vladimir Kostelei <github@ismd.dev> 1792853358 +0200\n\nci(docker): add no-cache flag for scheduled Docker builds\n",
+          "reason": "valid",
+          "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgdX8frjg/h4uKPuH210r3UHswmg\nrIqIKBaqpnvTchXs4AAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\nAAAAQA1YvOEhof14d4oDLtJh35Jpbxyg3JcaDPRRBnUNWCNybdH82ZJ0ykqjPUK0Fvj7yN\n9hwSfSwFXYKORdU0pavAs=\n-----END SSH SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-10-24T14:49:25Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ismd/blackarch-docker/commit/ac86e9505210146c28f56b863b3e9f32c71d1dee",
+      "node_id": "C_kwDOQ3nGMdoAKGFjODZlOTUwNTIxMDE0NmMyOGY1NmI4NjNiM2U5ZjMyYzcxZDFkZWU",
+      "parents": [
+        {
+          "html_url": "https://github.com/ismd/blackarch-docker/commit/74c92ba2210deb46d956db35a4e90a1d74b229fb",
+          "sha": "74c92ba2210deb46d956db35a4e90a1d74b229fb",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/74c92ba2210deb46d956db35a4e90a1d74b229fb"
+        }
+      ],
+      "sha": "ac86e9505210146c28f56b863b3e9f32c71d1dee",
+      "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/ac86e9505210146c28f56b863b3e9f32c71d1dee"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ismd/blackarch-docker/commits/74c92ba2210deb46d956db35a4e90a1d74b229fb/comments",
+      "commit": {
+        "author": {
+          "date": "2026-10-24T14:43:14Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kostelei"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-10-24T14:43:14Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kostelei"
+        },
+        "message": "fix(Dockerfile): update yay commands to use -Syu for package upgrades",
+        "tree": {
+          "sha": "ff0d22306e431c23173216c9f42dad2cc7823214",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/git/trees/ff0d22306e431c23173216c9f42dad2cc7823214"
+        },
+        "url": "https://api.github.com/repos/ismd/blackarch-docker/git/commits/74c92ba2210deb46d956db35a4e90a1d74b229fb",
+        "verification": {
+          "payload": "tree ff0d22306e431c23173216c9f42dad2cc7823214\nparent 08374a212627bd8d2bf7c032075faea5e3a2acee\nauthor Vladimir Kostelei <github@ismd.dev> 1792852994 +0200\ncommitter Vladimir Kostelei <github@ismd.dev> 1792852994 +0200\n\nfix(Dockerfile): update yay commands to use -Syu for package upgrades\n",
+          "reason": "valid",
+          "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgdX8frjg/h4uKPuH210r3UHswmg\nrIqIKBaqpnvTchXs4AAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\nAAAAQMZv5B75/AQQmKFpOlt6XtaBrBaAcQ5ykWZNQIZ2vuuMFiVu+aFDLRjJ/T326nQXxM\noHUpInHmZBWZqeYCVoHQ8=\n-----END SSH SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-10-24T14:49:25Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ismd/blackarch-docker/commit/74c92ba2210deb46d956db35a4e90a1d74b229fb",
+      "node_id": "C_kwDOQ3nGMdoAKDc0YzkyYmEyMjEwZGViNDZkOTU2ZGIzNWE0ZTkwYTFkNzRiMjI5ZmI",
+      "parents": [
+        {
+          "html_url": "https://github.com/ismd/blackarch-docker/commit/08374a212627bd8d2bf7c032075faea5e3a2acee",
+          "sha": "08374a212627bd8d2bf7c032075faea5e3a2acee",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/08374a212627bd8d2bf7c032075faea5e3a2acee"
+        }
+      ],
+      "sha": "74c92ba2210deb46d956db35a4e90a1d74b229fb",
+      "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/74c92ba2210deb46d956db35a4e90a1d74b229fb"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ismd/blackarch-docker/commits/08374a212627bd8d2bf7c032075faea5e3a2acee/comments",
+      "commit": {
+        "author": {
+          "date": "2026-10-23T13:57:13Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kostelei"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-10-23T13:57:13Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kostelei"
+        },
+        "message": "build(dockerfile): add smbclient to builder image dependencies",
+        "tree": {
+          "sha": "b37727dbfb03a74069f1e68b4a307b24250e4d46",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/git/trees/b37727dbfb03a74069f1e68b4a307b24250e4d46"
+        },
+        "url": "https://api.github.com/repos/ismd/blackarch-docker/git/commits/08374a212627bd8d2bf7c032075faea5e3a2acee",
+        "verification": {
+          "payload": "tree b37727dbfb03a74069f1e68b4a307b24250e4d46\nparent e57e7228ceb3e611cbbcb3028ae53165d7ad8978\nauthor Vladimir Kostelei <github@ismd.dev> 1792763833 +0200\ncommitter Vladimir Kostelei <github@ismd.dev> 1792763833 +0200\n\nbuild(dockerfile): add smbclient to builder image dependencies\n",
+          "reason": "valid",
+          "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgdX8frjg/h4uKPuH210r3UHswmg\nrIqIKBaqpnvTchXs4AAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\nAAAAQHr7cEFKSkcSn+XZkJWJd6T1T/6CmJJz7TAW99pX1VPYRby2SLDAtue1KkJMCuU3qo\nlgpCAjSR8wa4jbD/1gMAk=\n-----END SSH SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-10-23T13:57:23Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ismd/blackarch-docker/commit/08374a212627bd8d2bf7c032075faea5e3a2acee",
+      "node_id": "C_kwDOQ3nGMdoAKDA4Mzc0YTIxMjYyN2JkOGQyYmY3YzAzMjA3NWZhZWE1ZTNhMmFjZWU",
+      "parents": [
+        {
+          "html_url": "https://github.com/ismd/blackarch-docker/commit/e57e7228ceb3e611cbbcb3028ae53165d7ad8978",
+          "sha": "e57e7228ceb3e611cbbcb3028ae53165d7ad8978",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/e57e7228ceb3e611cbbcb3028ae53165d7ad8978"
+        }
+      ],
+      "sha": "08374a212627bd8d2bf7c032075faea5e3a2acee",
+      "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/08374a212627bd8d2bf7c032075faea5e3a2acee"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ismd/blackarch-docker/commits/e57e7228ceb3e611cbbcb3028ae53165d7ad8978/comments",
+      "commit": {
+        "author": {
+          "date": "2026-10-06T10:03:37Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-10-06T10:03:37Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "message": "docs: add Docker Hub link to README",
+        "tree": {
+          "sha": "b9a033b3853369e6a6c78f8efaaaf9477081730d",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/git/trees/b9a033b3853369e6a6c78f8efaaaf9477081730d"
+        },
+        "url": "https://api.github.com/repos/ismd/blackarch-docker/git/commits/e57e7228ceb3e611cbbcb3028ae53165d7ad8978",
+        "verification": {
+          "payload": "tree b9a033b3853369e6a6c78f8efaaaf9477081730d\nparent 012a0f4e8be9674378368b82239661c10bf4ee67\nauthor Vladimir Kosteley <github@ismd.dev> 1791281017 +0200\ncommitter Vladimir Kosteley <github@ismd.dev> 1791281017 +0200\n\ndocs: add Docker Hub link to README\n",
+          "reason": "valid",
+          "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgdX8frjg/h4uKPuH210r3UHswmg\nrIqIKBaqpnvTchXs4AAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\nAAAAQLs26tJBFKw6sOGMEHAlTKQJyJ6ojiArBlo+v9vRwWWQwSlT7Q2wW3QFGyYeWUpVPx\n5Ly7bOnjgNFt5QQIawlw4=\n-----END SSH SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-10-06T10:03:46Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ismd/blackarch-docker/commit/e57e7228ceb3e611cbbcb3028ae53165d7ad8978",
+      "node_id": "C_kwDOQ3nGMdoAKGU1N2U3MjI4Y2ViM2U2MTFjYmJjYjMwMjhhZTUzMTY1ZDdhZDg5Nzg",
+      "parents": [
+        {
+          "html_url": "https://github.com/ismd/blackarch-docker/commit/012a0f4e8be9674378368b82239661c10bf4ee67",
+          "sha": "012a0f4e8be9674378368b82239661c10bf4ee67",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/012a0f4e8be9674378368b82239661c10bf4ee67"
+        }
+      ],
+      "sha": "e57e7228ceb3e611cbbcb3028ae53165d7ad8978",
+      "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/e57e7228ceb3e611cbbcb3028ae53165d7ad8978"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ismd/blackarch-docker/commits/012a0f4e8be9674378368b82239661c10bf4ee67/comments",
+      "commit": {
+        "author": {
+          "date": "2026-10-06T10:01:46Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-10-06T10:01:46Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "message": "docs: add status and Docker pulls badges to README",
+        "tree": {
+          "sha": "334ebca665d8a5ddb6843b3157806a525634268e",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/git/trees/334ebca665d8a5ddb6843b3157806a525634268e"
+        },
+        "url": "https://api.github.com/repos/ismd/blackarch-docker/git/commits/012a0f4e8be9674378368b82239661c10bf4ee67",
+        "verification": {
+          "payload": "tree 334ebca665d8a5ddb6843b3157806a525634268e\nparent 043b6562480ffe51f62ea7fe795ad3492255760f\nauthor Vladimir Kosteley <github@ismd.dev> 1791280906 +0200\ncommitter Vladimir Kosteley <github@ismd.dev> 1791280906 +0200\n\ndocs: add status and Docker pulls badges to README\n",
+          "reason": "valid",
+          "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgdX8frjg/h4uKPuH210r3UHswmg\nrIqIKBaqpnvTchXs4AAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\nAAAAQJjvYDUDTijfJDqXaSmNTeewI2hX9TlEV3WnC8sDGEv/HiWUCRfz/UGnDUxsYcKxib\nYVtITDJpCG6kFjdFA8kQg=\n-----END SSH SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-10-06T10:03:46Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ismd/blackarch-docker/commit/012a0f4e8be9674378368b82239661c10bf4ee67",
+      "node_id": "C_kwDOQ3nGMdoAKDAxMmEwZjRlOGJlOTY3NDM3ODM2OGI4MjIzOTY2MWMxMGJmNGVlNjc",
+      "parents": [
+        {
+          "html_url": "https://github.com/ismd/blackarch-docker/commit/043b6562480ffe51f62ea7fe795ad3492255760f",
+          "sha": "043b6562480ffe51f62ea7fe795ad3492255760f",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/043b6562480ffe51f62ea7fe795ad3492255760f"
+        }
+      ],
+      "sha": "012a0f4e8be9674378368b82239661c10bf4ee67",
+      "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/012a0f4e8be9674378368b82239661c10bf4ee67"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ismd/blackarch-docker/commits/043b6562480ffe51f62ea7fe795ad3492255760f/comments",
+      "commit": {
+        "author": {
+          "date": "2026-08-13T16:32:48Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-08-13T16:32:48Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "message": "build(docker): comment out steghide due to mozjpeg build failure",
+        "tree": {
+          "sha": "7aa2e4923b411016ee48b2308e34d761066b86fb",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/git/trees/7aa2e4923b411016ee48b2308e34d761066b86fb"
+        },
+        "url": "https://api.github.com/repos/ismd/blackarch-docker/git/commits/043b6562480ffe51f62ea7fe795ad3492255760f",
+        "verification": {
+          "payload": "tree 7aa2e4923b411016ee48b2308e34d761066b86fb\nparent cc13e4fcba09025b4ed16873fdb8ea41a26a5382\nauthor Vladimir Kosteley <github@ismd.dev> 1786638768 +0200\ncommitter Vladimir Kosteley <github@ismd.dev> 1786638768 +0200\n\nbuild(docker): comment out steghide due to mozjpeg build failure\n",
+          "reason": "valid",
+          "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgdX8frjg/h4uKPuH210r3UHswmg\nrIqIKBaqpnvTchXs4AAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\nAAAAQJWJ7NyRLfxjerXZIi1mozwRhKAf9wK7AFymxImPmTUXbA9SZIxs8lWJxpTL/bpDgn\n+3cAHuDfRDXcC8DLc0JQc=\n-----END SSH SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-08-13T18:15:03Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ismd/blackarch-docker/commit/043b6562480ffe51f62ea7fe795ad3492255760f",
+      "node_id": "C_kwDOQ3nGMdoAKDA0M2I2NTYyNDgwZmZlNTFmNjJlYTdmZTc5NWFkMzQ5MjI1NTc2MGY",
+      "parents": [
+        {
+          "html_url": "https://github.com/ismd/blackarch-docker/commit/cc13e4fcba09025b4ed16873fdb8ea41a26a5382",
+          "sha": "cc13e4fcba09025b4ed16873fdb8ea41a26a5382",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/cc13e4fcba09025b4ed16873fdb8ea41a26a5382"
+        }
+      ],
+      "sha": "043b6562480ffe51f62ea7fe795ad3492255760f",
+      "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/043b6562480ffe51f62ea7fe795ad3492255760f"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ismd/blackarch-docker/commits/cc13e4fcba09025b4ed16873fdb8ea41a26a5382/comments",
+      "commit": {
+        "author": {
+          "date": "2026-02-10T21:07:56Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-02-10T21:07:56Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "message": "feat(docker): add fzf key bindings and command-line editor to zsh config\n\n- Enable fzf key bindings for interactive fuzzy search\n- Add Ctrl+x Ctrl+e binding for editing commands in external editor",
+        "tree": {
+          "sha": "142065feca9a4107ebb6042288993bb27833651b",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/git/trees/142065feca9a4107ebb6042288993bb27833651b"
+        },
+        "url": "https://api.github.com/repos/ismd/blackarch-docker/git/commits/cc13e4fcba09025b4ed16873fdb8ea41a26a5382",
+        "verification": {
+          "payload": "tree 142065feca9a4107ebb6042288993bb27833651b\nparent eac2501de042c14f36119b8c2fc3f70589798f0a\nauthor Vladimir Kosteley <github@ismd.dev> 1770757676 +0100\ncommitter Vladimir Kosteley <github@ismd.dev> 1770757676 +0100\n\nfeat(docker): add fzf key bindings and command-line editor to zsh config\n\n- Enable fzf key bindings for interactive fuzzy search\n- Add Ctrl+x Ctrl+e binding for editing commands in external editor\n",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\niHUEABYKAB0WIQQhFVK2F0bdX2Ke3HNh3v1UNMgPDwUCaYueMwAKCRBh3v1UNMgP\nD3w+AP9G8UIBavwhvYR3kk+Ep9keuC5PfKdrH6sIghv/A+c2rgD/Wbaqh2Qptry5\nPryVjvVtconzafjuHrtU4/KZwEEnOgE=\n=kofW\n-----END PGP SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-02-10T21:08:07Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ismd/blackarch-docker/commit/cc13e4fcba09025b4ed16873fdb8ea41a26a5382",
+      "node_id": "C_kwDOQ3nGMdoAKGNjMTNlNGZjYmEwOTAyNWI0ZWQxNjg3M2ZkYjhlYTQxYTI2YTUzODI",
+      "parents": [
+        {
+          "html_url": "https://github.com/ismd/blackarch-docker/commit/eac2501de042c14f36119b8c2fc3f70589798f0a",
+          "sha": "eac2501de042c14f36119b8c2fc3f70589798f0a",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/eac2501de042c14f36119b8c2fc3f70589798f0a"
+        }
+      ],
+      "sha": "cc13e4fcba09025b4ed16873fdb8ea41a26a5382",
+      "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/cc13e4fcba09025b4ed16873fdb8ea41a26a5382"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ismd/blackarch-docker/commits/eac2501de042c14f36119b8c2fc3f70589798f0a/comments",
+      "commit": {
+        "author": {
+          "date": "2026-02-10T21:04:13Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-02-10T21:04:13Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "message": "feat: add Alt+f and Alt+b keybindings for word navigation in zsh\n\n- Configure emacs-forward-word (Alt+f) to jump forward by word\n- Configure emacs-backward-word (Alt+b) to jump backward by word\n- Enhances shell navigation consistency with emacs-style bindings",
+        "tree": {
+          "sha": "f5f7c34b2a16fb3bb01038ffff922d135d6279ab",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/git/trees/f5f7c34b2a16fb3bb01038ffff922d135d6279ab"
+        },
+        "url": "https://api.github.com/repos/ismd/blackarch-docker/git/commits/eac2501de042c14f36119b8c2fc3f70589798f0a",
+        "verification": {
+          "payload": "tree f5f7c34b2a16fb3bb01038ffff922d135d6279ab\nparent 84eb2dbff95e4d417d50d27a6a0f6e023631b9e9\nauthor Vladimir Kosteley <github@ismd.dev> 1770757453 +0100\ncommitter Vladimir Kosteley <github@ismd.dev> 1770757453 +0100\n\nfeat: add Alt+f and Alt+b keybindings for word navigation in zsh\n\n- Configure emacs-forward-word (Alt+f) to jump forward by word\n- Configure emacs-backward-word (Alt+b) to jump backward by word\n- Enhances shell navigation consistency with emacs-style bindings\n",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\niHUEABYKAB0WIQQhFVK2F0bdX2Ke3HNh3v1UNMgPDwUCaYudWQAKCRBh3v1UNMgP\nD7KdAQDUUJW13LxNy51Xq1QhxtB+a2J0qzA3H2kP629xx6Wu3gEAiQKXrKMA0vxG\nFH3+bTjdSRbq/J2eMRr3yKQqdsbLGAc=\n=IAv8\n-----END PGP SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-02-10T21:08:07Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ismd/blackarch-docker/commit/eac2501de042c14f36119b8c2fc3f70589798f0a",
+      "node_id": "C_kwDOQ3nGMdoAKGVhYzI1MDFkZTA0MmMxNGYzNjExOWI4YzJmYzNmNzA1ODk3OThmMGE",
+      "parents": [
+        {
+          "html_url": "https://github.com/ismd/blackarch-docker/commit/84eb2dbff95e4d417d50d27a6a0f6e023631b9e9",
+          "sha": "84eb2dbff95e4d417d50d27a6a0f6e023631b9e9",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/84eb2dbff95e4d417d50d27a6a0f6e023631b9e9"
+        }
+      ],
+      "sha": "eac2501de042c14f36119b8c2fc3f70589798f0a",
+      "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/eac2501de042c14f36119b8c2fc3f70589798f0a"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ismd/blackarch-docker/commits/84eb2dbff95e4d417d50d27a6a0f6e023631b9e9/comments",
+      "commit": {
+        "author": {
+          "date": "2026-02-08T11:16:32Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-02-08T11:16:32Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "message": "build(Dockerfile): add hash-identifier package to password cracking tools",
+        "tree": {
+          "sha": "a58ac83983f18ff9f1b42d0d191f1ea607fa646a",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/git/trees/a58ac83983f18ff9f1b42d0d191f1ea607fa646a"
+        },
+        "url": "https://api.github.com/repos/ismd/blackarch-docker/git/commits/84eb2dbff95e4d417d50d27a6a0f6e023631b9e9",
+        "verification": {
+          "payload": "tree a58ac83983f18ff9f1b42d0d191f1ea607fa646a\nparent a137d8251993d5c2ef888eb709daa989da45863a\nauthor Vladimir Kosteley <github@ismd.dev> 1770549392 +0100\ncommitter Vladimir Kosteley <github@ismd.dev> 1770549392 +0100\n\nbuild(Dockerfile): add hash-identifier package to password cracking tools\n",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\niHUEABYKAB0WIQQhFVK2F0bdX2Ke3HNh3v1UNMgPDwUCaYhwlQAKCRBh3v1UNMgP\nD+dxAQDZuIOgBvmCDlqaP/fHP8Bh3Saof2GUNBnFMrojcFRQFwEAuMFgBy9swgfo\nvgFTldCvzSGQ6CLKqvyg8BI9ofcipgk=\n=Zz8P\n-----END PGP SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-02-08T11:16:42Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ismd/blackarch-docker/commit/84eb2dbff95e4d417d50d27a6a0f6e023631b9e9",
+      "node_id": "C_kwDOQ3nGMdoAKDg0ZWIyZGJmZjk1ZTRkNDE3ZDUwZDI3YTZhMGY2ZTAyMzYzMWI5ZTk",
+      "parents": [
+        {
+          "html_url": "https://github.com/ismd/blackarch-docker/commit/a137d8251993d5c2ef888eb709daa989da45863a",
+          "sha": "a137d8251993d5c2ef888eb709daa989da45863a",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/a137d8251993d5c2ef888eb709daa989da45863a"
+        }
+      ],
+      "sha": "84eb2dbff95e4d417d50d27a6a0f6e023631b9e9",
+      "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/84eb2dbff95e4d417d50d27a6a0f6e023631b9e9"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ismd/blackarch-docker/commits/a137d8251993d5c2ef888eb709daa989da45863a/comments",
+      "commit": {
+        "author": {
+          "date": "2026-02-08T07:03:11Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-02-08T07:03:11Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "message": "ci(docker-publish): add daily scheduled builds at 3 AM UTC\n\n- Add cron schedule trigger to run workflow automatically every day\n- Schedule set to run at 03:00 UTC to maintain fresh container images",
+        "tree": {
+          "sha": "c9350e435a7dfd264dffac2807a5f5d3111b4e38",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/git/trees/c9350e435a7dfd264dffac2807a5f5d3111b4e38"
+        },
+        "url": "https://api.github.com/repos/ismd/blackarch-docker/git/commits/a137d8251993d5c2ef888eb709daa989da45863a",
+        "verification": {
+          "payload": "tree c9350e435a7dfd264dffac2807a5f5d3111b4e38\nparent 0a06ee43281c9151f41762f048fe8d6a038ee6d8\nauthor Vladimir Kosteley <github@ismd.dev> 1770534191 +0100\ncommitter Vladimir Kosteley <github@ismd.dev> 1770534191 +0100\n\nci(docker-publish): add daily scheduled builds at 3 AM UTC\n\n- Add cron schedule trigger to run workflow automatically every day\n- Schedule set to run at 03:00 UTC to maintain fresh container images\n",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\niHUEABYKAB0WIQQhFVK2F0bdX2Ke3HNh3v1UNMgPDwUCaYg1NgAKCRBh3v1UNMgP\nD45UAP9oPgVMFVvFAETnuMFY/hZ2wi/D5Cuekba5NVq2Lri5XQD+MwOjfMsPBlFg\nRSQj7+r+JORREUBtqA67pZ7WVlekeAg=\n=pEuK\n-----END PGP SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-02-08T07:03:23Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ismd/blackarch-docker/commit/a137d8251993d5c2ef888eb709daa989da45863a",
+      "node_id": "C_kwDOQ3nGMdoAKGExMzdkODI1MTk5M2Q1YzJlZjg4OGViNzA5ZGFhOTg5ZGE0NTg2M2E",
+      "parents": [
+        {
+          "html_url": "https://github.com/ismd/blackarch-docker/commit/0a06ee43281c9151f41762f048fe8d6a038ee6d8",
+          "sha": "0a06ee43281c9151f41762f048fe8d6a038ee6d8",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/0a06ee43281c9151f41762f048fe8d6a038ee6d8"
+        }
+      ],
+      "sha": "a137d8251993d5c2ef888eb709daa989da45863a",
+      "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/a137d8251993d5c2ef888eb709daa989da45863a"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ismd/blackarch-docker/commits/0a06ee43281c9151f41762f048fe8d6a038ee6d8/comments",
+      "commit": {
+        "author": {
+          "date": "2026-02-03T11:11:36Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-02-03T11:11:36Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "message": "build(docker): add pocl package to Dockerfile dependencies\n\n- Add pocl (Portable Computing Language) to the list of packages\n  installed in the builder container",
+        "tree": {
+          "sha": "518f1a31e6b295cfe2724633b87982519299594e",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/git/trees/518f1a31e6b295cfe2724633b87982519299594e"
+        },
+        "url": "https://api.github.com/repos/ismd/blackarch-docker/git/commits/0a06ee43281c9151f41762f048fe8d6a038ee6d8",
+        "verification": {
+          "payload": "tree 518f1a31e6b295cfe2724633b87982519299594e\nparent 4ac2d8e4818e70c7c1dbeffa050cfbe33eb8afbf\nauthor Vladimir Kosteley <github@ismd.dev> 1770117096 +0100\ncommitter Vladimir Kosteley <github@ismd.dev> 1770117096 +0100\n\nbuild(docker): add pocl package to Dockerfile dependencies\n\n- Add pocl (Portable Computing Language) to the list of packages\n  installed in the builder container\n",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\niHUEABYKAB0WIQQhFVK2F0bdX2Ke3HNh3v1UNMgPDwUCaYHX7QAKCRBh3v1UNMgP\nD+z8AP9wB+93r45cAInJVmO1JtXwEfMx1F7ZShNwV2WCGCIMKgEAgdDVgs6onM86\nON1QSa217hXrXLm7bS3RGn5GAeZniwk=\n=NXdC\n-----END PGP SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-02-03T11:11:45Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ismd/blackarch-docker/commit/0a06ee43281c9151f41762f048fe8d6a038ee6d8",
+      "node_id": "C_kwDOQ3nGMdoAKDBhMDZlZTQzMjgxYzkxNTFmNDE3NjJmMDQ4ZmU4ZDZhMDM4ZWU2ZDg",
+      "parents": [
+        {
+          "html_url": "https://github.com/ismd/blackarch-docker/commit/4ac2d8e4818e70c7c1dbeffa050cfbe33eb8afbf",
+          "sha": "4ac2d8e4818e70c7c1dbeffa050cfbe33eb8afbf",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/4ac2d8e4818e70c7c1dbeffa050cfbe33eb8afbf"
+        }
+      ],
+      "sha": "0a06ee43281c9151f41762f048fe8d6a038ee6d8",
+      "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/0a06ee43281c9151f41762f048fe8d6a038ee6d8"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ismd/blackarch-docker/commits/4ac2d8e4818e70c7c1dbeffa050cfbe33eb8afbf/comments",
+      "commit": {
+        "author": {
+          "date": "2026-01-27T15:38:31Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-01-27T15:38:31Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "message": "build(Dockerfile): add rsatool to the installed packages",
+        "tree": {
+          "sha": "e5d277749fc4614a6bb0c52247ad69c8cab12c89",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/git/trees/e5d277749fc4614a6bb0c52247ad69c8cab12c89"
+        },
+        "url": "https://api.github.com/repos/ismd/blackarch-docker/git/commits/4ac2d8e4818e70c7c1dbeffa050cfbe33eb8afbf",
+        "verification": {
+          "payload": "tree e5d277749fc4614a6bb0c52247ad69c8cab12c89\nparent 0ae2b988144e6443e76948ccc0872fc2286e46e9\nauthor Vladimir Kosteley <github@ismd.dev> 1769528311 +0100\ncommitter Vladimir Kosteley <github@ismd.dev> 1769528311 +0100\n\nbuild(Dockerfile): add rsatool to the installed packages\n",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\niHUEABYKAB0WIQQhFVK2F0bdX2Ke3HNh3v1UNMgPDwUCaXjb+wAKCRBh3v1UNMgP\nDy/UAQDTgVt7RZS8zLugLXYoWsUiHCYnBkCpYSfw7J6ZzqPm9QEAoSkWKIa/lMIk\nHq4EQ1Kz4rm6HFt9eah5b+SsZHsv/g4=\n=ArGX\n-----END PGP SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-01-27T15:38:39Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ismd/blackarch-docker/commit/4ac2d8e4818e70c7c1dbeffa050cfbe33eb8afbf",
+      "node_id": "C_kwDOQ3nGMdoAKDRhYzJkOGU0ODE4ZTcwYzdjMWRiZWZmYTA1MGNmYmUzM2ViOGFmYmY",
+      "parents": [
+        {
+          "html_url": "https://github.com/ismd/blackarch-docker/commit/0ae2b988144e6443e76948ccc0872fc2286e46e9",
+          "sha": "0ae2b988144e6443e76948ccc0872fc2286e46e9",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/0ae2b988144e6443e76948ccc0872fc2286e46e9"
+        }
+      ],
+      "sha": "4ac2d8e4818e70c7c1dbeffa050cfbe33eb8afbf",
+      "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/4ac2d8e4818e70c7c1dbeffa050cfbe33eb8afbf"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ismd/blackarch-docker/commits/0ae2b988144e6443e76948ccc0872fc2286e46e9/comments",
+      "commit": {
+        "author": {
+          "date": "2026-01-27T15:37:57Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-01-27T15:37:57Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "message": "feat(Dockerfile): add rsactftool to CTF tools",
+        "tree": {
+          "sha": "71fc8070491bec1b9500f8aaa10fcf67bd7ffac8",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/git/trees/71fc8070491bec1b9500f8aaa10fcf67bd7ffac8"
+        },
+        "url": "https://api.github.com/repos/ismd/blackarch-docker/git/commits/0ae2b988144e6443e76948ccc0872fc2286e46e9",
+        "verification": {
+          "payload": "tree 71fc8070491bec1b9500f8aaa10fcf67bd7ffac8\nparent 7e0dc691cc3140c474fe4b4ce3e6d4b8fb192a22\nauthor Vladimir Kosteley <github@ismd.dev> 1769528277 +0100\ncommitter Vladimir Kosteley <github@ismd.dev> 1769528277 +0100\n\nfeat(Dockerfile): add rsactftool to CTF tools\n",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\niHUEABYKAB0WIQQhFVK2F0bdX2Ke3HNh3v1UNMgPDwUCaXjb2AAKCRBh3v1UNMgP\nD1JAAQDKozDAyXreXw40BxakoAglrU64F6WX4oGkqjvJCSYxigEAhALni7Z0Uztf\nGjae1b1pnEiwiHUD2kS3Yzcf6z1aiAE=\n=Iytx\n-----END PGP SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-01-27T15:38:05Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ismd/blackarch-docker/commit/0ae2b988144e6443e76948ccc0872fc2286e46e9",
+      "node_id": "C_kwDOQ3nGMdoAKDBhZTJiOTg4MTQ0ZTY0NDNlNzY5NDhjY2MwODcyZmMyMjg2ZTQ2ZTk",
+      "parents": [
+        {
+          "html_url": "https://github.com/ismd/blackarch-docker/commit/7e0dc691cc3140c474fe4b4ce3e6d4b8fb192a22",
+          "sha": "7e0dc691cc3140c474fe4b4ce3e6d4b8fb192a22",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/7e0dc691cc3140c474fe4b4ce3e6d4b8fb192a22"
+        }
+      ],
+      "sha": "0ae2b988144e6443e76948ccc0872fc2286e46e9",
+      "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/0ae2b988144e6443e76948ccc0872fc2286e46e9"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ismd/blackarch-docker/commits/7e0dc691cc3140c474fe4b4ce3e6d4b8fb192a22/comments",
+      "commit": {
+        "author": {
+          "date": "2026-01-27T09:31:27Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-01-27T09:31:27Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "message": "fix(Dockerfile): update dependency to python-beautifulsoup4\n\n- Replaced `python-bs4` with `python-beautifulsoup4` in the Dockerfile\n- Ensures compatibility with the latest package naming conventions",
+        "tree": {
+          "sha": "3f98048fffb9fd3096237690c827c64018f4fb4e",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/git/trees/3f98048fffb9fd3096237690c827c64018f4fb4e"
+        },
+        "url": "https://api.github.com/repos/ismd/blackarch-docker/git/commits/7e0dc691cc3140c474fe4b4ce3e6d4b8fb192a22",
+        "verification": {
+          "payload": "tree 3f98048fffb9fd3096237690c827c64018f4fb4e\nparent 41204307cb93aeae33d2a63daa417e325e2d781a\nauthor Vladimir Kosteley <github@ismd.dev> 1769506287 +0100\ncommitter Vladimir Kosteley <github@ismd.dev> 1769506287 +0100\n\nfix(Dockerfile): update dependency to python-beautifulsoup4\n\n- Replaced `python-bs4` with `python-beautifulsoup4` in the Dockerfile\n- Ensures compatibility with the latest package naming conventions\n",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\niHUEABYKAB0WIQQhFVK2F0bdX2Ke3HNh3v1UNMgPDwUCaXiF8wAKCRBh3v1UNMgP\nD6kSAP9DzlxgzowCWC1dLi2RYlcJhRljoVvZYXtsYqCIH3h/wwD9Hv4n4dPD5R6Y\nutmEVoyYNkWb55dmzZoizEFm34Xp5A8=\n=XJmX\n-----END PGP SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-01-27T09:31:36Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ismd/blackarch-docker/commit/7e0dc691cc3140c474fe4b4ce3e6d4b8fb192a22",
+      "node_id": "C_kwDOQ3nGMdoAKDdlMGRjNjkxY2MzMTQwYzQ3NGZlNGI0Y2UzZTZkNGI4ZmIxOTJhMjI",
+      "parents": [
+        {
+          "html_url": "https://github.com/ismd/blackarch-docker/commit/41204307cb93aeae33d2a63daa417e325e2d781a",
+          "sha": "41204307cb93aeae33d2a63daa417e325e2d781a",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/41204307cb93aeae33d2a63daa417e325e2d781a"
+        }
+      ],
+      "sha": "7e0dc691cc3140c474fe4b4ce3e6d4b8fb192a22",
+      "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/7e0dc691cc3140c474fe4b4ce3e6d4b8fb192a22"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ismd/blackarch-docker/commits/41204307cb93aeae33d2a63daa417e325e2d781a/comments",
+      "commit": {
+        "author": {
+          "date": "2026-01-27T09:27:45Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-01-27T09:27:45Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "message": "build(dockerfile): add python-bs4 to installed dependencies",
+        "tree": {
+          "sha": "c24adc0ed6c88f2bba4527c206a9a474f6525cc3",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/git/trees/c24adc0ed6c88f2bba4527c206a9a474f6525cc3"
+        },
+        "url": "https://api.github.com/repos/ismd/blackarch-docker/git/commits/41204307cb93aeae33d2a63daa417e325e2d781a",
+        "verification": {
+          "payload": "tree c24adc0ed6c88f2bba4527c206a9a474f6525cc3\nparent 15097a5f50eff512720246bdf3e32124effed07a\nauthor Vladimir Kosteley <github@ismd.dev> 1769506065 +0100\ncommitter Vladimir Kosteley <github@ismd.dev> 1769506065 +0100\n\nbuild(dockerfile): add python-bs4 to installed dependencies\n",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\niHUEABYKAB0WIQQhFVK2F0bdX2Ke3HNh3v1UNMgPDwUCaXiFFwAKCRBh3v1UNMgP\nDyO0AQDvaZkY6PK2REZ0haIg7ah1QGTQZbH3A5ftl5Vq/WHwNQEAnLkGMB4eUkFp\nf5w5k4232lCOtU0VLyCk60P3LuXWSws=\n=3s12\n-----END PGP SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-01-27T09:27:56Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ismd/blackarch-docker/commit/41204307cb93aeae33d2a63daa417e325e2d781a",
+      "node_id": "C_kwDOQ3nGMdoAKDQxMjA0MzA3Y2I5M2FlYWUzM2QyYTYzZGFhNDE3ZTMyNWUyZDc4MWE",
+      "parents": [
+        {
+          "html_url": "https://github.com/ismd/blackarch-docker/commit/15097a5f50eff512720246bdf3e32124effed07a",
+          "sha": "15097a5f50eff512720246bdf3e32124effed07a",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/15097a5f50eff512720246bdf3e32124effed07a"
+        }
+      ],
+      "sha": "41204307cb93aeae33d2a63daa417e325e2d781a",
+      "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/41204307cb93aeae33d2a63daa417e325e2d781a"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ismd/blackarch-docker/commits/15097a5f50eff512720246bdf3e32124effed07a/comments",
+      "commit": {
+        "author": {
+          "date": "2026-01-24T15:10:53Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-01-24T15:10:53Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "message": "feat(Dockerfile): add nano to installed packages",
+        "tree": {
+          "sha": "1fecdb98a0f9c62f1ab710ef633ebce23db4c7d2",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/git/trees/1fecdb98a0f9c62f1ab710ef633ebce23db4c7d2"
+        },
+        "url": "https://api.github.com/repos/ismd/blackarch-docker/git/commits/15097a5f50eff512720246bdf3e32124effed07a",
+        "verification": {
+          "payload": "tree 1fecdb98a0f9c62f1ab710ef633ebce23db4c7d2\nparent 821d97a4ce1033b6df1b5d05d3d0827ae5a7bac1\nauthor Vladimir Kosteley <github@ismd.dev> 1769267453 +0100\ncommitter Vladimir Kosteley <github@ismd.dev> 1769267453 +0100\n\nfeat(Dockerfile): add nano to installed packages\n",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\niHUEABYKAB0WIQQhFVK2F0bdX2Ke3HNh3v1UNMgPDwUCaXThBQAKCRBh3v1UNMgP\nD74DAQCE0XMIrsaaDq/a8Vb03vPRGk/lEERDu30u3h8Hh8noHAEAqs23tBygl4JH\n3BTzn0Fbf5lpsEK67aQUdG9DgdZiagE=\n=LTTG\n-----END PGP SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-01-24T15:11:16Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ismd/blackarch-docker/commit/15097a5f50eff512720246bdf3e32124effed07a",
+      "node_id": "C_kwDOQ3nGMdoAKDE1MDk3YTVmNTBlZmY1MTI3MjAyNDZiZGYzZTMyMTI0ZWZmZWQwN2E",
+      "parents": [
+        {
+          "html_url": "https://github.com/ismd/blackarch-docker/commit/821d97a4ce1033b6df1b5d05d3d0827ae5a7bac1",
+          "sha": "821d97a4ce1033b6df1b5d05d3d0827ae5a7bac1",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/821d97a4ce1033b6df1b5d05d3d0827ae5a7bac1"
+        }
+      ],
+      "sha": "15097a5f50eff512720246bdf3e32124effed07a",
+      "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/15097a5f50eff512720246bdf3e32124effed07a"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ismd/blackarch-docker/commits/821d97a4ce1033b6df1b5d05d3d0827ae5a7bac1/comments",
+      "commit": {
+        "author": {
+          "date": "2026-01-24T11:33:59Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-01-24T11:33:59Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "message": "refactor(Dockerfile): reorder CTF tools for better categorization",
+        "tree": {
+          "sha": "5a28739ee6d276cc59eda1cd236e2a4bcf6399bd",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/git/trees/5a28739ee6d276cc59eda1cd236e2a4bcf6399bd"
+        },
+        "url": "https://api.github.com/repos/ismd/blackarch-docker/git/commits/821d97a4ce1033b6df1b5d05d3d0827ae5a7bac1",
+        "verification": {
+          "payload": "tree 5a28739ee6d276cc59eda1cd236e2a4bcf6399bd\nparent 6378f12bc3ba5f35d74d6d74d110894eea17ed8d\nauthor Vladimir Kosteley <github@ismd.dev> 1769254439 +0100\ncommitter Vladimir Kosteley <github@ismd.dev> 1769254439 +0100\n\nrefactor(Dockerfile): reorder CTF tools for better categorization\n",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\niHUEABYKAB0WIQQhFVK2F0bdX2Ke3HNh3v1UNMgPDwUCaXSuLAAKCRBh3v1UNMgP\nD3QDAPwJv1k3ofvh2yUv+3bpn/4q5aDx3b7WiqnEEb2fxrup/gD/dk+hqZZNy3Uh\n/N2pgowds7t7sUdyjRgIlq//v4syTAg=\n=dBFf\n-----END PGP SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-01-24T11:34:10Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ismd/blackarch-docker/commit/821d97a4ce1033b6df1b5d05d3d0827ae5a7bac1",
+      "node_id": "C_kwDOQ3nGMdoAKDgyMWQ5N2E0Y2UxMDMzYjZkZjFiNWQwNWQzZDA4MjdhZTVhN2JhYzE",
+      "parents": [
+        {
+          "html_url": "https://github.com/ismd/blackarch-docker/commit/6378f12bc3ba5f35d74d6d74d110894eea17ed8d",
+          "sha": "6378f12bc3ba5f35d74d6d74d110894eea17ed8d",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/6378f12bc3ba5f35d74d6d74d110894eea17ed8d"
+        }
+      ],
+      "sha": "821d97a4ce1033b6df1b5d05d3d0827ae5a7bac1",
+      "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/821d97a4ce1033b6df1b5d05d3d0827ae5a7bac1"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ismd/blackarch-docker/commits/6378f12bc3ba5f35d74d6d74d110894eea17ed8d/comments",
+      "commit": {
+        "author": {
+          "date": "2026-01-24T11:31:50Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-01-24T11:31:50Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "message": "feat(Dockerfile): add gef to reverse engineering tools list",
+        "tree": {
+          "sha": "876daeee2a3c4ce5a00ed5d590ef776cdf59e2e3",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/git/trees/876daeee2a3c4ce5a00ed5d590ef776cdf59e2e3"
+        },
+        "url": "https://api.github.com/repos/ismd/blackarch-docker/git/commits/6378f12bc3ba5f35d74d6d74d110894eea17ed8d",
+        "verification": {
+          "payload": "tree 876daeee2a3c4ce5a00ed5d590ef776cdf59e2e3\nparent 9aa818b6ba3f7e8421d834dd20b1cd1438060ae5\nauthor Vladimir Kosteley <github@ismd.dev> 1769254310 +0100\ncommitter Vladimir Kosteley <github@ismd.dev> 1769254310 +0100\n\nfeat(Dockerfile): add gef to reverse engineering tools list\n",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\niHUEABYKAB0WIQQhFVK2F0bdX2Ke3HNh3v1UNMgPDwUCaXStqQAKCRBh3v1UNMgP\nD094APoDnxKeCYLQUMXQvhVikgjKqo/yCHCtIkQ9VNO4bV/mzAD+NiLWPVRop58Y\nQyVT3ynWYFf4HFptedf1Vw3fkyvIgQY=\n=sbYW\n-----END PGP SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-01-24T11:32:00Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ismd/blackarch-docker/commit/6378f12bc3ba5f35d74d6d74d110894eea17ed8d",
+      "node_id": "C_kwDOQ3nGMdoAKDYzNzhmMTJiYzNiYTVmMzVkNzRkNmQ3NGQxMTA4OTRlZWExN2VkOGQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/ismd/blackarch-docker/commit/9aa818b6ba3f7e8421d834dd20b1cd1438060ae5",
+          "sha": "9aa818b6ba3f7e8421d834dd20b1cd1438060ae5",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/9aa818b6ba3f7e8421d834dd20b1cd1438060ae5"
+        }
+      ],
+      "sha": "6378f12bc3ba5f35d74d6d74d110894eea17ed8d",
+      "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/6378f12bc3ba5f35d74d6d74d110894eea17ed8d"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ismd/blackarch-docker/commits/9aa818b6ba3f7e8421d834dd20b1cd1438060ae5/comments",
+      "commit": {
+        "author": {
+          "date": "2026-01-24T11:30:55Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-01-24T11:30:55Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "message": "feat(Dockerfile): add jq and yq to installed packages\n\n- Added `jq` for JSON processing and `yq` for YAML processing\n- Updated the Dockerfile to include these tools in the builder's environment",
+        "tree": {
+          "sha": "fd42bb57ede670a684697a3eb39a44b0789906ab",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/git/trees/fd42bb57ede670a684697a3eb39a44b0789906ab"
+        },
+        "url": "https://api.github.com/repos/ismd/blackarch-docker/git/commits/9aa818b6ba3f7e8421d834dd20b1cd1438060ae5",
+        "verification": {
+          "payload": "tree fd42bb57ede670a684697a3eb39a44b0789906ab\nparent 4b86244b94ee67d44b49f08a6eb1885b21b36a59\nauthor Vladimir Kosteley <github@ismd.dev> 1769254255 +0100\ncommitter Vladimir Kosteley <github@ismd.dev> 1769254255 +0100\n\nfeat(Dockerfile): add jq and yq to installed packages\n\n- Added `jq` for JSON processing and `yq` for YAML processing\n- Updated the Dockerfile to include these tools in the builder's environment\n",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\niHUEABYKAB0WIQQhFVK2F0bdX2Ke3HNh3v1UNMgPDwUCaXSteAAKCRBh3v1UNMgP\nD5YmAP9t0RBDmvlxLsACi/kcM75jcoux6vV7SdwCEv8rXktD3QEAr/JZxf63jg/g\nYSURxlYXTZb0iI1KClPSqjvbFE791Q4=\n=DA0V\n-----END PGP SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-01-24T11:31:09Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ismd/blackarch-docker/commit/9aa818b6ba3f7e8421d834dd20b1cd1438060ae5",
+      "node_id": "C_kwDOQ3nGMdoAKDlhYTgxOGI2YmEzZjdlODQyMWQ4MzRkZDIwYjFjZDE0MzgwNjBhZTU",
+      "parents": [
+        {
+          "html_url": "https://github.com/ismd/blackarch-docker/commit/4b86244b94ee67d44b49f08a6eb1885b21b36a59",
+          "sha": "4b86244b94ee67d44b49f08a6eb1885b21b36a59",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/4b86244b94ee67d44b49f08a6eb1885b21b36a59"
+        }
+      ],
+      "sha": "9aa818b6ba3f7e8421d834dd20b1cd1438060ae5",
+      "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/9aa818b6ba3f7e8421d834dd20b1cd1438060ae5"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ismd/blackarch-docker/commits/4b86244b94ee67d44b49f08a6eb1885b21b36a59/comments",
+      "commit": {
+        "author": {
+          "date": "2026-01-21T15:48:30Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-01-21T15:48:30Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "message": "chore(docker): sort CTF tools alphabetically within categories\n\n- Reorder packages to maintain consistent alphabetical sorting\n- Improves readability and makes it easier to spot duplicates",
+        "tree": {
+          "sha": "d68c8e6db89d87c3dd5bf825977fdfd3687b2639",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/git/trees/d68c8e6db89d87c3dd5bf825977fdfd3687b2639"
+        },
+        "url": "https://api.github.com/repos/ismd/blackarch-docker/git/commits/4b86244b94ee67d44b49f08a6eb1885b21b36a59",
+        "verification": {
+          "payload": "tree d68c8e6db89d87c3dd5bf825977fdfd3687b2639\nparent 7d61e3cf8331a1c5da8bf777aa831c91b8d1d5fa\nauthor Vladimir Kosteley <github@ismd.dev> 1769010510 +0100\ncommitter Vladimir Kosteley <github@ismd.dev> 1769010510 +0100\n\nchore(docker): sort CTF tools alphabetically within categories\n\n- Reorder packages to maintain consistent alphabetical sorting\n- Improves readability and makes it easier to spot duplicates\n",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\niHUEABYKAB0WIQQhFVK2F0bdX2Ke3HNh3v1UNMgPDwUCaXD1ZgAKCRBh3v1UNMgP\nD8kTAP9CSoYhRikVFuYM9ouSCEMWluRZCnQ8TbXE3st4Gdy60QEAoVanjRlAqwE+\nELxUQm3c/CBYC+G9Bt3AOcWrmFtO5gk=\n=WGI6\n-----END PGP SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-01-21T15:49:02Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ismd/blackarch-docker/commit/4b86244b94ee67d44b49f08a6eb1885b21b36a59",
+      "node_id": "C_kwDOQ3nGMdoAKDRiODYyNDRiOTRlZTY3ZDQ0YjQ5ZjA4YTZlYjE4ODViMjFiMzZhNTk",
+      "parents": [
+        {
+          "html_url": "https://github.com/ismd/blackarch-docker/commit/7d61e3cf8331a1c5da8bf777aa831c91b8d1d5fa",
+          "sha": "7d61e3cf8331a1c5da8bf777aa831c91b8d1d5fa",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/7d61e3cf8331a1c5da8bf777aa831c91b8d1d5fa"
+        }
+      ],
+      "sha": "4b86244b94ee67d44b49f08a6eb1885b21b36a59",
+      "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/4b86244b94ee67d44b49f08a6eb1885b21b36a59"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ismd/blackarch-docker/commits/7d61e3cf8331a1c5da8bf777aa831c91b8d1d5fa/comments",
+      "commit": {
+        "author": {
+          "date": "2026-01-21T15:46:35Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-01-21T15:46:35Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "message": "fix(docker): remove cyberchef from installed packages\n\n- Remove cyberchef package from Dockerfile crypto section\n- Fix invalid comment syntax that would break the yay install command",
+        "tree": {
+          "sha": "2753b14c301305bbe63a0a22c1b4e7b4f2403cb6",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/git/trees/2753b14c301305bbe63a0a22c1b4e7b4f2403cb6"
+        },
+        "url": "https://api.github.com/repos/ismd/blackarch-docker/git/commits/7d61e3cf8331a1c5da8bf777aa831c91b8d1d5fa",
+        "verification": {
+          "payload": "tree 2753b14c301305bbe63a0a22c1b4e7b4f2403cb6\nparent 391ead0a0a5942282fb59ce186123b365075bd6c\nauthor Vladimir Kosteley <github@ismd.dev> 1769010395 +0100\ncommitter Vladimir Kosteley <github@ismd.dev> 1769010395 +0100\n\nfix(docker): remove cyberchef from installed packages\n\n- Remove cyberchef package from Dockerfile crypto section\n- Fix invalid comment syntax that would break the yay install command\n",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\niHUEABYKAB0WIQQhFVK2F0bdX2Ke3HNh3v1UNMgPDwUCaXD04gAKCRBh3v1UNMgP\nD1ygAQCTmLaCUv3G/DUbNCPdkP3wM998qg/W3Ui3R7tgWdsfZgD/dYmrmBV7LLZ5\nIPUOO35bQO59h3qCeR6OPf152vEhPQc=\n=9ivy\n-----END PGP SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-01-21T15:49:02Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ismd/blackarch-docker/commit/7d61e3cf8331a1c5da8bf777aa831c91b8d1d5fa",
+      "node_id": "C_kwDOQ3nGMdoAKDdkNjFlM2NmODMzMWExYzVkYThiZjc3N2FhODMxYzkxYjhkMWQ1ZmE",
+      "parents": [
+        {
+          "html_url": "https://github.com/ismd/blackarch-docker/commit/391ead0a0a5942282fb59ce186123b365075bd6c",
+          "sha": "391ead0a0a5942282fb59ce186123b365075bd6c",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/391ead0a0a5942282fb59ce186123b365075bd6c"
+        }
+      ],
+      "sha": "7d61e3cf8331a1c5da8bf777aa831c91b8d1d5fa",
+      "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/7d61e3cf8331a1c5da8bf777aa831c91b8d1d5fa"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ismd/blackarch-docker/commits/391ead0a0a5942282fb59ce186123b365075bd6c/comments",
+      "commit": {
+        "author": {
+          "date": "2026-01-21T15:40:24Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-01-21T15:40:24Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "message": "fix(docker): sync package database before installing base packages\n\n- Add comment documenting yay AUR helper installation step\n- Change yay -S to yay -Sy to ensure package database is refreshed",
+        "tree": {
+          "sha": "543b4849d93ede17738182c9c5aef8dfc9d1c4b0",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/git/trees/543b4849d93ede17738182c9c5aef8dfc9d1c4b0"
+        },
+        "url": "https://api.github.com/repos/ismd/blackarch-docker/git/commits/391ead0a0a5942282fb59ce186123b365075bd6c",
+        "verification": {
+          "payload": "tree 543b4849d93ede17738182c9c5aef8dfc9d1c4b0\nparent 384dfb18b97cbf303d7ba923195a878a688f95ea\nauthor Vladimir Kosteley <github@ismd.dev> 1769010024 +0100\ncommitter Vladimir Kosteley <github@ismd.dev> 1769010024 +0100\n\nfix(docker): sync package database before installing base packages\n\n- Add comment documenting yay AUR helper installation step\n- Change yay -S to yay -Sy to ensure package database is refreshed\n",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\niHUEABYKAB0WIQQhFVK2F0bdX2Ke3HNh3v1UNMgPDwUCaXDzcAAKCRBh3v1UNMgP\nDz2wAP99x4YlvaI/A8sQC6J22djSbP76J1fhPzHpv5MTojHsPAEA6111Ttqx/VlA\naB/iVPiamq1jUw0sYSrRn1ZWYyTm4Ac=\n=WC73\n-----END PGP SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-01-21T15:40:37Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ismd/blackarch-docker/commit/391ead0a0a5942282fb59ce186123b365075bd6c",
+      "node_id": "C_kwDOQ3nGMdoAKDM5MWVhZDBhMGE1OTQyMjgyZmI1OWNlMTg2MTIzYjM2NTA3NWJkNmM",
+      "parents": [
+        {
+          "html_url": "https://github.com/ismd/blackarch-docker/commit/384dfb18b97cbf303d7ba923195a878a688f95ea",
+          "sha": "384dfb18b97cbf303d7ba923195a878a688f95ea",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/384dfb18b97cbf303d7ba923195a878a688f95ea"
+        }
+      ],
+      "sha": "391ead0a0a5942282fb59ce186123b365075bd6c",
+      "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/391ead0a0a5942282fb59ce186123b365075bd6c"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ismd/blackarch-docker/commits/384dfb18b97cbf303d7ba923195a878a688f95ea/comments",
+      "commit": {
+        "author": {
+          "date": "2026-01-21T15:23:46Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-01-21T15:23:46Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "message": "feat(docker): add nfs-utils package to container image\n\n- Include nfs-utils for NFS filesystem support in the development container",
+        "tree": {
+          "sha": "472906f26f69407ccce8db34b886eedef7940bd4",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/git/trees/472906f26f69407ccce8db34b886eedef7940bd4"
+        },
+        "url": "https://api.github.com/repos/ismd/blackarch-docker/git/commits/384dfb18b97cbf303d7ba923195a878a688f95ea",
+        "verification": {
+          "payload": "tree 472906f26f69407ccce8db34b886eedef7940bd4\nparent b7a70738dc4de1bb6b60ae0d1c8a9c82858b41ff\nauthor Vladimir Kosteley <github@ismd.dev> 1769009026 +0100\ncommitter Vladimir Kosteley <github@ismd.dev> 1769009026 +0100\n\nfeat(docker): add nfs-utils package to container image\n\n- Include nfs-utils for NFS filesystem support in the development container\n",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\niHUEABYKAB0WIQQhFVK2F0bdX2Ke3HNh3v1UNMgPDwUCaXDviQAKCRBh3v1UNMgP\nD3UOAP9lyzXsT/vq9MgINDc393eidWIUqqiMjvM8RgvXDFTtQAD/e2qPhEc8eG7X\nTUfWwLUmwLZV/4yTiNzOlCw665tzWAI=\n=FuGw\n-----END PGP SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-01-21T15:23:59Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ismd/blackarch-docker/commit/384dfb18b97cbf303d7ba923195a878a688f95ea",
+      "node_id": "C_kwDOQ3nGMdoAKDM4NGRmYjE4Yjk3Y2JmMzAzZDdiYTkyMzE5NWE4NzhhNjg4Zjk1ZWE",
+      "parents": [
+        {
+          "html_url": "https://github.com/ismd/blackarch-docker/commit/b7a70738dc4de1bb6b60ae0d1c8a9c82858b41ff",
+          "sha": "b7a70738dc4de1bb6b60ae0d1c8a9c82858b41ff",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/b7a70738dc4de1bb6b60ae0d1c8a9c82858b41ff"
+        }
+      ],
+      "sha": "384dfb18b97cbf303d7ba923195a878a688f95ea",
+      "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/384dfb18b97cbf303d7ba923195a878a688f95ea"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ismd/blackarch-docker/commits/b7a70738dc4de1bb6b60ae0d1c8a9c82858b41ff/comments",
+      "commit": {
+        "author": {
+          "date": "2026-01-19T17:40:44Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-01-19T17:40:44Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "message": "feat(docker): add tldr package to container image\n\n- Include tldr command-line tool for simplified man pages",
+        "tree": {
+          "sha": "f438dda8680395474e7985a9b341efa003c02def",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/git/trees/f438dda8680395474e7985a9b341efa003c02def"
+        },
+        "url": "https://api.github.com/repos/ismd/blackarch-docker/git/commits/b7a70738dc4de1bb6b60ae0d1c8a9c82858b41ff",
+        "verification": {
+          "payload": "tree f438dda8680395474e7985a9b341efa003c02def\nparent 345617fe90ed6d21b58745504934e3cb089da22d\nauthor Vladimir Kosteley <github@ismd.dev> 1768844444 +0100\ncommitter Vladimir Kosteley <github@ismd.dev> 1768844444 +0100\n\nfeat(docker): add tldr package to container image\n\n- Include tldr command-line tool for simplified man pages\n",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\niHUEABYKAB0WIQQhFVK2F0bdX2Ke3HNh3v1UNMgPDwUCaW5sogAKCRBh3v1UNMgP\nD+a9AQDOQMcGm2Qln0P9aFx3tEHDqUYGPv7y2pUOHPvwlXGnrQD/fuB3Orz4yHq7\n5uiRf2c2SNenHqT86WlEMQNkJ5DoEQk=\n=ZKuV\n-----END PGP SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-01-19T17:40:55Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ismd/blackarch-docker/commit/b7a70738dc4de1bb6b60ae0d1c8a9c82858b41ff",
+      "node_id": "C_kwDOQ3nGMdoAKGI3YTcwNzM4ZGM0ZGUxYmI2YjYwYWUwZDFjOGE5YzgyODU4YjQxZmY",
+      "parents": [
+        {
+          "html_url": "https://github.com/ismd/blackarch-docker/commit/345617fe90ed6d21b58745504934e3cb089da22d",
+          "sha": "345617fe90ed6d21b58745504934e3cb089da22d",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/345617fe90ed6d21b58745504934e3cb089da22d"
+        }
+      ],
+      "sha": "b7a70738dc4de1bb6b60ae0d1c8a9c82858b41ff",
+      "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/b7a70738dc4de1bb6b60ae0d1c8a9c82858b41ff"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ismd/blackarch-docker/commits/345617fe90ed6d21b58745504934e3cb089da22d/comments",
+      "commit": {
+        "author": {
+          "date": "2026-01-19T10:08:40Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-01-19T10:08:40Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "message": "ci: simplify Docker image tags to only publish latest\n\n- Remove SHA-based tag from docker-publish workflow\n- Keep only the latest tag for published images",
+        "tree": {
+          "sha": "fe6a08fe52e469320571e1d8c090eabf721e2360",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/git/trees/fe6a08fe52e469320571e1d8c090eabf721e2360"
+        },
+        "url": "https://api.github.com/repos/ismd/blackarch-docker/git/commits/345617fe90ed6d21b58745504934e3cb089da22d",
+        "verification": {
+          "payload": "tree fe6a08fe52e469320571e1d8c090eabf721e2360\nparent 29cc91abcd6d0987a2b2d9bf9fc068afb9a7da8f\nauthor Vladimir Kosteley <github@ismd.dev> 1768817320 +0100\ncommitter Vladimir Kosteley <github@ismd.dev> 1768817320 +0100\n\nci: simplify Docker image tags to only publish latest\n\n- Remove SHA-based tag from docker-publish workflow\n- Keep only the latest tag for published images\n",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\niHUEABYKAB0WIQQhFVK2F0bdX2Ke3HNh3v1UNMgPDwUCaW4CrQAKCRBh3v1UNMgP\nDwztAP9QBY17WubLOBiEyAe+/nBCHj7Uy+xXn8W8fIkooxIaGwEAvvWDeKpZWCBk\nVvYeDLZUQyAcZQwWiPVTeFCN76g3FQk=\n=mmK6\n-----END PGP SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-01-19T10:08:50Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ismd/blackarch-docker/commit/345617fe90ed6d21b58745504934e3cb089da22d",
+      "node_id": "C_kwDOQ3nGMdoAKDM0NTYxN2ZlOTBlZDZkMjFiNTg3NDU1MDQ5MzRlM2NiMDg5ZGEyMmQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/ismd/blackarch-docker/commit/29cc91abcd6d0987a2b2d9bf9fc068afb9a7da8f",
+          "sha": "29cc91abcd6d0987a2b2d9bf9fc068afb9a7da8f",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/29cc91abcd6d0987a2b2d9bf9fc068afb9a7da8f"
+        }
+      ],
+      "sha": "345617fe90ed6d21b58745504934e3cb089da22d",
+      "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/345617fe90ed6d21b58745504934e3cb089da22d"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ismd/blackarch-docker/commits/29cc91abcd6d0987a2b2d9bf9fc068afb9a7da8f/comments",
+      "commit": {
+        "author": {
+          "date": "2026-01-18T22:38:36Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-01-18T22:38:36Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "message": "ci: add GitHub Actions workflow for Docker image publishing\n\n- Configure workflow to trigger on pushes to main branch\n- Set up Docker Buildx for improved build capabilities\n- Add Docker Hub authentication using repository secrets\n- Build and push image with latest and commit SHA tags\n- Enable GitHub Actions cache for faster subsequent builds",
+        "tree": {
+          "sha": "35510ba63bfab330247ad113c6700204c1e108e2",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/git/trees/35510ba63bfab330247ad113c6700204c1e108e2"
+        },
+        "url": "https://api.github.com/repos/ismd/blackarch-docker/git/commits/29cc91abcd6d0987a2b2d9bf9fc068afb9a7da8f",
+        "verification": {
+          "payload": "tree 35510ba63bfab330247ad113c6700204c1e108e2\nparent baf9c29326f9cc2e34f732bb0dbfe345fba554fd\nauthor Vladimir Kosteley <github@ismd.dev> 1768775916 +0100\ncommitter Vladimir Kosteley <github@ismd.dev> 1768775916 +0100\n\nci: add GitHub Actions workflow for Docker image publishing\n\n- Configure workflow to trigger on pushes to main branch\n- Set up Docker Buildx for improved build capabilities\n- Add Docker Hub authentication using repository secrets\n- Build and push image with latest and commit SHA tags\n- Enable GitHub Actions cache for faster subsequent builds\n",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\niHUEABYKAB0WIQQhFVK2F0bdX2Ke3HNh3v1UNMgPDwUCaW1g8gAKCRBh3v1UNMgP\nD0/lAQCPyMe0HhQd2S3Ht5sBuSOvEJlEgWb7pT9hpBQzP+glmwD/YsLopwTp5SNH\nI7k3jRDHMZro0Sw5mRWZ5wqBgz0p5Ak=\n=11u+\n-----END PGP SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-01-18T22:38:47Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ismd/blackarch-docker/commit/29cc91abcd6d0987a2b2d9bf9fc068afb9a7da8f",
+      "node_id": "C_kwDOQ3nGMdoAKDI5Y2M5MWFiY2Q2ZDA5ODdhMmIyZDliZjlmYzA2OGFmYjlhN2RhOGY",
+      "parents": [
+        {
+          "html_url": "https://github.com/ismd/blackarch-docker/commit/baf9c29326f9cc2e34f732bb0dbfe345fba554fd",
+          "sha": "baf9c29326f9cc2e34f732bb0dbfe345fba554fd",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/baf9c29326f9cc2e34f732bb0dbfe345fba554fd"
+        }
+      ],
+      "sha": "29cc91abcd6d0987a2b2d9bf9fc068afb9a7da8f",
+      "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/29cc91abcd6d0987a2b2d9bf9fc068afb9a7da8f"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ismd/blackarch-docker/commits/baf9c29326f9cc2e34f732bb0dbfe345fba554fd/comments",
+      "commit": {
+        "author": {
+          "date": "2026-01-17T20:54:53Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-01-17T20:54:53Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "message": "feat(docker): add python2 and python2-requests packages\n\n- Add python2 package for legacy Python 2 support\n- Add python2-requests library for Python 2 HTTP requests",
+        "tree": {
+          "sha": "58a3a9b36cee44e3c27610a4f4c4c93bd2e8250d",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/git/trees/58a3a9b36cee44e3c27610a4f4c4c93bd2e8250d"
+        },
+        "url": "https://api.github.com/repos/ismd/blackarch-docker/git/commits/baf9c29326f9cc2e34f732bb0dbfe345fba554fd",
+        "verification": {
+          "payload": "tree 58a3a9b36cee44e3c27610a4f4c4c93bd2e8250d\nparent 85a9115c72735598a42fdcf3403429450036139d\nauthor Vladimir Kosteley <github@ismd.dev> 1768683293 +0100\ncommitter Vladimir Kosteley <github@ismd.dev> 1768683293 +0100\n\nfeat(docker): add python2 and python2-requests packages\n\n- Add python2 package for legacy Python 2 support\n- Add python2-requests library for Python 2 HTTP requests\n",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\niHUEABYKAB0WIQQhFVK2F0bdX2Ke3HNh3v1UNMgPDwUCaWv3KAAKCRBh3v1UNMgP\nD4VhAP0fgitp5egdN7YeA8qpPdnnjKCbP8EClHxYDkrv6qyghgEA16ERCB2QhWRq\nQLPGywUgspdd36BOQ0Y10toesVnRcAw=\n=Cobl\n-----END PGP SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-01-17T20:55:08Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ismd/blackarch-docker/commit/baf9c29326f9cc2e34f732bb0dbfe345fba554fd",
+      "node_id": "C_kwDOQ3nGMdoAKGJhZjljMjkzMjZmOWNjMmUzNGY3MzJiYjBkYmZlMzQ1ZmJhNTU0ZmQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/ismd/blackarch-docker/commit/85a9115c72735598a42fdcf3403429450036139d",
+          "sha": "85a9115c72735598a42fdcf3403429450036139d",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/85a9115c72735598a42fdcf3403429450036139d"
+        }
+      ],
+      "sha": "baf9c29326f9cc2e34f732bb0dbfe345fba554fd",
+      "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/baf9c29326f9cc2e34f732bb0dbfe345fba554fd"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ismd/blackarch-docker/commits/85a9115c72735598a42fdcf3403429450036139d/comments",
+      "commit": {
+        "author": {
+          "date": "2026-01-17T18:15:31Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-01-17T18:15:31Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "message": "feat(docker): configure zsh to use standard word boundaries\n\n- Set WORDCHARS to empty string for conventional word navigation\n- Enables ctrl+left/right to stop at slashes, dots, and other delimiters",
+        "tree": {
+          "sha": "8f3d3490f4530084d8ea17650ac359e162f5d5f5",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/git/trees/8f3d3490f4530084d8ea17650ac359e162f5d5f5"
+        },
+        "url": "https://api.github.com/repos/ismd/blackarch-docker/git/commits/85a9115c72735598a42fdcf3403429450036139d",
+        "verification": {
+          "payload": "tree 8f3d3490f4530084d8ea17650ac359e162f5d5f5\nparent 01ac30d332a94e69df6a5883a1b1ed78d0dee6e1\nauthor Vladimir Kosteley <github@ismd.dev> 1768673731 +0100\ncommitter Vladimir Kosteley <github@ismd.dev> 1768673731 +0100\n\nfeat(docker): configure zsh to use standard word boundaries\n\n- Set WORDCHARS to empty string for conventional word navigation\n- Enables ctrl+left/right to stop at slashes, dots, and other delimiters\n",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\niHUEABYKAB0WIQQhFVK2F0bdX2Ke3HNh3v1UNMgPDwUCaWvRywAKCRBh3v1UNMgP\nDzi3AQC2HSUm+y/Eu9C9A8JOI+BtcAEB/prQRRLdyUHpoyKxwwEAz9ObTVBFvcvP\n8TeUd2KpxXPQcXY35cnUPp8a5UeRsws=\n=Gw8a\n-----END PGP SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-01-17T18:15:43Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ismd/blackarch-docker/commit/85a9115c72735598a42fdcf3403429450036139d",
+      "node_id": "C_kwDOQ3nGMdoAKDg1YTkxMTVjNzI3MzU1OThhNDJmZGNmMzQwMzQyOTQ1MDAzNjEzOWQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/ismd/blackarch-docker/commit/01ac30d332a94e69df6a5883a1b1ed78d0dee6e1",
+          "sha": "01ac30d332a94e69df6a5883a1b1ed78d0dee6e1",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/01ac30d332a94e69df6a5883a1b1ed78d0dee6e1"
+        }
+      ],
+      "sha": "85a9115c72735598a42fdcf3403429450036139d",
+      "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/85a9115c72735598a42fdcf3403429450036139d"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ismd/blackarch-docker/commits/01ac30d332a94e69df6a5883a1b1ed78d0dee6e1/comments",
+      "commit": {
+        "author": {
+          "date": "2026-01-11T18:40:18Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-01-11T18:40:18Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "message": "feat(docker): add stegseek and reorganize stego tools\n\n- Add stegseek tool for steganography analysis\n- Alphabetize exiftool placement in forensics section",
+        "tree": {
+          "sha": "f0e188e1f8d45937de69a7b5504a3cda7779a7d2",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/git/trees/f0e188e1f8d45937de69a7b5504a3cda7779a7d2"
+        },
+        "url": "https://api.github.com/repos/ismd/blackarch-docker/git/commits/01ac30d332a94e69df6a5883a1b1ed78d0dee6e1",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ismd/blackarch-docker/commit/01ac30d332a94e69df6a5883a1b1ed78d0dee6e1",
+      "node_id": "C_kwDOQ3nGMdoAKDAxYWMzMGQzMzJhOTRlNjlkZjZhNTg4M2ExYjFlZDc4ZDBkZWU2ZTE",
+      "parents": [
+        {
+          "html_url": "https://github.com/ismd/blackarch-docker/commit/bf3d61f5f88c16a427bcb723a6fcd08f05769041",
+          "sha": "bf3d61f5f88c16a427bcb723a6fcd08f05769041",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/bf3d61f5f88c16a427bcb723a6fcd08f05769041"
+        }
+      ],
+      "sha": "01ac30d332a94e69df6a5883a1b1ed78d0dee6e1",
+      "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/01ac30d332a94e69df6a5883a1b1ed78d0dee6e1"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ismd/blackarch-docker/commits/bf3d61f5f88c16a427bcb723a6fcd08f05769041/comments",
+      "commit": {
+        "author": {
+          "date": "2026-01-11T18:39:55Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-01-11T18:39:55Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "message": "fix: add vendor_perl to PATH in zsh configuration\n\n- Add /usr/bin/vendor_perl to PATH for Perl-based tools installed via yay\n- Add missing newline at end of Dockerfile",
+        "tree": {
+          "sha": "754413d91e52137b287a6d592303517441fb07a5",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/git/trees/754413d91e52137b287a6d592303517441fb07a5"
+        },
+        "url": "https://api.github.com/repos/ismd/blackarch-docker/git/commits/bf3d61f5f88c16a427bcb723a6fcd08f05769041",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ismd/blackarch-docker/commit/bf3d61f5f88c16a427bcb723a6fcd08f05769041",
+      "node_id": "C_kwDOQ3nGMdoAKGJmM2Q2MWY1Zjg4YzE2YTQyN2JjYjcyM2E2ZmNkMDhmMDU3NjkwNDE",
+      "parents": [
+        {
+          "html_url": "https://github.com/ismd/blackarch-docker/commit/626a6d90d06bd0f060fc27e3f505aaaed1942b9a",
+          "sha": "626a6d90d06bd0f060fc27e3f505aaaed1942b9a",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/626a6d90d06bd0f060fc27e3f505aaaed1942b9a"
+        }
+      ],
+      "sha": "bf3d61f5f88c16a427bcb723a6fcd08f05769041",
+      "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/bf3d61f5f88c16a427bcb723a6fcd08f05769041"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ismd/blackarch-docker/commits/626a6d90d06bd0f060fc27e3f505aaaed1942b9a/comments",
+      "commit": {
+        "author": {
+          "date": "2026-01-11T12:07:04Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-01-11T12:07:04Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "message": "docs: update container name in GUI mode example\n\n- Change container name from 'blackarch' to 'ismd-blackarch' for clarity",
+        "tree": {
+          "sha": "74ce838e795a671d733ddd1895c8a178435367e9",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/git/trees/74ce838e795a671d733ddd1895c8a178435367e9"
+        },
+        "url": "https://api.github.com/repos/ismd/blackarch-docker/git/commits/626a6d90d06bd0f060fc27e3f505aaaed1942b9a",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ismd/blackarch-docker/commit/626a6d90d06bd0f060fc27e3f505aaaed1942b9a",
+      "node_id": "C_kwDOQ3nGMdoAKDYyNmE2ZDkwZDA2YmQwZjA2MGZjMjdlM2Y1MDVhYWFlZDE5NDJiOWE",
+      "parents": [
+        {
+          "html_url": "https://github.com/ismd/blackarch-docker/commit/d392e477129f7ac7493cada85bd3c5baf3a15805",
+          "sha": "d392e477129f7ac7493cada85bd3c5baf3a15805",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/d392e477129f7ac7493cada85bd3c5baf3a15805"
+        }
+      ],
+      "sha": "626a6d90d06bd0f060fc27e3f505aaaed1942b9a",
+      "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/626a6d90d06bd0f060fc27e3f505aaaed1942b9a"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ismd/blackarch-docker/commits/d392e477129f7ac7493cada85bd3c5baf3a15805/comments",
+      "commit": {
+        "author": {
+          "date": "2026-01-11T12:06:38Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-01-11T12:06:38Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "message": "docs: fix GUI mode docker command formatting\n\n- Combine multi-line docker run command into single line for easier copying",
+        "tree": {
+          "sha": "25b5a3e5381948be6257d282fb4b9c803704d49e",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/git/trees/25b5a3e5381948be6257d282fb4b9c803704d49e"
+        },
+        "url": "https://api.github.com/repos/ismd/blackarch-docker/git/commits/d392e477129f7ac7493cada85bd3c5baf3a15805",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ismd/blackarch-docker/commit/d392e477129f7ac7493cada85bd3c5baf3a15805",
+      "node_id": "C_kwDOQ3nGMdoAKGQzOTJlNDc3MTI5ZjdhYzc0OTNjYWRhODViZDNjNWJhZjNhMTU4MDU",
+      "parents": [
+        {
+          "html_url": "https://github.com/ismd/blackarch-docker/commit/a4aed989fef5094e8be8d68ccef15b4a4c3be4c6",
+          "sha": "a4aed989fef5094e8be8d68ccef15b4a4c3be4c6",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/a4aed989fef5094e8be8d68ccef15b4a4c3be4c6"
+        }
+      ],
+      "sha": "d392e477129f7ac7493cada85bd3c5baf3a15805",
+      "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/d392e477129f7ac7493cada85bd3c5baf3a15805"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ismd/blackarch-docker/commits/a4aed989fef5094e8be8d68ccef15b4a4c3be4c6/comments",
+      "commit": {
+        "author": {
+          "date": "2026-01-11T11:55:09Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-01-11T11:55:09Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "message": "feat(docker): add burpsuite to web security tools\n\n- Add burpsuite package to Web tools section\n- Alphabetize web tools list for consistency",
+        "tree": {
+          "sha": "c435bc24f10e845efa85d7875c82417054eec3b2",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/git/trees/c435bc24f10e845efa85d7875c82417054eec3b2"
+        },
+        "url": "https://api.github.com/repos/ismd/blackarch-docker/git/commits/a4aed989fef5094e8be8d68ccef15b4a4c3be4c6",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ismd/blackarch-docker/commit/a4aed989fef5094e8be8d68ccef15b4a4c3be4c6",
+      "node_id": "C_kwDOQ3nGMdoAKGE0YWVkOTg5ZmVmNTA5NGU4YmU4ZDY4Y2NlZjE1YjRhNGMzYmU0YzY",
+      "parents": [
+        {
+          "html_url": "https://github.com/ismd/blackarch-docker/commit/4cd98ab1b4886ec2701fbb3bdcedf9e2f6d521cc",
+          "sha": "4cd98ab1b4886ec2701fbb3bdcedf9e2f6d521cc",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/4cd98ab1b4886ec2701fbb3bdcedf9e2f6d521cc"
+        }
+      ],
+      "sha": "a4aed989fef5094e8be8d68ccef15b4a4c3be4c6",
+      "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/a4aed989fef5094e8be8d68ccef15b4a4c3be4c6"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ismd/blackarch-docker/commits/4cd98ab1b4886ec2701fbb3bdcedf9e2f6d521cc/comments",
+      "commit": {
+        "author": {
+          "date": "2026-01-11T11:44:36Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-01-11T11:44:36Z",
+          "email": "github@ismd.dev",
+          "name": "Vladimir Kosteley"
+        },
+        "message": "Initial commit",
+        "tree": {
+          "sha": "304bfa38edfa87f4929527013ca5b6e43f1c80ef",
+          "url": "https://api.github.com/repos/ismd/blackarch-docker/git/trees/304bfa38edfa87f4929527013ca5b6e43f1c80ef"
+        },
+        "url": "https://api.github.com/repos/ismd/blackarch-docker/git/commits/4cd98ab1b4886ec2701fbb3bdcedf9e2f6d521cc",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/765959?v=4",
+        "events_url": "https://api.github.com/users/ismd/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ismd/followers",
+        "following_url": "https://api.github.com/users/ismd/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ismd/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ismd",
+        "id": 765959,
+        "login": "ismd",
+        "node_id": "MDQ6VXNlcjc2NTk1OQ==",
+        "organizations_url": "https://api.github.com/users/ismd/orgs",
+        "received_events_url": "https://api.github.com/users/ismd/received_events",
+        "repos_url": "https://api.github.com/users/ismd/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ismd/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ismd/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ismd",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ismd/blackarch-docker/commit/4cd98ab1b4886ec2701fbb3bdcedf9e2f6d521cc",
+      "node_id": "C_kwDOQ3nGMdoAKDRjZDk4YWIxYjQ4ODZlYzI3MDFmYmIzYmRjZWRmOWUyZjZkNTIxY2M",
+      "parents": [],
+      "sha": "4cd98ab1b4886ec2701fbb3bdcedf9e2f6d521cc",
+      "url": "https://api.github.com/repos/ismd/blackarch-docker/commits/4cd98ab1b4886ec2701fbb3bdcedf9e2f6d521cc"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

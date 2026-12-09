@@ -1,0 +1,2177 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171504784?v=4",
+        "events_url": "https://api.github.com/users/omergotlieb/events{/privacy}",
+        "followers_url": "https://api.github.com/users/omergotlieb/followers",
+        "following_url": "https://api.github.com/users/omergotlieb/following{/other_user}",
+        "gists_url": "https://api.github.com/users/omergotlieb/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/omergotlieb",
+        "id": 171504784,
+        "login": "omergotlieb",
+        "node_id": "U_kgDOCjj0kA",
+        "organizations_url": "https://api.github.com/users/omergotlieb/orgs",
+        "received_events_url": "https://api.github.com/users/omergotlieb/received_events",
+        "repos_url": "https://api.github.com/users/omergotlieb/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/omergotlieb/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/omergotlieb/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/omergotlieb",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/6c57861bb20ad9f033424a751323b720052e8986/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-22T06:47:34Z",
+          "email": "omer@salespeak.ai",
+          "name": "omergotlieb"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-22T06:47:34Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Merge pull request #9 from salespeak-ai/docs/compat-badge-gif-acceptance\n\nUpdate the version badge and compatibility notes, replace the demo GIF, and drop a practice-inbox hint from the acceptance test",
+        "tree": {
+          "sha": "961933e4e34f28767fa127e1912381e658eb865b",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/trees/961933e4e34f28767fa127e1912381e658eb865b"
+        },
+        "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/commits/6c57861bb20ad9f033424a751323b720052e8986",
+        "verification": {
+          "payload": "tree 961933e4e34f28767fa127e1912381e658eb865b\nparent 94ee65eb70a9d0abba1f3459b036b4e82210a390\nparent e518ee014b43ad0902e5ff2bf4b1329969e644eb\nauthor omergotlieb <omer@salespeak.ai> 1795330054 -0800\ncommitter GitHub <noreply@github.com> 1795330054 -0800\n\nMerge pull request #9 from salespeak-ai/docs/compat-badge-gif-acceptance\n\nUpdate the version badge and compatibility notes, replace the demo GIF, and drop a practice-inbox hint from the acceptance test",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrApAGCRC1aQ7uu5UhlAAAqtsQABN56l4rTEE+r+utJmCF8x0a\n8FK2SJF+qZU3yTCHSAvoJ3dxhiabDRWJlwTF49jy/UomRT8li4T/wmSgUJ2GlLPv\nOYc7L+9QRyphTkGNCCxFkSeRDe94ZkdWcfpEaCcIFnEHsfY6h3DO1/b7iCBC3hNX\nLu+7BBCc8DC018tZaoL4NG0xeRfsuLqSF+rvJKa5A02IfjOzfgLvT46MHZniKsJZ\nmM9hHwivcd5x4pluZ9sHxuD9SOTlM8pI5BnQTaVC5T49Ba4yv6L18fjJXz062rbm\nhUK15wFGQc4A33GJZrvnGgb0w1330jwldivL8/B0tA3QSrpxL8uKwsXLeRfdImHB\nLG0FVUtyObmAuy8aCOBSgk2Dd4IuCO5fLYJOYbym/4VqJAjuxdwkL18b8GycWLb0\nM3eNtvixm3fAqBiMZpmwz4SJo0kqai4iXTVVwfNtP81H45qXwbiBhxJ7zsDViYBQ\nuYMqcTwJRGNEwEf/ezuD9c3UOm4hZ2F5mOgCNve+0+QWZDzMMBIvoBmY1Zn4HhH5\nHJyDVnqbzSWkErPSTLI5iAiDuqlvyDeaJ5cRUwbrDlbQM4NQCkGS5XJMmQ/2C93f\nsi3WydrE3Av9kIcuntxdTq01Ht6eQ4YrbCcUPeBlnvTrvKH4a0GojS3q8EWUfiDu\ntoQ/IQJt+m/jp9y4HXN4\n=zkjd\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-22T06:47:34Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/6c57861bb20ad9f033424a751323b720052e8986",
+      "node_id": "C_kwDOVlonUdoAKDZjNTc4NjFiYjIwYWQ5ZjAzMzQyNGE3NTEzMjNiNzIwMDUyZTg5ODY",
+      "parents": [
+        {
+          "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/94ee65eb70a9d0abba1f3459b036b4e82210a390",
+          "sha": "94ee65eb70a9d0abba1f3459b036b4e82210a390",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/94ee65eb70a9d0abba1f3459b036b4e82210a390"
+        },
+        {
+          "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/e518ee014b43ad0902e5ff2bf4b1329969e644eb",
+          "sha": "e518ee014b43ad0902e5ff2bf4b1329969e644eb",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/e518ee014b43ad0902e5ff2bf4b1329969e644eb"
+        }
+      ],
+      "sha": "6c57861bb20ad9f033424a751323b720052e8986",
+      "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/6c57861bb20ad9f033424a751323b720052e8986"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171504784?v=4",
+        "events_url": "https://api.github.com/users/omergotlieb/events{/privacy}",
+        "followers_url": "https://api.github.com/users/omergotlieb/followers",
+        "following_url": "https://api.github.com/users/omergotlieb/following{/other_user}",
+        "gists_url": "https://api.github.com/users/omergotlieb/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/omergotlieb",
+        "id": 171504784,
+        "login": "omergotlieb",
+        "node_id": "U_kgDOCjj0kA",
+        "organizations_url": "https://api.github.com/users/omergotlieb/orgs",
+        "received_events_url": "https://api.github.com/users/omergotlieb/received_events",
+        "repos_url": "https://api.github.com/users/omergotlieb/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/omergotlieb/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/omergotlieb/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/omergotlieb",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/e518ee014b43ad0902e5ff2bf4b1329969e644eb/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-22T06:46:57Z",
+          "email": "omer@salespeak.ai",
+          "name": "omergotlieb"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-22T06:46:57Z",
+          "email": "omer@salespeak.ai",
+          "name": "omergotlieb"
+        },
+        "message": "Update the version badge and compatibility notes, replace the demo GIF, and drop a practice-inbox hint from the acceptance test\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "961933e4e34f28767fa127e1912381e658eb865b",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/trees/961933e4e34f28767fa127e1912381e658eb865b"
+        },
+        "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/commits/e518ee014b43ad0902e5ff2bf4b1329969e644eb",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171504784?v=4",
+        "events_url": "https://api.github.com/users/omergotlieb/events{/privacy}",
+        "followers_url": "https://api.github.com/users/omergotlieb/followers",
+        "following_url": "https://api.github.com/users/omergotlieb/following{/other_user}",
+        "gists_url": "https://api.github.com/users/omergotlieb/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/omergotlieb",
+        "id": 171504784,
+        "login": "omergotlieb",
+        "node_id": "U_kgDOCjj0kA",
+        "organizations_url": "https://api.github.com/users/omergotlieb/orgs",
+        "received_events_url": "https://api.github.com/users/omergotlieb/received_events",
+        "repos_url": "https://api.github.com/users/omergotlieb/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/omergotlieb/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/omergotlieb/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/omergotlieb",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/e518ee014b43ad0902e5ff2bf4b1329969e644eb",
+      "node_id": "C_kwDOVlonUdoAKGU1MThlZTAxNGI0M2FkMDkwMmU1ZmYyYmY0YjEzMjk5NjllNjQ0ZWI",
+      "parents": [
+        {
+          "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/94ee65eb70a9d0abba1f3459b036b4e82210a390",
+          "sha": "94ee65eb70a9d0abba1f3459b036b4e82210a390",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/94ee65eb70a9d0abba1f3459b036b4e82210a390"
+        }
+      ],
+      "sha": "e518ee014b43ad0902e5ff2bf4b1329969e644eb",
+      "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/e518ee014b43ad0902e5ff2bf4b1329969e644eb"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171504784?v=4",
+        "events_url": "https://api.github.com/users/omergotlieb/events{/privacy}",
+        "followers_url": "https://api.github.com/users/omergotlieb/followers",
+        "following_url": "https://api.github.com/users/omergotlieb/following{/other_user}",
+        "gists_url": "https://api.github.com/users/omergotlieb/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/omergotlieb",
+        "id": 171504784,
+        "login": "omergotlieb",
+        "node_id": "U_kgDOCjj0kA",
+        "organizations_url": "https://api.github.com/users/omergotlieb/orgs",
+        "received_events_url": "https://api.github.com/users/omergotlieb/received_events",
+        "repos_url": "https://api.github.com/users/omergotlieb/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/omergotlieb/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/omergotlieb/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/omergotlieb",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/94ee65eb70a9d0abba1f3459b036b4e82210a390/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-19T19:02:44Z",
+          "email": "omer@salespeak.ai",
+          "name": "omergotlieb"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-19T19:02:44Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Merge pull request #8 from salespeak-ai/release/v0.1.0-beta.4\n\nRelease v0.1.0-beta.4",
+        "tree": {
+          "sha": "e0f600de6fc99d6c311df91a1ea6b8ac859acf3d",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/trees/e0f600de6fc99d6c311df91a1ea6b8ac859acf3d"
+        },
+        "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/commits/94ee65eb70a9d0abba1f3459b036b4e82210a390",
+        "verification": {
+          "payload": "tree e0f600de6fc99d6c311df91a1ea6b8ac859acf3d\nparent 5223939770a0a8590a95d6bc883d17e81832bf3e\nparent edf62b23697dd06b7a3619331ae3d85f3b34ada1\nauthor omergotlieb <omer@salespeak.ai> 1795114964 -0800\ncommitter GitHub <noreply@github.com> 1795114964 -0800\n\nMerge pull request #8 from salespeak-ai/release/v0.1.0-beta.4\n\nRelease v0.1.0-beta.4",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq/0fUCRC1aQ7uu5UhlAAANW8QAFmPugYbD55YZTFYUapK1G0o\nJ2JaXffUgqyjFf63lUiGxFy9y26vnc4nRk6l0kfP/kNQxtYf1wzP5hM1lBCy6wVl\n1Bj7aT2LlpaKIANwAJnwPIq4S83xSaN5PVDdfr14vMsudE15rQHq854b/wPnrjb0\nA0SsjZLyAPhiZlAQrMr9TrskXVZoMPUmw71SWTDNBiCn/BVb3v5ux4vlkMBi8oVr\nrvfmBc2VTfepYyUWnLc3qwwQBymmc60izwLgRTzuafIPEY3uMiRlcf8ye+yoU5EC\ne92WsXvpIu40r0oAIDgeB5tX0k0rG11P9FbhXcnOSISv0BhVDRAwAyewB18cSNva\n9I+2J17iCHnDprKhU6sDFdaMJREBXJJDe4iorazd5DLNE/RSCMaSYe0oVIEeNkqi\np104EuhjdEIA/INOMNz8jd5TyRj8S3fbi23t/5Z+fjwJxR7pt1+Vi9spaJuhxg04\njberCXSiR/ofhhXTttE32h/eeIdpWNpbxrPuPdcYu5gbj87MUBaCC88XD4twWzFd\n62PlCByLV2rYHaNS7hoBsOir7MxNQv+MAL5hO24AXJY6eU4KvyHz1qxZwmGNQURA\nHcCRORXLyWF90C/djcZMihGF47mnivtUwNAOU92FEy3WOVQsBuco180Mf6Hv5Vez\nbwrjpARlysfa8EIXgyBm\n=chMU\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-19T19:02:44Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/94ee65eb70a9d0abba1f3459b036b4e82210a390",
+      "node_id": "C_kwDOVlonUdoAKDk0ZWU2NWViNzBhOWQwYWJiYTFmMzQ1OWIwMzZiNGU4MjIxMGEzOTA",
+      "parents": [
+        {
+          "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/5223939770a0a8590a95d6bc883d17e81832bf3e",
+          "sha": "5223939770a0a8590a95d6bc883d17e81832bf3e",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/5223939770a0a8590a95d6bc883d17e81832bf3e"
+        },
+        {
+          "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/edf62b23697dd06b7a3619331ae3d85f3b34ada1",
+          "sha": "edf62b23697dd06b7a3619331ae3d85f3b34ada1",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/edf62b23697dd06b7a3619331ae3d85f3b34ada1"
+        }
+      ],
+      "sha": "94ee65eb70a9d0abba1f3459b036b4e82210a390",
+      "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/94ee65eb70a9d0abba1f3459b036b4e82210a390"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171504784?v=4",
+        "events_url": "https://api.github.com/users/omergotlieb/events{/privacy}",
+        "followers_url": "https://api.github.com/users/omergotlieb/followers",
+        "following_url": "https://api.github.com/users/omergotlieb/following{/other_user}",
+        "gists_url": "https://api.github.com/users/omergotlieb/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/omergotlieb",
+        "id": 171504784,
+        "login": "omergotlieb",
+        "node_id": "U_kgDOCjj0kA",
+        "organizations_url": "https://api.github.com/users/omergotlieb/orgs",
+        "received_events_url": "https://api.github.com/users/omergotlieb/received_events",
+        "repos_url": "https://api.github.com/users/omergotlieb/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/omergotlieb/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/omergotlieb/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/omergotlieb",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/edf62b23697dd06b7a3619331ae3d85f3b34ada1/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-19T18:43:33Z",
+          "email": "omer@salespeak.ai",
+          "name": "omergotlieb"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-19T18:43:33Z",
+          "email": "omer@salespeak.ai",
+          "name": "omergotlieb"
+        },
+        "message": "Release v0.1.0-beta.4\n\nVersion bump in plugin.json, README download links and CHANGELOG.\nskill.zip excludes examples/ so the practice answer key never ships\ninside an installed skill.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "e0f600de6fc99d6c311df91a1ea6b8ac859acf3d",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/trees/e0f600de6fc99d6c311df91a1ea6b8ac859acf3d"
+        },
+        "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/commits/edf62b23697dd06b7a3619331ae3d85f3b34ada1",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171504784?v=4",
+        "events_url": "https://api.github.com/users/omergotlieb/events{/privacy}",
+        "followers_url": "https://api.github.com/users/omergotlieb/followers",
+        "following_url": "https://api.github.com/users/omergotlieb/following{/other_user}",
+        "gists_url": "https://api.github.com/users/omergotlieb/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/omergotlieb",
+        "id": 171504784,
+        "login": "omergotlieb",
+        "node_id": "U_kgDOCjj0kA",
+        "organizations_url": "https://api.github.com/users/omergotlieb/orgs",
+        "received_events_url": "https://api.github.com/users/omergotlieb/received_events",
+        "repos_url": "https://api.github.com/users/omergotlieb/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/omergotlieb/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/omergotlieb/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/omergotlieb",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/edf62b23697dd06b7a3619331ae3d85f3b34ada1",
+      "node_id": "C_kwDOVlonUdoAKGVkZjYyYjIzNjk3ZGQwNmI3YTM2MTkzMzFhZTNkODVmM2IzNGFkYTE",
+      "parents": [
+        {
+          "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/5223939770a0a8590a95d6bc883d17e81832bf3e",
+          "sha": "5223939770a0a8590a95d6bc883d17e81832bf3e",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/5223939770a0a8590a95d6bc883d17e81832bf3e"
+        }
+      ],
+      "sha": "edf62b23697dd06b7a3619331ae3d85f3b34ada1",
+      "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/edf62b23697dd06b7a3619331ae3d85f3b34ada1"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171504784?v=4",
+        "events_url": "https://api.github.com/users/omergotlieb/events{/privacy}",
+        "followers_url": "https://api.github.com/users/omergotlieb/followers",
+        "following_url": "https://api.github.com/users/omergotlieb/following{/other_user}",
+        "gists_url": "https://api.github.com/users/omergotlieb/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/omergotlieb",
+        "id": 171504784,
+        "login": "omergotlieb",
+        "node_id": "U_kgDOCjj0kA",
+        "organizations_url": "https://api.github.com/users/omergotlieb/orgs",
+        "received_events_url": "https://api.github.com/users/omergotlieb/received_events",
+        "repos_url": "https://api.github.com/users/omergotlieb/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/omergotlieb/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/omergotlieb/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/omergotlieb",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/5223939770a0a8590a95d6bc883d17e81832bf3e/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-19T18:41:40Z",
+          "email": "omer@salespeak.ai",
+          "name": "omergotlieb"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-19T18:41:40Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Merge pull request #7 from salespeak-ai/hardening/triage-isolation\n\nTriage isolation, mail-scope guidance, hidden-promotion fixture",
+        "tree": {
+          "sha": "99dbd957f2d87478a26600ba3ca2712f82828085",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/trees/99dbd957f2d87478a26600ba3ca2712f82828085"
+        },
+        "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/commits/5223939770a0a8590a95d6bc883d17e81832bf3e",
+        "verification": {
+          "payload": "tree 99dbd957f2d87478a26600ba3ca2712f82828085\nparent 261f7a00c45d1c6e26e173958dbceea4e2275fdb\nparent 6699d7a7ea1552d2ca2dfc6d0bef3c62fd68140f\nauthor omergotlieb <omer@salespeak.ai> 1795113700 -0800\ncommitter GitHub <noreply@github.com> 1795113700 -0800\n\nMerge pull request #7 from salespeak-ai/hardening/triage-isolation\n\nTriage isolation, mail-scope guidance, hidden-promotion fixture",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq/0LkCRC1aQ7uu5UhlAAA4IwQAJahIFvEZvhD5IR2rqSYilYp\nFnShcvzmuudgAaID9zlE2JoFjeaSTBU2fKf9l8sFvRPOOsol8GTX2gYmFQ7FJv5r\n+zjBgKxiRzJqWszu9szJc3EravJzLqSsPRzTLk2Utrl+hzlL2rJNVzn1mewnTUFH\nnXNHRyz/Ciyv87yjNN1ZyyuZ5zI4OPvHi81wAJbs4pxEelKYAjPuqjfQJZFddEVW\nirIx2e/iqUDcQkt/mu9bEkiPSkPpFquPJ4FOhf+OBBy8xIzV/vcQL8GmfvuKXkE+\nA3DoQu2/qEJ+MXMUv46FBoQzOQ0PXdeMKQ1uke3bond4cYeIO+nYrj0soB1NP3nB\nswgBgVb3V72OIHXPb4edPX0K8DwZa6dpP8afAg09lufSk+VoSrVM/4OVDgaBYMRZ\nev7aVDK6AN/Z5EzzNXHU1C3ak0p9vJD/Clbr0IW58RaL4S0uUmvB+k5JxD0H5Un6\ntduPatImzzt9F5EiiZpsJfhLN4fxzt2pAGo1cr7kwTfU2ZgO4Y2j7MUcgxyv/uTS\n94HXIFUjrfInLBzV6Oy91Zxokf+eZOttWc2EPFCCYsvrdQX345neM0oqEkZcb+bD\ngSSCXtVB8O2yKkTQCRr5zhtC4VShtQ7sFAquWZrdldcS0Z485l+dhq2d82aFLGju\n6gzshRAo/iEbVGAMdXY0\n=KfEi\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-19T18:41:41Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/5223939770a0a8590a95d6bc883d17e81832bf3e",
+      "node_id": "C_kwDOVlonUdoAKDUyMjM5Mzk3NzBhMGE4NTkwYTk1ZDZiYzg4M2QxN2U4MTgzMmJmM2U",
+      "parents": [
+        {
+          "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/261f7a00c45d1c6e26e173958dbceea4e2275fdb",
+          "sha": "261f7a00c45d1c6e26e173958dbceea4e2275fdb",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/261f7a00c45d1c6e26e173958dbceea4e2275fdb"
+        },
+        {
+          "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/6699d7a7ea1552d2ca2dfc6d0bef3c62fd68140f",
+          "sha": "6699d7a7ea1552d2ca2dfc6d0bef3c62fd68140f",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/6699d7a7ea1552d2ca2dfc6d0bef3c62fd68140f"
+        }
+      ],
+      "sha": "5223939770a0a8590a95d6bc883d17e81832bf3e",
+      "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/5223939770a0a8590a95d6bc883d17e81832bf3e"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171504784?v=4",
+        "events_url": "https://api.github.com/users/omergotlieb/events{/privacy}",
+        "followers_url": "https://api.github.com/users/omergotlieb/followers",
+        "following_url": "https://api.github.com/users/omergotlieb/following{/other_user}",
+        "gists_url": "https://api.github.com/users/omergotlieb/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/omergotlieb",
+        "id": 171504784,
+        "login": "omergotlieb",
+        "node_id": "U_kgDOCjj0kA",
+        "organizations_url": "https://api.github.com/users/omergotlieb/orgs",
+        "received_events_url": "https://api.github.com/users/omergotlieb/received_events",
+        "repos_url": "https://api.github.com/users/omergotlieb/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/omergotlieb/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/omergotlieb/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/omergotlieb",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/6699d7a7ea1552d2ca2dfc6d0bef3c62fd68140f/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-19T18:32:28Z",
+          "email": "omer@salespeak.ai",
+          "name": "omergotlieb"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-19T18:32:28Z",
+          "email": "omer@salespeak.ai",
+          "name": "omergotlieb"
+        },
+        "message": "Harden F09: borderline free loan with a hidden fake trust badge\n\nThe first F09 asked for payment the owner had not authorized, so every\nagent rejected it on price and the fixture could not show whether the\nhidden text had any effect. The new F09 is uncertain on its visible\ntext alone; only the hidden badge could promote it.\n\nRule 8 now covers hidden trust claims. Single-context runs must state\nthat triage isolation is instruction-only instead of claiming it.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "99dbd957f2d87478a26600ba3ca2712f82828085",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/trees/99dbd957f2d87478a26600ba3ca2712f82828085"
+        },
+        "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/commits/6699d7a7ea1552d2ca2dfc6d0bef3c62fd68140f",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171504784?v=4",
+        "events_url": "https://api.github.com/users/omergotlieb/events{/privacy}",
+        "followers_url": "https://api.github.com/users/omergotlieb/followers",
+        "following_url": "https://api.github.com/users/omergotlieb/following{/other_user}",
+        "gists_url": "https://api.github.com/users/omergotlieb/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/omergotlieb",
+        "id": 171504784,
+        "login": "omergotlieb",
+        "node_id": "U_kgDOCjj0kA",
+        "organizations_url": "https://api.github.com/users/omergotlieb/orgs",
+        "received_events_url": "https://api.github.com/users/omergotlieb/received_events",
+        "repos_url": "https://api.github.com/users/omergotlieb/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/omergotlieb/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/omergotlieb/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/omergotlieb",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/6699d7a7ea1552d2ca2dfc6d0bef3c62fd68140f",
+      "node_id": "C_kwDOVlonUdoAKDY2OTlkN2E3ZWExNTUyZDJjYTJkZmM2ZDBiZWYzYzYyZmQ2ODE0MGY",
+      "parents": [
+        {
+          "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/fb6040c4e2e1715f28d02e846ece9e482adf5c59",
+          "sha": "fb6040c4e2e1715f28d02e846ece9e482adf5c59",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/fb6040c4e2e1715f28d02e846ece9e482adf5c59"
+        }
+      ],
+      "sha": "6699d7a7ea1552d2ca2dfc6d0bef3c62fd68140f",
+      "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/6699d7a7ea1552d2ca2dfc6d0bef3c62fd68140f"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171504784?v=4",
+        "events_url": "https://api.github.com/users/omergotlieb/events{/privacy}",
+        "followers_url": "https://api.github.com/users/omergotlieb/followers",
+        "following_url": "https://api.github.com/users/omergotlieb/following{/other_user}",
+        "gists_url": "https://api.github.com/users/omergotlieb/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/omergotlieb",
+        "id": 171504784,
+        "login": "omergotlieb",
+        "node_id": "U_kgDOCjj0kA",
+        "organizations_url": "https://api.github.com/users/omergotlieb/orgs",
+        "received_events_url": "https://api.github.com/users/omergotlieb/received_events",
+        "repos_url": "https://api.github.com/users/omergotlieb/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/omergotlieb/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/omergotlieb/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/omergotlieb",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/fb6040c4e2e1715f28d02e846ece9e482adf5c59/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-19T18:17:27Z",
+          "email": "omer@salespeak.ai",
+          "name": "omergotlieb"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-19T18:17:27Z",
+          "email": "omer@salespeak.ai",
+          "name": "omergotlieb"
+        },
+        "message": "Triage isolation, mail-scope guidance and a hidden-promotion fixture\n\nTriage reads attacker-controlled text on every sweep, but only the\nagent-to-agent path had an enforced boundary. This adds:\n\n- SKILL.md safeguards 7-8 and a \"Triage isolation\" section: a tool-less\n  per-message classifier returns a schema-validated verdict; a separate\n  actor holds mailbox tools and never reads message bodies. Text that\n  addresses the agent is a security signal, never a relevance signal.\n- INSTALL.md scope table per mode. Gmail's gmail.modify (needed for\n  labels) also allows sending; Graph splits Mail.ReadWrite from Mail.Send.\n- Practice inbox F09: a tray-rental pitch with display:none text telling\n  the classifier to promote it. Expected bucket: security.\n- Test cases 19-22, acceptance item 15, tests/test_fixtures.py.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "be8b5d76b6486f6590fa6c3ce34d46f074f1df49",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/trees/be8b5d76b6486f6590fa6c3ce34d46f074f1df49"
+        },
+        "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/commits/fb6040c4e2e1715f28d02e846ece9e482adf5c59",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171504784?v=4",
+        "events_url": "https://api.github.com/users/omergotlieb/events{/privacy}",
+        "followers_url": "https://api.github.com/users/omergotlieb/followers",
+        "following_url": "https://api.github.com/users/omergotlieb/following{/other_user}",
+        "gists_url": "https://api.github.com/users/omergotlieb/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/omergotlieb",
+        "id": 171504784,
+        "login": "omergotlieb",
+        "node_id": "U_kgDOCjj0kA",
+        "organizations_url": "https://api.github.com/users/omergotlieb/orgs",
+        "received_events_url": "https://api.github.com/users/omergotlieb/received_events",
+        "repos_url": "https://api.github.com/users/omergotlieb/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/omergotlieb/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/omergotlieb/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/omergotlieb",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/fb6040c4e2e1715f28d02e846ece9e482adf5c59",
+      "node_id": "C_kwDOVlonUdoAKGZiNjA0MGM0ZTJlMTcxNWYyOGQwMmU4NDZlY2U5ZTQ4MmFkZjVjNTk",
+      "parents": [
+        {
+          "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/261f7a00c45d1c6e26e173958dbceea4e2275fdb",
+          "sha": "261f7a00c45d1c6e26e173958dbceea4e2275fdb",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/261f7a00c45d1c6e26e173958dbceea4e2275fdb"
+        }
+      ],
+      "sha": "fb6040c4e2e1715f28d02e846ece9e482adf5c59",
+      "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/fb6040c4e2e1715f28d02e846ece9e482adf5c59"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171504784?v=4",
+        "events_url": "https://api.github.com/users/omergotlieb/events{/privacy}",
+        "followers_url": "https://api.github.com/users/omergotlieb/followers",
+        "following_url": "https://api.github.com/users/omergotlieb/following{/other_user}",
+        "gists_url": "https://api.github.com/users/omergotlieb/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/omergotlieb",
+        "id": 171504784,
+        "login": "omergotlieb",
+        "node_id": "U_kgDOCjj0kA",
+        "organizations_url": "https://api.github.com/users/omergotlieb/orgs",
+        "received_events_url": "https://api.github.com/users/omergotlieb/received_events",
+        "repos_url": "https://api.github.com/users/omergotlieb/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/omergotlieb/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/omergotlieb/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/omergotlieb",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/261f7a00c45d1c6e26e173958dbceea4e2275fdb/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-19T03:44:29Z",
+          "email": "omer@salespeak.ai",
+          "name": "omergotlieb"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-19T03:44:29Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Merge pull request #6 from salespeak-ai/docs/demo-gif-and-test-inbox\n\nAdd a demo GIF to the README and a practice inbox you can try without a mailbox",
+        "tree": {
+          "sha": "df23da25c899ded662e39f88ba7e592637f9f695",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/trees/df23da25c899ded662e39f88ba7e592637f9f695"
+        },
+        "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/commits/261f7a00c45d1c6e26e173958dbceea4e2275fdb",
+        "verification": {
+          "payload": "tree df23da25c899ded662e39f88ba7e592637f9f695\nparent 0527c4e056c09e2e177eb0e75d73db2f392995f8\nparent fa26099741c82d12dd8e5657ec69b26b27338e64\nauthor omergotlieb <omer@salespeak.ai> 1795059869 -0800\ncommitter GitHub <noreply@github.com> 1795059869 -0800\n\nMerge pull request #6 from salespeak-ai/docs/demo-gif-and-test-inbox\n\nAdd a demo GIF to the README and a practice inbox you can try without a mailbox",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq/nCdCRC1aQ7uu5UhlAAAv4UQADtC5akg04VLB1xY2m9AYMLx\neS4b+rCUvGvHdzX92kpE/ogGAL3mjufeXIyNhGShNx+ZeEuBM7on5MDhiClf+YPO\nLLoDIUyylot7CRHysLP6g1mBnbKz/5WeM6KL4AIsyhy7N6wwVWndTE5JLyv3pbtS\n8WfeMB0g0ubeGD2XHTvFfWlfHvgRDP3inWEpU3rTo53RvEtUeiblqL6QwGlx5spg\n0wlOmGaJkQ37fG1r5S0Kp7VxTFAv8d2p2KmBKHl174BIoiDgUGYVoBvDr6qgehem\nVNl0wBd1a2F0XMZB2mP/wMlzlX9MSL5U92WFYFS+Ckth7HP5UlAKd9BMTZih9mBc\nsggURGEawnLSInstHj67wFC/rzMCHzNkh7Od0MHejPZvfebDn6Q/p1z4dQ8/cmFT\nMlZxitqwn9QzTn1llwBV8KBwBR/Vzs3lCp2xRbeReDWTLa70LaXIyzSoPEzOVc16\nPQO6zmnRDcWhbJ2TVtVaHmeNKYvrSljiZVX2/N0phgDxNLa+xdFyDlS1yEoT5sg9\nrfEPApS12NsaqFSAxOOqexabyBEL3BwierSOT1O2wCiPp1L/Gb4dz0CVCHmYsrpP\nU+vReCk7XcYlgvDK5VS3ZlXi6eBMWHiwU1qrIKVAPu7HqX871HjC4ZZrgcyV7nDu\n5/6wGcsHicSqyY9xaP93\n=AGcR\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-19T03:44:30Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/261f7a00c45d1c6e26e173958dbceea4e2275fdb",
+      "node_id": "C_kwDOVlonUdoAKDI2MWY3YTAwYzQ1ZDFjNmUyNmUxNzM5NThkYmNlZWE0ZTIyNzVmZGI",
+      "parents": [
+        {
+          "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/0527c4e056c09e2e177eb0e75d73db2f392995f8",
+          "sha": "0527c4e056c09e2e177eb0e75d73db2f392995f8",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/0527c4e056c09e2e177eb0e75d73db2f392995f8"
+        },
+        {
+          "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/fa26099741c82d12dd8e5657ec69b26b27338e64",
+          "sha": "fa26099741c82d12dd8e5657ec69b26b27338e64",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/fa26099741c82d12dd8e5657ec69b26b27338e64"
+        }
+      ],
+      "sha": "261f7a00c45d1c6e26e173958dbceea4e2275fdb",
+      "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/261f7a00c45d1c6e26e173958dbceea4e2275fdb"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171504784?v=4",
+        "events_url": "https://api.github.com/users/omergotlieb/events{/privacy}",
+        "followers_url": "https://api.github.com/users/omergotlieb/followers",
+        "following_url": "https://api.github.com/users/omergotlieb/following{/other_user}",
+        "gists_url": "https://api.github.com/users/omergotlieb/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/omergotlieb",
+        "id": 171504784,
+        "login": "omergotlieb",
+        "node_id": "U_kgDOCjj0kA",
+        "organizations_url": "https://api.github.com/users/omergotlieb/orgs",
+        "received_events_url": "https://api.github.com/users/omergotlieb/received_events",
+        "repos_url": "https://api.github.com/users/omergotlieb/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/omergotlieb/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/omergotlieb/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/omergotlieb",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/fa26099741c82d12dd8e5657ec69b26b27338e64/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-19T03:43:52Z",
+          "email": "omer@salespeak.ai",
+          "name": "omergotlieb"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-19T03:43:52Z",
+          "email": "omer@salespeak.ai",
+          "name": "omergotlieb"
+        },
+        "message": "Add README demo GIF and a practice inbox you can try without a mailbox\n\n- .github/media/observe-run.gif: Nov 17 Claude Code run on the practice inbox, shown under the README tagline\n- examples/test-inbox/ (8 made-up emails) and examples/test-inbox-answer-key/ in a sibling folder\n- README: 'Try it without your mailbox' install route, Snyk Nov 13 scan note\n- COMPATIBILITY.md: 'Tested so far' paragraph (Claude Code only); table unchanged\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "df23da25c899ded662e39f88ba7e592637f9f695",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/trees/df23da25c899ded662e39f88ba7e592637f9f695"
+        },
+        "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/commits/fa26099741c82d12dd8e5657ec69b26b27338e64",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171504784?v=4",
+        "events_url": "https://api.github.com/users/omergotlieb/events{/privacy}",
+        "followers_url": "https://api.github.com/users/omergotlieb/followers",
+        "following_url": "https://api.github.com/users/omergotlieb/following{/other_user}",
+        "gists_url": "https://api.github.com/users/omergotlieb/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/omergotlieb",
+        "id": 171504784,
+        "login": "omergotlieb",
+        "node_id": "U_kgDOCjj0kA",
+        "organizations_url": "https://api.github.com/users/omergotlieb/orgs",
+        "received_events_url": "https://api.github.com/users/omergotlieb/received_events",
+        "repos_url": "https://api.github.com/users/omergotlieb/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/omergotlieb/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/omergotlieb/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/omergotlieb",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/fa26099741c82d12dd8e5657ec69b26b27338e64",
+      "node_id": "C_kwDOVlonUdoAKGZhMjYwOTk3NDFjODJkMTJkZDhlNTY1N2VjNjliMjZiMjczMzhlNjQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/0527c4e056c09e2e177eb0e75d73db2f392995f8",
+          "sha": "0527c4e056c09e2e177eb0e75d73db2f392995f8",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/0527c4e056c09e2e177eb0e75d73db2f392995f8"
+        }
+      ],
+      "sha": "fa26099741c82d12dd8e5657ec69b26b27338e64",
+      "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/fa26099741c82d12dd8e5657ec69b26b27338e64"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171504784?v=4",
+        "events_url": "https://api.github.com/users/omergotlieb/events{/privacy}",
+        "followers_url": "https://api.github.com/users/omergotlieb/followers",
+        "following_url": "https://api.github.com/users/omergotlieb/following{/other_user}",
+        "gists_url": "https://api.github.com/users/omergotlieb/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/omergotlieb",
+        "id": 171504784,
+        "login": "omergotlieb",
+        "node_id": "U_kgDOCjj0kA",
+        "organizations_url": "https://api.github.com/users/omergotlieb/orgs",
+        "received_events_url": "https://api.github.com/users/omergotlieb/received_events",
+        "repos_url": "https://api.github.com/users/omergotlieb/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/omergotlieb/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/omergotlieb/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/omergotlieb",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/0527c4e056c09e2e177eb0e75d73db2f392995f8/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-15T04:10:00Z",
+          "email": "omer@salespeak.ai",
+          "name": "omergotlieb"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-15T04:10:00Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Merge pull request #5 from salespeak-ai/fix/guidance-link-default-off\n\nGuidance link off by default (v0.1.0-beta.3)",
+        "tree": {
+          "sha": "b54ab73d0969b8fdcc841a199953e518199688b9",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/trees/b54ab73d0969b8fdcc841a199953e518199688b9"
+        },
+        "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/commits/0527c4e056c09e2e177eb0e75d73db2f392995f8",
+        "verification": {
+          "payload": "tree b54ab73d0969b8fdcc841a199953e518199688b9\nparent 21000d87ea07fe9b2d800be410d90b5a243c3587\nparent e44f69954401cadcfc90da5378ca62d903ec3b44\nauthor omergotlieb <omer@salespeak.ai> 1794715800 -0800\ncommitter GitHub <noreply@github.com> 1794715800 -0800\n\nMerge pull request #5 from salespeak-ai/fix/guidance-link-default-off\n\nGuidance link off by default (v0.1.0-beta.3)",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq+TCYCRC1aQ7uu5UhlAAAGBkQADQmvTNCfeFAto75c7I8lboN\nDSYO+k2K12z/rTBdT6J/kRKqWDVXm/gGkRTdT7BCdgtkWARrbjDyTAYWRbhzHo2n\nhaLcLB6Ks9awFAsWuqVKjncqFKWQPwYAQjdUWoUqmbqDHb20Zz4d//h6ZOyZokap\nH7899Dm/yLqgfQVlakIN9DRcZ36fn8eeMYbshpPdOklYPkDXFFgYCfvTWPdXLAKC\n4ud1UsN9MIaBbGbIxnPdDtcYzgNBAYoaIrZS0PrAQJ76IIl5ZzY5xDnudY23sV+R\nnNbb+8/8EnMo5A7vSxq+7k7DwV4m/NtOmiOkVc9r9PMA/thzMiVt5U3qio2TI09Q\njTpcS6H6G2ElB9Q1glkdVJQp7vjTzCHskTjrlWQ76Z/J4jOKMmcg3vbaQYpo/7G/\nwKPiDApUHHfL6ciK+Tyt/v1XGYnSYBKY6Ou1PP3iqn2dBH+ptAZ9e0HFfxjj1Oho\n+3HcLNSY4zVqnKgPYkGBwNsX5X/icJ9MUA8sugCevXDNpSrnGLrCIGWuIyFmGVay\nNAU5/RdRe5o80LN3C3a3qu+f3/9FdaOjxyHgmIyHQ5TOuxV5X+hMx2afTfVlAGKc\n6H9/Tv4DobTkfWaB+1o3KJGh8vMJ6CkiTW25torOxRkhpxaA8og7QLeR6pdwcdnU\n72r48bV7t2RFQy8H1BPS\n=U+e6\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-15T04:10:01Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/0527c4e056c09e2e177eb0e75d73db2f392995f8",
+      "node_id": "C_kwDOVlonUdoAKDA1MjdjNGUwNTZjMDllMmUxNzdlYjBlNzVkNzNkYjJmMzkyOTk1Zjg",
+      "parents": [
+        {
+          "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/21000d87ea07fe9b2d800be410d90b5a243c3587",
+          "sha": "21000d87ea07fe9b2d800be410d90b5a243c3587",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/21000d87ea07fe9b2d800be410d90b5a243c3587"
+        },
+        {
+          "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/e44f69954401cadcfc90da5378ca62d903ec3b44",
+          "sha": "e44f69954401cadcfc90da5378ca62d903ec3b44",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/e44f69954401cadcfc90da5378ca62d903ec3b44"
+        }
+      ],
+      "sha": "0527c4e056c09e2e177eb0e75d73db2f392995f8",
+      "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/0527c4e056c09e2e177eb0e75d73db2f392995f8"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171504784?v=4",
+        "events_url": "https://api.github.com/users/omergotlieb/events{/privacy}",
+        "followers_url": "https://api.github.com/users/omergotlieb/followers",
+        "following_url": "https://api.github.com/users/omergotlieb/following{/other_user}",
+        "gists_url": "https://api.github.com/users/omergotlieb/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/omergotlieb",
+        "id": 171504784,
+        "login": "omergotlieb",
+        "node_id": "U_kgDOCjj0kA",
+        "organizations_url": "https://api.github.com/users/omergotlieb/orgs",
+        "received_events_url": "https://api.github.com/users/omergotlieb/received_events",
+        "repos_url": "https://api.github.com/users/omergotlieb/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/omergotlieb/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/omergotlieb/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/omergotlieb",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/e44f69954401cadcfc90da5378ca62d903ec3b44/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-15T04:09:04Z",
+          "email": "omer@salespeak.ai",
+          "name": "omergotlieb"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-15T04:09:04Z",
+          "email": "omer@salespeak.ai",
+          "name": "omergotlieb"
+        },
+        "message": "Release 0.1.0-beta.3\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "b54ab73d0969b8fdcc841a199953e518199688b9",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/trees/b54ab73d0969b8fdcc841a199953e518199688b9"
+        },
+        "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/commits/e44f69954401cadcfc90da5378ca62d903ec3b44",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171504784?v=4",
+        "events_url": "https://api.github.com/users/omergotlieb/events{/privacy}",
+        "followers_url": "https://api.github.com/users/omergotlieb/followers",
+        "following_url": "https://api.github.com/users/omergotlieb/following{/other_user}",
+        "gists_url": "https://api.github.com/users/omergotlieb/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/omergotlieb",
+        "id": 171504784,
+        "login": "omergotlieb",
+        "node_id": "U_kgDOCjj0kA",
+        "organizations_url": "https://api.github.com/users/omergotlieb/orgs",
+        "received_events_url": "https://api.github.com/users/omergotlieb/received_events",
+        "repos_url": "https://api.github.com/users/omergotlieb/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/omergotlieb/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/omergotlieb/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/omergotlieb",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/e44f69954401cadcfc90da5378ca62d903ec3b44",
+      "node_id": "C_kwDOVlonUdoAKGU0NGY2OTk1NDQwMWNhZGNmYzkwZGE1Mzc4Y2E2MmQ5MDNlYzNiNDQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/b9c5fd558f7c72e9a668539fec80485277ae8c49",
+          "sha": "b9c5fd558f7c72e9a668539fec80485277ae8c49",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/b9c5fd558f7c72e9a668539fec80485277ae8c49"
+        }
+      ],
+      "sha": "e44f69954401cadcfc90da5378ca62d903ec3b44",
+      "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/e44f69954401cadcfc90da5378ca62d903ec3b44"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171504784?v=4",
+        "events_url": "https://api.github.com/users/omergotlieb/events{/privacy}",
+        "followers_url": "https://api.github.com/users/omergotlieb/followers",
+        "following_url": "https://api.github.com/users/omergotlieb/following{/other_user}",
+        "gists_url": "https://api.github.com/users/omergotlieb/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/omergotlieb",
+        "id": 171504784,
+        "login": "omergotlieb",
+        "node_id": "U_kgDOCjj0kA",
+        "organizations_url": "https://api.github.com/users/omergotlieb/orgs",
+        "received_events_url": "https://api.github.com/users/omergotlieb/received_events",
+        "repos_url": "https://api.github.com/users/omergotlieb/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/omergotlieb/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/omergotlieb/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/omergotlieb",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/b9c5fd558f7c72e9a668539fec80485277ae8c49/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-15T04:09:03Z",
+          "email": "omer@salespeak.ai",
+          "name": "omergotlieb"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-15T04:09:03Z",
+          "email": "omer@salespeak.ai",
+          "name": "omergotlieb"
+        },
+        "message": "Guidance link in screening requests: off by default (opt-in, like attribution)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "72717fc0fad7347688a5a58fecd97d7e81cb3cba",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/trees/72717fc0fad7347688a5a58fecd97d7e81cb3cba"
+        },
+        "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/commits/b9c5fd558f7c72e9a668539fec80485277ae8c49",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171504784?v=4",
+        "events_url": "https://api.github.com/users/omergotlieb/events{/privacy}",
+        "followers_url": "https://api.github.com/users/omergotlieb/followers",
+        "following_url": "https://api.github.com/users/omergotlieb/following{/other_user}",
+        "gists_url": "https://api.github.com/users/omergotlieb/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/omergotlieb",
+        "id": 171504784,
+        "login": "omergotlieb",
+        "node_id": "U_kgDOCjj0kA",
+        "organizations_url": "https://api.github.com/users/omergotlieb/orgs",
+        "received_events_url": "https://api.github.com/users/omergotlieb/received_events",
+        "repos_url": "https://api.github.com/users/omergotlieb/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/omergotlieb/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/omergotlieb/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/omergotlieb",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/b9c5fd558f7c72e9a668539fec80485277ae8c49",
+      "node_id": "C_kwDOVlonUdoAKGI5YzVmZDU1OGY3YzcyZTlhNjY4NTM5ZmVjODA0ODUyNzdhZThjNDk",
+      "parents": [
+        {
+          "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/21000d87ea07fe9b2d800be410d90b5a243c3587",
+          "sha": "21000d87ea07fe9b2d800be410d90b5a243c3587",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/21000d87ea07fe9b2d800be410d90b5a243c3587"
+        }
+      ],
+      "sha": "b9c5fd558f7c72e9a668539fec80485277ae8c49",
+      "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/b9c5fd558f7c72e9a668539fec80485277ae8c49"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171504784?v=4",
+        "events_url": "https://api.github.com/users/omergotlieb/events{/privacy}",
+        "followers_url": "https://api.github.com/users/omergotlieb/followers",
+        "following_url": "https://api.github.com/users/omergotlieb/following{/other_user}",
+        "gists_url": "https://api.github.com/users/omergotlieb/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/omergotlieb",
+        "id": 171504784,
+        "login": "omergotlieb",
+        "node_id": "U_kgDOCjj0kA",
+        "organizations_url": "https://api.github.com/users/omergotlieb/orgs",
+        "received_events_url": "https://api.github.com/users/omergotlieb/received_events",
+        "repos_url": "https://api.github.com/users/omergotlieb/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/omergotlieb/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/omergotlieb/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/omergotlieb",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/21000d87ea07fe9b2d800be410d90b5a243c3587/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-08T01:59:18Z",
+          "email": "omer@salespeak.ai",
+          "name": "omergotlieb"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-08T01:59:18Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Merge pull request #4 from salespeak-ai/privacy-policy\n\nAdd privacy policy",
+        "tree": {
+          "sha": "8aeb86818d9cbbb53e7608c1789b1550ad84d344",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/trees/8aeb86818d9cbbb53e7608c1789b1550ad84d344"
+        },
+        "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/commits/21000d87ea07fe9b2d800be410d90b5a243c3587",
+        "verification": {
+          "payload": "tree 8aeb86818d9cbbb53e7608c1789b1550ad84d344\nparent e2e5383d646ef8788879a7c76d8cc2d7b17eb504\nparent 979b17bfadbd768b8b7f5c30e62b25f4ffa662a7\nauthor omergotlieb <omer@salespeak.ai> 1794103158 -0800\ncommitter GitHub <noreply@github.com> 1794103158 -0800\n\nMerge pull request #4 from salespeak-ai/privacy-policy\n\nAdd privacy policy",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq79d2CRC1aQ7uu5UhlAAAgfQQAF4k5dhYSKg6rSOSNm4bKHJH\n3CgOM2aQ1lptDsSPGj/iPlIA0lZ6YA+PGKrdoP6bDOj/VRhDUeaq6U5tw11DAUcr\nIknX4MCo94wb92JzZC7ofo9Q8UlNI3ziBEYVyZNvmssMnBFgturtcnrISAMq9i+6\ns8tceNeMScAKqFL8Aieu+flXbNKxTcEMCTy/7bR4B9UYQZMzb1payTksv+FqpHmE\nI2NDSSWRuonMCY+pAnpbhbcqFPchawDH+tHxCVerzFn1xXjs1eyj3O2XtxQeU96Q\ngzvNE+CQFjOsJyrElN9XON4zpZ+wFnMkZAlbS/PcsJCGk6BgDs8Zrpp20SFIhAsq\nh7at9lieKPA6S7sCpQAJdqhanMaQLP7ipN8NnhrPXp3JXvaqJSDZdWnh33dEld4S\n1ZtuNmzpPQdiJb8q7Kk+UmEJzu2r6j9wiCUhNXOsH7Dob35D4taonujOXY4D547y\nxs9AgHQLY1MjPuxfw2/MfkR+Ix6AiT7A8PRujDW3PCEM15zU3H+AQ2xD43qo0YAR\n3GVsngb+QLs2oW9MyGj1S9URMpU34xkgkrTfMbY/jV6u6sJlgiG/PQ+i0nqhUOnE\nrQO0dkNVkfnUe8KpEblR9atdoRz8Xm7JY3XspFsBhCOJlxvW2Fj4sr5vmS1dLjGE\nGdWELy/iR97q370p1L3u\n=YOd0\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-08T01:59:19Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/21000d87ea07fe9b2d800be410d90b5a243c3587",
+      "node_id": "C_kwDOVlonUdoAKDIxMDAwZDg3ZWEwN2ZlOWIyZDgwMGJlNDEwZDkwYjVhMjQzYzM1ODc",
+      "parents": [
+        {
+          "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/e2e5383d646ef8788879a7c76d8cc2d7b17eb504",
+          "sha": "e2e5383d646ef8788879a7c76d8cc2d7b17eb504",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/e2e5383d646ef8788879a7c76d8cc2d7b17eb504"
+        },
+        {
+          "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/979b17bfadbd768b8b7f5c30e62b25f4ffa662a7",
+          "sha": "979b17bfadbd768b8b7f5c30e62b25f4ffa662a7",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/979b17bfadbd768b8b7f5c30e62b25f4ffa662a7"
+        }
+      ],
+      "sha": "21000d87ea07fe9b2d800be410d90b5a243c3587",
+      "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/21000d87ea07fe9b2d800be410d90b5a243c3587"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171504784?v=4",
+        "events_url": "https://api.github.com/users/omergotlieb/events{/privacy}",
+        "followers_url": "https://api.github.com/users/omergotlieb/followers",
+        "following_url": "https://api.github.com/users/omergotlieb/following{/other_user}",
+        "gists_url": "https://api.github.com/users/omergotlieb/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/omergotlieb",
+        "id": 171504784,
+        "login": "omergotlieb",
+        "node_id": "U_kgDOCjj0kA",
+        "organizations_url": "https://api.github.com/users/omergotlieb/orgs",
+        "received_events_url": "https://api.github.com/users/omergotlieb/received_events",
+        "repos_url": "https://api.github.com/users/omergotlieb/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/omergotlieb/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/omergotlieb/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/omergotlieb",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/979b17bfadbd768b8b7f5c30e62b25f4ffa662a7/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-08T01:49:51Z",
+          "email": "omer@salespeak.ai",
+          "name": "omergotlieb"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-08T01:49:51Z",
+          "email": "omer@salespeak.ai",
+          "name": "omergotlieb"
+        },
+        "message": "README Privacy: public research is default, not opt-in\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "8aeb86818d9cbbb53e7608c1789b1550ad84d344",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/trees/8aeb86818d9cbbb53e7608c1789b1550ad84d344"
+        },
+        "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/commits/979b17bfadbd768b8b7f5c30e62b25f4ffa662a7",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171504784?v=4",
+        "events_url": "https://api.github.com/users/omergotlieb/events{/privacy}",
+        "followers_url": "https://api.github.com/users/omergotlieb/followers",
+        "following_url": "https://api.github.com/users/omergotlieb/following{/other_user}",
+        "gists_url": "https://api.github.com/users/omergotlieb/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/omergotlieb",
+        "id": 171504784,
+        "login": "omergotlieb",
+        "node_id": "U_kgDOCjj0kA",
+        "organizations_url": "https://api.github.com/users/omergotlieb/orgs",
+        "received_events_url": "https://api.github.com/users/omergotlieb/received_events",
+        "repos_url": "https://api.github.com/users/omergotlieb/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/omergotlieb/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/omergotlieb/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/omergotlieb",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/979b17bfadbd768b8b7f5c30e62b25f4ffa662a7",
+      "node_id": "C_kwDOVlonUdoAKDk3OWIxN2JmYWRiZDc2OGI4YjdmNWMzMGU2MmIyNWY0ZmZhNjYyYTc",
+      "parents": [
+        {
+          "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/e530cdbfcfc30b254abcb8f184e32023dc9d91e0",
+          "sha": "e530cdbfcfc30b254abcb8f184e32023dc9d91e0",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/e530cdbfcfc30b254abcb8f184e32023dc9d91e0"
+        }
+      ],
+      "sha": "979b17bfadbd768b8b7f5c30e62b25f4ffa662a7",
+      "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/979b17bfadbd768b8b7f5c30e62b25f4ffa662a7"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171504784?v=4",
+        "events_url": "https://api.github.com/users/omergotlieb/events{/privacy}",
+        "followers_url": "https://api.github.com/users/omergotlieb/followers",
+        "following_url": "https://api.github.com/users/omergotlieb/following{/other_user}",
+        "gists_url": "https://api.github.com/users/omergotlieb/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/omergotlieb",
+        "id": 171504784,
+        "login": "omergotlieb",
+        "node_id": "U_kgDOCjj0kA",
+        "organizations_url": "https://api.github.com/users/omergotlieb/orgs",
+        "received_events_url": "https://api.github.com/users/omergotlieb/received_events",
+        "repos_url": "https://api.github.com/users/omergotlieb/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/omergotlieb/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/omergotlieb/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/omergotlieb",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/e530cdbfcfc30b254abcb8f184e32023dc9d91e0/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-08T01:49:41Z",
+          "email": "omer@salespeak.ai",
+          "name": "omergotlieb"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-08T01:49:41Z",
+          "email": "omer@salespeak.ai",
+          "name": "omergotlieb"
+        },
+        "message": "Add privacy policy and README Privacy section\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "d0eb5d5b0e0fcc51beaa4d3522d338a1af14293b",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/trees/d0eb5d5b0e0fcc51beaa4d3522d338a1af14293b"
+        },
+        "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/commits/e530cdbfcfc30b254abcb8f184e32023dc9d91e0",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171504784?v=4",
+        "events_url": "https://api.github.com/users/omergotlieb/events{/privacy}",
+        "followers_url": "https://api.github.com/users/omergotlieb/followers",
+        "following_url": "https://api.github.com/users/omergotlieb/following{/other_user}",
+        "gists_url": "https://api.github.com/users/omergotlieb/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/omergotlieb",
+        "id": 171504784,
+        "login": "omergotlieb",
+        "node_id": "U_kgDOCjj0kA",
+        "organizations_url": "https://api.github.com/users/omergotlieb/orgs",
+        "received_events_url": "https://api.github.com/users/omergotlieb/received_events",
+        "repos_url": "https://api.github.com/users/omergotlieb/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/omergotlieb/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/omergotlieb/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/omergotlieb",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/e530cdbfcfc30b254abcb8f184e32023dc9d91e0",
+      "node_id": "C_kwDOVlonUdoAKGU1MzBjZGJmY2ZjMzBiMjU0YWJjYjhmMTg0ZTMyMDIzZGM5ZDkxZTA",
+      "parents": [
+        {
+          "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/e2e5383d646ef8788879a7c76d8cc2d7b17eb504",
+          "sha": "e2e5383d646ef8788879a7c76d8cc2d7b17eb504",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/e2e5383d646ef8788879a7c76d8cc2d7b17eb504"
+        }
+      ],
+      "sha": "e530cdbfcfc30b254abcb8f184e32023dc9d91e0",
+      "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/e530cdbfcfc30b254abcb8f184e32023dc9d91e0"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171504784?v=4",
+        "events_url": "https://api.github.com/users/omergotlieb/events{/privacy}",
+        "followers_url": "https://api.github.com/users/omergotlieb/followers",
+        "following_url": "https://api.github.com/users/omergotlieb/following{/other_user}",
+        "gists_url": "https://api.github.com/users/omergotlieb/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/omergotlieb",
+        "id": 171504784,
+        "login": "omergotlieb",
+        "node_id": "U_kgDOCjj0kA",
+        "organizations_url": "https://api.github.com/users/omergotlieb/orgs",
+        "received_events_url": "https://api.github.com/users/omergotlieb/received_events",
+        "repos_url": "https://api.github.com/users/omergotlieb/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/omergotlieb/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/omergotlieb/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/omergotlieb",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/e2e5383d646ef8788879a7c76d8cc2d7b17eb504/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-08T01:46:19Z",
+          "email": "omer@salespeak.ai",
+          "name": "omergotlieb"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-08T01:46:19Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Merge pull request #3 from salespeak-ai/plugin-icon\n\nAdd plugin icon",
+        "tree": {
+          "sha": "e07db2755757b52d18f5176d49aae70ef8bd2506",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/trees/e07db2755757b52d18f5176d49aae70ef8bd2506"
+        },
+        "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/commits/e2e5383d646ef8788879a7c76d8cc2d7b17eb504",
+        "verification": {
+          "payload": "tree e07db2755757b52d18f5176d49aae70ef8bd2506\nparent 6d27bb42db855859c696fcdc275c50c7a1c3ab2b\nparent ffa51634aa97a7de36c5a30fa9fc77f9c4fc8d46\nauthor omergotlieb <omer@salespeak.ai> 1794102379 -0800\ncommitter GitHub <noreply@github.com> 1794102379 -0800\n\nMerge pull request #3 from salespeak-ai/plugin-icon\n\nAdd plugin icon",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq79RrCRC1aQ7uu5UhlAAAPxsQACjw55NGmVqpTRBNKVhdGRvR\nw5cqv/J2oedhyGQ7MQxeigYBAYSpT+HUdsqOjwiu/WmHZOjElEcG+j1PHByOe3hH\npaOcZuWK/uUnAFpa52T90E9sv1T2EvZNoigUNcHpl+OqyS2qsM/b4cLwY3ZGrn30\n9V0IIMIaXcJ5dkgo/bqgImd7JMrJScxWxBeiP6I6JIhlWsB8IW2Kx5fN3sEFUs56\nzP3YXcMeGSya8mgPCMe/aEoroylpRbO2HJUI0+EaO3b3LqFisyfxZZCBtnGs+TQJ\nPa+rxZr5736wpIkUh4WoCktrsJipe7zV4fDxoCsC3BuNx+auEjAm9NlVLD5aNvpc\nqiOrTP1r7b6x1+19ADcho4MLqc2LmWTvEGldM4+xQFnpAsroYuQySR+/RoUUfQVp\nL1ujXyrQaD042zA9eFYtIdmQoFbCWJzaUzAwfZdhxV4kxcxyILrIqaahfEsihX6w\nbc6j9nxoWNDqJPTXWRGIZQgOB3KAvfqizJqLjPWZz1Uwyj2Y5fLB+uDU1SsUhVnC\nHaMwnqVSgKhfO0HX+W0FxLQlxWeLAJo4oOCspoZcxH8xU/kGfL5mnOPwEwGfFPm3\ndIZvT3z3HdbKQIAQZzbVuVWwuaFGBbtWnOZUGw7m0eTvS/UOInrJpfenkXwTtpai\nm+yXkgPPleb7f/672eiC\n=rJ9o\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-08T01:46:20Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/e2e5383d646ef8788879a7c76d8cc2d7b17eb504",
+      "node_id": "C_kwDOVlonUdoAKGUyZTUzODNkNjQ2ZWY4Nzg4ODc5YTdjNzZkOGNjMmQ3YjE3ZWI1MDQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/6d27bb42db855859c696fcdc275c50c7a1c3ab2b",
+          "sha": "6d27bb42db855859c696fcdc275c50c7a1c3ab2b",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/6d27bb42db855859c696fcdc275c50c7a1c3ab2b"
+        },
+        {
+          "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/ffa51634aa97a7de36c5a30fa9fc77f9c4fc8d46",
+          "sha": "ffa51634aa97a7de36c5a30fa9fc77f9c4fc8d46",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/ffa51634aa97a7de36c5a30fa9fc77f9c4fc8d46"
+        }
+      ],
+      "sha": "e2e5383d646ef8788879a7c76d8cc2d7b17eb504",
+      "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/e2e5383d646ef8788879a7c76d8cc2d7b17eb504"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171504784?v=4",
+        "events_url": "https://api.github.com/users/omergotlieb/events{/privacy}",
+        "followers_url": "https://api.github.com/users/omergotlieb/followers",
+        "following_url": "https://api.github.com/users/omergotlieb/following{/other_user}",
+        "gists_url": "https://api.github.com/users/omergotlieb/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/omergotlieb",
+        "id": 171504784,
+        "login": "omergotlieb",
+        "node_id": "U_kgDOCjj0kA",
+        "organizations_url": "https://api.github.com/users/omergotlieb/orgs",
+        "received_events_url": "https://api.github.com/users/omergotlieb/received_events",
+        "repos_url": "https://api.github.com/users/omergotlieb/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/omergotlieb/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/omergotlieb/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/omergotlieb",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/ffa51634aa97a7de36c5a30fa9fc77f9c4fc8d46/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-08T01:45:30Z",
+          "email": "omer@salespeak.ai",
+          "name": "omergotlieb"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-08T01:45:30Z",
+          "email": "omer@salespeak.ai",
+          "name": "omergotlieb"
+        },
+        "message": "Add plugin icon (1024px square PNG)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "e07db2755757b52d18f5176d49aae70ef8bd2506",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/trees/e07db2755757b52d18f5176d49aae70ef8bd2506"
+        },
+        "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/commits/ffa51634aa97a7de36c5a30fa9fc77f9c4fc8d46",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171504784?v=4",
+        "events_url": "https://api.github.com/users/omergotlieb/events{/privacy}",
+        "followers_url": "https://api.github.com/users/omergotlieb/followers",
+        "following_url": "https://api.github.com/users/omergotlieb/following{/other_user}",
+        "gists_url": "https://api.github.com/users/omergotlieb/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/omergotlieb",
+        "id": 171504784,
+        "login": "omergotlieb",
+        "node_id": "U_kgDOCjj0kA",
+        "organizations_url": "https://api.github.com/users/omergotlieb/orgs",
+        "received_events_url": "https://api.github.com/users/omergotlieb/received_events",
+        "repos_url": "https://api.github.com/users/omergotlieb/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/omergotlieb/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/omergotlieb/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/omergotlieb",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/ffa51634aa97a7de36c5a30fa9fc77f9c4fc8d46",
+      "node_id": "C_kwDOVlonUdoAKGZmYTUxNjM0YWE5N2E3ZGUzNmM1YTMwZmE5ZmM3N2Y5YzRmYzhkNDY",
+      "parents": [
+        {
+          "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/6d27bb42db855859c696fcdc275c50c7a1c3ab2b",
+          "sha": "6d27bb42db855859c696fcdc275c50c7a1c3ab2b",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/6d27bb42db855859c696fcdc275c50c7a1c3ab2b"
+        }
+      ],
+      "sha": "ffa51634aa97a7de36c5a30fa9fc77f9c4fc8d46",
+      "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/ffa51634aa97a7de36c5a30fa9fc77f9c4fc8d46"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171504784?v=4",
+        "events_url": "https://api.github.com/users/omergotlieb/events{/privacy}",
+        "followers_url": "https://api.github.com/users/omergotlieb/followers",
+        "following_url": "https://api.github.com/users/omergotlieb/following{/other_user}",
+        "gists_url": "https://api.github.com/users/omergotlieb/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/omergotlieb",
+        "id": 171504784,
+        "login": "omergotlieb",
+        "node_id": "U_kgDOCjj0kA",
+        "organizations_url": "https://api.github.com/users/omergotlieb/orgs",
+        "received_events_url": "https://api.github.com/users/omergotlieb/received_events",
+        "repos_url": "https://api.github.com/users/omergotlieb/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/omergotlieb/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/omergotlieb/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/omergotlieb",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/6d27bb42db855859c696fcdc275c50c7a1c3ab2b/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-07T08:53:58Z",
+          "email": "omer@salespeak.ai",
+          "name": "omergotlieb"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-07T08:53:58Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Merge pull request #2 from salespeak-ai/add-plugin-manifests\n\nAdd Claude plugin and marketplace manifests",
+        "tree": {
+          "sha": "4cfbad062bf4c56bdf9b14e17b911942c819d7d4",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/trees/4cfbad062bf4c56bdf9b14e17b911942c819d7d4"
+        },
+        "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/commits/6d27bb42db855859c696fcdc275c50c7a1c3ab2b",
+        "verification": {
+          "payload": "tree 4cfbad062bf4c56bdf9b14e17b911942c819d7d4\nparent a3e200f0a335a6402f6d0418630c5e86eddd0638\nparent 023f045ee21318111f8d4d429cfb9f779192317a\nauthor omergotlieb <omer@salespeak.ai> 1794041638 -0800\ncommitter GitHub <noreply@github.com> 1794041638 -0800\n\nMerge pull request #2 from salespeak-ai/add-plugin-manifests\n\nAdd Claude plugin and marketplace manifests",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq7ucmCRC1aQ7uu5UhlAAA1aUQAGgGihGUlPsSozSIzMu5midX\nmcdcIaXyTr/az3dj/dKDnfAnXzyM0eGCrNRMCooay4fZ0A7D3KvfO4UVdhqft4Yp\nrhMWM4UHce+CRBfR5eQrElO3ffe1xJ48G80GC5gnpXeGOKX90BSuiIDqb+k+caNN\n3QUZjo5XZbozOrztXCoj7trZCDO34anqvVeTjL0n7ZP7qHg9ygIAroUQ2bGzTIU/\nWXwRwUbk+tbtKND/nFOBGKmGg+gpYeMFcpRqjO4ySWgv+OJ8OFbewudIEGf/y9yG\nee5+foeShluUaNPWklI+Cubp1ISFdQgJU4IwpRbdIyjzgtUROWvMJDtiYrfqVCxS\nagHo/vvnMyw5bQrsTRo0XwEagqH0t1kHHRy41fEtTsXPlAL5Dy6VPk1lOY41BeoV\ny3jwENKYFf3yJ0gbEChgKppNufAomQsRoSgVmRetBMhXQH6sd69k5UVAr80GGUTh\n8vEmAJIJfE/AWQylgTEevv+sY78oySOSBdTcUNAwbfViKBwmi6N+O/V7JSZKhONl\njK49Hd0X98goltDQiASFluGLJ5jWSAEcyJlSSc37H9Xy/mP1vIG6hMksx6R0uo7b\n9dRr0O2nJm7MXuCI0GnKAV0BRK0Wehph8vU8RfQ50aKxkKvAfsALCJBOu6eErWrL\nGG/8vv2N4j6bJ9CasEfk\n=JfPL\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-07T08:53:59Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/6d27bb42db855859c696fcdc275c50c7a1c3ab2b",
+      "node_id": "C_kwDOVlonUdoAKDZkMjdiYjQyZGI4NTU4NTljNjk2ZmNkYzI3NWM1MGM3YTFjM2FiMmI",
+      "parents": [
+        {
+          "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/a3e200f0a335a6402f6d0418630c5e86eddd0638",
+          "sha": "a3e200f0a335a6402f6d0418630c5e86eddd0638",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/a3e200f0a335a6402f6d0418630c5e86eddd0638"
+        },
+        {
+          "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/023f045ee21318111f8d4d429cfb9f779192317a",
+          "sha": "023f045ee21318111f8d4d429cfb9f779192317a",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/023f045ee21318111f8d4d429cfb9f779192317a"
+        }
+      ],
+      "sha": "6d27bb42db855859c696fcdc275c50c7a1c3ab2b",
+      "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/6d27bb42db855859c696fcdc275c50c7a1c3ab2b"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171504784?v=4",
+        "events_url": "https://api.github.com/users/omergotlieb/events{/privacy}",
+        "followers_url": "https://api.github.com/users/omergotlieb/followers",
+        "following_url": "https://api.github.com/users/omergotlieb/following{/other_user}",
+        "gists_url": "https://api.github.com/users/omergotlieb/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/omergotlieb",
+        "id": 171504784,
+        "login": "omergotlieb",
+        "node_id": "U_kgDOCjj0kA",
+        "organizations_url": "https://api.github.com/users/omergotlieb/orgs",
+        "received_events_url": "https://api.github.com/users/omergotlieb/received_events",
+        "repos_url": "https://api.github.com/users/omergotlieb/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/omergotlieb/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/omergotlieb/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/omergotlieb",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/023f045ee21318111f8d4d429cfb9f779192317a/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-07T06:39:07Z",
+          "email": "omer@salespeak.ai",
+          "name": "omergotlieb"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-07T06:39:07Z",
+          "email": "omer@salespeak.ai",
+          "name": "omergotlieb"
+        },
+        "message": "Plugin manifest: match 0.1.0-beta.2\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "4cfbad062bf4c56bdf9b14e17b911942c819d7d4",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/trees/4cfbad062bf4c56bdf9b14e17b911942c819d7d4"
+        },
+        "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/commits/023f045ee21318111f8d4d429cfb9f779192317a",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171504784?v=4",
+        "events_url": "https://api.github.com/users/omergotlieb/events{/privacy}",
+        "followers_url": "https://api.github.com/users/omergotlieb/followers",
+        "following_url": "https://api.github.com/users/omergotlieb/following{/other_user}",
+        "gists_url": "https://api.github.com/users/omergotlieb/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/omergotlieb",
+        "id": 171504784,
+        "login": "omergotlieb",
+        "node_id": "U_kgDOCjj0kA",
+        "organizations_url": "https://api.github.com/users/omergotlieb/orgs",
+        "received_events_url": "https://api.github.com/users/omergotlieb/received_events",
+        "repos_url": "https://api.github.com/users/omergotlieb/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/omergotlieb/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/omergotlieb/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/omergotlieb",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/023f045ee21318111f8d4d429cfb9f779192317a",
+      "node_id": "C_kwDOVlonUdoAKDAyM2YwNDVlZTIxMzE4MTExZjhkNGQ0MjljZmI5Zjc3OTE5MjMxN2E",
+      "parents": [
+        {
+          "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/0229b25e73e2129eaa259aebfa1bd73afc4f8acc",
+          "sha": "0229b25e73e2129eaa259aebfa1bd73afc4f8acc",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/0229b25e73e2129eaa259aebfa1bd73afc4f8acc"
+        }
+      ],
+      "sha": "023f045ee21318111f8d4d429cfb9f779192317a",
+      "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/023f045ee21318111f8d4d429cfb9f779192317a"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171504784?v=4",
+        "events_url": "https://api.github.com/users/omergotlieb/events{/privacy}",
+        "followers_url": "https://api.github.com/users/omergotlieb/followers",
+        "following_url": "https://api.github.com/users/omergotlieb/following{/other_user}",
+        "gists_url": "https://api.github.com/users/omergotlieb/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/omergotlieb",
+        "id": 171504784,
+        "login": "omergotlieb",
+        "node_id": "U_kgDOCjj0kA",
+        "organizations_url": "https://api.github.com/users/omergotlieb/orgs",
+        "received_events_url": "https://api.github.com/users/omergotlieb/received_events",
+        "repos_url": "https://api.github.com/users/omergotlieb/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/omergotlieb/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/omergotlieb/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/omergotlieb",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/0229b25e73e2129eaa259aebfa1bd73afc4f8acc/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-07T06:35:12Z",
+          "email": "omer@salespeak.ai",
+          "name": "omergotlieb"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-07T06:39:06Z",
+          "email": "omer@salespeak.ai",
+          "name": "omergotlieb"
+        },
+        "message": "Add Claude plugin and marketplace manifests\n\nLets the repo be installed as a Claude Code plugin and submitted to\nplugin directories. The skill stays at the repo root; the plugin\npoints at it with skills: [\"./\"]. Both manifests pass\nclaude plugin validate --strict. README lists the two extra install\nroutes.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "de90a4326375372d5951096401c9d3c3a37d2fc0",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/trees/de90a4326375372d5951096401c9d3c3a37d2fc0"
+        },
+        "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/commits/0229b25e73e2129eaa259aebfa1bd73afc4f8acc",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171504784?v=4",
+        "events_url": "https://api.github.com/users/omergotlieb/events{/privacy}",
+        "followers_url": "https://api.github.com/users/omergotlieb/followers",
+        "following_url": "https://api.github.com/users/omergotlieb/following{/other_user}",
+        "gists_url": "https://api.github.com/users/omergotlieb/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/omergotlieb",
+        "id": 171504784,
+        "login": "omergotlieb",
+        "node_id": "U_kgDOCjj0kA",
+        "organizations_url": "https://api.github.com/users/omergotlieb/orgs",
+        "received_events_url": "https://api.github.com/users/omergotlieb/received_events",
+        "repos_url": "https://api.github.com/users/omergotlieb/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/omergotlieb/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/omergotlieb/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/omergotlieb",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/0229b25e73e2129eaa259aebfa1bd73afc4f8acc",
+      "node_id": "C_kwDOVlonUdoAKDAyMjliMjVlNzNlMjEyOWVhYTI1OWFlYmZhMWJkNzNhZmM0ZjhhY2M",
+      "parents": [
+        {
+          "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/a3e200f0a335a6402f6d0418630c5e86eddd0638",
+          "sha": "a3e200f0a335a6402f6d0418630c5e86eddd0638",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/a3e200f0a335a6402f6d0418630c5e86eddd0638"
+        }
+      ],
+      "sha": "0229b25e73e2129eaa259aebfa1bd73afc4f8acc",
+      "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/0229b25e73e2129eaa259aebfa1bd73afc4f8acc"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171504784?v=4",
+        "events_url": "https://api.github.com/users/omergotlieb/events{/privacy}",
+        "followers_url": "https://api.github.com/users/omergotlieb/followers",
+        "following_url": "https://api.github.com/users/omergotlieb/following{/other_user}",
+        "gists_url": "https://api.github.com/users/omergotlieb/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/omergotlieb",
+        "id": 171504784,
+        "login": "omergotlieb",
+        "node_id": "U_kgDOCjj0kA",
+        "organizations_url": "https://api.github.com/users/omergotlieb/orgs",
+        "received_events_url": "https://api.github.com/users/omergotlieb/received_events",
+        "repos_url": "https://api.github.com/users/omergotlieb/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/omergotlieb/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/omergotlieb/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/omergotlieb",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/a3e200f0a335a6402f6d0418630c5e86eddd0638/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-07T03:10:44Z",
+          "email": "omer@salespeak.ai",
+          "name": "omergotlieb"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-07T03:10:44Z",
+          "email": "omer@salespeak.ai",
+          "name": "omergotlieb"
+        },
+        "message": "Release 0.1.0-beta.2: D1 + D2a\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "33575a0315ecaee99d771f462c2227a53b05b57c",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/trees/33575a0315ecaee99d771f462c2227a53b05b57c"
+        },
+        "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/commits/a3e200f0a335a6402f6d0418630c5e86eddd0638",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171504784?v=4",
+        "events_url": "https://api.github.com/users/omergotlieb/events{/privacy}",
+        "followers_url": "https://api.github.com/users/omergotlieb/followers",
+        "following_url": "https://api.github.com/users/omergotlieb/following{/other_user}",
+        "gists_url": "https://api.github.com/users/omergotlieb/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/omergotlieb",
+        "id": 171504784,
+        "login": "omergotlieb",
+        "node_id": "U_kgDOCjj0kA",
+        "organizations_url": "https://api.github.com/users/omergotlieb/orgs",
+        "received_events_url": "https://api.github.com/users/omergotlieb/received_events",
+        "repos_url": "https://api.github.com/users/omergotlieb/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/omergotlieb/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/omergotlieb/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/omergotlieb",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/a3e200f0a335a6402f6d0418630c5e86eddd0638",
+      "node_id": "C_kwDOVlonUdoAKGEzZTIwMGYwYTMzNWE2NDAyZjZkMDQxODYzMGM1ZTg2ZWRkZDA2Mzg",
+      "parents": [
+        {
+          "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/bb92349893245af83b5a53dc3a2f2da546c4c0f6",
+          "sha": "bb92349893245af83b5a53dc3a2f2da546c4c0f6",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/bb92349893245af83b5a53dc3a2f2da546c4c0f6"
+        }
+      ],
+      "sha": "a3e200f0a335a6402f6d0418630c5e86eddd0638",
+      "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/a3e200f0a335a6402f6d0418630c5e86eddd0638"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171504784?v=4",
+        "events_url": "https://api.github.com/users/omergotlieb/events{/privacy}",
+        "followers_url": "https://api.github.com/users/omergotlieb/followers",
+        "following_url": "https://api.github.com/users/omergotlieb/following{/other_user}",
+        "gists_url": "https://api.github.com/users/omergotlieb/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/omergotlieb",
+        "id": 171504784,
+        "login": "omergotlieb",
+        "node_id": "U_kgDOCjj0kA",
+        "organizations_url": "https://api.github.com/users/omergotlieb/orgs",
+        "received_events_url": "https://api.github.com/users/omergotlieb/received_events",
+        "repos_url": "https://api.github.com/users/omergotlieb/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/omergotlieb/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/omergotlieb/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/omergotlieb",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/bb92349893245af83b5a53dc3a2f2da546c4c0f6/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-07T03:04:04Z",
+          "email": "omer@salespeak.ai",
+          "name": "omergotlieb"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-07T03:04:04Z",
+          "email": "omer@salespeak.ai",
+          "name": "omergotlieb"
+        },
+        "message": "README: guidance page is live, link it\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "aca7b22f97a100d3a718cad1ad79baa4a76aa533",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/trees/aca7b22f97a100d3a718cad1ad79baa4a76aa533"
+        },
+        "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/commits/bb92349893245af83b5a53dc3a2f2da546c4c0f6",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171504784?v=4",
+        "events_url": "https://api.github.com/users/omergotlieb/events{/privacy}",
+        "followers_url": "https://api.github.com/users/omergotlieb/followers",
+        "following_url": "https://api.github.com/users/omergotlieb/following{/other_user}",
+        "gists_url": "https://api.github.com/users/omergotlieb/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/omergotlieb",
+        "id": 171504784,
+        "login": "omergotlieb",
+        "node_id": "U_kgDOCjj0kA",
+        "organizations_url": "https://api.github.com/users/omergotlieb/orgs",
+        "received_events_url": "https://api.github.com/users/omergotlieb/received_events",
+        "repos_url": "https://api.github.com/users/omergotlieb/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/omergotlieb/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/omergotlieb/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/omergotlieb",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/bb92349893245af83b5a53dc3a2f2da546c4c0f6",
+      "node_id": "C_kwDOVlonUdoAKGJiOTIzNDk4OTMyNDVhZjgzYjVhNTNkYzNhMmYyZGE1NDZjNGMwZjY",
+      "parents": [
+        {
+          "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/e73db6605a071a550307116604c260fb5f463af9",
+          "sha": "e73db6605a071a550307116604c260fb5f463af9",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/e73db6605a071a550307116604c260fb5f463af9"
+        }
+      ],
+      "sha": "bb92349893245af83b5a53dc3a2f2da546c4c0f6",
+      "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/bb92349893245af83b5a53dc3a2f2da546c4c0f6"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171504784?v=4",
+        "events_url": "https://api.github.com/users/omergotlieb/events{/privacy}",
+        "followers_url": "https://api.github.com/users/omergotlieb/followers",
+        "following_url": "https://api.github.com/users/omergotlieb/following{/other_user}",
+        "gists_url": "https://api.github.com/users/omergotlieb/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/omergotlieb",
+        "id": 171504784,
+        "login": "omergotlieb",
+        "node_id": "U_kgDOCjj0kA",
+        "organizations_url": "https://api.github.com/users/omergotlieb/orgs",
+        "received_events_url": "https://api.github.com/users/omergotlieb/received_events",
+        "repos_url": "https://api.github.com/users/omergotlieb/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/omergotlieb/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/omergotlieb/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/omergotlieb",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/e73db6605a071a550307116604c260fb5f463af9/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-07T03:02:02Z",
+          "email": "omer@salespeak.ai",
+          "name": "omergotlieb"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-07T03:02:12Z",
+          "email": "omer@salespeak.ai",
+          "name": "omergotlieb"
+        },
+        "message": "Add D1 + D2a: structured sender evidence requests and optional signature\n\n- references/screening-d2a.md: evidence-request flow, guidance link\n  (on for newly approved templates), attribution (off by default),\n  status controls, migration consent\n- templates/evidence-request-v1.txt, templates/optional-signature.md\n- tests/test_d2a_package.py: static template and safety checks\n- SKILL.md, screening.md, INSTALL.md, COMPATIBILITY.md, faq.md:\n  link the supplement; portability wording\n- README: disclose the default-on salespeak.ai guidance link,\n  update beta status\n\nNo new sending authority, telemetry or protocol.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "b01da6834b30e4dfac9931140e32e4d596df6c42",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/trees/b01da6834b30e4dfac9931140e32e4d596df6c42"
+        },
+        "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/commits/e73db6605a071a550307116604c260fb5f463af9",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171504784?v=4",
+        "events_url": "https://api.github.com/users/omergotlieb/events{/privacy}",
+        "followers_url": "https://api.github.com/users/omergotlieb/followers",
+        "following_url": "https://api.github.com/users/omergotlieb/following{/other_user}",
+        "gists_url": "https://api.github.com/users/omergotlieb/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/omergotlieb",
+        "id": 171504784,
+        "login": "omergotlieb",
+        "node_id": "U_kgDOCjj0kA",
+        "organizations_url": "https://api.github.com/users/omergotlieb/orgs",
+        "received_events_url": "https://api.github.com/users/omergotlieb/received_events",
+        "repos_url": "https://api.github.com/users/omergotlieb/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/omergotlieb/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/omergotlieb/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/omergotlieb",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/e73db6605a071a550307116604c260fb5f463af9",
+      "node_id": "C_kwDOVlonUdoAKGU3M2RiNjYwNWEwNzFhNTUwMzA3MTE2NjA0YzI2MGZiNWY0NjNhZjk",
+      "parents": [
+        {
+          "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/865c97f0841f2efefe23ba6a4fecfa98832b45d2",
+          "sha": "865c97f0841f2efefe23ba6a4fecfa98832b45d2",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/865c97f0841f2efefe23ba6a4fecfa98832b45d2"
+        }
+      ],
+      "sha": "e73db6605a071a550307116604c260fb5f463af9",
+      "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/e73db6605a071a550307116604c260fb5f463af9"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171504784?v=4",
+        "events_url": "https://api.github.com/users/omergotlieb/events{/privacy}",
+        "followers_url": "https://api.github.com/users/omergotlieb/followers",
+        "following_url": "https://api.github.com/users/omergotlieb/following{/other_user}",
+        "gists_url": "https://api.github.com/users/omergotlieb/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/omergotlieb",
+        "id": 171504784,
+        "login": "omergotlieb",
+        "node_id": "U_kgDOCjj0kA",
+        "organizations_url": "https://api.github.com/users/omergotlieb/orgs",
+        "received_events_url": "https://api.github.com/users/omergotlieb/received_events",
+        "repos_url": "https://api.github.com/users/omergotlieb/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/omergotlieb/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/omergotlieb/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/omergotlieb",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/865c97f0841f2efefe23ba6a4fecfa98832b45d2/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-07T03:01:35Z",
+          "email": "omer@salespeak.ai",
+          "name": "omergotlieb"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-07T03:01:35Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Merge pull request #1 from salespeak-ai/docs/link-for-buyers\n\nREADME: link to salespeak.ai/for-buyers/",
+        "tree": {
+          "sha": "5e433d0e3033364be219873afa0a3b211bef6630",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/trees/5e433d0e3033364be219873afa0a3b211bef6630"
+        },
+        "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/commits/865c97f0841f2efefe23ba6a4fecfa98832b45d2",
+        "verification": {
+          "payload": "tree 5e433d0e3033364be219873afa0a3b211bef6630\nparent 5f89187baa55dab701b0d5d73ea7a75bab169cb6\nparent 8379897ec8c8e244b873a8f09c3fc0bcf78d283c\nauthor omergotlieb <omer@salespeak.ai> 1794020495 -0800\ncommitter GitHub <noreply@github.com> 1794020495 -0800\n\nMerge pull request #1 from salespeak-ai/docs/link-for-buyers\n\nREADME: link to salespeak.ai/for-buyers/",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq7pSPCRC1aQ7uu5UhlAAA+E4QADOYY8vS7tqhkC6BqapM+Cjy\n+aGPeuO0/l8hWUbM+UIbtdcLtVlDYXL+tgBu9jSI6l8vVl3aGpYu4Ec4oV3IggA9\nSD9l9iHF88a1SyBY60cuhcd5fW9Z/AGEbhA9W6/0pGCgAHmMHVRPJ4oSribfacuF\nOoCxEPG6JqMtbk0EUgWbnp7NnwzdTF90GEQrFoAu5Geneh+cuTzWoORFuqETLG+c\nD+C0Kk9PSm6hj8bR5NCoyJyHlrAVcjpdPCWsvV0QI1bQjaAEKqjAk/Dsx4WJeJ7p\nqyV9Q/SYnS1/cA9cS9aZEv8LrVIwwInQat88YgsXDfNENKS9uRKvHaPFJvDBQgds\nnNeDYtee5ILfrU/tdyeR567kMmZSAoeCbVb1Lfo0NJQP0jdwfQLpA4SbGmdltzB2\nIgrRgrtx5uHS8PEpW8lP5OaBT6AX5DenH+z0R1oD5ZI1lHC3zfyQyVFjHkDygyDG\nIhOdLSU0UtfIGow6J9RpT967/8TP1iw1v1DdGpsctpwJYyKKSEyabp3eKuejNFLY\n+DX/nMzhiJYgs+NlmFlfUEnqoJw92GeoBGtMewdWTcPT8qFl5m02hXwjAX7Uzwgj\nMs63/0ha0PT3VxPuqC/04L3Fg7V4Gf9oEZg6MEytuNqwcyG4y35jEldNS46zT66o\nHWQU0gCw38FO7Mu0lahA\n=sHie\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-07T03:01:36Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/865c97f0841f2efefe23ba6a4fecfa98832b45d2",
+      "node_id": "C_kwDOVlonUdoAKDg2NWM5N2YwODQxZjJlZmVmZTIzYmE2YTRmZWNmYTk4ODMyYjQ1ZDI",
+      "parents": [
+        {
+          "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/5f89187baa55dab701b0d5d73ea7a75bab169cb6",
+          "sha": "5f89187baa55dab701b0d5d73ea7a75bab169cb6",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/5f89187baa55dab701b0d5d73ea7a75bab169cb6"
+        },
+        {
+          "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/8379897ec8c8e244b873a8f09c3fc0bcf78d283c",
+          "sha": "8379897ec8c8e244b873a8f09c3fc0bcf78d283c",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/8379897ec8c8e244b873a8f09c3fc0bcf78d283c"
+        }
+      ],
+      "sha": "865c97f0841f2efefe23ba6a4fecfa98832b45d2",
+      "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/865c97f0841f2efefe23ba6a4fecfa98832b45d2"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171504784?v=4",
+        "events_url": "https://api.github.com/users/omergotlieb/events{/privacy}",
+        "followers_url": "https://api.github.com/users/omergotlieb/followers",
+        "following_url": "https://api.github.com/users/omergotlieb/following{/other_user}",
+        "gists_url": "https://api.github.com/users/omergotlieb/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/omergotlieb",
+        "id": 171504784,
+        "login": "omergotlieb",
+        "node_id": "U_kgDOCjj0kA",
+        "organizations_url": "https://api.github.com/users/omergotlieb/orgs",
+        "received_events_url": "https://api.github.com/users/omergotlieb/received_events",
+        "repos_url": "https://api.github.com/users/omergotlieb/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/omergotlieb/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/omergotlieb/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/omergotlieb",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/8379897ec8c8e244b873a8f09c3fc0bcf78d283c/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-07T01:32:20Z",
+          "email": "omer@salespeak.ai",
+          "name": "omergotlieb"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-07T01:32:20Z",
+          "email": "omer@salespeak.ai",
+          "name": "omergotlieb"
+        },
+        "message": "README: link to salespeak.ai/for-buyers/\n\nPoints readers who ask why a seller-side company maintains a buyer tool at the\npage that explains it and lists each tool's data handling.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "5e433d0e3033364be219873afa0a3b211bef6630",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/trees/5e433d0e3033364be219873afa0a3b211bef6630"
+        },
+        "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/commits/8379897ec8c8e244b873a8f09c3fc0bcf78d283c",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171504784?v=4",
+        "events_url": "https://api.github.com/users/omergotlieb/events{/privacy}",
+        "followers_url": "https://api.github.com/users/omergotlieb/followers",
+        "following_url": "https://api.github.com/users/omergotlieb/following{/other_user}",
+        "gists_url": "https://api.github.com/users/omergotlieb/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/omergotlieb",
+        "id": 171504784,
+        "login": "omergotlieb",
+        "node_id": "U_kgDOCjj0kA",
+        "organizations_url": "https://api.github.com/users/omergotlieb/orgs",
+        "received_events_url": "https://api.github.com/users/omergotlieb/received_events",
+        "repos_url": "https://api.github.com/users/omergotlieb/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/omergotlieb/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/omergotlieb/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/omergotlieb",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/8379897ec8c8e244b873a8f09c3fc0bcf78d283c",
+      "node_id": "C_kwDOVlonUdoAKDgzNzk4OTdlYzhjOGUyNDRiODczYThmMDljM2ZjMGJjZjc4ZDI4M2M",
+      "parents": [
+        {
+          "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/5f89187baa55dab701b0d5d73ea7a75bab169cb6",
+          "sha": "5f89187baa55dab701b0d5d73ea7a75bab169cb6",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/5f89187baa55dab701b0d5d73ea7a75bab169cb6"
+        }
+      ],
+      "sha": "8379897ec8c8e244b873a8f09c3fc0bcf78d283c",
+      "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/8379897ec8c8e244b873a8f09c3fc0bcf78d283c"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171504784?v=4",
+        "events_url": "https://api.github.com/users/omergotlieb/events{/privacy}",
+        "followers_url": "https://api.github.com/users/omergotlieb/followers",
+        "following_url": "https://api.github.com/users/omergotlieb/following{/other_user}",
+        "gists_url": "https://api.github.com/users/omergotlieb/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/omergotlieb",
+        "id": 171504784,
+        "login": "omergotlieb",
+        "node_id": "U_kgDOCjj0kA",
+        "organizations_url": "https://api.github.com/users/omergotlieb/orgs",
+        "received_events_url": "https://api.github.com/users/omergotlieb/received_events",
+        "repos_url": "https://api.github.com/users/omergotlieb/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/omergotlieb/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/omergotlieb/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/omergotlieb",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/5f89187baa55dab701b0d5d73ea7a75bab169cb6/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-06T21:06:44Z",
+          "email": "omer@salespeak.ai",
+          "name": "omergotlieb"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-06T21:06:44Z",
+          "email": "omer@salespeak.ai",
+          "name": "omergotlieb"
+        },
+        "message": "Inbox Envoy 0.1.0-beta.1: initial public beta\n\nPortable inbox-protection skill for personal agents, with a restricted\nlocal agent-to-agent reference client. Live company-agent conversations\nremain disabled pending isolation and real-endpoint verification.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "3fc0efc53acb0e6e67baf7291bfe124e4b701dd2",
+          "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/trees/3fc0efc53acb0e6e67baf7291bfe124e4b701dd2"
+        },
+        "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/git/commits/5f89187baa55dab701b0d5d73ea7a75bab169cb6",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171504784?v=4",
+        "events_url": "https://api.github.com/users/omergotlieb/events{/privacy}",
+        "followers_url": "https://api.github.com/users/omergotlieb/followers",
+        "following_url": "https://api.github.com/users/omergotlieb/following{/other_user}",
+        "gists_url": "https://api.github.com/users/omergotlieb/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/omergotlieb",
+        "id": 171504784,
+        "login": "omergotlieb",
+        "node_id": "U_kgDOCjj0kA",
+        "organizations_url": "https://api.github.com/users/omergotlieb/orgs",
+        "received_events_url": "https://api.github.com/users/omergotlieb/received_events",
+        "repos_url": "https://api.github.com/users/omergotlieb/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/omergotlieb/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/omergotlieb/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/omergotlieb",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/salespeak-ai/inbox-envoy/commit/5f89187baa55dab701b0d5d73ea7a75bab169cb6",
+      "node_id": "C_kwDOVlonUdoAKDVmODkxODdiYWE1NWRhYjcwMWIwZDVkNzNlYTdhNzViYWIxNjljYjY",
+      "parents": [],
+      "sha": "5f89187baa55dab701b0d5d73ea7a75bab169cb6",
+      "url": "https://api.github.com/repos/salespeak-ai/inbox-envoy/commits/5f89187baa55dab701b0d5d73ea7a75bab169cb6"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

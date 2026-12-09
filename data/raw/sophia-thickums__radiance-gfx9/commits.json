@@ -1,0 +1,88 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/324140377?v=4",
+        "events_url": "https://api.github.com/users/Sophia-Thickums/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Sophia-Thickums/followers",
+        "following_url": "https://api.github.com/users/Sophia-Thickums/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Sophia-Thickums/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Sophia-Thickums",
+        "id": 324140377,
+        "login": "Sophia-Thickums",
+        "node_id": "U_kgDOE1H9WQ",
+        "organizations_url": "https://api.github.com/users/Sophia-Thickums/orgs",
+        "received_events_url": "https://api.github.com/users/Sophia-Thickums/received_events",
+        "repos_url": "https://api.github.com/users/Sophia-Thickums/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Sophia-Thickums/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Sophia-Thickums/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Sophia-Thickums",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Sophia-Thickums/radiance-gfx9/commits/b31f532369249d8b746f22f7bcbe7a3aa646fd71/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-03T14:53:40Z",
+          "email": "sophia.wanders@proton.me",
+          "name": "Sophia-Thickums"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-03T14:53:40Z",
+          "email": "sophia.wanders@proton.me",
+          "name": "Sophia-Thickums"
+        },
+        "message": "docs: how to make a gfx900 card compute at all (ROCm 7.2 container + Tensile payloads)\n\nEvery number in this repository is unreachable on a stock stack: ROCm 10.1 ships no gfx900 rocBLAS\nkernels, so the first GEMM ends the process with 'Illegal seek for GPU arch : gfx900'. The recipe\nthat works is a container, not the host, and it has two traps that both read as dead hardware —\nthe whole /dev/dri directory, and the fact that 10.1 plus the same payloads segfaults in\nlibamdhip64 after create_handle succeeds.\n\nRe-verified today: fp32 sgemm N=256, worst absolute error 3.576e-06 on the WX 9100.",
+        "tree": {
+          "sha": "3b7cdd60c72525a1cf74fa69765b5693402bf3d0",
+          "url": "https://api.github.com/repos/Sophia-Thickums/radiance-gfx9/git/trees/3b7cdd60c72525a1cf74fa69765b5693402bf3d0"
+        },
+        "url": "https://api.github.com/repos/Sophia-Thickums/radiance-gfx9/git/commits/b31f532369249d8b746f22f7bcbe7a3aa646fd71",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/324140377?v=4",
+        "events_url": "https://api.github.com/users/Sophia-Thickums/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Sophia-Thickums/followers",
+        "following_url": "https://api.github.com/users/Sophia-Thickums/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Sophia-Thickums/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Sophia-Thickums",
+        "id": 324140377,
+        "login": "Sophia-Thickums",
+        "node_id": "U_kgDOE1H9WQ",
+        "organizations_url": "https://api.github.com/users/Sophia-Thickums/orgs",
+        "received_events_url": "https://api.github.com/users/Sophia-Thickums/received_events",
+        "repos_url": "https://api.github.com/users/Sophia-Thickums/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Sophia-Thickums/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Sophia-Thickums/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Sophia-Thickums",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Sophia-Thickums/radiance-gfx9/commit/b31f532369249d8b746f22f7bcbe7a3aa646fd71",
+      "node_id": "C_kwDOV49S8NoAKGIzMWY1MzIzNjkyNDlkOGI3NDZmMjJmN2JjYmU3YTNhYTY0NmZkNzE",
+      "parents": [
+        {
+          "html_url": "https://github.com/Sophia-Thickums/radiance-gfx9/commit/007d8b6d266b41714404807b8ad6f3ebfd641838",
+          "sha": "007d8b6d266b41714404807b8ad6f3ebfd641838",
+          "url": "https://api.github.com/repos/Sophia-Thickums/radiance-gfx9/commits/007d8b6d266b41714404807b8ad6f3ebfd641838"
+        }
+      ],
+      "sha": "b31f532369249d8b746f22f7bcbe7a3aa646fd71",
+      "url": "https://api.github.com/repos/Sophia-Thickums/radiance-gfx9/commits/b31f532369249d8b746f22f7bcbe7a3aa646fd71"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

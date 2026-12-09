@@ -1,0 +1,989 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/808274?v=4",
+        "events_url": "https://api.github.com/users/hbbio/events{/privacy}",
+        "followers_url": "https://api.github.com/users/hbbio/followers",
+        "following_url": "https://api.github.com/users/hbbio/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hbbio/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/hbbio",
+        "id": 808274,
+        "login": "hbbio",
+        "node_id": "MDQ6VXNlcjgwODI3NA==",
+        "organizations_url": "https://api.github.com/users/hbbio/orgs",
+        "received_events_url": "https://api.github.com/users/hbbio/received_events",
+        "repos_url": "https://api.github.com/users/hbbio/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/hbbio/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hbbio/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/hbbio",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/okcontract/zean/commits/cfa614941e3c46381aefa7e4953a75f2e7071256/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T12:07:01Z",
+          "email": "808274+hbbio@users.noreply.github.com",
+          "name": "Henri Binsztok"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T12:07:01Z",
+          "email": "808274+hbbio@users.noreply.github.com",
+          "name": "Henri Binsztok"
+        },
+        "message": "Harden Zean freshness checks and standalone packaging\n\nTrack active and retired outputs, respect nested projects, protect client files by filesystem identity, and let projects pin the capture target and CPU.\n\nResolve native compiler dependencies, reject archive name collisions, and record bundle and source identities. Keep capture evidence private and external, and document the development certification workflow.",
+        "tree": {
+          "sha": "1a5ab2063438befd1074caf857bec5ed6e1a77e2",
+          "url": "https://api.github.com/repos/okcontract/zean/git/trees/1a5ab2063438befd1074caf857bec5ed6e1a77e2"
+        },
+        "url": "https://api.github.com/repos/okcontract/zean/git/commits/cfa614941e3c46381aefa7e4953a75f2e7071256",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/808274?v=4",
+        "events_url": "https://api.github.com/users/hbbio/events{/privacy}",
+        "followers_url": "https://api.github.com/users/hbbio/followers",
+        "following_url": "https://api.github.com/users/hbbio/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hbbio/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/hbbio",
+        "id": 808274,
+        "login": "hbbio",
+        "node_id": "MDQ6VXNlcjgwODI3NA==",
+        "organizations_url": "https://api.github.com/users/hbbio/orgs",
+        "received_events_url": "https://api.github.com/users/hbbio/received_events",
+        "repos_url": "https://api.github.com/users/hbbio/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/hbbio/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hbbio/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/hbbio",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/okcontract/zean/commit/cfa614941e3c46381aefa7e4953a75f2e7071256",
+      "node_id": "C_kwDOVwdyF9oAKGNmYTYxNDk0MWUzYzQ2MzgxYWVmYTdlNDk1M2E3NWYyZTcwNzEyNTY",
+      "parents": [
+        {
+          "html_url": "https://github.com/okcontract/zean/commit/d5e9970b8decf65c885734b150f269bb892f3210",
+          "sha": "d5e9970b8decf65c885734b150f269bb892f3210",
+          "url": "https://api.github.com/repos/okcontract/zean/commits/d5e9970b8decf65c885734b150f269bb892f3210"
+        }
+      ],
+      "sha": "cfa614941e3c46381aefa7e4953a75f2e7071256",
+      "url": "https://api.github.com/repos/okcontract/zean/commits/cfa614941e3c46381aefa7e4953a75f2e7071256"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/808274?v=4",
+        "events_url": "https://api.github.com/users/hbbio/events{/privacy}",
+        "followers_url": "https://api.github.com/users/hbbio/followers",
+        "following_url": "https://api.github.com/users/hbbio/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hbbio/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/hbbio",
+        "id": 808274,
+        "login": "hbbio",
+        "node_id": "MDQ6VXNlcjgwODI3NA==",
+        "organizations_url": "https://api.github.com/users/hbbio/orgs",
+        "received_events_url": "https://api.github.com/users/hbbio/received_events",
+        "repos_url": "https://api.github.com/users/hbbio/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/hbbio/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hbbio/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/hbbio",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/okcontract/zean/commits/2609cea7abf48384c281888baff1e43146ee50a0/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T11:57:50Z",
+          "email": "808274+hbbio@users.noreply.github.com",
+          "name": "Henri"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T11:57:50Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Merge pull request #2 from okcontract/feature/recursive-and-generic-calls\n\nCertify recursive calls and generic calls",
+        "tree": {
+          "sha": "e66934452ce45c4fa4b23bceb5b5ce390be8bd20",
+          "url": "https://api.github.com/repos/okcontract/zean/git/trees/e66934452ce45c4fa4b23bceb5b5ce390be8bd20"
+        },
+        "url": "https://api.github.com/repos/okcontract/zean/git/commits/2609cea7abf48384c281888baff1e43146ee50a0",
+        "verification": {
+          "payload": "tree e66934452ce45c4fa4b23bceb5b5ce390be8bd20\nparent 53d6dd2ea704fa83f6d5b0a45e520ffffab5b750\nparent 158e012170d37ce3cea348e24e775b1a36815350\nauthor Henri <808274+hbbio@users.noreply.github.com> 1795435070 +0800\ncommitter GitHub <noreply@github.com> 1795435070 +0800\n\nMerge pull request #2 from okcontract/feature/recursive-and-generic-calls\n\nCertify recursive calls and generic calls\n",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBCo+CRC1aQ7uu5UhlAAARHYQADOZkDIDnaW0Gy1alLXKXLwl\nz7azAjfHnin5BlgYJRGslWNBtu5quGEwuOKjEtlM6BAPAKn8/N56gd3VLTsyU9fM\nx9lvjV/OXlomSzBq2GqZBcu/8BNrJ9Qbl4qbtRDKQHE/22n0r0iSJto/BirfIuqH\n51Ylpl2A5FTMe9sFKPhZiIMDd6inqunlryKos8WrPilWpg9AJpMSqhPCIxWC0zEc\nmp8hJT9FsWfQYvUcNyXBcVuDBjdtbTQNJmo3t63gUPPNvwO7n52r1Rvpmp5L4eCe\nuLqFN/eOEh29Zi71qwFdb17NDBqdxO1bftwlNigoKaL4u2awbrwehbF/+y1ceTyb\nrTGb21I+oRe+aha0MA3yb08qyNdY9wGQz6RS7yHfszaX0AgrTFSgL+dr3bJPXlO9\noFW4R3EKkfE2xalXLDufymEBtexME5u64gLAEn/K14jcbrs55ZuE4fVNzkhu+9PL\nJ3/oUYt1dttLv7gCJ2VU0Fv1lV7PLWICNVCHCLLyo/qpDewciS/Af/JdbggnlIEt\nrp3mkLU5zCYnrmKM2rUAHmWkJYrHTI9SOWpoPCfv2UwGTbU/WP4R06yveMEmaEKP\no+d6Zjs4n37XgtjOyK3rDI7r5XTnhGr+tRa4FjtYKA+gkiCmIeB5h2ioSo8nHh2Q\nkUBmjmDbgQ9XT9FHi8n4\n=raeX\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-23T11:57:50Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/okcontract/zean/commit/2609cea7abf48384c281888baff1e43146ee50a0",
+      "node_id": "C_kwDOVwdyF9oAKDI2MDljZWE3YWJmNDgzODRjMjgxODg4YmFmZjFlNDMxNDZlZTUwYTA",
+      "parents": [
+        {
+          "html_url": "https://github.com/okcontract/zean/commit/53d6dd2ea704fa83f6d5b0a45e520ffffab5b750",
+          "sha": "53d6dd2ea704fa83f6d5b0a45e520ffffab5b750",
+          "url": "https://api.github.com/repos/okcontract/zean/commits/53d6dd2ea704fa83f6d5b0a45e520ffffab5b750"
+        },
+        {
+          "html_url": "https://github.com/okcontract/zean/commit/158e012170d37ce3cea348e24e775b1a36815350",
+          "sha": "158e012170d37ce3cea348e24e775b1a36815350",
+          "url": "https://api.github.com/repos/okcontract/zean/commits/158e012170d37ce3cea348e24e775b1a36815350"
+        }
+      ],
+      "sha": "2609cea7abf48384c281888baff1e43146ee50a0",
+      "url": "https://api.github.com/repos/okcontract/zean/commits/2609cea7abf48384c281888baff1e43146ee50a0"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/808274?v=4",
+        "events_url": "https://api.github.com/users/hbbio/events{/privacy}",
+        "followers_url": "https://api.github.com/users/hbbio/followers",
+        "following_url": "https://api.github.com/users/hbbio/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hbbio/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/hbbio",
+        "id": 808274,
+        "login": "hbbio",
+        "node_id": "MDQ6VXNlcjgwODI3NA==",
+        "organizations_url": "https://api.github.com/users/hbbio/orgs",
+        "received_events_url": "https://api.github.com/users/hbbio/received_events",
+        "repos_url": "https://api.github.com/users/hbbio/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/hbbio/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hbbio/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/hbbio",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/okcontract/zean/commits/d5e9970b8decf65c885734b150f269bb892f3210/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T10:34:21Z",
+          "email": "808274+hbbio@users.noreply.github.com",
+          "name": "Henri Binsztok"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T10:34:21Z",
+          "email": "808274+hbbio@users.noreply.github.com",
+          "name": "Henri Binsztok"
+        },
+        "message": "Add standalone Zean project generation\n\nGenerate checked-in Lean models with zean [directory] and check their freshness in CI. Bundle the instrumented compiler and use the Zean Lean library through Lake.\n\nProtect handwritten and declared client inputs, preserve capture provenance, and streamline the project and example documentation.",
+        "tree": {
+          "sha": "dfefafe7c22f672e56daf10a1ea019c164966784",
+          "url": "https://api.github.com/repos/okcontract/zean/git/trees/dfefafe7c22f672e56daf10a1ea019c164966784"
+        },
+        "url": "https://api.github.com/repos/okcontract/zean/git/commits/d5e9970b8decf65c885734b150f269bb892f3210",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/808274?v=4",
+        "events_url": "https://api.github.com/users/hbbio/events{/privacy}",
+        "followers_url": "https://api.github.com/users/hbbio/followers",
+        "following_url": "https://api.github.com/users/hbbio/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hbbio/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/hbbio",
+        "id": 808274,
+        "login": "hbbio",
+        "node_id": "MDQ6VXNlcjgwODI3NA==",
+        "organizations_url": "https://api.github.com/users/hbbio/orgs",
+        "received_events_url": "https://api.github.com/users/hbbio/received_events",
+        "repos_url": "https://api.github.com/users/hbbio/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/hbbio/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hbbio/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/hbbio",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/okcontract/zean/commit/d5e9970b8decf65c885734b150f269bb892f3210",
+      "node_id": "C_kwDOVwdyF9oAKGQ1ZTk5NzBiOGRlY2Y2NWM4ODU3MzRiMTUwZjI2OWJiODkyZjMyMTA",
+      "parents": [
+        {
+          "html_url": "https://github.com/okcontract/zean/commit/158e012170d37ce3cea348e24e775b1a36815350",
+          "sha": "158e012170d37ce3cea348e24e775b1a36815350",
+          "url": "https://api.github.com/repos/okcontract/zean/commits/158e012170d37ce3cea348e24e775b1a36815350"
+        }
+      ],
+      "sha": "d5e9970b8decf65c885734b150f269bb892f3210",
+      "url": "https://api.github.com/repos/okcontract/zean/commits/d5e9970b8decf65c885734b150f269bb892f3210"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/808274?v=4",
+        "events_url": "https://api.github.com/users/hbbio/events{/privacy}",
+        "followers_url": "https://api.github.com/users/hbbio/followers",
+        "following_url": "https://api.github.com/users/hbbio/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hbbio/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/hbbio",
+        "id": 808274,
+        "login": "hbbio",
+        "node_id": "MDQ6VXNlcjgwODI3NA==",
+        "organizations_url": "https://api.github.com/users/hbbio/orgs",
+        "received_events_url": "https://api.github.com/users/hbbio/received_events",
+        "repos_url": "https://api.github.com/users/hbbio/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/hbbio/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hbbio/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/hbbio",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/okcontract/zean/commits/158e012170d37ce3cea348e24e775b1a36815350/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-21T16:05:27Z",
+          "email": "808274+hbbio@users.noreply.github.com",
+          "name": "Henri Binsztok"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-22T02:51:36Z",
+          "email": "808274+hbbio@users.noreply.github.com",
+          "name": "Henri Binsztok"
+        },
+        "message": "Resolve nested captured type-factory namespaces",
+        "tree": {
+          "sha": "e66934452ce45c4fa4b23bceb5b5ce390be8bd20",
+          "url": "https://api.github.com/repos/okcontract/zean/git/trees/e66934452ce45c4fa4b23bceb5b5ce390be8bd20"
+        },
+        "url": "https://api.github.com/repos/okcontract/zean/git/commits/158e012170d37ce3cea348e24e775b1a36815350",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/808274?v=4",
+        "events_url": "https://api.github.com/users/hbbio/events{/privacy}",
+        "followers_url": "https://api.github.com/users/hbbio/followers",
+        "following_url": "https://api.github.com/users/hbbio/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hbbio/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/hbbio",
+        "id": 808274,
+        "login": "hbbio",
+        "node_id": "MDQ6VXNlcjgwODI3NA==",
+        "organizations_url": "https://api.github.com/users/hbbio/orgs",
+        "received_events_url": "https://api.github.com/users/hbbio/received_events",
+        "repos_url": "https://api.github.com/users/hbbio/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/hbbio/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hbbio/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/hbbio",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/okcontract/zean/commit/158e012170d37ce3cea348e24e775b1a36815350",
+      "node_id": "C_kwDOVwdyF9oAKDE1OGUwMTIxNzBkMzdjZTNjZWEzNDhlMjRlNzc1YjFhMzY4MTUzNTA",
+      "parents": [
+        {
+          "html_url": "https://github.com/okcontract/zean/commit/0076d6400e78c0667cbd57e9cdd150926d64962e",
+          "sha": "0076d6400e78c0667cbd57e9cdd150926d64962e",
+          "url": "https://api.github.com/repos/okcontract/zean/commits/0076d6400e78c0667cbd57e9cdd150926d64962e"
+        }
+      ],
+      "sha": "158e012170d37ce3cea348e24e775b1a36815350",
+      "url": "https://api.github.com/repos/okcontract/zean/commits/158e012170d37ce3cea348e24e775b1a36815350"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/808274?v=4",
+        "events_url": "https://api.github.com/users/hbbio/events{/privacy}",
+        "followers_url": "https://api.github.com/users/hbbio/followers",
+        "following_url": "https://api.github.com/users/hbbio/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hbbio/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/hbbio",
+        "id": 808274,
+        "login": "hbbio",
+        "node_id": "MDQ6VXNlcjgwODI3NA==",
+        "organizations_url": "https://api.github.com/users/hbbio/orgs",
+        "received_events_url": "https://api.github.com/users/hbbio/received_events",
+        "repos_url": "https://api.github.com/users/hbbio/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/hbbio/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hbbio/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/hbbio",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/okcontract/zean/commits/0076d6400e78c0667cbd57e9cdd150926d64962e/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-21T16:02:16Z",
+          "email": "808274+hbbio@users.noreply.github.com",
+          "name": "Henri Binsztok"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-22T02:51:36Z",
+          "email": "808274+hbbio@users.noreply.github.com",
+          "name": "Henri Binsztok"
+        },
+        "message": "Certify calls to concrete runtime anytype instances",
+        "tree": {
+          "sha": "0a3acc6323e20ae151eef97007d64785d7ec93e1",
+          "url": "https://api.github.com/repos/okcontract/zean/git/trees/0a3acc6323e20ae151eef97007d64785d7ec93e1"
+        },
+        "url": "https://api.github.com/repos/okcontract/zean/git/commits/0076d6400e78c0667cbd57e9cdd150926d64962e",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/808274?v=4",
+        "events_url": "https://api.github.com/users/hbbio/events{/privacy}",
+        "followers_url": "https://api.github.com/users/hbbio/followers",
+        "following_url": "https://api.github.com/users/hbbio/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hbbio/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/hbbio",
+        "id": 808274,
+        "login": "hbbio",
+        "node_id": "MDQ6VXNlcjgwODI3NA==",
+        "organizations_url": "https://api.github.com/users/hbbio/orgs",
+        "received_events_url": "https://api.github.com/users/hbbio/received_events",
+        "repos_url": "https://api.github.com/users/hbbio/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/hbbio/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hbbio/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/hbbio",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/okcontract/zean/commit/0076d6400e78c0667cbd57e9cdd150926d64962e",
+      "node_id": "C_kwDOVwdyF9oAKDAwNzZkNjQwMGU3OGMwNjY3Y2JkNTdlOWNkZDE1MDkyNmQ2NDk2MmU",
+      "parents": [
+        {
+          "html_url": "https://github.com/okcontract/zean/commit/a7894d2a3fd2cf06df75b092421cd6906d7e11e9",
+          "sha": "a7894d2a3fd2cf06df75b092421cd6906d7e11e9",
+          "url": "https://api.github.com/repos/okcontract/zean/commits/a7894d2a3fd2cf06df75b092421cd6906d7e11e9"
+        }
+      ],
+      "sha": "0076d6400e78c0667cbd57e9cdd150926d64962e",
+      "url": "https://api.github.com/repos/okcontract/zean/commits/0076d6400e78c0667cbd57e9cdd150926d64962e"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/808274?v=4",
+        "events_url": "https://api.github.com/users/hbbio/events{/privacy}",
+        "followers_url": "https://api.github.com/users/hbbio/followers",
+        "following_url": "https://api.github.com/users/hbbio/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hbbio/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/hbbio",
+        "id": 808274,
+        "login": "hbbio",
+        "node_id": "MDQ6VXNlcjgwODI3NA==",
+        "organizations_url": "https://api.github.com/users/hbbio/orgs",
+        "received_events_url": "https://api.github.com/users/hbbio/received_events",
+        "repos_url": "https://api.github.com/users/hbbio/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/hbbio/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hbbio/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/hbbio",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/okcontract/zean/commits/a7894d2a3fd2cf06df75b092421cd6906d7e11e9/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-21T15:59:44Z",
+          "email": "808274+hbbio@users.noreply.github.com",
+          "name": "Henri Binsztok"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-22T02:51:36Z",
+          "email": "808274+hbbio@users.noreply.github.com",
+          "name": "Henri Binsztok"
+        },
+        "message": "Certify direct calls to explicit type specializations",
+        "tree": {
+          "sha": "086a000d66308114bdac8132a93341d7f0781991",
+          "url": "https://api.github.com/repos/okcontract/zean/git/trees/086a000d66308114bdac8132a93341d7f0781991"
+        },
+        "url": "https://api.github.com/repos/okcontract/zean/git/commits/a7894d2a3fd2cf06df75b092421cd6906d7e11e9",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/808274?v=4",
+        "events_url": "https://api.github.com/users/hbbio/events{/privacy}",
+        "followers_url": "https://api.github.com/users/hbbio/followers",
+        "following_url": "https://api.github.com/users/hbbio/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hbbio/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/hbbio",
+        "id": 808274,
+        "login": "hbbio",
+        "node_id": "MDQ6VXNlcjgwODI3NA==",
+        "organizations_url": "https://api.github.com/users/hbbio/orgs",
+        "received_events_url": "https://api.github.com/users/hbbio/received_events",
+        "repos_url": "https://api.github.com/users/hbbio/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/hbbio/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hbbio/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/hbbio",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/okcontract/zean/commit/a7894d2a3fd2cf06df75b092421cd6906d7e11e9",
+      "node_id": "C_kwDOVwdyF9oAKGE3ODk0ZDJhM2ZkMmNmMDZkZjc1YjA5MjQyMWNkNjkwNmQ3ZTExZTk",
+      "parents": [
+        {
+          "html_url": "https://github.com/okcontract/zean/commit/30c0a3c39f582ec2e85b9cb6c54e0f082fba6ee0",
+          "sha": "30c0a3c39f582ec2e85b9cb6c54e0f082fba6ee0",
+          "url": "https://api.github.com/repos/okcontract/zean/commits/30c0a3c39f582ec2e85b9cb6c54e0f082fba6ee0"
+        }
+      ],
+      "sha": "a7894d2a3fd2cf06df75b092421cd6906d7e11e9",
+      "url": "https://api.github.com/repos/okcontract/zean/commits/a7894d2a3fd2cf06df75b092421cd6906d7e11e9"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/808274?v=4",
+        "events_url": "https://api.github.com/users/hbbio/events{/privacy}",
+        "followers_url": "https://api.github.com/users/hbbio/followers",
+        "following_url": "https://api.github.com/users/hbbio/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hbbio/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/hbbio",
+        "id": 808274,
+        "login": "hbbio",
+        "node_id": "MDQ6VXNlcjgwODI3NA==",
+        "organizations_url": "https://api.github.com/users/hbbio/orgs",
+        "received_events_url": "https://api.github.com/users/hbbio/received_events",
+        "repos_url": "https://api.github.com/users/hbbio/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/hbbio/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hbbio/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/hbbio",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/okcontract/zean/commits/30c0a3c39f582ec2e85b9cb6c54e0f082fba6ee0/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-21T15:54:15Z",
+          "email": "808274+hbbio@users.noreply.github.com",
+          "name": "Henri Binsztok"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-22T02:51:36Z",
+          "email": "808274+hbbio@users.noreply.github.com",
+          "name": "Henri Binsztok"
+        },
+        "message": "Bind captured type-factory methods to their source declarations",
+        "tree": {
+          "sha": "5316ed505ecd298d743b180fb2504957da3a9440",
+          "url": "https://api.github.com/repos/okcontract/zean/git/trees/5316ed505ecd298d743b180fb2504957da3a9440"
+        },
+        "url": "https://api.github.com/repos/okcontract/zean/git/commits/30c0a3c39f582ec2e85b9cb6c54e0f082fba6ee0",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/808274?v=4",
+        "events_url": "https://api.github.com/users/hbbio/events{/privacy}",
+        "followers_url": "https://api.github.com/users/hbbio/followers",
+        "following_url": "https://api.github.com/users/hbbio/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hbbio/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/hbbio",
+        "id": 808274,
+        "login": "hbbio",
+        "node_id": "MDQ6VXNlcjgwODI3NA==",
+        "organizations_url": "https://api.github.com/users/hbbio/orgs",
+        "received_events_url": "https://api.github.com/users/hbbio/received_events",
+        "repos_url": "https://api.github.com/users/hbbio/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/hbbio/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hbbio/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/hbbio",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/okcontract/zean/commit/30c0a3c39f582ec2e85b9cb6c54e0f082fba6ee0",
+      "node_id": "C_kwDOVwdyF9oAKDMwYzBhM2MzOWY1ODJlYzJlODViOWNiNmM1NGUwZjA4MmZiYTZlZTA",
+      "parents": [
+        {
+          "html_url": "https://github.com/okcontract/zean/commit/9187fd999cccaf1751bddbe069b69fd71a93da2b",
+          "sha": "9187fd999cccaf1751bddbe069b69fd71a93da2b",
+          "url": "https://api.github.com/repos/okcontract/zean/commits/9187fd999cccaf1751bddbe069b69fd71a93da2b"
+        }
+      ],
+      "sha": "30c0a3c39f582ec2e85b9cb6c54e0f082fba6ee0",
+      "url": "https://api.github.com/repos/okcontract/zean/commits/30c0a3c39f582ec2e85b9cb6c54e0f082fba6ee0"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/808274?v=4",
+        "events_url": "https://api.github.com/users/hbbio/events{/privacy}",
+        "followers_url": "https://api.github.com/users/hbbio/followers",
+        "following_url": "https://api.github.com/users/hbbio/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hbbio/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/hbbio",
+        "id": 808274,
+        "login": "hbbio",
+        "node_id": "MDQ6VXNlcjgwODI3NA==",
+        "organizations_url": "https://api.github.com/users/hbbio/orgs",
+        "received_events_url": "https://api.github.com/users/hbbio/received_events",
+        "repos_url": "https://api.github.com/users/hbbio/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/hbbio/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hbbio/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/hbbio",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/okcontract/zean/commits/9187fd999cccaf1751bddbe069b69fd71a93da2b/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-21T15:24:36Z",
+          "email": "808274+hbbio@users.noreply.github.com",
+          "name": "Henri Binsztok"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-22T02:51:36Z",
+          "email": "808274+hbbio@users.noreply.github.com",
+          "name": "Henri Binsztok"
+        },
+        "message": "Admit recursive direct calls in the certified call machine",
+        "tree": {
+          "sha": "5300cc88ff31f886d7e4b6831faf7c4c8e232e89",
+          "url": "https://api.github.com/repos/okcontract/zean/git/trees/5300cc88ff31f886d7e4b6831faf7c4c8e232e89"
+        },
+        "url": "https://api.github.com/repos/okcontract/zean/git/commits/9187fd999cccaf1751bddbe069b69fd71a93da2b",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/808274?v=4",
+        "events_url": "https://api.github.com/users/hbbio/events{/privacy}",
+        "followers_url": "https://api.github.com/users/hbbio/followers",
+        "following_url": "https://api.github.com/users/hbbio/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hbbio/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/hbbio",
+        "id": 808274,
+        "login": "hbbio",
+        "node_id": "MDQ6VXNlcjgwODI3NA==",
+        "organizations_url": "https://api.github.com/users/hbbio/orgs",
+        "received_events_url": "https://api.github.com/users/hbbio/received_events",
+        "repos_url": "https://api.github.com/users/hbbio/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/hbbio/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hbbio/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/hbbio",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/okcontract/zean/commit/9187fd999cccaf1751bddbe069b69fd71a93da2b",
+      "node_id": "C_kwDOVwdyF9oAKDkxODdmZDk5OWNjY2FmMTc1MWJkZGJlMDY5YjY5ZmQ3MWE5M2RhMmI",
+      "parents": [
+        {
+          "html_url": "https://github.com/okcontract/zean/commit/80ef8e7508d620b1db3d02cccfecf7b7721d469f",
+          "sha": "80ef8e7508d620b1db3d02cccfecf7b7721d469f",
+          "url": "https://api.github.com/repos/okcontract/zean/commits/80ef8e7508d620b1db3d02cccfecf7b7721d469f"
+        }
+      ],
+      "sha": "9187fd999cccaf1751bddbe069b69fd71a93da2b",
+      "url": "https://api.github.com/repos/okcontract/zean/commits/9187fd999cccaf1751bddbe069b69fd71a93da2b"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/808274?v=4",
+        "events_url": "https://api.github.com/users/hbbio/events{/privacy}",
+        "followers_url": "https://api.github.com/users/hbbio/followers",
+        "following_url": "https://api.github.com/users/hbbio/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hbbio/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/hbbio",
+        "id": 808274,
+        "login": "hbbio",
+        "node_id": "MDQ6VXNlcjgwODI3NA==",
+        "organizations_url": "https://api.github.com/users/hbbio/orgs",
+        "received_events_url": "https://api.github.com/users/hbbio/received_events",
+        "repos_url": "https://api.github.com/users/hbbio/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/hbbio/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hbbio/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/hbbio",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/okcontract/zean/commits/80ef8e7508d620b1db3d02cccfecf7b7721d469f/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-20T05:23:44Z",
+          "email": "808274+hbbio@users.noreply.github.com",
+          "name": "Henri Binsztok"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-20T15:23:13Z",
+          "email": "808274+hbbio@users.noreply.github.com",
+          "name": "Henri Binsztok"
+        },
+        "message": "Validate publication replay metadata and exercise correspondence in the release gate",
+        "tree": {
+          "sha": "7b4ad50bdc5a3b81622fbb594afc1a1945d1e408",
+          "url": "https://api.github.com/repos/okcontract/zean/git/trees/7b4ad50bdc5a3b81622fbb594afc1a1945d1e408"
+        },
+        "url": "https://api.github.com/repos/okcontract/zean/git/commits/80ef8e7508d620b1db3d02cccfecf7b7721d469f",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/808274?v=4",
+        "events_url": "https://api.github.com/users/hbbio/events{/privacy}",
+        "followers_url": "https://api.github.com/users/hbbio/followers",
+        "following_url": "https://api.github.com/users/hbbio/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hbbio/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/hbbio",
+        "id": 808274,
+        "login": "hbbio",
+        "node_id": "MDQ6VXNlcjgwODI3NA==",
+        "organizations_url": "https://api.github.com/users/hbbio/orgs",
+        "received_events_url": "https://api.github.com/users/hbbio/received_events",
+        "repos_url": "https://api.github.com/users/hbbio/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/hbbio/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hbbio/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/hbbio",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/okcontract/zean/commit/80ef8e7508d620b1db3d02cccfecf7b7721d469f",
+      "node_id": "C_kwDOVwdyF9oAKDgwZWY4ZTc1MDhkNjIwYjFkYjNkMDJjY2NmZWNmN2I3NzIxZDQ2OWY",
+      "parents": [
+        {
+          "html_url": "https://github.com/okcontract/zean/commit/0f363db82f03ac71bcfe5c64fb56ae5181fc755b",
+          "sha": "0f363db82f03ac71bcfe5c64fb56ae5181fc755b",
+          "url": "https://api.github.com/repos/okcontract/zean/commits/0f363db82f03ac71bcfe5c64fb56ae5181fc755b"
+        }
+      ],
+      "sha": "80ef8e7508d620b1db3d02cccfecf7b7721d469f",
+      "url": "https://api.github.com/repos/okcontract/zean/commits/80ef8e7508d620b1db3d02cccfecf7b7721d469f"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/808274?v=4",
+        "events_url": "https://api.github.com/users/hbbio/events{/privacy}",
+        "followers_url": "https://api.github.com/users/hbbio/followers",
+        "following_url": "https://api.github.com/users/hbbio/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hbbio/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/hbbio",
+        "id": 808274,
+        "login": "hbbio",
+        "node_id": "MDQ6VXNlcjgwODI3NA==",
+        "organizations_url": "https://api.github.com/users/hbbio/orgs",
+        "received_events_url": "https://api.github.com/users/hbbio/received_events",
+        "repos_url": "https://api.github.com/users/hbbio/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/hbbio/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hbbio/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/hbbio",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/okcontract/zean/commits/0f363db82f03ac71bcfe5c64fb56ae5181fc755b/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-20T05:23:34Z",
+          "email": "808274+hbbio@users.noreply.github.com",
+          "name": "Henri Binsztok"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-20T15:23:13Z",
+          "email": "808274+hbbio@users.noreply.github.com",
+          "name": "Henri Binsztok"
+        },
+        "message": "Model release-acquire publication and prove correspondence with captured AIR",
+        "tree": {
+          "sha": "13ba5118a71e3855d02ca8e9a0174d78427bf8e7",
+          "url": "https://api.github.com/repos/okcontract/zean/git/trees/13ba5118a71e3855d02ca8e9a0174d78427bf8e7"
+        },
+        "url": "https://api.github.com/repos/okcontract/zean/git/commits/0f363db82f03ac71bcfe5c64fb56ae5181fc755b",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/808274?v=4",
+        "events_url": "https://api.github.com/users/hbbio/events{/privacy}",
+        "followers_url": "https://api.github.com/users/hbbio/followers",
+        "following_url": "https://api.github.com/users/hbbio/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hbbio/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/hbbio",
+        "id": 808274,
+        "login": "hbbio",
+        "node_id": "MDQ6VXNlcjgwODI3NA==",
+        "organizations_url": "https://api.github.com/users/hbbio/orgs",
+        "received_events_url": "https://api.github.com/users/hbbio/received_events",
+        "repos_url": "https://api.github.com/users/hbbio/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/hbbio/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hbbio/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/hbbio",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/okcontract/zean/commit/0f363db82f03ac71bcfe5c64fb56ae5181fc755b",
+      "node_id": "C_kwDOVwdyF9oAKDBmMzYzZGI4MmYwM2FjNzFiY2ZlNWM2NGZiNTZhZTUxODFmYzc1NWI",
+      "parents": [
+        {
+          "html_url": "https://github.com/okcontract/zean/commit/53d6dd2ea704fa83f6d5b0a45e520ffffab5b750",
+          "sha": "53d6dd2ea704fa83f6d5b0a45e520ffffab5b750",
+          "url": "https://api.github.com/repos/okcontract/zean/commits/53d6dd2ea704fa83f6d5b0a45e520ffffab5b750"
+        }
+      ],
+      "sha": "0f363db82f03ac71bcfe5c64fb56ae5181fc755b",
+      "url": "https://api.github.com/repos/okcontract/zean/commits/0f363db82f03ac71bcfe5c64fb56ae5181fc755b"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/808274?v=4",
+        "events_url": "https://api.github.com/users/hbbio/events{/privacy}",
+        "followers_url": "https://api.github.com/users/hbbio/followers",
+        "following_url": "https://api.github.com/users/hbbio/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hbbio/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/hbbio",
+        "id": 808274,
+        "login": "hbbio",
+        "node_id": "MDQ6VXNlcjgwODI3NA==",
+        "organizations_url": "https://api.github.com/users/hbbio/orgs",
+        "received_events_url": "https://api.github.com/users/hbbio/received_events",
+        "repos_url": "https://api.github.com/users/hbbio/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/hbbio/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hbbio/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/hbbio",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/okcontract/zean/commits/53d6dd2ea704fa83f6d5b0a45e520ffffab5b750/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-16T14:16:03Z",
+          "email": "808274+hbbio@users.noreply.github.com",
+          "name": "Henri Binsztok"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-16T14:16:03Z",
+          "email": "808274+hbbio@users.noreply.github.com",
+          "name": "Henri Binsztok"
+        },
+        "message": "doc(README): minor edits",
+        "tree": {
+          "sha": "e389da9cc7f028face6935402bbacd3e2b5b185d",
+          "url": "https://api.github.com/repos/okcontract/zean/git/trees/e389da9cc7f028face6935402bbacd3e2b5b185d"
+        },
+        "url": "https://api.github.com/repos/okcontract/zean/git/commits/53d6dd2ea704fa83f6d5b0a45e520ffffab5b750",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/808274?v=4",
+        "events_url": "https://api.github.com/users/hbbio/events{/privacy}",
+        "followers_url": "https://api.github.com/users/hbbio/followers",
+        "following_url": "https://api.github.com/users/hbbio/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hbbio/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/hbbio",
+        "id": 808274,
+        "login": "hbbio",
+        "node_id": "MDQ6VXNlcjgwODI3NA==",
+        "organizations_url": "https://api.github.com/users/hbbio/orgs",
+        "received_events_url": "https://api.github.com/users/hbbio/received_events",
+        "repos_url": "https://api.github.com/users/hbbio/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/hbbio/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hbbio/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/hbbio",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/okcontract/zean/commit/53d6dd2ea704fa83f6d5b0a45e520ffffab5b750",
+      "node_id": "C_kwDOVwdyF9oAKDUzZDZkZDJlYTcwNGZhODNmNmQ1YjBhNDVlNTIwZmZmZmFiNWI3NTA",
+      "parents": [
+        {
+          "html_url": "https://github.com/okcontract/zean/commit/ca23a69ebed64c35235abfc746f141c00d8750b4",
+          "sha": "ca23a69ebed64c35235abfc746f141c00d8750b4",
+          "url": "https://api.github.com/repos/okcontract/zean/commits/ca23a69ebed64c35235abfc746f141c00d8750b4"
+        }
+      ],
+      "sha": "53d6dd2ea704fa83f6d5b0a45e520ffffab5b750",
+      "url": "https://api.github.com/repos/okcontract/zean/commits/53d6dd2ea704fa83f6d5b0a45e520ffffab5b750"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/808274?v=4",
+        "events_url": "https://api.github.com/users/hbbio/events{/privacy}",
+        "followers_url": "https://api.github.com/users/hbbio/followers",
+        "following_url": "https://api.github.com/users/hbbio/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hbbio/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/hbbio",
+        "id": 808274,
+        "login": "hbbio",
+        "node_id": "MDQ6VXNlcjgwODI3NA==",
+        "organizations_url": "https://api.github.com/users/hbbio/orgs",
+        "received_events_url": "https://api.github.com/users/hbbio/received_events",
+        "repos_url": "https://api.github.com/users/hbbio/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/hbbio/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hbbio/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/hbbio",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/okcontract/zean/commits/ca23a69ebed64c35235abfc746f141c00d8750b4/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-16T11:38:43Z",
+          "email": "808274+hbbio@users.noreply.github.com",
+          "name": "Henri Binsztok"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-16T14:02:13Z",
+          "email": "808274+hbbio@users.noreply.github.com",
+          "name": "Henri Binsztok"
+        },
+        "message": "Initial public verifier release",
+        "tree": {
+          "sha": "3532093ef0e7264bf62a26feda816be95098c2b5",
+          "url": "https://api.github.com/repos/okcontract/zean/git/trees/3532093ef0e7264bf62a26feda816be95098c2b5"
+        },
+        "url": "https://api.github.com/repos/okcontract/zean/git/commits/ca23a69ebed64c35235abfc746f141c00d8750b4",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/808274?v=4",
+        "events_url": "https://api.github.com/users/hbbio/events{/privacy}",
+        "followers_url": "https://api.github.com/users/hbbio/followers",
+        "following_url": "https://api.github.com/users/hbbio/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hbbio/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/hbbio",
+        "id": 808274,
+        "login": "hbbio",
+        "node_id": "MDQ6VXNlcjgwODI3NA==",
+        "organizations_url": "https://api.github.com/users/hbbio/orgs",
+        "received_events_url": "https://api.github.com/users/hbbio/received_events",
+        "repos_url": "https://api.github.com/users/hbbio/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/hbbio/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hbbio/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/hbbio",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/okcontract/zean/commit/ca23a69ebed64c35235abfc746f141c00d8750b4",
+      "node_id": "C_kwDOVwdyF9oAKGNhMjNhNjllYmVkNjRjMzUyMzVhYmZjNzQ2ZjE0MWMwMGQ4NzUwYjQ",
+      "parents": [],
+      "sha": "ca23a69ebed64c35235abfc746f141c00d8750b4",
+      "url": "https://api.github.com/repos/okcontract/zean/commits/ca23a69ebed64c35235abfc746f141c00d8750b4"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

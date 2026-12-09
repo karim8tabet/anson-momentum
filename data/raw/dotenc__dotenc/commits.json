@@ -1,0 +1,1154 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6841591?v=4",
+        "events_url": "https://api.github.com/users/ivanfilhoz/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ivanfilhoz/followers",
+        "following_url": "https://api.github.com/users/ivanfilhoz/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ivanfilhoz/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ivanfilhoz",
+        "id": 6841591,
+        "login": "ivanfilhoz",
+        "node_id": "MDQ6VXNlcjY4NDE1OTE=",
+        "organizations_url": "https://api.github.com/users/ivanfilhoz/orgs",
+        "received_events_url": "https://api.github.com/users/ivanfilhoz/received_events",
+        "repos_url": "https://api.github.com/users/ivanfilhoz/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ivanfilhoz/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ivanfilhoz/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ivanfilhoz",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/dotenc/dotenc/commits/22da9555d0656884ec2d0832447f3e97f9c31e21/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-08T18:40:23Z",
+          "email": "i@ivanfilho.com",
+          "name": "Ivan Filho"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-08T18:40:23Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "fix(docs): deploy patched 0.16.1 documentation build (#84)",
+        "tree": {
+          "sha": "1c416482ee234d4d9745cb0036df7fe2531955c9",
+          "url": "https://api.github.com/repos/dotenc/dotenc/git/trees/1c416482ee234d4d9745cb0036df7fe2531955c9"
+        },
+        "url": "https://api.github.com/repos/dotenc/dotenc/git/commits/22da9555d0656884ec2d0832447f3e97f9c31e21",
+        "verification": {
+          "payload": "tree 1c416482ee234d4d9745cb0036df7fe2531955c9\nparent f55c952ec1727cf559b5eaf0f65bf2602e2a20bb\nauthor Ivan Filho <i@ivanfilho.com> 1796755223 -0300\ncommitter GitHub <noreply@github.com> 1796755223 -0300\n\nfix(docs): deploy patched 0.16.1 documentation build (#84)",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrGE8XCRC1aQ7uu5UhlAAAUz8QAJLvwsDeiUmf/z6xj+vcxyap\nzyEMO6tDDs7/xN3/d4ud2tDTJJQZpDIecSwMWxhy0K/J+L8R8v+bjSUjozGg27AJ\nqNJSRVoGsGIuu6hi2cWmlfnK6YgL+deYnlivjxh4lPa+eCsK9AnQsVYb5S04G9Lp\nGe/b6p/1tPoyq6X5G1SLyMkVbZT7Bd+Vat0Cy3bxYJcYvUdBQZEtKcg6L7ur/iZV\nSibXlq/GI7eiQo5E4GTbnGoosKDschW2jBRbGS4RJQUXLediWmVfAZVKi55Fqm2y\nlYdweM/d9LEg2Fm06j3+cWwmTXB47vEqjmZTiHiR/E/xAhr9TXTYwZFhhO79WB6Z\nKkq7CD1nTeGJFGNcXJb/xw9rDMHPvH8lSSKS8TC1JHheCWDGkYNusHAR0np5go8Z\nVN51UlaeHAqQh8j+cfsIAJMJaDBIY0vvC0CxcsXymWWyDrlXT8RClJLwsm4ci1xk\nxA9AOOf2pBecSvW0rUQxN1vCzM5iuYh8D3vmBm/IbVFNBn+K+khfEw2wo2nxhSM3\nD4rFQQAPJe3OTLF6mdSnQCaLJK+mSboc2btqMMsJL2ZO7TMtZcLhOJRMws3XllN+\nXkEWvLxPTmpvEbBI4V6m6KHp9wvYNb14WIOS6T6SjXzcGVEfhAymjTL7AXfoTCuf\nTmQLcRb8xvaKtqC2peW5\n=s0Fj\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-12-08T18:40:24Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/dotenc/dotenc/commit/22da9555d0656884ec2d0832447f3e97f9c31e21",
+      "node_id": "C_kwDOOQyXO9oAKDIyZGE5NTU1ZDA2NTY4ODRlYzJkMDgzMjQ0N2YzZTk3ZjljMzFlMjE",
+      "parents": [
+        {
+          "html_url": "https://github.com/dotenc/dotenc/commit/f55c952ec1727cf559b5eaf0f65bf2602e2a20bb",
+          "sha": "f55c952ec1727cf559b5eaf0f65bf2602e2a20bb",
+          "url": "https://api.github.com/repos/dotenc/dotenc/commits/f55c952ec1727cf559b5eaf0f65bf2602e2a20bb"
+        }
+      ],
+      "sha": "22da9555d0656884ec2d0832447f3e97f9c31e21",
+      "url": "https://api.github.com/repos/dotenc/dotenc/commits/22da9555d0656884ec2d0832447f3e97f9c31e21"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6841591?v=4",
+        "events_url": "https://api.github.com/users/ivanfilhoz/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ivanfilhoz/followers",
+        "following_url": "https://api.github.com/users/ivanfilhoz/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ivanfilhoz/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ivanfilhoz",
+        "id": 6841591,
+        "login": "ivanfilhoz",
+        "node_id": "MDQ6VXNlcjY4NDE1OTE=",
+        "organizations_url": "https://api.github.com/users/ivanfilhoz/orgs",
+        "received_events_url": "https://api.github.com/users/ivanfilhoz/received_events",
+        "repos_url": "https://api.github.com/users/ivanfilhoz/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ivanfilhoz/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ivanfilhoz/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ivanfilhoz",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/dotenc/dotenc/commits/f55c952ec1727cf559b5eaf0f65bf2602e2a20bb/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-08T17:35:28Z",
+          "email": "i@ivanfilho.com",
+          "name": "Ivan Filho"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-08T17:35:28Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "fix(security): patch docs and demo build dependencies (#83)",
+        "tree": {
+          "sha": "1338900826e263f02194909067186830b0e8b6e6",
+          "url": "https://api.github.com/repos/dotenc/dotenc/git/trees/1338900826e263f02194909067186830b0e8b6e6"
+        },
+        "url": "https://api.github.com/repos/dotenc/dotenc/git/commits/f55c952ec1727cf559b5eaf0f65bf2602e2a20bb",
+        "verification": {
+          "payload": "tree 1338900826e263f02194909067186830b0e8b6e6\nparent c02eeb0bc8149fa3f226a4d08962c228cc7b6967\nauthor Ivan Filho <i@ivanfilho.com> 1796751328 -0300\ncommitter GitHub <noreply@github.com> 1796751328 -0300\n\nfix(security): patch docs and demo build dependencies (#83)",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrGD/gCRC1aQ7uu5UhlAAAfNsQAGbK+Ze6WA5+EgUqjxDEILr1\nZW66gujN862Prr3/lkW8bgTaphdZ2zZ1t06T49lFS2VAtvLGGQihG4sDRbJdRkmQ\nUBFK4moiAt8ECH1Eo08gIRQKoJuiqvxVOfVUyLWQ6vECB2CCXAlW1tr1pn3KsvZo\n5lv0w/QMOjEoPV4AT7wJXc+ANp8cum3wQuXKmsBuV2a5DdphlmMLKe1G2f3ERMiR\nSqTYDUITWu79Aiz/MOsDKHnIgAcvzg8+N9IgAZxr6kwT+yUS68zr7nGAwEuVHul6\nB8upHS6PuIE0t0gdbU/qryOsvu/Bco0LksPdjCTglCnpJSrsqzSmGC4hoTRPye3o\n2lc/yg9SgriRI2sgJh9iHVWSkIDilVRZ/BOny3+02W+wrdzWWJkmPWsUyclZhXAU\nUMZEeCYKA6Oh8/jacI1sQJYO3Drvn2UO8qmrVZ7cT1KoQ2Lo7w7eg/dwpWoVEF1Y\ntWB9zsWnJkx+wNeejXQ+S7nCHVw41MWg2A/Bj5TlWSM4ZsmtkJBv6feqzhvXuED8\nK1HoFuyCPh8K6577zLE6HvMpRKdakEbDepDabYFX+YZisRwLIRslW1KxFBmB40dU\nGWdQsBOnNWpbn/VDvsKFm+0Goe4OYG35SY6ybHA7wWUNWKxVf5lW0xvxgLICjGaU\nTAuLsbpMw5B1IzJ36Yj7\n=5LXt\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-12-08T17:35:29Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/dotenc/dotenc/commit/f55c952ec1727cf559b5eaf0f65bf2602e2a20bb",
+      "node_id": "C_kwDOOQyXO9oAKGY1NWM5NTJlYzE3MjdjZjU1OWI1ZWFmMGY2NWJmMjYwMmUyYTIwYmI",
+      "parents": [
+        {
+          "html_url": "https://github.com/dotenc/dotenc/commit/c02eeb0bc8149fa3f226a4d08962c228cc7b6967",
+          "sha": "c02eeb0bc8149fa3f226a4d08962c228cc7b6967",
+          "url": "https://api.github.com/repos/dotenc/dotenc/commits/c02eeb0bc8149fa3f226a4d08962c228cc7b6967"
+        }
+      ],
+      "sha": "f55c952ec1727cf559b5eaf0f65bf2602e2a20bb",
+      "url": "https://api.github.com/repos/dotenc/dotenc/commits/f55c952ec1727cf559b5eaf0f65bf2602e2a20bb"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6841591?v=4",
+        "events_url": "https://api.github.com/users/ivanfilhoz/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ivanfilhoz/followers",
+        "following_url": "https://api.github.com/users/ivanfilhoz/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ivanfilhoz/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ivanfilhoz",
+        "id": 6841591,
+        "login": "ivanfilhoz",
+        "node_id": "MDQ6VXNlcjY4NDE1OTE=",
+        "organizations_url": "https://api.github.com/users/ivanfilhoz/orgs",
+        "received_events_url": "https://api.github.com/users/ivanfilhoz/received_events",
+        "repos_url": "https://api.github.com/users/ivanfilhoz/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ivanfilhoz/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ivanfilhoz/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ivanfilhoz",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/dotenc/dotenc/commits/c02eeb0bc8149fa3f226a4d08962c228cc7b6967/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-05T13:07:05Z",
+          "email": "i@ivanfilho.com",
+          "name": "Ivan Filho"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-05T13:07:05Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Fix nested-folder auth grant and revoke in CLI 0.16.1 (#82)\n\n* Fix nested auth key lookup and release CLI 0.16.1\n\n* Align the documented setup action default with CLI 0.16.1",
+        "tree": {
+          "sha": "a0b63fca2e7b9e0c758212eb3aa464dbf276ea56",
+          "url": "https://api.github.com/repos/dotenc/dotenc/git/trees/a0b63fca2e7b9e0c758212eb3aa464dbf276ea56"
+        },
+        "url": "https://api.github.com/repos/dotenc/dotenc/git/commits/c02eeb0bc8149fa3f226a4d08962c228cc7b6967",
+        "verification": {
+          "payload": "tree a0b63fca2e7b9e0c758212eb3aa464dbf276ea56\nparent 7d8ebd1c3a54f03c0c42cf2c1988ff07e85ad278\nauthor Ivan Filho <i@ivanfilho.com> 1796476025 -0300\ncommitter GitHub <noreply@github.com> 1796476025 -0300\n\nFix nested-folder auth grant and revoke in CLI 0.16.1 (#82)\n\n* Fix nested auth key lookup and release CLI 0.16.1\n\n* Align the documented setup action default with CLI 0.16.1",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrFAx5CRC1aQ7uu5UhlAAAvEoQAEz2bd0GCOMyqRa0BJODj0l8\ngAlLlX/ToXVlKiO+wbvcxvHfzgn35vU0FT6vylggEiEb00BdhuDROTrsDxr6X9lz\npAhG7Tgwzw6TgieTO6vU9f8+PK9H+DMi9j65ptuqU5WeSBihiIyaxnwouwtUiMtf\n1YvU4vectvKRjFdYbLaycL0E4E9w7Sj+cXUrn7EhMnCWXUFIPhje5xPNFaAUV6Ub\nY+6YIw3ncaOL/Bqs+a6enAV9xNybLDxhTHyTy6NHp4oJv55Oi8fOgiTCdhATf1xH\njJ3LWXNpIxQisJliywIV0DmUJyO0iCDXjcHtHkf+e4Cn+SgmZHfWE0CWgJyipEm/\nl02gWljxLlbLyY9UOKWl0Np7WJx5X3yEuUPId3w6BepFoUEjI8RAZcvDT9HKRRK9\nuXSL29KOwLThZ8ZF6C7dIzQadNEU0wl4zYotQtQ6jVGCKYMd8met0Jxp/KsVDKvd\nG+fcmLkYpRk+PsuQAhEoIRj05YZVsXlYdVkZN7RFXwqJyILuyhLxfLho19XZzcO5\nKfbh+QVV4lUaDDqol0rT/GItFkUDF9Hpi/0rUPE9/LjzpXZFGt/ny9RemAb6JMa6\nt5fyrG16jWjb2VeDljk1wvRcTpbviBPRf+yYxE9YOID9LVB7cZ+INMwYIGIApv46\nS3+bJMg1Y4pVyZyDNyQc\n=Yxai\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-12-05T13:07:06Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/dotenc/dotenc/commit/c02eeb0bc8149fa3f226a4d08962c228cc7b6967",
+      "node_id": "C_kwDOOQyXO9oAKGMwMmVlYjBiYzgxNDlmYTNmMjI2YTRkMDg5NjJjMjI4Y2M3YjY5Njc",
+      "parents": [
+        {
+          "html_url": "https://github.com/dotenc/dotenc/commit/7d8ebd1c3a54f03c0c42cf2c1988ff07e85ad278",
+          "sha": "7d8ebd1c3a54f03c0c42cf2c1988ff07e85ad278",
+          "url": "https://api.github.com/repos/dotenc/dotenc/commits/7d8ebd1c3a54f03c0c42cf2c1988ff07e85ad278"
+        }
+      ],
+      "sha": "c02eeb0bc8149fa3f226a4d08962c228cc7b6967",
+      "url": "https://api.github.com/repos/dotenc/dotenc/commits/c02eeb0bc8149fa3f226a4d08962c228cc7b6967"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6841591?v=4",
+        "events_url": "https://api.github.com/users/ivanfilhoz/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ivanfilhoz/followers",
+        "following_url": "https://api.github.com/users/ivanfilhoz/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ivanfilhoz/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ivanfilhoz",
+        "id": 6841591,
+        "login": "ivanfilhoz",
+        "node_id": "MDQ6VXNlcjY4NDE1OTE=",
+        "organizations_url": "https://api.github.com/users/ivanfilhoz/orgs",
+        "received_events_url": "https://api.github.com/users/ivanfilhoz/received_events",
+        "repos_url": "https://api.github.com/users/ivanfilhoz/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ivanfilhoz/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ivanfilhoz/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ivanfilhoz",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/dotenc/dotenc/commits/7d8ebd1c3a54f03c0c42cf2c1988ff07e85ad278/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-04T22:47:51Z",
+          "email": "i@ivanfilho.com",
+          "name": "Ivan Filho"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-04T22:47:51Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Track only Linux repository publications as deployments (#81)",
+        "tree": {
+          "sha": "50e20ef34d059da6393d824c549e3c3d07bc4fe9",
+          "url": "https://api.github.com/repos/dotenc/dotenc/git/trees/50e20ef34d059da6393d824c549e3c3d07bc4fe9"
+        },
+        "url": "https://api.github.com/repos/dotenc/dotenc/git/commits/7d8ebd1c3a54f03c0c42cf2c1988ff07e85ad278",
+        "verification": {
+          "payload": "tree 50e20ef34d059da6393d824c549e3c3d07bc4fe9\nparent a000fc6d542410bc1b399041bcefdc0e1abe39ea\nauthor Ivan Filho <i@ivanfilho.com> 1796424471 -0300\ncommitter GitHub <noreply@github.com> 1796424471 -0300\n\nTrack only Linux repository publications as deployments (#81)",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrE0MXCRC1aQ7uu5UhlAAApMsQAHXbRUlvdWPVY7hlRtI+YvLv\naXvm+Q1Bkflevz6aSIhWfRhjtGci/hT5CW2GhaCpdfxljABo7s8y2LH6oSAevRD2\nZcSTzMzZTKD67QdU1kW8AJ9eoRRL9fWOs6Tqg+Wu6LD/n8kOW59J0F7Ug/nt7YO/\nM4eop+nsVCpG9lnZvLFUPMRblWQLIrisNpn9Or9iFoiooLbJv/OCbE5Dy6L2oN49\nqo9ZKsDyqRrqD//rKu9optUt33ovbkGpD6oThQsOYjkGStnaqSE55FZR5PlnYdsb\nqGXarYwnG6C4tZdPJ7kXaYlR3gtJk8EqjpdZyQD/Cgy07PhFK9WSyEIe82s84wo+\nwp9x6Up0istaoHujz7zLQ0d3yMLfFiOkQwraqyqBZyBY2ES8oTs2VEcxwOtUXyaG\nErDIWdTgNvbhq2HQw3cI+OkQPvSNTfW/eJp9L+mq1LR8J1s7qdwNCEHN8llD+ZMr\nWQ5gsV7s5fSgUPP+MEJEewrGd8n493teNgg+tvoaaPitgECgMcE04uWJ01qYxqlk\n6YihuFjq3lsvVIiOzFYsrjxb5bTH7PZUQR7wE3q5Jul1L73jsiql/S0GkW5iOP3g\np6JnBaQy71fow0+hOlUW7gLR75S0rtUJwtQt4KekmmSMCvXO/hnMDTiBxyfT6ut0\ncMpwrKgAXyfJLYTAWwQb\n=tFUG\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-12-04T22:47:52Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/dotenc/dotenc/commit/7d8ebd1c3a54f03c0c42cf2c1988ff07e85ad278",
+      "node_id": "C_kwDOOQyXO9oAKDdkOGViZDFjM2E1NGYwM2MwYzQyY2YyYzE5ODhmZjA3ZTg1YWQyNzg",
+      "parents": [
+        {
+          "html_url": "https://github.com/dotenc/dotenc/commit/a000fc6d542410bc1b399041bcefdc0e1abe39ea",
+          "sha": "a000fc6d542410bc1b399041bcefdc0e1abe39ea",
+          "url": "https://api.github.com/repos/dotenc/dotenc/commits/a000fc6d542410bc1b399041bcefdc0e1abe39ea"
+        }
+      ],
+      "sha": "7d8ebd1c3a54f03c0c42cf2c1988ff07e85ad278",
+      "url": "https://api.github.com/repos/dotenc/dotenc/commits/7d8ebd1c3a54f03c0c42cf2c1988ff07e85ad278"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6841591?v=4",
+        "events_url": "https://api.github.com/users/ivanfilhoz/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ivanfilhoz/followers",
+        "following_url": "https://api.github.com/users/ivanfilhoz/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ivanfilhoz/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ivanfilhoz",
+        "id": 6841591,
+        "login": "ivanfilhoz",
+        "node_id": "MDQ6VXNlcjY4NDE1OTE=",
+        "organizations_url": "https://api.github.com/users/ivanfilhoz/orgs",
+        "received_events_url": "https://api.github.com/users/ivanfilhoz/received_events",
+        "repos_url": "https://api.github.com/users/ivanfilhoz/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ivanfilhoz/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ivanfilhoz/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ivanfilhoz",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/dotenc/dotenc/commits/a000fc6d542410bc1b399041bcefdc0e1abe39ea/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-04T17:02:13Z",
+          "email": "i@ivanfilho.com",
+          "name": "Ivan Filho"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-04T17:02:13Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Release CLI 0.16.0 with a breaking environment format change (#80)\n\n* Release CLI 0.16.0 and document the v3 upgrade order\n\n* Report newer environment formats using published CLI capabilities\n\n* Cover format mismatch reporting and profile selection in process\n\n* Include the diff action and editor saves in v3 rollout guidance\n\n* Remove environment rename instructions from the feature list",
+        "tree": {
+          "sha": "481f93a1188281d21ed8205895d7f9a3f3b8c739",
+          "url": "https://api.github.com/repos/dotenc/dotenc/git/trees/481f93a1188281d21ed8205895d7f9a3f3b8c739"
+        },
+        "url": "https://api.github.com/repos/dotenc/dotenc/git/commits/a000fc6d542410bc1b399041bcefdc0e1abe39ea",
+        "verification": {
+          "payload": "tree 481f93a1188281d21ed8205895d7f9a3f3b8c739\nparent 040f577c8ca1b614150f2d17b8d09e35fea62839\nauthor Ivan Filho <i@ivanfilho.com> 1796403733 -0300\ncommitter GitHub <noreply@github.com> 1796403733 -0300\n\nRelease CLI 0.16.0 with a breaking environment format change (#80)\n\n* Release CLI 0.16.0 and document the v3 upgrade order\n\n* Report newer environment formats using published CLI capabilities\n\n* Cover format mismatch reporting and profile selection in process\n\n* Include the diff action and editor saves in v3 rollout guidance\n\n* Remove environment rename instructions from the feature list",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrEvIVCRC1aQ7uu5UhlAAAVcMQAAzkURbkNVH1XcXWpyFxyUZh\nFEXwmsMQ2W/Qnkr8dLwK5PcHfprdQ+lLqPxBgTl6dMPMqSDgI/0BVQUh1Bc5O5WV\nnWnUnXdPNSAWkMlr/y/xfdv2nT8CSIpaHGABcfXfe9IzTtAko9c2NAcPREQMf846\nfV+tIauQbxxeRdlMgPh8iAQLA35814Nv33nrLvZHxtBVpQI5w92HHMcRHy+azJBG\nY6lo9tjo0h7sfkcQWA0spI979QnmWPH3N62El+31Qw6PioDH37ufUX8F5Z0qotfE\nhFGhZukF+qOccLMV6MM+HYlaKWaf9Bnwalyj6PVS9ECZhndzO36PRNVTr7g6izOV\nwWM3QQ6wROLY2G768JMg8M6jpJfuRHL0/A4mZXN9SD78iwod+yhaO4Lphs+VjLDW\nFOLT215fh/sR9SDyc04/5sCOWHbT/Xa3JFIG5PfhvCv9XNWAjAeOkyqIy718djNa\nKTC2UYzgWXej/fNuqbC5kOfV6GPJROqRWbqyXJOlbQ0LLG1V8Lt7HGe8CUH0HNz5\nwtIsDVopSF9n5K48j6mQ+vGhZ+sJIKmLUhaJOT8IpJFy1MUm2YRIvrL1Jzq6BHf2\nyZ3XSeVp5jiuvgIxDSz8M7p3V/biAwrxx0EWvOwAAaqPmfLrtFDjBGb0iEXAuGQJ\n+59UXecO5ktDSpUpl8u4\n=8E2A\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-12-04T17:02:13Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/dotenc/dotenc/commit/a000fc6d542410bc1b399041bcefdc0e1abe39ea",
+      "node_id": "C_kwDOOQyXO9oAKGEwMDBmYzZkNTQyNDEwYmMxYjM5OTA0MWJjZWZkYzBlMWFiZTM5ZWE",
+      "parents": [
+        {
+          "html_url": "https://github.com/dotenc/dotenc/commit/040f577c8ca1b614150f2d17b8d09e35fea62839",
+          "sha": "040f577c8ca1b614150f2d17b8d09e35fea62839",
+          "url": "https://api.github.com/repos/dotenc/dotenc/commits/040f577c8ca1b614150f2d17b8d09e35fea62839"
+        }
+      ],
+      "sha": "a000fc6d542410bc1b399041bcefdc0e1abe39ea",
+      "url": "https://api.github.com/repos/dotenc/dotenc/commits/a000fc6d542410bc1b399041bcefdc0e1abe39ea"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6841591?v=4",
+        "events_url": "https://api.github.com/users/ivanfilhoz/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ivanfilhoz/followers",
+        "following_url": "https://api.github.com/users/ivanfilhoz/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ivanfilhoz/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ivanfilhoz",
+        "id": 6841591,
+        "login": "ivanfilhoz",
+        "node_id": "MDQ6VXNlcjY4NDE1OTE=",
+        "organizations_url": "https://api.github.com/users/ivanfilhoz/orgs",
+        "received_events_url": "https://api.github.com/users/ivanfilhoz/received_events",
+        "repos_url": "https://api.github.com/users/ivanfilhoz/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ivanfilhoz/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ivanfilhoz/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ivanfilhoz",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/dotenc/dotenc/commits/040f577c8ca1b614150f2d17b8d09e35fea62839/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-04T13:40:03Z",
+          "email": "i@ivanfilho.com",
+          "name": "Ivan Filho"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-04T13:40:03Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Use stable UUIDs for encrypted environment renames (#79)\n\n* Bind v3 encrypted environments to stable UUIDs\n\nAllow filesystem renames, migrate legacy files on edit or env rename, and diagnose and repair copied identities.\n\n* Migrate legacy environments with doctor and warn on use\n\n* Make doctor migrate an explicit subcommand",
+        "tree": {
+          "sha": "f86c37fbc227eaa2a57324111a4fe3e8953048f6",
+          "url": "https://api.github.com/repos/dotenc/dotenc/git/trees/f86c37fbc227eaa2a57324111a4fe3e8953048f6"
+        },
+        "url": "https://api.github.com/repos/dotenc/dotenc/git/commits/040f577c8ca1b614150f2d17b8d09e35fea62839",
+        "verification": {
+          "payload": "tree f86c37fbc227eaa2a57324111a4fe3e8953048f6\nparent b5aac738b0f82e44da26c53a60c6081776d9abac\nauthor Ivan Filho <i@ivanfilho.com> 1796391603 -0300\ncommitter GitHub <noreply@github.com> 1796391603 -0300\n\nUse stable UUIDs for encrypted environment renames (#79)\n\n* Bind v3 encrypted environments to stable UUIDs\n\nAllow filesystem renames, migrate legacy files on edit or env rename, and diagnose and repair copied identities.\n\n* Migrate legacy environments with doctor and warn on use\n\n* Make doctor migrate an explicit subcommand",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrEsKzCRC1aQ7uu5UhlAAAtr4QABAYl4eyWk1ncqvXb3Bo1A8L\nfH7uCJsZxLM2WFN21R2kugOyIAP+/fINJz8H9x3zgsbPqFHlGo0LBe0P3Ilfp/tP\numKDDC11euJus8Ws4yrTWYgAaIDoWWYsbjritHgwmMd6UvurOE1gNczyaaE9CR95\nhPEBZRWoh0VUqz4nZ7tgopn8nrD6rGHpWtR/h+lxfBlU1bctPvPN+N8DuoK9byKj\ntdsVgETmyW2fttmeTVmnqdzWK8mpG/rSWxwG6Ih3AWGbzWwpEKLgGY7y+BTDAO9m\n2gdLO8uczH2sUa/7KZqUmu7pCAqHtkV+7RS07okxpMk3J/KbfIpWjPRnUAZgl6Z7\nc82/qs8+ly3cDpC2G4t4rA5TZOBtymZgteVelpCLhFbHn6ThCxeLUKdyJ8oVMc2M\nXd73H/kop9v6pMc8oMyULv/m1e4gFKZD9x5Rb5dfalIhgGoSxcKrwYaH02BkYVv9\nOqxU0p+o38KOvhOkWT+sDYjl1HhSo5tEA2BpXjE4uBQFWLZHqag+ZUbGyWqRuaWH\nf45pA7YiiNnpX4Nekvg35GBtmcONlG8I+mGyimr0NnlfZVX3NuQGWE1zS/dLsRUu\nZ3gexEc74FLKrGYq+lE3cMnQ5UdjDPb1g03IDOd5Nn70d3IAURbhS0dcRRL16n5a\nDK3V6sk0DLRxX/KtDiOo\n=I1J+\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-12-04T13:40:03Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/dotenc/dotenc/commit/040f577c8ca1b614150f2d17b8d09e35fea62839",
+      "node_id": "C_kwDOOQyXO9oAKDA0MGY1NzdjOGNhMWI2MTQxNTBmMmQxN2I4ZDA5ZTM1ZmVhNjI4Mzk",
+      "parents": [
+        {
+          "html_url": "https://github.com/dotenc/dotenc/commit/b5aac738b0f82e44da26c53a60c6081776d9abac",
+          "sha": "b5aac738b0f82e44da26c53a60c6081776d9abac",
+          "url": "https://api.github.com/repos/dotenc/dotenc/commits/b5aac738b0f82e44da26c53a60c6081776d9abac"
+        }
+      ],
+      "sha": "040f577c8ca1b614150f2d17b8d09e35fea62839",
+      "url": "https://api.github.com/repos/dotenc/dotenc/commits/040f577c8ca1b614150f2d17b8d09e35fea62839"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6841591?v=4",
+        "events_url": "https://api.github.com/users/ivanfilhoz/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ivanfilhoz/followers",
+        "following_url": "https://api.github.com/users/ivanfilhoz/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ivanfilhoz/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ivanfilhoz",
+        "id": 6841591,
+        "login": "ivanfilhoz",
+        "node_id": "MDQ6VXNlcjY4NDE1OTE=",
+        "organizations_url": "https://api.github.com/users/ivanfilhoz/orgs",
+        "received_events_url": "https://api.github.com/users/ivanfilhoz/received_events",
+        "repos_url": "https://api.github.com/users/ivanfilhoz/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ivanfilhoz/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ivanfilhoz/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ivanfilhoz",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/dotenc/dotenc/commits/b5aac738b0f82e44da26c53a60c6081776d9abac/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-04T13:16:15Z",
+          "email": "i@ivanfilho.com",
+          "name": "Ivan Filho"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-04T13:16:15Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Serve documentation theme scripts and syntax colors under the production CSP (#78)",
+        "tree": {
+          "sha": "316e83787302e5dfdff941036b6217240b448691",
+          "url": "https://api.github.com/repos/dotenc/dotenc/git/trees/316e83787302e5dfdff941036b6217240b448691"
+        },
+        "url": "https://api.github.com/repos/dotenc/dotenc/git/commits/b5aac738b0f82e44da26c53a60c6081776d9abac",
+        "verification": {
+          "payload": "tree 316e83787302e5dfdff941036b6217240b448691\nparent 1253a77fac8955c9337106c5c1510c5890806319\nauthor Ivan Filho <i@ivanfilho.com> 1796390175 -0300\ncommitter GitHub <noreply@github.com> 1796390175 -0300\n\nServe documentation theme scripts and syntax colors under the production CSP (#78)",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrEr0fCRC1aQ7uu5UhlAAAmtgQAKFwvkBRZDiwErMlMX78IuEC\nExX2mej5zmygMpYbniNzMQRmxM/C4F+AAAxTxi7aEw8CHm44yZLsBsyNCY43cv9R\nwj01YX/hjMm9X1/UGuEWkVMKBtnNIDyttlzF91pphYONaYXz+aKCV4o1ihaRzwfN\nGhkf3Gyb57C8jLJ1H0GbS+B7KkT4nsw856737g5NmXZljaS3ylEPYTMTgcVhNo5i\nyCl8b/9/r6f6aeP6KoiqDayElx0XcxnPOAVoxbRLhUzWVtpC6Xokr4ZgXKw1OfmN\nUr/HlP2+3d/uoULKOXuQ4K9q1kI4eSysYvGGZRy3x+KA5CMMRiaNkDRGhShTmPQq\n1rvm1+0Q2um/O88XquUH08OHEdkKVnbTgLmo/CLHgDycgOAiBH6kb584SWOfOvOT\nW8Re9okXemv9MbSv+3yvF9egqBfrAlNVWLyHAdHkOvkxCuge+yuUO+Fq4EDJRxUN\n8CpmmsvMlqzL8K3zq5/NVoPt1/sHKwwFtbzUhAE26lhiz0x2eBQ3xzRDFWILBhJz\nCRV3JpJKUt+dhmhWjtAfiPImYanumPqSjfoGPg/bHAK7m//X2xyHtO1pq8ZtmYAH\n4YGGE+CkdIpWcwiV57uTXjkxfC52MikH/91HpDPhPPf6PPK6pw5PjkO9eUhAVzf0\nwUpK2TM7lF/WZb+IpHqH\n=cYw9\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-12-04T13:16:16Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/dotenc/dotenc/commit/b5aac738b0f82e44da26c53a60c6081776d9abac",
+      "node_id": "C_kwDOOQyXO9oAKGI1YWFjNzM4YjBmODJlNDRkYTI2YzUzYTYwYzYwODE3NzZkOWFiYWM",
+      "parents": [
+        {
+          "html_url": "https://github.com/dotenc/dotenc/commit/1253a77fac8955c9337106c5c1510c5890806319",
+          "sha": "1253a77fac8955c9337106c5c1510c5890806319",
+          "url": "https://api.github.com/repos/dotenc/dotenc/commits/1253a77fac8955c9337106c5c1510c5890806319"
+        }
+      ],
+      "sha": "b5aac738b0f82e44da26c53a60c6081776d9abac",
+      "url": "https://api.github.com/repos/dotenc/dotenc/commits/b5aac738b0f82e44da26c53a60c6081776d9abac"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6841591?v=4",
+        "events_url": "https://api.github.com/users/ivanfilhoz/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ivanfilhoz/followers",
+        "following_url": "https://api.github.com/users/ivanfilhoz/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ivanfilhoz/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ivanfilhoz",
+        "id": 6841591,
+        "login": "ivanfilhoz",
+        "node_id": "MDQ6VXNlcjY4NDE1OTE=",
+        "organizations_url": "https://api.github.com/users/ivanfilhoz/orgs",
+        "received_events_url": "https://api.github.com/users/ivanfilhoz/received_events",
+        "repos_url": "https://api.github.com/users/ivanfilhoz/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ivanfilhoz/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ivanfilhoz/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ivanfilhoz",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/dotenc/dotenc/commits/1253a77fac8955c9337106c5c1510c5890806319/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-04T06:58:11Z",
+          "email": "i@ivanfilho.com",
+          "name": "Ivan Filho"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-04T06:58:11Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Add searchable Starlight docs on GitHub Pages (#56)\n\n* feat(docs): add Starlight documentation site\n\n* fix(docs): use consistent code block frame corners\n\n* Refine docs wordmark and navigation colors\n\n* Render the Linux package launch record as a Markdown section\n\n* Consolidate public guides and link readers to the docs site\n\n* Move public guides into the docs site and preserve the old paths\n\n* Give legacy documentation pointers descriptive link text\n\n* Publish documentation for the verified stable CLI release\n\n* Document the scoped GitHub Actions policy for public PR diffs\n\n* Call Pages directly after stable CLI publication\n\n* Read the VS Code guide from the monorepo docs directory\n\n* Keep docs configuration independent of the extension cutover\n\n* Keep weekly security review evidence outside the repository\n\n* docs: keep security review procedure outside repository\n\n* Correct deployment and access guides for CLI 0.15.8\n\n* Keep Vercel build keys out of deployed Functions in 0.15.8 docs\n\n* Add agent installation options to the main README\n\n* Place the skills.sh badge below the AI agents heading\n\n* Remove the Linux package runbook from the 0.15.8 docs\n\n* Distinguish shell tokens in light mode in the stable docs\n\n* Show teammate key registration and grants in separate PRs for CLI 0.15.8",
+        "tree": {
+          "sha": "1abb8ed267b64e5884a4b1e06479cb05bee1ff93",
+          "url": "https://api.github.com/repos/dotenc/dotenc/git/trees/1abb8ed267b64e5884a4b1e06479cb05bee1ff93"
+        },
+        "url": "https://api.github.com/repos/dotenc/dotenc/git/commits/1253a77fac8955c9337106c5c1510c5890806319",
+        "verification": {
+          "payload": "tree 1abb8ed267b64e5884a4b1e06479cb05bee1ff93\nparent 4408a3133834dc44111211f76985ca9d37710ff3\nauthor Ivan Filho <i@ivanfilho.com> 1796367491 -0300\ncommitter GitHub <noreply@github.com> 1796367491 -0300\n\nAdd searchable Starlight docs on GitHub Pages (#56)\n\n* feat(docs): add Starlight documentation site\n\n* fix(docs): use consistent code block frame corners\n\n* Refine docs wordmark and navigation colors\n\n* Render the Linux package launch record as a Markdown section\n\n* Consolidate public guides and link readers to the docs site\n\n* Move public guides into the docs site and preserve the old paths\n\n* Give legacy documentation pointers descriptive link text\n\n* Publish documentation for the verified stable CLI release\n\n* Document the scoped GitHub Actions policy for public PR diffs\n\n* Call Pages directly after stable CLI publication\n\n* Read the VS Code guide from the monorepo docs directory\n\n* Keep docs configuration independent of the extension cutover\n\n* Keep weekly security review evidence outside the repository\n\n* docs: keep security review procedure outside repository\n\n* Correct deployment and access guides for CLI 0.15.8\n\n* Keep Vercel build keys out of deployed Functions in 0.15.8 docs\n\n* Add agent installation options to the main README\n\n* Place the skills.sh badge below the AI agents heading\n\n* Remove the Linux package runbook from the 0.15.8 docs\n\n* Distinguish shell tokens in light mode in the stable docs\n\n* Show teammate key registration and grants in separate PRs for CLI 0.15.8",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrEmSDCRC1aQ7uu5UhlAAAteAQADqMQXSSQHP5/tZHnvULpuiB\nugg/rbmIYO1+65U2RLNBrRQrAUXc39H/CA8pbdpeFONMSN6gFx+hNmGltclrev+H\npfgwkKqNSxd8VcvA51VZ7s746KMGOPY477MmA7yR77DM69cGR0yEiLQf07sCq+H8\ncDReoKk5nsNQVgGOrdthxHIKaC3Iblw7Rg+Xw4wS4A7P3bsYxNpzk+MjO2yWt64Y\nLVgM7Ss/uIfyAm4E6Cy+B7FirarE17Fw/V2B/tS/F9qeHIeP3weC0W0wSlhXtJUx\nvD1i28cOXY/bh29pfRYRsGKzqMfYCSqpvKqpoWMiS1IdqUieLnPO0845GKgntVDn\n44NslToOQBSQ94L6C0plotHeY0mK8stNmDEL/9arneM4+XARTuieYbCahcC/Cuuy\nQEY2w5oxpZ0ujRC4Ov2eml3rwAIBqsJuFz82xidowor7xidScANz3NC9BtYyhkR9\nuyQjUObkBZuEZJI2Cna/wGX7q5DGEC5o8ynzi9OobM4pjxcpsZYb7IPqWavYQ9Er\nZUlt/2eq9xT/3p/xShfW3C1bTMggdUshsvAxBX6kZm/olVyiRlkSGeMnexSN2ANE\nMahbHJgrW8VUhiLxuWomyzURJdJNdPcHGIx27cUK6NRToR1oa8Ap1F/ognG0sVrM\nVkBqShzOGvYiCmQPQzP1\n=bSzv\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-12-04T06:58:12Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/dotenc/dotenc/commit/1253a77fac8955c9337106c5c1510c5890806319",
+      "node_id": "C_kwDOOQyXO9oAKDEyNTNhNzdmYWM4OTU1YzkzMzcxMDZjNWMxNTEwYzU4OTA4MDYzMTk",
+      "parents": [
+        {
+          "html_url": "https://github.com/dotenc/dotenc/commit/4408a3133834dc44111211f76985ca9d37710ff3",
+          "sha": "4408a3133834dc44111211f76985ca9d37710ff3",
+          "url": "https://api.github.com/repos/dotenc/dotenc/commits/4408a3133834dc44111211f76985ca9d37710ff3"
+        }
+      ],
+      "sha": "1253a77fac8955c9337106c5c1510c5890806319",
+      "url": "https://api.github.com/repos/dotenc/dotenc/commits/1253a77fac8955c9337106c5c1510c5890806319"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6841591?v=4",
+        "events_url": "https://api.github.com/users/ivanfilhoz/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ivanfilhoz/followers",
+        "following_url": "https://api.github.com/users/ivanfilhoz/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ivanfilhoz/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ivanfilhoz",
+        "id": 6841591,
+        "login": "ivanfilhoz",
+        "node_id": "MDQ6VXNlcjY4NDE1OTE=",
+        "organizations_url": "https://api.github.com/users/ivanfilhoz/orgs",
+        "received_events_url": "https://api.github.com/users/ivanfilhoz/received_events",
+        "repos_url": "https://api.github.com/users/ivanfilhoz/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ivanfilhoz/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ivanfilhoz/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ivanfilhoz",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/dotenc/dotenc/commits/4408a3133834dc44111211f76985ca9d37710ff3/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-04T05:58:17Z",
+          "email": "i@ivanfilho.com",
+          "name": "Ivan Filho"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-04T05:58:17Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Accept OpenSSH public keys in dotenc key add (#76)\n\n* Accept OpenSSH public key files when registering a recipient\n\n* Cover rejected key imports and pasted input in command tests",
+        "tree": {
+          "sha": "a4f59f09cb7f35ad61a332c842586e8be3597db0",
+          "url": "https://api.github.com/repos/dotenc/dotenc/git/trees/a4f59f09cb7f35ad61a332c842586e8be3597db0"
+        },
+        "url": "https://api.github.com/repos/dotenc/dotenc/git/commits/4408a3133834dc44111211f76985ca9d37710ff3",
+        "verification": {
+          "payload": "tree a4f59f09cb7f35ad61a332c842586e8be3597db0\nparent 82fbfc8ec2f3cf1915501fc7397483cf07699bcd\nauthor Ivan Filho <i@ivanfilho.com> 1796363897 -0300\ncommitter GitHub <noreply@github.com> 1796363897 -0300\n\nAccept OpenSSH public keys in dotenc key add (#76)\n\n* Accept OpenSSH public key files when registering a recipient\n\n* Cover rejected key imports and pasted input in command tests",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrElZ5CRC1aQ7uu5UhlAAAy3QQAB8Y7iB0YKCZk+Ys/uRn8jR1\nTM3tRfFkQM3cUoTNL1OaKL8q69g+xTW/4gS3yOhn90iI0gaVbPKZ3QKNQPvyWfEh\n1r1KPVXw0HT63exEhYoG1bDiDmHsVILcL8LLDsQtlPVJ4Kksdgi0T4JT5xijBiXK\n7p21cn908FidYvv2ZoNG4mjs0EdsF+ySgANHvTlBTk2ELrpGTBii1MmN495mMHlL\n6ZPL5Yq4cT9FiKdsCTSUBZVUYHCz/vmFnCNVXMGpwlQqAJEXsYKwUmzqW8gJQGYg\n7DUBsSfQmMSrLtb9hirRsj0YM5cEKYRLyCoKAMvygQrZamGTflVaVD1W5THzjbGk\n9mTNvTO6US4Z6AtmGw6lFfmUX6k5N1TPQLeGHu1gS0b5jPqH5XY/V5GS3sm4libt\ns5/OlNF9k1Jo/JkBKrpuzJt98+hEUyhjXtvpFhd/qc4j1c8VlNKvPVm2kJYk4hIi\n81c9acwfIpnTOT4m+WkQ8H4q2yJFGTZCIOBLkB4cV4DERn67ZyNuLOwiAdCjQn18\nzd5fWvax+nGHS8AgGzGbRLJy02Jo0Ozgv2cJmOTdri7S6CnWzJdnHuDDgLI+gzBH\nt3COy1+uusm7tLdp7N2amEW5RWyB2htwRN3b6lClOXUB6MxyScB8cHhsqLgrMQ6Y\nZGblURVCkB0ryZZyVpAD\n=7ble\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-12-04T05:58:18Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/dotenc/dotenc/commit/4408a3133834dc44111211f76985ca9d37710ff3",
+      "node_id": "C_kwDOOQyXO9oAKDQ0MDhhMzEzMzgzNGRjNDQxMTEyMTFmNzY5ODVjYTlkMzc3MTBmZjM",
+      "parents": [
+        {
+          "html_url": "https://github.com/dotenc/dotenc/commit/82fbfc8ec2f3cf1915501fc7397483cf07699bcd",
+          "sha": "82fbfc8ec2f3cf1915501fc7397483cf07699bcd",
+          "url": "https://api.github.com/repos/dotenc/dotenc/commits/82fbfc8ec2f3cf1915501fc7397483cf07699bcd"
+        }
+      ],
+      "sha": "4408a3133834dc44111211f76985ca9d37710ff3",
+      "url": "https://api.github.com/repos/dotenc/dotenc/commits/4408a3133834dc44111211f76985ca9d37710ff3"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6841591?v=4",
+        "events_url": "https://api.github.com/users/ivanfilhoz/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ivanfilhoz/followers",
+        "following_url": "https://api.github.com/users/ivanfilhoz/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ivanfilhoz/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ivanfilhoz",
+        "id": 6841591,
+        "login": "ivanfilhoz",
+        "node_id": "MDQ6VXNlcjY4NDE1OTE=",
+        "organizations_url": "https://api.github.com/users/ivanfilhoz/orgs",
+        "received_events_url": "https://api.github.com/users/ivanfilhoz/received_events",
+        "repos_url": "https://api.github.com/users/ivanfilhoz/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ivanfilhoz/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ivanfilhoz/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ivanfilhoz",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/dotenc/dotenc/commits/82fbfc8ec2f3cf1915501fc7397483cf07699bcd/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-04T05:36:51Z",
+          "email": "i@ivanfilho.com",
+          "name": "Ivan Filho"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-04T05:36:51Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Align diff action pins with the published wrapper (#77)",
+        "tree": {
+          "sha": "8cf53c8f5260c897091565a561234b52b85ae18d",
+          "url": "https://api.github.com/repos/dotenc/dotenc/git/trees/8cf53c8f5260c897091565a561234b52b85ae18d"
+        },
+        "url": "https://api.github.com/repos/dotenc/dotenc/git/commits/82fbfc8ec2f3cf1915501fc7397483cf07699bcd",
+        "verification": {
+          "payload": "tree 8cf53c8f5260c897091565a561234b52b85ae18d\nparent 20fee1a169f7ce07215e6d13b294db3b7689f729\nauthor Ivan Filho <i@ivanfilho.com> 1796362611 -0300\ncommitter GitHub <noreply@github.com> 1796362611 -0300\n\nAlign diff action pins with the published wrapper (#77)",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrElFzCRC1aQ7uu5UhlAAAkPEQAIT08TOcMT1X/dGswtRpgnm3\n4RdJWQ04KwXKYz37mZBvfTxn9NxFXUAomcQUSTwpGHeGfadL/4FMVkT17M/vWRP0\ni5EMpMrvIg9w2qBYsRB862+ZPoyDYzgByo1qSk4yz28uoaE86ZTDF+25Ep9r6JvH\nfLFA0OSg45FSczEnwpu22wRwhahybd29Y6EPjiU8uxK0zg7cKrggjSA++edUI82s\n7In1s5Oc6MPEtTKdkThm1zglNOkUaFfNF8znt2rLyh6hC+jqVZn2Mk9vGupwa+3r\n2zAdZadbhUAUjgPSXnlsUohU+4BfcB4A8LWH/J4LGKdPCDz8Fe4cRaDswagprpjJ\nFixAPowHPw4/SC1LMAiFt4rdS9HNgRtcmS0d1lu/1hLdDlw0ND5P28Gy+o837Onl\n3BKwbcuoBKrq0nRfIuvW+kxuqbEad1tqKD3ehPUVg7sGu3zV7Dccq9Dd+3Rthml+\nw3m490A2CK9Znep8LSKbAHM9FFee6XXZacop9oXixstiTVYxZmnCfYXVcSZ42v3H\nrJP8cS29Ru8BQP6hclWcQNFjWdLnWvNf3wC1niJvxpABw/9yu/TKsHSZxKGPY62M\nYQ6pFtsXcNpLH1TxfIIpYZJJJdKmPkRhdNEry4ltOYqnH5ANn8QDNN65D8B37NTP\n2zEh8uIGW9xCTctJ5vjH\n=uMMY\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-12-04T05:36:52Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/dotenc/dotenc/commit/82fbfc8ec2f3cf1915501fc7397483cf07699bcd",
+      "node_id": "C_kwDOOQyXO9oAKDgyZmJmYzhlYzJmM2NmMTkxNTUwMWZjNzM5NzQ4M2NmMDc2OTliY2Q",
+      "parents": [
+        {
+          "html_url": "https://github.com/dotenc/dotenc/commit/20fee1a169f7ce07215e6d13b294db3b7689f729",
+          "sha": "20fee1a169f7ce07215e6d13b294db3b7689f729",
+          "url": "https://api.github.com/repos/dotenc/dotenc/commits/20fee1a169f7ce07215e6d13b294db3b7689f729"
+        }
+      ],
+      "sha": "82fbfc8ec2f3cf1915501fc7397483cf07699bcd",
+      "url": "https://api.github.com/repos/dotenc/dotenc/commits/82fbfc8ec2f3cf1915501fc7397483cf07699bcd"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6841591?v=4",
+        "events_url": "https://api.github.com/users/ivanfilhoz/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ivanfilhoz/followers",
+        "following_url": "https://api.github.com/users/ivanfilhoz/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ivanfilhoz/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ivanfilhoz",
+        "id": 6841591,
+        "login": "ivanfilhoz",
+        "node_id": "MDQ6VXNlcjY4NDE1OTE=",
+        "organizations_url": "https://api.github.com/users/ivanfilhoz/orgs",
+        "received_events_url": "https://api.github.com/users/ivanfilhoz/received_events",
+        "repos_url": "https://api.github.com/users/ivanfilhoz/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ivanfilhoz/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ivanfilhoz/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ivanfilhoz",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/dotenc/dotenc/commits/20fee1a169f7ce07215e6d13b294db3b7689f729/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-04T01:58:06Z",
+          "email": "i@ivanfilho.com",
+          "name": "Ivan Filho"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-04T01:58:06Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Move VS Code extension publishing out of the monorepo (#74)\n\n* Move VS Code extension delivery to its standalone repository\n\n* Keep the workspaces guidance independent of docs rollout",
+        "tree": {
+          "sha": "0812865d8e14b37149c617069da0292ca8d4bdcf",
+          "url": "https://api.github.com/repos/dotenc/dotenc/git/trees/0812865d8e14b37149c617069da0292ca8d4bdcf"
+        },
+        "url": "https://api.github.com/repos/dotenc/dotenc/git/commits/20fee1a169f7ce07215e6d13b294db3b7689f729",
+        "verification": {
+          "payload": "tree 0812865d8e14b37149c617069da0292ca8d4bdcf\nparent 87bf2b24246051e10d00f50d9d6bdd4d8e118424\nauthor Ivan Filho <i@ivanfilho.com> 1796349486 -0300\ncommitter GitHub <noreply@github.com> 1796349486 -0300\n\nMove VS Code extension publishing out of the monorepo (#74)\n\n* Move VS Code extension delivery to its standalone repository\n\n* Keep the workspaces guidance independent of docs rollout",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrEh4uCRC1aQ7uu5UhlAAA/KkQAEvyvTdsqH/r3HVRNXOPXDSJ\nKk1sh6CWdFENFmF2mRUQQ1F108ZGb5AnkHXdZ/BZyzHW+8HxXqEgT4vLv/TYg+Zw\nxR9UwletcgWAUoQPSYeA2pUl22N37qfmfh/A+WNWRyVazkCflruaQVbKvUGKN9A0\nYY1MtJF1cfkQMr/Mz4iCNX6AYuu9Q8266FqrqvLgFjjNUiOh7F/DKgkg6C5Ji8Z1\nY3tKqhT42HimWth2+bDbXl19pDDWMuPxB0ExWnjuccFkz6woiCJLo+xPrh6ThBjD\n14blh187vojxOkL8XAEa59Q5TtfPODgjh4a4G0cbGkcYlLGxJVB1ddNtDzjm/fss\nDZju+TJq2l4C+ElN+oqmFwe8yBwSYFq25p3oEwxPs5IwVAWfnr9/2TbOLJ+8+64g\n7eiz2FYy1DjTybu60LZli58q81Hu95SYa9206hvWC4ehLVoLN7WiG06Jihgd7Pl8\n4hmPRjveo6yu2vcoN/uss/7DHDrcvq9YIMLc0gNC4ZcHpYr1kPQZ760MGV3Psc50\ndLVktr/prP9gI2hFAsZLiGoURDsiHF/0YDt2US/FU1L0BG+ebfpSMA6CxSRz7jT7\nVPhyjGdWUhF49+IC0IMs0uHutq4MQ4u5kRitekZahiMY+hjGFoHuzfua4GhyYLeK\nqWSX51iLcuHZqzaP5/bb\n=BYQZ\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-12-04T01:58:07Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/dotenc/dotenc/commit/20fee1a169f7ce07215e6d13b294db3b7689f729",
+      "node_id": "C_kwDOOQyXO9oAKDIwZmVlMWExNjlmN2NlMDcyMTVlNmQxM2IyOTRkYjNiNzY4OWY3Mjk",
+      "parents": [
+        {
+          "html_url": "https://github.com/dotenc/dotenc/commit/87bf2b24246051e10d00f50d9d6bdd4d8e118424",
+          "sha": "87bf2b24246051e10d00f50d9d6bdd4d8e118424",
+          "url": "https://api.github.com/repos/dotenc/dotenc/commits/87bf2b24246051e10d00f50d9d6bdd4d8e118424"
+        }
+      ],
+      "sha": "20fee1a169f7ce07215e6d13b294db3b7689f729",
+      "url": "https://api.github.com/repos/dotenc/dotenc/commits/20fee1a169f7ce07215e6d13b294db3b7689f729"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6841591?v=4",
+        "events_url": "https://api.github.com/users/ivanfilhoz/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ivanfilhoz/followers",
+        "following_url": "https://api.github.com/users/ivanfilhoz/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ivanfilhoz/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ivanfilhoz",
+        "id": 6841591,
+        "login": "ivanfilhoz",
+        "node_id": "MDQ6VXNlcjY4NDE1OTE=",
+        "organizations_url": "https://api.github.com/users/ivanfilhoz/orgs",
+        "received_events_url": "https://api.github.com/users/ivanfilhoz/received_events",
+        "repos_url": "https://api.github.com/users/ivanfilhoz/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ivanfilhoz/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ivanfilhoz/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ivanfilhoz",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/dotenc/dotenc/commits/87bf2b24246051e10d00f50d9d6bdd4d8e118424/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-04T00:46:25Z",
+          "email": "i@ivanfilho.com",
+          "name": "Ivan Filho"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-04T00:46:25Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Limit CLI update checks to interactive dev sessions (#72)\n\n* Limit automatic update checks to interactive dev sessions\n\n* Preserve editor preferences during update checks",
+        "tree": {
+          "sha": "baeff8974bef6b3ff85440d32e828e10a69d6723",
+          "url": "https://api.github.com/repos/dotenc/dotenc/git/trees/baeff8974bef6b3ff85440d32e828e10a69d6723"
+        },
+        "url": "https://api.github.com/repos/dotenc/dotenc/git/commits/87bf2b24246051e10d00f50d9d6bdd4d8e118424",
+        "verification": {
+          "payload": "tree baeff8974bef6b3ff85440d32e828e10a69d6723\nparent e8d766a0d262e667c5e6af0dbe9b2c8e6301a842\nauthor Ivan Filho <i@ivanfilho.com> 1796345185 -0300\ncommitter GitHub <noreply@github.com> 1796345185 -0300\n\nLimit CLI update checks to interactive dev sessions (#72)\n\n* Limit automatic update checks to interactive dev sessions\n\n* Preserve editor preferences during update checks",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrEg1hCRC1aQ7uu5UhlAAARV8QAH2azeYLtKEIpzXuqtDUgva+\nzs/O/nSjryuaM9PbcgG1jskY3g4zEzmVDMyPS8cIU3bTolDJMY6LvbbO0t8LHqmc\nxVOeo8nlna3gHiDyOfrmvAtZQkXAx3nNkhEZrfGYil8tNZTxdJxW2Sd9X/Ev2x1N\ntKRQF2pRCnFWsUwqZE0M2yG5VkGTAYUHcUV0aXHRAxowD5qpbAY8KiOODta2qt+b\niM7+UVD/xZ9WICXRvOKOcd5C6HY66uGxLyhwk+sVeestjNHxogPjgzZqUCNuQNqq\nE2QM/gcsZQB1aOXhYUO9m//YDedMFU4rUAmKD1bQRoppfFFrkjudNp7IvtBhohnK\nmhTveC9Q654zfIUkxFQ/HOSAOog6pzY2821OkUdN19PPe14ofvyXpkaSJkY0qmia\n6TbKAOd64uHZ4wbA8FT3bDRM76acHw3B/12oWcuNhRs0vBAPrWVFpZ2rEt2z9cA1\nn1BRyj6YkVz4wFPHMiLRuTBVLAKKZyw06ohhZaviVrJ586qDKWGNE/L0iOaCdoQ8\n/Lz+PvFvuzIXczkIBNfE3LmNn/iXoxLoCYRFkIxm+lwhKAuNnSbn6cRY+BFzuAxJ\nz8XQnwaBgDQL547c1QsfEzgCUxalkloxftiqFatZPDBKLpPShs3AhMIQeY1FQWM7\ndlZIWNJTqk0JPrAA43s5\n=ZD7t\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-12-04T00:46:26Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/dotenc/dotenc/commit/87bf2b24246051e10d00f50d9d6bdd4d8e118424",
+      "node_id": "C_kwDOOQyXO9oAKDg3YmYyYjI0MjQ2MDUxZTEwZDAwZjUwZDlkNmJkZDRkOGUxMTg0MjQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/dotenc/dotenc/commit/e8d766a0d262e667c5e6af0dbe9b2c8e6301a842",
+          "sha": "e8d766a0d262e667c5e6af0dbe9b2c8e6301a842",
+          "url": "https://api.github.com/repos/dotenc/dotenc/commits/e8d766a0d262e667c5e6af0dbe9b2c8e6301a842"
+        }
+      ],
+      "sha": "87bf2b24246051e10d00f50d9d6bdd4d8e118424",
+      "url": "https://api.github.com/repos/dotenc/dotenc/commits/87bf2b24246051e10d00f50d9d6bdd4d8e118424"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6841591?v=4",
+        "events_url": "https://api.github.com/users/ivanfilhoz/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ivanfilhoz/followers",
+        "following_url": "https://api.github.com/users/ivanfilhoz/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ivanfilhoz/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ivanfilhoz",
+        "id": 6841591,
+        "login": "ivanfilhoz",
+        "node_id": "MDQ6VXNlcjY4NDE1OTE=",
+        "organizations_url": "https://api.github.com/users/ivanfilhoz/orgs",
+        "received_events_url": "https://api.github.com/users/ivanfilhoz/received_events",
+        "repos_url": "https://api.github.com/users/ivanfilhoz/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ivanfilhoz/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ivanfilhoz/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ivanfilhoz",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/dotenc/dotenc/commits/e8d766a0d262e667c5e6af0dbe9b2c8e6301a842/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T19:04:17Z",
+          "email": "i@ivanfilho.com",
+          "name": "Ivan Filho"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T19:04:17Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "fix(cli): bound legacy public-key hints and clear key buffers (#71)",
+        "tree": {
+          "sha": "ba140f123237bf52e35520c044075bfd4b7eec9c",
+          "url": "https://api.github.com/repos/dotenc/dotenc/git/trees/ba140f123237bf52e35520c044075bfd4b7eec9c"
+        },
+        "url": "https://api.github.com/repos/dotenc/dotenc/git/commits/e8d766a0d262e667c5e6af0dbe9b2c8e6301a842",
+        "verification": {
+          "payload": "tree ba140f123237bf52e35520c044075bfd4b7eec9c\nparent 0b7c8261e4c699c3efad69658d0c4119fe5df145\nauthor Ivan Filho <i@ivanfilho.com> 1796065457 -0300\ncommitter GitHub <noreply@github.com> 1796065457 -0300\n\nfix(cli): bound legacy public-key hints and clear key buffers (#71)",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDcixCRC1aQ7uu5UhlAAAmF0QAGs6R5QYsN8fOd66+kh5AYcB\no+5N292qZgM/bfjzIQAZm4FT5J3+LU6bRed5aCeZ+dsShHCine7+/m4bpEEKQpSQ\nFeqWDsCqBnwaj/nhlVo6NZDqpzW/YLFROF2aTOgLU7TetPxcmuSuEfdnwGcQO3IT\nPF8jKA82AoPKaWweJUih6+w8zZ4G5SdyzBcQ1yo02owmH4BLNDsjgtLglsQ9Mjs4\nw9ggS2QXOWQ5sKRxWvENTLwv3QpVd86U4q/jVZWb2f7rJaZojMMdQAJBMxwYlEhu\nUT6u5epoLr7F9WO9FU7r8OyhAitG5b/wEVkQjP/tifCHT3VbZNA9rY/0F30TbH6f\nVXKgA6cZj2N/K7SD5Tl/ckLQFyDFHaJl3xilEtaZenM+emW05yoEu7TZFcpZFKuD\nYtobZCEr1AkQMyQEJS2Svh4u2l6PBubFufB5cRv8kjzedGf7mQg6CG+Xgr7VdRtR\n32NJnFQp0xgj90JI0dSP7Qh51dq9jmKGRvAVRDn/89gvgG+IgIBSWe5LGrXjU+sW\nQ2DrFVbOW/8BMgoxjnT60RQCKxaRWZ3Vr09u1DuO4FgMCu+mvxUNUvgZS0HsBCVd\nnSx9ztGfDCuvttK1sjup+VJpm3QG5ReY3Mzi/057yEOZ8UFRIYUhvqRoaQ+t78KI\ni7mtOoMIwSDoQ8yHvLyF\n=0SLf\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-30T19:04:17Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/dotenc/dotenc/commit/e8d766a0d262e667c5e6af0dbe9b2c8e6301a842",
+      "node_id": "C_kwDOOQyXO9oAKGU4ZDc2NmEwZDI2MmU2NjdjNWU2YWYwZGJlOWIyYzhlNjMwMWE4NDI",
+      "parents": [
+        {
+          "html_url": "https://github.com/dotenc/dotenc/commit/0b7c8261e4c699c3efad69658d0c4119fe5df145",
+          "sha": "0b7c8261e4c699c3efad69658d0c4119fe5df145",
+          "url": "https://api.github.com/repos/dotenc/dotenc/commits/0b7c8261e4c699c3efad69658d0c4119fe5df145"
+        }
+      ],
+      "sha": "e8d766a0d262e667c5e6af0dbe9b2c8e6301a842",
+      "url": "https://api.github.com/repos/dotenc/dotenc/commits/e8d766a0d262e667c5e6af0dbe9b2c8e6301a842"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6841591?v=4",
+        "events_url": "https://api.github.com/users/ivanfilhoz/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ivanfilhoz/followers",
+        "following_url": "https://api.github.com/users/ivanfilhoz/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ivanfilhoz/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ivanfilhoz",
+        "id": 6841591,
+        "login": "ivanfilhoz",
+        "node_id": "MDQ6VXNlcjY4NDE1OTE=",
+        "organizations_url": "https://api.github.com/users/ivanfilhoz/orgs",
+        "received_events_url": "https://api.github.com/users/ivanfilhoz/received_events",
+        "repos_url": "https://api.github.com/users/ivanfilhoz/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ivanfilhoz/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ivanfilhoz/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ivanfilhoz",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/dotenc/dotenc/commits/0b7c8261e4c699c3efad69658d0c4119fe5df145/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T15:23:34Z",
+          "email": "i@ivanfilho.com",
+          "name": "Ivan Filho"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T15:23:34Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "fix(security): refresh Debian packages and demo Electron (#70)",
+        "tree": {
+          "sha": "0107ed7b1184881d512b8ba1b7ba28d198aa5799",
+          "url": "https://api.github.com/repos/dotenc/dotenc/git/trees/0107ed7b1184881d512b8ba1b7ba28d198aa5799"
+        },
+        "url": "https://api.github.com/repos/dotenc/dotenc/git/commits/0b7c8261e4c699c3efad69658d0c4119fe5df145",
+        "verification": {
+          "payload": "tree 0107ed7b1184881d512b8ba1b7ba28d198aa5799\nparent 9138039036fa073a4d9d393a33aeb2205bc543b4\nauthor Ivan Filho <i@ivanfilho.com> 1796052214 -0300\ncommitter GitHub <noreply@github.com> 1796052214 -0300\n\nfix(security): refresh Debian packages and demo Electron (#70)",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDZT2CRC1aQ7uu5UhlAAA3zoQAEu6pZmdYcJDZdb3F75kc0vq\ne7fjqqChhlRc57/dNxJBaSYu6RGfOUBgpogMl7ey17++3xAKlETaG/BHyVbuxvYS\nIEiSc5GS3Gi016x391m3TOTwY3tWDYmtULoMjh4Oy2mgHTKBlyYrfWL6hZFPphzK\nc8J6N1rHElnJBjJ3d3lEdQgRES66NxM5/DY4cKHjt4LfQ7DREieRoS3HhofRnM/T\nCKzyqzlXfwFaoaLvQ5qby7MMNTBH3RWJzdEM5N9YFDPLM9QHWSJUmO0GooQIjA0H\n0jyMf2rJdPbrfXeI48O9/mhrbgcsUshvDeledBQiHNn2RMicDz495J3rDpZE+9S4\niSIniPfbSL0TzPgqH7lfy+KCucxiOArKkegetPgX9gzlAmN3ZYL+sAEdYq+/X/mM\nVq/9Ngvb7cXLIRK4DVkF6WCu4q77wsSHQLrpuHldllwtVMtuVFU/HhjEHICm5POw\n1FrsfyDZZ8V1q4eOkvZXOIRrZfkwg/WrpDq2TcAnCqVAN+mcR/lBHkcPKB7yTxxJ\nrpR5gCMiT5hxeYiFNTvuASb+eRM/l7hY5ES6zPFifl8Ou9EcxVrn6vER90n5wtQ3\nGfjR5OkH7fabqw93a+1LJSl/gA0Cylr2tBTvhdFQ8IaiUBjIlujEB71DJrS7AjFW\nyxh0SR8sZSe4h6m8nTuS\n=6xIf\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-30T15:23:34Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/dotenc/dotenc/commit/0b7c8261e4c699c3efad69658d0c4119fe5df145",
+      "node_id": "C_kwDOOQyXO9oAKDBiN2M4MjYxZTRjNjk5YzNlZmFkNjk2NThkMGM0MTE5ZmU1ZGYxNDU",
+      "parents": [
+        {
+          "html_url": "https://github.com/dotenc/dotenc/commit/9138039036fa073a4d9d393a33aeb2205bc543b4",
+          "sha": "9138039036fa073a4d9d393a33aeb2205bc543b4",
+          "url": "https://api.github.com/repos/dotenc/dotenc/commits/9138039036fa073a4d9d393a33aeb2205bc543b4"
+        }
+      ],
+      "sha": "0b7c8261e4c699c3efad69658d0c4119fe5df145",
+      "url": "https://api.github.com/repos/dotenc/dotenc/commits/0b7c8261e4c699c3efad69658d0c4119fe5df145"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

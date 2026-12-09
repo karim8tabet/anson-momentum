@@ -1,0 +1,420 @@
+{
+  "body": [
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/riffkit/riffsheet/commits/2584b9b892a8bda9773aae9c6dae649441605af8/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T04:34:57Z",
+          "email": "team@riffkit.ai",
+          "name": "Riffkit"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T04:34:57Z",
+          "email": "team@riffkit.ai",
+          "name": "Riffkit"
+        },
+        "message": "Rebuild the two examples with the finished 0.2.0 from the same scans and judgment files, so they show what the tool now writes: the Sound paragraph (no hearing check was taken in those runs), the agents' tool gaps as a section, and the new _local and audio fields; the agents' words are unchanged (golden: identical)\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "c47ad205cd7a63e0fa285fec7736dfb023ffad1b",
+          "url": "https://api.github.com/repos/riffkit/riffsheet/git/trees/c47ad205cd7a63e0fa285fec7736dfb023ffad1b"
+        },
+        "url": "https://api.github.com/repos/riffkit/riffsheet/git/commits/2584b9b892a8bda9773aae9c6dae649441605af8",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/riffkit/riffsheet/commit/2584b9b892a8bda9773aae9c6dae649441605af8",
+      "node_id": "C_kwDOV-de9NoAKDI1ODRiOWI4OTJhOGJkYTk3NzNhYWU5YzZkYWU2NDk0NDE2MDVhZjg",
+      "parents": [
+        {
+          "html_url": "https://github.com/riffkit/riffsheet/commit/cb3a7b414396c0a6be9ee6066d00d29e551c8359",
+          "sha": "cb3a7b414396c0a6be9ee6066d00d29e551c8359",
+          "url": "https://api.github.com/repos/riffkit/riffsheet/commits/cb3a7b414396c0a6be9ee6066d00d29e551c8359"
+        }
+      ],
+      "sha": "2584b9b892a8bda9773aae9c6dae649441605af8",
+      "url": "https://api.github.com/repos/riffkit/riffsheet/commits/2584b9b892a8bda9773aae9c6dae649441605af8"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/riffkit/riffsheet/commits/cb3a7b414396c0a6be9ee6066d00d29e551c8359/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T04:19:50Z",
+          "email": "team@riffkit.ai",
+          "name": "Riffkit"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T04:19:50Z",
+          "email": "team@riffkit.ai",
+          "name": "Riffkit"
+        },
+        "message": "Let an agent that can hear say what the sound is, once it passes a hearing check the tool sets and marks (hear-check: six random digits spoken by the machine's synthesizer, kept on disk only as a slow hash; listen: the sound cut for listening; build takes heard statements only after a pass), since an agent's own word on whether it can hear is not evidence; and record a transcript that does not say what made it as not known rather than outside the tested path (golden: --help lists hear-check and listen; every build of a video with sound prints a SOUND line and its riffsheet.md gains a Sound paragraph near the top saying no hearing check was taken; every riffsheet.json gains _local.hearing and audio.heard; the drawn clips' transcript, which names no maker, is recorded with tested null and worded as not known in index.json, summary.txt, the build sheet, build output and riffsheet.md; nothing else)\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "10de4409e1110df01faa95e12aef369d0d60f474",
+          "url": "https://api.github.com/repos/riffkit/riffsheet/git/trees/10de4409e1110df01faa95e12aef369d0d60f474"
+        },
+        "url": "https://api.github.com/repos/riffkit/riffsheet/git/commits/cb3a7b414396c0a6be9ee6066d00d29e551c8359",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/riffkit/riffsheet/commit/cb3a7b414396c0a6be9ee6066d00d29e551c8359",
+      "node_id": "C_kwDOV-de9NoAKGNiM2E3YjQxNDM5NmMwYTZiZTllZTYwNjZkMDBkMjllNTUxYzgzNTk",
+      "parents": [
+        {
+          "html_url": "https://github.com/riffkit/riffsheet/commit/aa3975f10ea70c2f6290c85e7a4ad6b145530896",
+          "sha": "aa3975f10ea70c2f6290c85e7a4ad6b145530896",
+          "url": "https://api.github.com/repos/riffkit/riffsheet/commits/aa3975f10ea70c2f6290c85e7a4ad6b145530896"
+        }
+      ],
+      "sha": "cb3a7b414396c0a6be9ee6066d00d29e551c8359",
+      "url": "https://api.github.com/repos/riffkit/riffsheet/commits/cb3a7b414396c0a6be9ee6066d00d29e551c8359"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/riffkit/riffsheet/commits/aa3975f10ea70c2f6290c85e7a4ad6b145530896/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T04:02:14Z",
+          "email": "team@riffkit.ai",
+          "name": "Riffkit"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T04:02:14Z",
+          "email": "team@riffkit.ai",
+          "name": "Riffkit"
+        },
+        "message": "Make check report facts only and leave judging the need to the agent, record what made a transcript, and show the agent's own means and the tool's gaps in riffsheet.md, so every result says where each fact came from (golden: --help; a scan, build sheet and build given a transcript that does not say what made it now name it as outside the tested path; every riffsheet.json gains _local.own_means and a tested flag on a ran stage; riffsheet.md of a judgment with tool_gaps gains that section and of an untested transcript a paragraph saying so; nothing else)\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "85d18aefa3f09f1f6bd93c7d5d0882a7f27250c7",
+          "url": "https://api.github.com/repos/riffkit/riffsheet/git/trees/85d18aefa3f09f1f6bd93c7d5d0882a7f27250c7"
+        },
+        "url": "https://api.github.com/repos/riffkit/riffsheet/git/commits/aa3975f10ea70c2f6290c85e7a4ad6b145530896",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/riffkit/riffsheet/commit/aa3975f10ea70c2f6290c85e7a4ad6b145530896",
+      "node_id": "C_kwDOV-de9NoAKGFhMzk3NWYxMGVhNzBjMmY2MjkwYzg1ZTdhNGFkNmIxNDU1MzA4OTY",
+      "parents": [
+        {
+          "html_url": "https://github.com/riffkit/riffsheet/commit/de21bc595e50c34e46a979aa68490f9cb736a5dd",
+          "sha": "de21bc595e50c34e46a979aa68490f9cb736a5dd",
+          "url": "https://api.github.com/repos/riffkit/riffsheet/commits/de21bc595e50c34e46a979aa68490f9cb736a5dd"
+        }
+      ],
+      "sha": "aa3975f10ea70c2f6290c85e7a4ad6b145530896",
+      "url": "https://api.github.com/repos/riffkit/riffsheet/commits/aa3975f10ea70c2f6290c85e7a4ad6b145530896"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/riffkit/riffsheet/commits/de21bc595e50c34e46a979aa68490f9cb736a5dd/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T03:32:48Z",
+          "email": "team@riffkit.ai",
+          "name": "Riffkit"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T03:32:48Z",
+          "email": "team@riffkit.ai",
+          "name": "Riffkit"
+        },
+        "message": "Rebuild the two examples with 0.2.0 so their riffsheet.json carries _local.stages, as the tool now writes it\n\nRebuilt from the same scans, transcripts and judgment files: the only difference is _local.stages (speech recognition ran, by faster-whisper small); riffsheet.md and the pictures are byte for byte unchanged, and the agents' words are untouched.\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "8bf8d72552eaf8f7a26a0fed7b750575f4247fc7",
+          "url": "https://api.github.com/repos/riffkit/riffsheet/git/trees/8bf8d72552eaf8f7a26a0fed7b750575f4247fc7"
+        },
+        "url": "https://api.github.com/repos/riffkit/riffsheet/git/commits/de21bc595e50c34e46a979aa68490f9cb736a5dd",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/riffkit/riffsheet/commit/de21bc595e50c34e46a979aa68490f9cb736a5dd",
+      "node_id": "C_kwDOV-de9NoAKGRlMjFiYzU5NWU1MGMzNGU0NmE5NzlhYTY4NDkwZjljYjczNmE1ZGQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/riffkit/riffsheet/commit/06bc6703bc98f5356c057f6e90aff13fc564b0ec",
+          "sha": "06bc6703bc98f5356c057f6e90aff13fc564b0ec",
+          "url": "https://api.github.com/repos/riffkit/riffsheet/commits/06bc6703bc98f5356c057f6e90aff13fc564b0ec"
+        }
+      ],
+      "sha": "de21bc595e50c34e46a979aa68490f9cb736a5dd",
+      "url": "https://api.github.com/repos/riffkit/riffsheet/commits/de21bc595e50c34e46a979aa68490f9cb736a5dd"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/riffkit/riffsheet/commits/06bc6703bc98f5356c057f6e90aff13fc564b0ec/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T03:32:48Z",
+          "email": "team@riffkit.ai",
+          "name": "Riffkit"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T03:32:48Z",
+          "email": "team@riffkit.ai",
+          "name": "Riffkit"
+        },
+        "message": "riffsheet 0.2.0: a check command, a recorded state for every optional stage, and a result in the person's language, so an analysis says what this machine could and could not do\n\nNew `check [VIDEO] [--json]` (no network): ffmpeg version and missing filters, speech recognition ready / missing / partly there with what it adds, measured cost (package about 64 MB download, 207 MB on disk; model 486 MB) and the commands that prepare and remove it in ~/.riffsheet/venv. scan records stages (ran / failed / not_run) in index.json, build in riffsheet.json _local.stages; transcribe leaves a record of why when it cannot transcribe. A video analyzed without speech recognition says \"speech not transcribed\" and why instead of \"no speech\". SKILL.md: check first, ask once before installing anything, talk in the person's language, write riffsheet.<code>.md beside the checked English files. format_version stays 1.\n\nOutput changes (golden comparison, re-recorded after this commit): --version prints 0.2.0; --help lists check; every scan's index.json has \"stages\"; every riffsheet.json has _local.stages; the summary of a scan without an audio track gains the line \"NOT IN THIS SCAN: Speech recognition did not run: the video has no audio track. ...\" under its first lines. No riffsheet.md and no other printed line of the golden runs changed. A scan or build of a video with sound and no transcript also prints the new wording (covered by tests/test_stages.py, not by the golden runs).\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "2f4b8dc0993e2cb68a0a43318c55b8c9a4687ff0",
+          "url": "https://api.github.com/repos/riffkit/riffsheet/git/trees/2f4b8dc0993e2cb68a0a43318c55b8c9a4687ff0"
+        },
+        "url": "https://api.github.com/repos/riffkit/riffsheet/git/commits/06bc6703bc98f5356c057f6e90aff13fc564b0ec",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/riffkit/riffsheet/commit/06bc6703bc98f5356c057f6e90aff13fc564b0ec",
+      "node_id": "C_kwDOV-de9NoAKDA2YmM2NzAzYmM5OGY1MzU2YzA1N2Y2ZTkwYWZmMTNmYzU2NGIwZWM",
+      "parents": [
+        {
+          "html_url": "https://github.com/riffkit/riffsheet/commit/e39b0c2b15a8c4f8e3f6dc61486fa4ded0cc20c9",
+          "sha": "e39b0c2b15a8c4f8e3f6dc61486fa4ded0cc20c9",
+          "url": "https://api.github.com/repos/riffkit/riffsheet/commits/e39b0c2b15a8c4f8e3f6dc61486fa4ded0cc20c9"
+        }
+      ],
+      "sha": "06bc6703bc98f5356c057f6e90aff13fc564b0ec",
+      "url": "https://api.github.com/repos/riffkit/riffsheet/commits/06bc6703bc98f5356c057f6e90aff13fc564b0ec"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/riffkit/riffsheet/commits/e39b0c2b15a8c4f8e3f6dc61486fa4ded0cc20c9/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T01:58:30Z",
+          "email": "team@riffkit.ai",
+          "name": "Riffkit"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T01:58:30Z",
+          "email": "team@riffkit.ai",
+          "name": "Riffkit"
+        },
+        "message": "Chinese README: say once that the quoted result is in English\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "8565f95832c4a678cb3bf07844185a12807ffd62",
+          "url": "https://api.github.com/repos/riffkit/riffsheet/git/trees/8565f95832c4a678cb3bf07844185a12807ffd62"
+        },
+        "url": "https://api.github.com/repos/riffkit/riffsheet/git/commits/e39b0c2b15a8c4f8e3f6dc61486fa4ded0cc20c9",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/riffkit/riffsheet/commit/e39b0c2b15a8c4f8e3f6dc61486fa4ded0cc20c9",
+      "node_id": "C_kwDOV-de9NoAKGUzOWIwYzJiMTVhOGM0ZjhlM2Y2ZGM2MTQ4NmZhNGRlZDBjYzIwYzk",
+      "parents": [
+        {
+          "html_url": "https://github.com/riffkit/riffsheet/commit/05065cbfa5a3ef37fc489b40649cef22c7434b54",
+          "sha": "05065cbfa5a3ef37fc489b40649cef22c7434b54",
+          "url": "https://api.github.com/repos/riffkit/riffsheet/commits/05065cbfa5a3ef37fc489b40649cef22c7434b54"
+        }
+      ],
+      "sha": "e39b0c2b15a8c4f8e3f6dc61486fa4ded0cc20c9",
+      "url": "https://api.github.com/repos/riffkit/riffsheet/commits/e39b0c2b15a8c4f8e3f6dc61486fa4ded0cc20c9"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/riffkit/riffsheet/commits/05065cbfa5a3ef37fc489b40649cef22c7434b54/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T01:58:19Z",
+          "email": "team@riffkit.ai",
+          "name": "Riffkit"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T01:58:19Z",
+          "email": "team@riffkit.ai",
+          "name": "Riffkit"
+        },
+        "message": "Chinese README: give the instructions to the agent in Chinese and say which parts are English only; both READMEs now say the riffsheet itself is written in English\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "90a6647d155f96831c954013e3cd6eae02d040db",
+          "url": "https://api.github.com/repos/riffkit/riffsheet/git/trees/90a6647d155f96831c954013e3cd6eae02d040db"
+        },
+        "url": "https://api.github.com/repos/riffkit/riffsheet/git/commits/05065cbfa5a3ef37fc489b40649cef22c7434b54",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/riffkit/riffsheet/commit/05065cbfa5a3ef37fc489b40649cef22c7434b54",
+      "node_id": "C_kwDOV-de9NoAKDA1MDY1Y2JmYTVhM2VmMzdmYzQ4OWI0MDY0OWNlZjIyYzc0MzRiNTQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/riffkit/riffsheet/commit/e694411b174acd1b8364efee783d09ae73a65ab3",
+          "sha": "e694411b174acd1b8364efee783d09ae73a65ab3",
+          "url": "https://api.github.com/repos/riffkit/riffsheet/commits/e694411b174acd1b8364efee783d09ae73a65ab3"
+        }
+      ],
+      "sha": "05065cbfa5a3ef37fc489b40649cef22c7434b54",
+      "url": "https://api.github.com/repos/riffkit/riffsheet/commits/05065cbfa5a3ef37fc489b40649cef22c7434b54"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/riffkit/riffsheet/commits/e694411b174acd1b8364efee783d09ae73a65ab3/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T21:07:19Z",
+          "email": "team@riffkit.ai",
+          "name": "Riffkit"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T21:07:19Z",
+          "email": "team@riffkit.ai",
+          "name": "Riffkit"
+        },
+        "message": "Run the Linux tests with Ubuntu's own ffmpeg 8 and on Python 3.10, since the runners no longer offer 3.9 on Linux (3.9 still runs on macOS)\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "c5f94534b8256a0cec2337201d0c6726c0b457de",
+          "url": "https://api.github.com/repos/riffkit/riffsheet/git/trees/c5f94534b8256a0cec2337201d0c6726c0b457de"
+        },
+        "url": "https://api.github.com/repos/riffkit/riffsheet/git/commits/e694411b174acd1b8364efee783d09ae73a65ab3",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/riffkit/riffsheet/commit/e694411b174acd1b8364efee783d09ae73a65ab3",
+      "node_id": "C_kwDOV-de9NoAKGU2OTQ0MTFiMTc0YWNkMWI4MzY0ZWZlZTc4M2QwOWFlNzNhNjVhYjM",
+      "parents": [
+        {
+          "html_url": "https://github.com/riffkit/riffsheet/commit/e8d0a514f66f4857ebdf97cf250e6d45c7eb9d71",
+          "sha": "e8d0a514f66f4857ebdf97cf250e6d45c7eb9d71",
+          "url": "https://api.github.com/repos/riffkit/riffsheet/commits/e8d0a514f66f4857ebdf97cf250e6d45c7eb9d71"
+        }
+      ],
+      "sha": "e694411b174acd1b8364efee783d09ae73a65ab3",
+      "url": "https://api.github.com/repos/riffkit/riffsheet/commits/e694411b174acd1b8364efee783d09ae73a65ab3"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/riffkit/riffsheet/commits/e8d0a514f66f4857ebdf97cf250e6d45c7eb9d71/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T21:04:42Z",
+          "email": "team@riffkit.ai",
+          "name": "Riffkit"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T21:04:42Z",
+          "email": "team@riffkit.ai",
+          "name": "Riffkit"
+        },
+        "message": "Let the tests be started by hand from the Actions tab\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "3666b3b27665cd7ba1798193b862fb2ffb5982fc",
+          "url": "https://api.github.com/repos/riffkit/riffsheet/git/trees/3666b3b27665cd7ba1798193b862fb2ffb5982fc"
+        },
+        "url": "https://api.github.com/repos/riffkit/riffsheet/git/commits/e8d0a514f66f4857ebdf97cf250e6d45c7eb9d71",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/riffkit/riffsheet/commit/e8d0a514f66f4857ebdf97cf250e6d45c7eb9d71",
+      "node_id": "C_kwDOV-de9NoAKGU4ZDBhNTE0ZjY2ZjQ4NTdlYmRmOTdjZjI1MGU2ZDQ1YzdlYjlkNzE",
+      "parents": [
+        {
+          "html_url": "https://github.com/riffkit/riffsheet/commit/b7263660736d2fb67ac9b151d619c9f6b99a632f",
+          "sha": "b7263660736d2fb67ac9b151d619c9f6b99a632f",
+          "url": "https://api.github.com/repos/riffkit/riffsheet/commits/b7263660736d2fb67ac9b151d619c9f6b99a632f"
+        }
+      ],
+      "sha": "e8d0a514f66f4857ebdf97cf250e6d45c7eb9d71",
+      "url": "https://api.github.com/repos/riffkit/riffsheet/commits/e8d0a514f66f4857ebdf97cf250e6d45c7eb9d71"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/riffkit/riffsheet/commits/b7263660736d2fb67ac9b151d619c9f6b99a632f/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T21:03:55Z",
+          "email": "team@riffkit.ai",
+          "name": "Riffkit"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T21:03:55Z",
+          "email": "team@riffkit.ai",
+          "name": "Riffkit"
+        },
+        "message": "riffsheet 0.1.0: first public release\n\nVideo breakdown for coding agents. The tool measures a short video with ffmpeg (cut times, caption on and off times, loudness, word times, and where sound events fall on cuts and caption appearances) and lays out the pictures an agent needs; the agent writes its reading; the tool merges both into a checked riffsheet.md and riffsheet.json.\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "af12e7e00187d3b6f5cd7a4dfcaf619c72a5c7df",
+          "url": "https://api.github.com/repos/riffkit/riffsheet/git/trees/af12e7e00187d3b6f5cd7a4dfcaf619c72a5c7df"
+        },
+        "url": "https://api.github.com/repos/riffkit/riffsheet/git/commits/b7263660736d2fb67ac9b151d619c9f6b99a632f",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/riffkit/riffsheet/commit/b7263660736d2fb67ac9b151d619c9f6b99a632f",
+      "node_id": "C_kwDOV-de9NoAKGI3MjYzNjYwNzM2ZDJmYjY3YWM5YjE1MWQ2MTljOWY2Yjk5YTYzMmY",
+      "parents": [],
+      "sha": "b7263660736d2fb67ac9b151d619c9f6b99a632f",
+      "url": "https://api.github.com/repos/riffkit/riffsheet/commits/b7263660736d2fb67ac9b151d619c9f6b99a632f"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

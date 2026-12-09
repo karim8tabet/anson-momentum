@@ -1,0 +1,48 @@
+{
+  "body": [
+    {
+      "assets": [],
+      "assets_url": "https://api.github.com/repos/GenesisAgentInfra/genesis/releases/453396388/assets",
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/139650087?v=4",
+        "events_url": "https://api.github.com/users/willlzl/events{/privacy}",
+        "followers_url": "https://api.github.com/users/willlzl/followers",
+        "following_url": "https://api.github.com/users/willlzl/following{/other_user}",
+        "gists_url": "https://api.github.com/users/willlzl/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/willlzl",
+        "id": 139650087,
+        "login": "willlzl",
+        "node_id": "U_kgDOCFLkJw",
+        "organizations_url": "https://api.github.com/users/willlzl/orgs",
+        "received_events_url": "https://api.github.com/users/willlzl/received_events",
+        "repos_url": "https://api.github.com/users/willlzl/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/willlzl/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/willlzl/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/willlzl",
+        "user_view_type": "public"
+      },
+      "body": "Genesis Map turns a Git repository into a map of its business flows. Open the map to follow a decision through the code, or review a change to see which flows it affects and what the tests check.\n\n## Try v0.1.0\n\nOn macOS or Linux with Git and [uv](https://docs.astral.sh/uv/getting-started/installation/), install the CLI and the skill for your coding agent.\n\n```sh\nuv tool install --python 3.12 \"git+https://github.com/GenesisAgentInfra/genesis@v0.1.0#subdirectory=packages/genesis_ci\"\n\"$(uv tool dir --bin)/genesis\" agent install --agent claude\n```\n\nFor Codex, use `--agent codex` in the second command. Then open a Git project with at least one commit and ask your agent to:\n\n- **Map the project.** Use `/genesis map` in Claude Code or `$genesis map` in Codex. Open `.genesis/out/latest/view.html` to explore the flows, decisions and source evidence.\n- **Review a change.** Use `/genesis review main` in Claude Code or `$genesis review main` in Codex. The review connects changes to business steps and explains what existing tests cover. A Markdown summary is saved alongside the viewer in `summary.md`.\n\nPython projects use the local static analyzer. For other supported languages, your agent maps the flows and the CLI checks its citations against a frozen copy of the source.\n\n[Installation guide](https://github.com/GenesisAgentInfra/genesis/blob/v0.1.0/docs/install.md) · [Usage guide](https://github.com/GenesisAgentInfra/genesis/blob/v0.1.0/docs/usage.md) · [简体中文](https://github.com/GenesisAgentInfra/genesis/blob/v0.1.0/README.zh-CN.md)\n",
+      "created_at": "2026-11-21T02:54:42Z",
+      "draft": false,
+      "html_url": "https://github.com/GenesisAgentInfra/genesis/releases/tag/v0.1.0",
+      "id": 453396388,
+      "immutable": false,
+      "name": "Genesis Map v0.1.0",
+      "node_id": "RE_kwDOVk1WWM4bBkek",
+      "prerelease": false,
+      "published_at": "2026-11-21T02:54:58Z",
+      "tag_name": "v0.1.0",
+      "tarball_url": "https://api.github.com/repos/GenesisAgentInfra/genesis/tarball/v0.1.0",
+      "target_commitish": "main",
+      "updated_at": "2026-11-21T02:54:58Z",
+      "upload_url": "https://uploads.github.com/repos/GenesisAgentInfra/genesis/releases/453396388/assets{?name,label}",
+      "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/releases/453396388",
+      "zipball_url": "https://api.github.com/repos/GenesisAgentInfra/genesis/zipball/v0.1.0"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

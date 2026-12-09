@@ -1,0 +1,1804 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/40115135?v=4",
+        "events_url": "https://api.github.com/users/fus3r/events{/privacy}",
+        "followers_url": "https://api.github.com/users/fus3r/followers",
+        "following_url": "https://api.github.com/users/fus3r/following{/other_user}",
+        "gists_url": "https://api.github.com/users/fus3r/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/fus3r",
+        "id": 40115135,
+        "login": "fus3r",
+        "node_id": "MDQ6VXNlcjQwMTE1MTM1",
+        "organizations_url": "https://api.github.com/users/fus3r/orgs",
+        "received_events_url": "https://api.github.com/users/fus3r/received_events",
+        "repos_url": "https://api.github.com/users/fus3r/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/fus3r/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/fus3r/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/fus3r",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/fus3r/margincue/commits/2ade0e86e31ab61eafafbceae7ebde4aad27823c/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-25T00:11:56Z",
+          "email": "40115135+fus3r@users.noreply.github.com",
+          "name": "Riad Darwish"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-25T00:11:56Z",
+          "email": "40115135+fus3r@users.noreply.github.com",
+          "name": "Riad Darwish"
+        },
+        "message": "MarginCue v0.4.16: the sketch sent with a prompt keeps its box straight\n\nThe sketch that travels with a prompt as its target went out as the model drew it, so the box's right edge zigzagged in the sent prompt and in Codex's transcript. It now goes out straightened, as the card shows it, in Claude Code and in Codex.",
+        "tree": {
+          "sha": "053f5049f44b0d7bd7cb30ad22d6e1218625e5c5",
+          "url": "https://api.github.com/repos/fus3r/margincue/git/trees/053f5049f44b0d7bd7cb30ad22d6e1218625e5c5"
+        },
+        "url": "https://api.github.com/repos/fus3r/margincue/git/commits/2ade0e86e31ab61eafafbceae7ebde4aad27823c",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/40115135?v=4",
+        "events_url": "https://api.github.com/users/fus3r/events{/privacy}",
+        "followers_url": "https://api.github.com/users/fus3r/followers",
+        "following_url": "https://api.github.com/users/fus3r/following{/other_user}",
+        "gists_url": "https://api.github.com/users/fus3r/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/fus3r",
+        "id": 40115135,
+        "login": "fus3r",
+        "node_id": "MDQ6VXNlcjQwMTE1MTM1",
+        "organizations_url": "https://api.github.com/users/fus3r/orgs",
+        "received_events_url": "https://api.github.com/users/fus3r/received_events",
+        "repos_url": "https://api.github.com/users/fus3r/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/fus3r/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/fus3r/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/fus3r",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/fus3r/margincue/commit/2ade0e86e31ab61eafafbceae7ebde4aad27823c",
+      "node_id": "C_kwDOV5UBOtoAKDJhZGUwZTg2ZTMxYWI2MWVhZmFmYmNlYWU3ZWJkZTRhYWQyNzgyM2M",
+      "parents": [
+        {
+          "html_url": "https://github.com/fus3r/margincue/commit/dcc301633f1912797bf0232c2ebf0e9ba1824995",
+          "sha": "dcc301633f1912797bf0232c2ebf0e9ba1824995",
+          "url": "https://api.github.com/repos/fus3r/margincue/commits/dcc301633f1912797bf0232c2ebf0e9ba1824995"
+        }
+      ],
+      "sha": "2ade0e86e31ab61eafafbceae7ebde4aad27823c",
+      "url": "https://api.github.com/repos/fus3r/margincue/commits/2ade0e86e31ab61eafafbceae7ebde4aad27823c"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/40115135?v=4",
+        "events_url": "https://api.github.com/users/fus3r/events{/privacy}",
+        "followers_url": "https://api.github.com/users/fus3r/followers",
+        "following_url": "https://api.github.com/users/fus3r/following{/other_user}",
+        "gists_url": "https://api.github.com/users/fus3r/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/fus3r",
+        "id": 40115135,
+        "login": "fus3r",
+        "node_id": "MDQ6VXNlcjQwMTE1MTM1",
+        "organizations_url": "https://api.github.com/users/fus3r/orgs",
+        "received_events_url": "https://api.github.com/users/fus3r/received_events",
+        "repos_url": "https://api.github.com/users/fus3r/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/fus3r/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/fus3r/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/fus3r",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/fus3r/margincue/commits/dcc301633f1912797bf0232c2ebf0e9ba1824995/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-25T00:02:42Z",
+          "email": "40115135+fus3r@users.noreply.github.com",
+          "name": "Riad Darwish"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-25T00:02:42Z",
+          "email": "40115135+fus3r@users.noreply.github.com",
+          "name": "Riad Darwish"
+        },
+        "message": "MarginCue v0.4.15: receipts count the choices you switch, and the project opens to contributors\n\nIn Codex, a message sent into a running turn no longer wipes the decisions the prompt carried, and a choice switched while Codex works counts as yours in the receipt, with its new value. Under the relay, the receipt and the card name the keys that work there: alt+↓ under the prompt to switch a choice, and ctrl+g for the whole sketch. The repository gets a contributing guide and issue templates for bugs and ideas.",
+        "tree": {
+          "sha": "78b3310686b2051de397fcbb59f30b7e9e55d8cf",
+          "url": "https://api.github.com/repos/fus3r/margincue/git/trees/78b3310686b2051de397fcbb59f30b7e9e55d8cf"
+        },
+        "url": "https://api.github.com/repos/fus3r/margincue/git/commits/dcc301633f1912797bf0232c2ebf0e9ba1824995",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/40115135?v=4",
+        "events_url": "https://api.github.com/users/fus3r/events{/privacy}",
+        "followers_url": "https://api.github.com/users/fus3r/followers",
+        "following_url": "https://api.github.com/users/fus3r/following{/other_user}",
+        "gists_url": "https://api.github.com/users/fus3r/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/fus3r",
+        "id": 40115135,
+        "login": "fus3r",
+        "node_id": "MDQ6VXNlcjQwMTE1MTM1",
+        "organizations_url": "https://api.github.com/users/fus3r/orgs",
+        "received_events_url": "https://api.github.com/users/fus3r/received_events",
+        "repos_url": "https://api.github.com/users/fus3r/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/fus3r/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/fus3r/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/fus3r",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/fus3r/margincue/commit/dcc301633f1912797bf0232c2ebf0e9ba1824995",
+      "node_id": "C_kwDOV5UBOtoAKGRjYzMwMTYzM2YxOTEyNzk3YmYwMjMyYzJlYmYwZTliYTE4MjQ5OTU",
+      "parents": [
+        {
+          "html_url": "https://github.com/fus3r/margincue/commit/59eb333290f1dd97cd1379e7642c95a008088dfd",
+          "sha": "59eb333290f1dd97cd1379e7642c95a008088dfd",
+          "url": "https://api.github.com/repos/fus3r/margincue/commits/59eb333290f1dd97cd1379e7642c95a008088dfd"
+        }
+      ],
+      "sha": "dcc301633f1912797bf0232c2ebf0e9ba1824995",
+      "url": "https://api.github.com/repos/fus3r/margincue/commits/dcc301633f1912797bf0232c2ebf0e9ba1824995"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/40115135?v=4",
+        "events_url": "https://api.github.com/users/fus3r/events{/privacy}",
+        "followers_url": "https://api.github.com/users/fus3r/followers",
+        "following_url": "https://api.github.com/users/fus3r/following{/other_user}",
+        "gists_url": "https://api.github.com/users/fus3r/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/fus3r",
+        "id": 40115135,
+        "login": "fus3r",
+        "node_id": "MDQ6VXNlcjQwMTE1MTM1",
+        "organizations_url": "https://api.github.com/users/fus3r/orgs",
+        "received_events_url": "https://api.github.com/users/fus3r/received_events",
+        "repos_url": "https://api.github.com/users/fus3r/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/fus3r/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/fus3r/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/fus3r",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/fus3r/margincue/commits/59eb333290f1dd97cd1379e7642c95a008088dfd/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T22:58:16Z",
+          "email": "40115135+fus3r@users.noreply.github.com",
+          "name": "Riad Darwish"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T22:58:16Z",
+          "email": "40115135+fus3r@users.noreply.github.com",
+          "name": "Riad Darwish"
+        },
+        "message": "MarginCue v0.4.14: an icon\n\nMarginCue has an icon for the plugin directories and Codex: a prompt chevron, a word, and the dotted underline the card puts under each choice. The Codex plugin also gets its brand colour and a small composer icon, and its description no longer mentions ctrl+g.",
+        "tree": {
+          "sha": "2e784340803034744003ca0ccecfe3a12d021894",
+          "url": "https://api.github.com/repos/fus3r/margincue/git/trees/2e784340803034744003ca0ccecfe3a12d021894"
+        },
+        "url": "https://api.github.com/repos/fus3r/margincue/git/commits/59eb333290f1dd97cd1379e7642c95a008088dfd",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/40115135?v=4",
+        "events_url": "https://api.github.com/users/fus3r/events{/privacy}",
+        "followers_url": "https://api.github.com/users/fus3r/followers",
+        "following_url": "https://api.github.com/users/fus3r/following{/other_user}",
+        "gists_url": "https://api.github.com/users/fus3r/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/fus3r",
+        "id": 40115135,
+        "login": "fus3r",
+        "node_id": "MDQ6VXNlcjQwMTE1MTM1",
+        "organizations_url": "https://api.github.com/users/fus3r/orgs",
+        "received_events_url": "https://api.github.com/users/fus3r/received_events",
+        "repos_url": "https://api.github.com/users/fus3r/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/fus3r/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/fus3r/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/fus3r",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/fus3r/margincue/commit/59eb333290f1dd97cd1379e7642c95a008088dfd",
+      "node_id": "C_kwDOV5UBOtoAKDU5ZWIzMzMyOTBmMWRkOTdjZDEzNzllNzY0MmM5NWEwMDgwODhkZmQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/fus3r/margincue/commit/df322da9eb5c4f94a53ea6451207a966ce2d5919",
+          "sha": "df322da9eb5c4f94a53ea6451207a966ce2d5919",
+          "url": "https://api.github.com/repos/fus3r/margincue/commits/df322da9eb5c4f94a53ea6451207a966ce2d5919"
+        }
+      ],
+      "sha": "59eb333290f1dd97cd1379e7642c95a008088dfd",
+      "url": "https://api.github.com/repos/fus3r/margincue/commits/59eb333290f1dd97cd1379e7642c95a008088dfd"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/40115135?v=4",
+        "events_url": "https://api.github.com/users/fus3r/events{/privacy}",
+        "followers_url": "https://api.github.com/users/fus3r/followers",
+        "following_url": "https://api.github.com/users/fus3r/following{/other_user}",
+        "gists_url": "https://api.github.com/users/fus3r/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/fus3r",
+        "id": 40115135,
+        "login": "fus3r",
+        "node_id": "MDQ6VXNlcjQwMTE1MTM1",
+        "organizations_url": "https://api.github.com/users/fus3r/orgs",
+        "received_events_url": "https://api.github.com/users/fus3r/received_events",
+        "repos_url": "https://api.github.com/users/fus3r/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/fus3r/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/fus3r/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/fus3r",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/fus3r/margincue/commits/df322da9eb5c4f94a53ea6451207a966ce2d5919/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T22:49:44Z",
+          "email": "40115135+fus3r@users.noreply.github.com",
+          "name": "Riad Darwish"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T22:49:44Z",
+          "email": "40115135+fus3r@users.noreply.github.com",
+          "name": "Riad Darwish"
+        },
+        "message": "Center the README demo, and check setup daily against the release\n\nThe demo GIF sits in the middle of the README. A daily job in the relay workflow runs setup as a user would, with the relay downloaded from the release of the version on main; test.yml and relay.yml share the check in .github/scripts/setup-check.sh.",
+        "tree": {
+          "sha": "ddd9bb37bb828afa6dd7f2cff9e6f848e751506f",
+          "url": "https://api.github.com/repos/fus3r/margincue/git/trees/ddd9bb37bb828afa6dd7f2cff9e6f848e751506f"
+        },
+        "url": "https://api.github.com/repos/fus3r/margincue/git/commits/df322da9eb5c4f94a53ea6451207a966ce2d5919",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/40115135?v=4",
+        "events_url": "https://api.github.com/users/fus3r/events{/privacy}",
+        "followers_url": "https://api.github.com/users/fus3r/followers",
+        "following_url": "https://api.github.com/users/fus3r/following{/other_user}",
+        "gists_url": "https://api.github.com/users/fus3r/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/fus3r",
+        "id": 40115135,
+        "login": "fus3r",
+        "node_id": "MDQ6VXNlcjQwMTE1MTM1",
+        "organizations_url": "https://api.github.com/users/fus3r/orgs",
+        "received_events_url": "https://api.github.com/users/fus3r/received_events",
+        "repos_url": "https://api.github.com/users/fus3r/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/fus3r/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/fus3r/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/fus3r",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/fus3r/margincue/commit/df322da9eb5c4f94a53ea6451207a966ce2d5919",
+      "node_id": "C_kwDOV5UBOtoAKGRmMzIyZGE5ZWI1YzRmOTRhNTNlYTY0NTEyMDdhOTY2Y2UyZDU5MTk",
+      "parents": [
+        {
+          "html_url": "https://github.com/fus3r/margincue/commit/3bd68a784ed712b2542dc8229b3879c34530bd93",
+          "sha": "3bd68a784ed712b2542dc8229b3879c34530bd93",
+          "url": "https://api.github.com/repos/fus3r/margincue/commits/3bd68a784ed712b2542dc8229b3879c34530bd93"
+        }
+      ],
+      "sha": "df322da9eb5c4f94a53ea6451207a966ce2d5919",
+      "url": "https://api.github.com/repos/fus3r/margincue/commits/df322da9eb5c4f94a53ea6451207a966ce2d5919"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/40115135?v=4",
+        "events_url": "https://api.github.com/users/fus3r/events{/privacy}",
+        "followers_url": "https://api.github.com/users/fus3r/followers",
+        "following_url": "https://api.github.com/users/fus3r/following{/other_user}",
+        "gists_url": "https://api.github.com/users/fus3r/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/fus3r",
+        "id": 40115135,
+        "login": "fus3r",
+        "node_id": "MDQ6VXNlcjQwMTE1MTM1",
+        "organizations_url": "https://api.github.com/users/fus3r/orgs",
+        "received_events_url": "https://api.github.com/users/fus3r/received_events",
+        "repos_url": "https://api.github.com/users/fus3r/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/fus3r/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/fus3r/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/fus3r",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/fus3r/margincue/commits/3bd68a784ed712b2542dc8229b3879c34530bd93/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T22:47:40Z",
+          "email": "40115135+fus3r@users.noreply.github.com",
+          "name": "Riad Darwish"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T22:47:40Z",
+          "email": "40115135+fus3r@users.noreply.github.com",
+          "name": "Riad Darwish"
+        },
+        "message": "MarginCue v0.4.13: the Codex card reads wrapped lines right, and CI is green again\n\nWhen a prompt line ended exactly at the edge of Codex's box, MarginCue's copy of the prompt lost the space there, so the card looked unseen and Codex added its text card anyway. A full-width line now counts as a wrap at a space unless it is a single word wider than the box; the relay is now 0.1.2. CI's setup check no longer depends on the release binaries being attached yet, and it finds the package on Windows.",
+        "tree": {
+          "sha": "07177393f2d421532b2b5cbcf116d426490b3c1d",
+          "url": "https://api.github.com/repos/fus3r/margincue/git/trees/07177393f2d421532b2b5cbcf116d426490b3c1d"
+        },
+        "url": "https://api.github.com/repos/fus3r/margincue/git/commits/3bd68a784ed712b2542dc8229b3879c34530bd93",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/40115135?v=4",
+        "events_url": "https://api.github.com/users/fus3r/events{/privacy}",
+        "followers_url": "https://api.github.com/users/fus3r/followers",
+        "following_url": "https://api.github.com/users/fus3r/following{/other_user}",
+        "gists_url": "https://api.github.com/users/fus3r/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/fus3r",
+        "id": 40115135,
+        "login": "fus3r",
+        "node_id": "MDQ6VXNlcjQwMTE1MTM1",
+        "organizations_url": "https://api.github.com/users/fus3r/orgs",
+        "received_events_url": "https://api.github.com/users/fus3r/received_events",
+        "repos_url": "https://api.github.com/users/fus3r/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/fus3r/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/fus3r/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/fus3r",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/fus3r/margincue/commit/3bd68a784ed712b2542dc8229b3879c34530bd93",
+      "node_id": "C_kwDOV5UBOtoAKDNiZDY4YTc4NGVkNzEyYjI1NDJkYzgyMjliMzg3OWMzNDUzMGJkOTM",
+      "parents": [
+        {
+          "html_url": "https://github.com/fus3r/margincue/commit/e998e81703fd8272c41ec7dfd94d382eefee6185",
+          "sha": "e998e81703fd8272c41ec7dfd94d382eefee6185",
+          "url": "https://api.github.com/repos/fus3r/margincue/commits/e998e81703fd8272c41ec7dfd94d382eefee6185"
+        }
+      ],
+      "sha": "3bd68a784ed712b2542dc8229b3879c34530bd93",
+      "url": "https://api.github.com/repos/fus3r/margincue/commits/3bd68a784ed712b2542dc8229b3879c34530bd93"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/40115135?v=4",
+        "events_url": "https://api.github.com/users/fus3r/events{/privacy}",
+        "followers_url": "https://api.github.com/users/fus3r/followers",
+        "following_url": "https://api.github.com/users/fus3r/following{/other_user}",
+        "gists_url": "https://api.github.com/users/fus3r/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/fus3r",
+        "id": 40115135,
+        "login": "fus3r",
+        "node_id": "MDQ6VXNlcjQwMTE1MTM1",
+        "organizations_url": "https://api.github.com/users/fus3r/orgs",
+        "received_events_url": "https://api.github.com/users/fus3r/received_events",
+        "repos_url": "https://api.github.com/users/fus3r/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/fus3r/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/fus3r/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/fus3r",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/fus3r/margincue/commits/e998e81703fd8272c41ec7dfd94d382eefee6185/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T22:41:55Z",
+          "email": "40115135+fus3r@users.noreply.github.com",
+          "name": "Riad Darwish"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T22:41:55Z",
+          "email": "40115135+fus3r@users.noreply.github.com",
+          "name": "Riad Darwish"
+        },
+        "message": "MarginCue v0.4.12: a steadier Codex card, an MIT license and a README demo\n\nIn the Codex CLI the card can take up to 60% of the window, so the preview fits under the choices, and it takes its height in one step, so Codex's prompt box moves once per prompt instead of on every line of the reading. CI now runs margincue setup from the packed package on Linux, macOS and Windows. The repository gets its MIT license file and a demo at the top of the README.",
+        "tree": {
+          "sha": "c24066a6917afdbcb6c90e2e2f86d8676303f80d",
+          "url": "https://api.github.com/repos/fus3r/margincue/git/trees/c24066a6917afdbcb6c90e2e2f86d8676303f80d"
+        },
+        "url": "https://api.github.com/repos/fus3r/margincue/git/commits/e998e81703fd8272c41ec7dfd94d382eefee6185",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/40115135?v=4",
+        "events_url": "https://api.github.com/users/fus3r/events{/privacy}",
+        "followers_url": "https://api.github.com/users/fus3r/followers",
+        "following_url": "https://api.github.com/users/fus3r/following{/other_user}",
+        "gists_url": "https://api.github.com/users/fus3r/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/fus3r",
+        "id": 40115135,
+        "login": "fus3r",
+        "node_id": "MDQ6VXNlcjQwMTE1MTM1",
+        "organizations_url": "https://api.github.com/users/fus3r/orgs",
+        "received_events_url": "https://api.github.com/users/fus3r/received_events",
+        "repos_url": "https://api.github.com/users/fus3r/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/fus3r/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/fus3r/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/fus3r",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/fus3r/margincue/commit/e998e81703fd8272c41ec7dfd94d382eefee6185",
+      "node_id": "C_kwDOV5UBOtoAKGU5OThlODE3MDNmZDgyNzJjNDFlYzdkZmQ5NGQzODJlZWZlZTYxODU",
+      "parents": [
+        {
+          "html_url": "https://github.com/fus3r/margincue/commit/3d2c66e4e0400f9e0c3fc2c1efc6da4b047faafb",
+          "sha": "3d2c66e4e0400f9e0c3fc2c1efc6da4b047faafb",
+          "url": "https://api.github.com/repos/fus3r/margincue/commits/3d2c66e4e0400f9e0c3fc2c1efc6da4b047faafb"
+        }
+      ],
+      "sha": "e998e81703fd8272c41ec7dfd94d382eefee6185",
+      "url": "https://api.github.com/repos/fus3r/margincue/commits/e998e81703fd8272c41ec7dfd94d382eefee6185"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/40115135?v=4",
+        "events_url": "https://api.github.com/users/fus3r/events{/privacy}",
+        "followers_url": "https://api.github.com/users/fus3r/followers",
+        "following_url": "https://api.github.com/users/fus3r/following{/other_user}",
+        "gists_url": "https://api.github.com/users/fus3r/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/fus3r",
+        "id": 40115135,
+        "login": "fus3r",
+        "node_id": "MDQ6VXNlcjQwMTE1MTM1",
+        "organizations_url": "https://api.github.com/users/fus3r/orgs",
+        "received_events_url": "https://api.github.com/users/fus3r/received_events",
+        "repos_url": "https://api.github.com/users/fus3r/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/fus3r/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/fus3r/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/fus3r",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/fus3r/margincue/commits/3d2c66e4e0400f9e0c3fc2c1efc6da4b047faafb/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T21:44:58Z",
+          "email": "40115135+fus3r@users.noreply.github.com",
+          "name": "Riad Darwish"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T21:44:58Z",
+          "email": "40115135+fus3r@users.noreply.github.com",
+          "name": "Riad Darwish"
+        },
+        "message": "MarginCue v0.4.11: the Codex card in the ChatGPT app, and the plan travels\n\nIn the ChatGPT desktop app, Codex now shows MarginCue's card before it starts. The card reads as a plan: how Codex takes the request, then each choice it would make as a sentence with that choice underlined, which opens its options right under it. A name the code lacks gets a squiggle and a menu of the closest names. A preview redraws when a choice changes, and Go ahead or Use as written starts the task. The reading starts the moment the prompt is sent, so the card opens as soon as Codex calls it and fills in as the reading streams, on the account's default model.\n\nGo ahead now sends the plan the card showed, on every platform: every choice, the ones switched and the ones kept, in the Decisions block, and the preview as the target output once it is drawn for those choices. In a terminal this holds when the card was read for exactly what is sent, and choices asked one at a time send only the answers given. In Claude Desktop the button reads \"Go ahead with this plan\".\n\nThe card's own follow-up, which the ChatGPT app delivers as an app message, no longer opens a second card.\n\nIn the Codex CLI, a relay draws the card under Codex's own prompt, without ctrl+g. `margincue setup` installs it, and tagged releases carry its binaries.",
+        "tree": {
+          "sha": "054e1d20be61ee300636a662eae392c4a0fe7982",
+          "url": "https://api.github.com/repos/fus3r/margincue/git/trees/054e1d20be61ee300636a662eae392c4a0fe7982"
+        },
+        "url": "https://api.github.com/repos/fus3r/margincue/git/commits/3d2c66e4e0400f9e0c3fc2c1efc6da4b047faafb",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/40115135?v=4",
+        "events_url": "https://api.github.com/users/fus3r/events{/privacy}",
+        "followers_url": "https://api.github.com/users/fus3r/followers",
+        "following_url": "https://api.github.com/users/fus3r/following{/other_user}",
+        "gists_url": "https://api.github.com/users/fus3r/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/fus3r",
+        "id": 40115135,
+        "login": "fus3r",
+        "node_id": "MDQ6VXNlcjQwMTE1MTM1",
+        "organizations_url": "https://api.github.com/users/fus3r/orgs",
+        "received_events_url": "https://api.github.com/users/fus3r/received_events",
+        "repos_url": "https://api.github.com/users/fus3r/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/fus3r/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/fus3r/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/fus3r",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/fus3r/margincue/commit/3d2c66e4e0400f9e0c3fc2c1efc6da4b047faafb",
+      "node_id": "C_kwDOV5UBOtoAKDNkMmM2NmU0ZTA0MDBmOWUwYzNmYzJjMWVmYzZkYTRiMDQ3ZmFhZmI",
+      "parents": [
+        {
+          "html_url": "https://github.com/fus3r/margincue/commit/cbddf4691651041b577e9c6b269c36e28c3522e4",
+          "sha": "cbddf4691651041b577e9c6b269c36e28c3522e4",
+          "url": "https://api.github.com/repos/fus3r/margincue/commits/cbddf4691651041b577e9c6b269c36e28c3522e4"
+        }
+      ],
+      "sha": "3d2c66e4e0400f9e0c3fc2c1efc6da4b047faafb",
+      "url": "https://api.github.com/repos/fus3r/margincue/commits/3d2c66e4e0400f9e0c3fc2c1efc6da4b047faafb"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/40115135?v=4",
+        "events_url": "https://api.github.com/users/fus3r/events{/privacy}",
+        "followers_url": "https://api.github.com/users/fus3r/followers",
+        "following_url": "https://api.github.com/users/fus3r/following{/other_user}",
+        "gists_url": "https://api.github.com/users/fus3r/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/fus3r",
+        "id": 40115135,
+        "login": "fus3r",
+        "node_id": "MDQ6VXNlcjQwMTE1MTM1",
+        "organizations_url": "https://api.github.com/users/fus3r/orgs",
+        "received_events_url": "https://api.github.com/users/fus3r/received_events",
+        "repos_url": "https://api.github.com/users/fus3r/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/fus3r/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/fus3r/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/fus3r",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/fus3r/margincue/commits/cbddf4691651041b577e9c6b269c36e28c3522e4/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T19:28:01Z",
+          "email": "40115135+fus3r@users.noreply.github.com",
+          "name": "Riad Darwish"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T19:28:01Z",
+          "email": "40115135+fus3r@users.noreply.github.com",
+          "name": "Riad Darwish"
+        },
+        "message": "MarginCue v0.4.10: a clearer desktop card\n\nIn the desktop app the card now leads with how the prompt reads, then each choice on a line of its own, so nothing moves when a value changes. A name the code lacks says so, with \"Choose a match\" until the person picks, and the card no longer shows a match it was not given. A range lists every step, a choice the person set says \"yours\", and the preview says when it is being redrawn.\n\nClaude's question under the card asks which prompt to use: the person's picks, or the prompt as written. As written now means exactly as typed, and Skip or closing the dialog sends it that way. Text typed under Other in brackets is kept. Under a reply, the hint to switch a choice names the card instead of terminal keys.",
+        "tree": {
+          "sha": "a864b7eb21a9bc04caaec0a9a1943cabfc23551a",
+          "url": "https://api.github.com/repos/fus3r/margincue/git/trees/a864b7eb21a9bc04caaec0a9a1943cabfc23551a"
+        },
+        "url": "https://api.github.com/repos/fus3r/margincue/git/commits/cbddf4691651041b577e9c6b269c36e28c3522e4",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/40115135?v=4",
+        "events_url": "https://api.github.com/users/fus3r/events{/privacy}",
+        "followers_url": "https://api.github.com/users/fus3r/followers",
+        "following_url": "https://api.github.com/users/fus3r/following{/other_user}",
+        "gists_url": "https://api.github.com/users/fus3r/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/fus3r",
+        "id": 40115135,
+        "login": "fus3r",
+        "node_id": "MDQ6VXNlcjQwMTE1MTM1",
+        "organizations_url": "https://api.github.com/users/fus3r/orgs",
+        "received_events_url": "https://api.github.com/users/fus3r/received_events",
+        "repos_url": "https://api.github.com/users/fus3r/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/fus3r/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/fus3r/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/fus3r",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/fus3r/margincue/commit/cbddf4691651041b577e9c6b269c36e28c3522e4",
+      "node_id": "C_kwDOV5UBOtoAKGNiZGRmNDY5MTY1MTA0MWI1NzdlOWM2YjI2OWMzNmUyOGMzNTIyZTQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/fus3r/margincue/commit/bd622c8e0871c96e1aea0e4bad707151f3b45738",
+          "sha": "bd622c8e0871c96e1aea0e4bad707151f3b45738",
+          "url": "https://api.github.com/repos/fus3r/margincue/commits/bd622c8e0871c96e1aea0e4bad707151f3b45738"
+        }
+      ],
+      "sha": "cbddf4691651041b577e9c6b269c36e28c3522e4",
+      "url": "https://api.github.com/repos/fus3r/margincue/commits/cbddf4691651041b577e9c6b269c36e28c3522e4"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/40115135?v=4",
+        "events_url": "https://api.github.com/users/fus3r/events{/privacy}",
+        "followers_url": "https://api.github.com/users/fus3r/followers",
+        "following_url": "https://api.github.com/users/fus3r/following{/other_user}",
+        "gists_url": "https://api.github.com/users/fus3r/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/fus3r",
+        "id": 40115135,
+        "login": "fus3r",
+        "node_id": "MDQ6VXNlcjQwMTE1MTM1",
+        "organizations_url": "https://api.github.com/users/fus3r/orgs",
+        "received_events_url": "https://api.github.com/users/fus3r/received_events",
+        "repos_url": "https://api.github.com/users/fus3r/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/fus3r/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/fus3r/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/fus3r",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/fus3r/margincue/commits/bd622c8e0871c96e1aea0e4bad707151f3b45738/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T19:07:26Z",
+          "email": "40115135+fus3r@users.noreply.github.com",
+          "name": "Riad Darwish"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T19:07:26Z",
+          "email": "40115135+fus3r@users.noreply.github.com",
+          "name": "Riad Darwish"
+        },
+        "message": "MarginCue v0.4.9: the desktop preview follows the card\n\nA pick on the desktop card now redraws the preview for the new choice. What a pick sets off later runs on the dialog's own handle, which lasts until the person sends; before, it ran on the drawing's handle, which ends with the drawing, and the redraw was lost.\n\nThe preview is drawn as a picture scaled to the card, so a line never wraps and its box drawing keeps its shape. The choices sit side by side where they fit.",
+        "tree": {
+          "sha": "99a2c1e9bab312fd9314f54b39b4eb4d4a14ba8a",
+          "url": "https://api.github.com/repos/fus3r/margincue/git/trees/99a2c1e9bab312fd9314f54b39b4eb4d4a14ba8a"
+        },
+        "url": "https://api.github.com/repos/fus3r/margincue/git/commits/bd622c8e0871c96e1aea0e4bad707151f3b45738",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/40115135?v=4",
+        "events_url": "https://api.github.com/users/fus3r/events{/privacy}",
+        "followers_url": "https://api.github.com/users/fus3r/followers",
+        "following_url": "https://api.github.com/users/fus3r/following{/other_user}",
+        "gists_url": "https://api.github.com/users/fus3r/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/fus3r",
+        "id": 40115135,
+        "login": "fus3r",
+        "node_id": "MDQ6VXNlcjQwMTE1MTM1",
+        "organizations_url": "https://api.github.com/users/fus3r/orgs",
+        "received_events_url": "https://api.github.com/users/fus3r/received_events",
+        "repos_url": "https://api.github.com/users/fus3r/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/fus3r/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/fus3r/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/fus3r",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/fus3r/margincue/commit/bd622c8e0871c96e1aea0e4bad707151f3b45738",
+      "node_id": "C_kwDOV5UBOtoAKGJkNjIyYzhlMDg3MWM5NmUxYWVhMGU0YmFkNzA3MTUxZjNiNDU3Mzg",
+      "parents": [
+        {
+          "html_url": "https://github.com/fus3r/margincue/commit/6a80384c94afa6f0802b2c6d24ae17f740cfe9c2",
+          "sha": "6a80384c94afa6f0802b2c6d24ae17f740cfe9c2",
+          "url": "https://api.github.com/repos/fus3r/margincue/commits/6a80384c94afa6f0802b2c6d24ae17f740cfe9c2"
+        }
+      ],
+      "sha": "bd622c8e0871c96e1aea0e4bad707151f3b45738",
+      "url": "https://api.github.com/repos/fus3r/margincue/commits/bd622c8e0871c96e1aea0e4bad707151f3b45738"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/40115135?v=4",
+        "events_url": "https://api.github.com/users/fus3r/events{/privacy}",
+        "followers_url": "https://api.github.com/users/fus3r/followers",
+        "following_url": "https://api.github.com/users/fus3r/following{/other_user}",
+        "gists_url": "https://api.github.com/users/fus3r/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/fus3r",
+        "id": 40115135,
+        "login": "fus3r",
+        "node_id": "MDQ6VXNlcjQwMTE1MTM1",
+        "organizations_url": "https://api.github.com/users/fus3r/orgs",
+        "received_events_url": "https://api.github.com/users/fus3r/received_events",
+        "repos_url": "https://api.github.com/users/fus3r/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/fus3r/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/fus3r/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/fus3r",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/fus3r/margincue/commits/6a80384c94afa6f0802b2c6d24ae17f740cfe9c2/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T18:53:07Z",
+          "email": "40115135+fus3r@users.noreply.github.com",
+          "name": "Riad Darwish"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T18:53:07Z",
+          "email": "40115135+fus3r@users.noreply.github.com",
+          "name": "Riad Darwish"
+        },
+        "message": "MarginCue v0.4.8: the desktop card as dropdowns\n\nIn the desktop app and VS Code, each choice Claude would make is now one line: its name and the app's own dropdown, which opens where it is clicked. A pick-any choice's menu ticks what is set. While Claude works, its marked choices show the same way.",
+        "tree": {
+          "sha": "ad133641723540c0186ff848117c1f4811f235eb",
+          "url": "https://api.github.com/repos/fus3r/margincue/git/trees/ad133641723540c0186ff848117c1f4811f235eb"
+        },
+        "url": "https://api.github.com/repos/fus3r/margincue/git/commits/6a80384c94afa6f0802b2c6d24ae17f740cfe9c2",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/40115135?v=4",
+        "events_url": "https://api.github.com/users/fus3r/events{/privacy}",
+        "followers_url": "https://api.github.com/users/fus3r/followers",
+        "following_url": "https://api.github.com/users/fus3r/following{/other_user}",
+        "gists_url": "https://api.github.com/users/fus3r/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/fus3r",
+        "id": 40115135,
+        "login": "fus3r",
+        "node_id": "MDQ6VXNlcjQwMTE1MTM1",
+        "organizations_url": "https://api.github.com/users/fus3r/orgs",
+        "received_events_url": "https://api.github.com/users/fus3r/received_events",
+        "repos_url": "https://api.github.com/users/fus3r/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/fus3r/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/fus3r/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/fus3r",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/fus3r/margincue/commit/6a80384c94afa6f0802b2c6d24ae17f740cfe9c2",
+      "node_id": "C_kwDOV5UBOtoAKDZhODAzODRjOTRhZmE2ZjA4MDJiMmM2ZDI0YWUxN2Y3NDBjZmU5YzI",
+      "parents": [
+        {
+          "html_url": "https://github.com/fus3r/margincue/commit/b58b0a43f84df4e7d1f5a8fde61109b88a039a43",
+          "sha": "b58b0a43f84df4e7d1f5a8fde61109b88a039a43",
+          "url": "https://api.github.com/repos/fus3r/margincue/commits/b58b0a43f84df4e7d1f5a8fde61109b88a039a43"
+        }
+      ],
+      "sha": "6a80384c94afa6f0802b2c6d24ae17f740cfe9c2",
+      "url": "https://api.github.com/repos/fus3r/margincue/commits/6a80384c94afa6f0802b2c6d24ae17f740cfe9c2"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/40115135?v=4",
+        "events_url": "https://api.github.com/users/fus3r/events{/privacy}",
+        "followers_url": "https://api.github.com/users/fus3r/followers",
+        "following_url": "https://api.github.com/users/fus3r/following{/other_user}",
+        "gists_url": "https://api.github.com/users/fus3r/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/fus3r",
+        "id": 40115135,
+        "login": "fus3r",
+        "node_id": "MDQ6VXNlcjQwMTE1MTM1",
+        "organizations_url": "https://api.github.com/users/fus3r/orgs",
+        "received_events_url": "https://api.github.com/users/fus3r/received_events",
+        "repos_url": "https://api.github.com/users/fus3r/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/fus3r/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/fus3r/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/fus3r",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/fus3r/margincue/commits/b58b0a43f84df4e7d1f5a8fde61109b88a039a43/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T18:40:51Z",
+          "email": "40115135+fus3r@users.noreply.github.com",
+          "name": "Riad Darwish"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T18:40:51Z",
+          "email": "40115135+fus3r@users.noreply.github.com",
+          "name": "Riad Darwish"
+        },
+        "message": "MarginCue v0.4.7: the card in the desktop app\n\nThe desktop app and VS Code never show MarginCue the draft. At Enter, MarginCue now reads the prompt and draws its card above Claude's own question: the plan in plain sentences, each decision a link that opens its options in place. Claude's question underneath sends the prompt with those choices or as written, and what the person types under \"Other\" is added to the prompt.\n\nA question in Claude's dialog never counts against a hook's ten seconds, so the prompt now waits for the person. Before, it went as written ten seconds after the reading.",
+        "tree": {
+          "sha": "16b1b5a9fa0c490063724ca3ffba7ededc5a4d49",
+          "url": "https://api.github.com/repos/fus3r/margincue/git/trees/16b1b5a9fa0c490063724ca3ffba7ededc5a4d49"
+        },
+        "url": "https://api.github.com/repos/fus3r/margincue/git/commits/b58b0a43f84df4e7d1f5a8fde61109b88a039a43",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/40115135?v=4",
+        "events_url": "https://api.github.com/users/fus3r/events{/privacy}",
+        "followers_url": "https://api.github.com/users/fus3r/followers",
+        "following_url": "https://api.github.com/users/fus3r/following{/other_user}",
+        "gists_url": "https://api.github.com/users/fus3r/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/fus3r",
+        "id": 40115135,
+        "login": "fus3r",
+        "node_id": "MDQ6VXNlcjQwMTE1MTM1",
+        "organizations_url": "https://api.github.com/users/fus3r/orgs",
+        "received_events_url": "https://api.github.com/users/fus3r/received_events",
+        "repos_url": "https://api.github.com/users/fus3r/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/fus3r/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/fus3r/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/fus3r",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/fus3r/margincue/commit/b58b0a43f84df4e7d1f5a8fde61109b88a039a43",
+      "node_id": "C_kwDOV5UBOtoAKGI1OGIwYTQzZjg0ZGY0ZTdkMWY1YThmZGU2MTEwOWI4OGEwMzlhNDM",
+      "parents": [
+        {
+          "html_url": "https://github.com/fus3r/margincue/commit/c5ba9e45e6a1908a070fbee4243d3ed299a4897b",
+          "sha": "c5ba9e45e6a1908a070fbee4243d3ed299a4897b",
+          "url": "https://api.github.com/repos/fus3r/margincue/commits/c5ba9e45e6a1908a070fbee4243d3ed299a4897b"
+        }
+      ],
+      "sha": "b58b0a43f84df4e7d1f5a8fde61109b88a039a43",
+      "url": "https://api.github.com/repos/fus3r/margincue/commits/b58b0a43f84df4e7d1f5a8fde61109b88a039a43"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/40115135?v=4",
+        "events_url": "https://api.github.com/users/fus3r/events{/privacy}",
+        "followers_url": "https://api.github.com/users/fus3r/followers",
+        "following_url": "https://api.github.com/users/fus3r/following{/other_user}",
+        "gists_url": "https://api.github.com/users/fus3r/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/fus3r",
+        "id": 40115135,
+        "login": "fus3r",
+        "node_id": "MDQ6VXNlcjQwMTE1MTM1",
+        "organizations_url": "https://api.github.com/users/fus3r/orgs",
+        "received_events_url": "https://api.github.com/users/fus3r/received_events",
+        "repos_url": "https://api.github.com/users/fus3r/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/fus3r/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/fus3r/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/fus3r",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/fus3r/margincue/commits/c5ba9e45e6a1908a070fbee4243d3ed299a4897b/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T17:06:33Z",
+          "email": "40115135+fus3r@users.noreply.github.com",
+          "name": "Riad Darwish"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T17:06:33Z",
+          "email": "40115135+fus3r@users.noreply.github.com",
+          "name": "Riad Darwish"
+        },
+        "message": "MarginCue v0.4.6: the card at Enter in the desktop app, for real\n\nThe desktop app's typed prompts reach plugins stamped like the terminal's, so MarginCue took them for prompts whose card had already been seen and let them through. A desktop or VS Code prompt whose draft MarginCue never saw now gets its card at Enter: what MarginCue read, then one question per open choice in the app's own dialog, and the prompt goes with the answers as its Decisions. In the desktop app, where a session starts with its first message, the first-run questions come after the first answer.",
+        "tree": {
+          "sha": "2927993e6e4409188d58465266884295339503ba",
+          "url": "https://api.github.com/repos/fus3r/margincue/git/trees/2927993e6e4409188d58465266884295339503ba"
+        },
+        "url": "https://api.github.com/repos/fus3r/margincue/git/commits/c5ba9e45e6a1908a070fbee4243d3ed299a4897b",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/40115135?v=4",
+        "events_url": "https://api.github.com/users/fus3r/events{/privacy}",
+        "followers_url": "https://api.github.com/users/fus3r/followers",
+        "following_url": "https://api.github.com/users/fus3r/following{/other_user}",
+        "gists_url": "https://api.github.com/users/fus3r/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/fus3r",
+        "id": 40115135,
+        "login": "fus3r",
+        "node_id": "MDQ6VXNlcjQwMTE1MTM1",
+        "organizations_url": "https://api.github.com/users/fus3r/orgs",
+        "received_events_url": "https://api.github.com/users/fus3r/received_events",
+        "repos_url": "https://api.github.com/users/fus3r/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/fus3r/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/fus3r/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/fus3r",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/fus3r/margincue/commit/c5ba9e45e6a1908a070fbee4243d3ed299a4897b",
+      "node_id": "C_kwDOV5UBOtoAKGM1YmE5ZTQ1ZTZhMTkwOGEwNzBmYmVlNDI0M2QzZWQyOTlhNDg5N2I",
+      "parents": [
+        {
+          "html_url": "https://github.com/fus3r/margincue/commit/f5ef09901fd134c7f46de5dcc0c38e4c7927e01c",
+          "sha": "f5ef09901fd134c7f46de5dcc0c38e4c7927e01c",
+          "url": "https://api.github.com/repos/fus3r/margincue/commits/f5ef09901fd134c7f46de5dcc0c38e4c7927e01c"
+        }
+      ],
+      "sha": "c5ba9e45e6a1908a070fbee4243d3ed299a4897b",
+      "url": "https://api.github.com/repos/fus3r/margincue/commits/c5ba9e45e6a1908a070fbee4243d3ed299a4897b"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/40115135?v=4",
+        "events_url": "https://api.github.com/users/fus3r/events{/privacy}",
+        "followers_url": "https://api.github.com/users/fus3r/followers",
+        "following_url": "https://api.github.com/users/fus3r/following{/other_user}",
+        "gists_url": "https://api.github.com/users/fus3r/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/fus3r",
+        "id": 40115135,
+        "login": "fus3r",
+        "node_id": "MDQ6VXNlcjQwMTE1MTM1",
+        "organizations_url": "https://api.github.com/users/fus3r/orgs",
+        "received_events_url": "https://api.github.com/users/fus3r/received_events",
+        "repos_url": "https://api.github.com/users/fus3r/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/fus3r/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/fus3r/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/fus3r",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/fus3r/margincue/commits/f5ef09901fd134c7f46de5dcc0c38e4c7927e01c/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T16:55:16Z",
+          "email": "40115135+fus3r@users.noreply.github.com",
+          "name": "Riad Darwish"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T16:55:16Z",
+          "email": "40115135+fus3r@users.noreply.github.com",
+          "name": "Riad Darwish"
+        },
+        "message": "MarginCue v0.4.5: the Codex composer gets 0.4.4's card fixes\n\nThe composer's bundle is rebuilt from the shared card layout: a name matched to the code shows as found, and the reading keeps its end on a narrow screen.",
+        "tree": {
+          "sha": "0716eca19b74171f14c2c537c060374d40f7c623",
+          "url": "https://api.github.com/repos/fus3r/margincue/git/trees/0716eca19b74171f14c2c537c060374d40f7c623"
+        },
+        "url": "https://api.github.com/repos/fus3r/margincue/git/commits/f5ef09901fd134c7f46de5dcc0c38e4c7927e01c",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/40115135?v=4",
+        "events_url": "https://api.github.com/users/fus3r/events{/privacy}",
+        "followers_url": "https://api.github.com/users/fus3r/followers",
+        "following_url": "https://api.github.com/users/fus3r/following{/other_user}",
+        "gists_url": "https://api.github.com/users/fus3r/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/fus3r",
+        "id": 40115135,
+        "login": "fus3r",
+        "node_id": "MDQ6VXNlcjQwMTE1MTM1",
+        "organizations_url": "https://api.github.com/users/fus3r/orgs",
+        "received_events_url": "https://api.github.com/users/fus3r/received_events",
+        "repos_url": "https://api.github.com/users/fus3r/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/fus3r/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/fus3r/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/fus3r",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/fus3r/margincue/commit/f5ef09901fd134c7f46de5dcc0c38e4c7927e01c",
+      "node_id": "C_kwDOV5UBOtoAKGY1ZWYwOTkwMWZkMTM0YzdmNDZkZTVkY2MwYzM4ZTRjNzkyN2UwMWM",
+      "parents": [
+        {
+          "html_url": "https://github.com/fus3r/margincue/commit/cfef82140e916d2849e70021095a402e2badcfd0",
+          "sha": "cfef82140e916d2849e70021095a402e2badcfd0",
+          "url": "https://api.github.com/repos/fus3r/margincue/commits/cfef82140e916d2849e70021095a402e2badcfd0"
+        }
+      ],
+      "sha": "f5ef09901fd134c7f46de5dcc0c38e4c7927e01c",
+      "url": "https://api.github.com/repos/fus3r/margincue/commits/f5ef09901fd134c7f46de5dcc0c38e4c7927e01c"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/40115135?v=4",
+        "events_url": "https://api.github.com/users/fus3r/events{/privacy}",
+        "followers_url": "https://api.github.com/users/fus3r/followers",
+        "following_url": "https://api.github.com/users/fus3r/following{/other_user}",
+        "gists_url": "https://api.github.com/users/fus3r/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/fus3r",
+        "id": 40115135,
+        "login": "fus3r",
+        "node_id": "MDQ6VXNlcjQwMTE1MTM1",
+        "organizations_url": "https://api.github.com/users/fus3r/orgs",
+        "received_events_url": "https://api.github.com/users/fus3r/received_events",
+        "repos_url": "https://api.github.com/users/fus3r/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/fus3r/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/fus3r/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/fus3r",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/fus3r/margincue/commits/cfef82140e916d2849e70021095a402e2badcfd0/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T16:32:08Z",
+          "email": "40115135+fus3r@users.noreply.github.com",
+          "name": "Riad Darwish"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T16:45:35Z",
+          "email": "40115135+fus3r@users.noreply.github.com",
+          "name": "Riad Darwish"
+        },
+        "message": "MarginCue v0.4.4: the desktop app, recognised and asked\n\nThe desktop app and VS Code say so in the engine's entrypoint, so MarginCue knows a person is there from the start: the project is indexed, the first-run questions come, the agent marks its choices, and a prompt gets its card at Enter. Where the app draws plugin rows, the card is the band above the box with Send; where it does not (the desktop app as shipped), the same card comes as the app's own dialog: what MarginCue read, and one question per open choice. A prompt never waits on a card nobody can see.\n\nAlso: the agent marks a choice the first time it states it (in its plan), never first in a closing summary, so it can still be switched while it works.",
+        "tree": {
+          "sha": "0a9663099a434dc7714196f97d3d04ac873f99a0",
+          "url": "https://api.github.com/repos/fus3r/margincue/git/trees/0a9663099a434dc7714196f97d3d04ac873f99a0"
+        },
+        "url": "https://api.github.com/repos/fus3r/margincue/git/commits/cfef82140e916d2849e70021095a402e2badcfd0",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/40115135?v=4",
+        "events_url": "https://api.github.com/users/fus3r/events{/privacy}",
+        "followers_url": "https://api.github.com/users/fus3r/followers",
+        "following_url": "https://api.github.com/users/fus3r/following{/other_user}",
+        "gists_url": "https://api.github.com/users/fus3r/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/fus3r",
+        "id": 40115135,
+        "login": "fus3r",
+        "node_id": "MDQ6VXNlcjQwMTE1MTM1",
+        "organizations_url": "https://api.github.com/users/fus3r/orgs",
+        "received_events_url": "https://api.github.com/users/fus3r/received_events",
+        "repos_url": "https://api.github.com/users/fus3r/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/fus3r/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/fus3r/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/fus3r",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/fus3r/margincue/commit/cfef82140e916d2849e70021095a402e2badcfd0",
+      "node_id": "C_kwDOV5UBOtoAKGNmZWY4MjE0MGU5MTZkMjg0OWU3MDAyMTA5NWE0MDJlMmJhZGNmZDA",
+      "parents": [
+        {
+          "html_url": "https://github.com/fus3r/margincue/commit/2caf8bdeb3a2060e2598f3da6d2bec4e572b32b3",
+          "sha": "2caf8bdeb3a2060e2598f3da6d2bec4e572b32b3",
+          "url": "https://api.github.com/repos/fus3r/margincue/commits/2caf8bdeb3a2060e2598f3da6d2bec4e572b32b3"
+        }
+      ],
+      "sha": "cfef82140e916d2849e70021095a402e2badcfd0",
+      "url": "https://api.github.com/repos/fus3r/margincue/commits/cfef82140e916d2849e70021095a402e2badcfd0"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/40115135?v=4",
+        "events_url": "https://api.github.com/users/fus3r/events{/privacy}",
+        "followers_url": "https://api.github.com/users/fus3r/followers",
+        "following_url": "https://api.github.com/users/fus3r/following{/other_user}",
+        "gists_url": "https://api.github.com/users/fus3r/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/fus3r",
+        "id": 40115135,
+        "login": "fus3r",
+        "node_id": "MDQ6VXNlcjQwMTE1MTM1",
+        "organizations_url": "https://api.github.com/users/fus3r/orgs",
+        "received_events_url": "https://api.github.com/users/fus3r/received_events",
+        "repos_url": "https://api.github.com/users/fus3r/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/fus3r/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/fus3r/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/fus3r",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/fus3r/margincue/commits/2caf8bdeb3a2060e2598f3da6d2bec4e572b32b3/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T16:22:13Z",
+          "email": "40115135+fus3r@users.noreply.github.com",
+          "name": "Riad Darwish"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T16:22:13Z",
+          "email": "40115135+fus3r@users.noreply.github.com",
+          "name": "Riad Darwish"
+        },
+        "message": "MarginCue v0.4.3: the card at Enter in the desktop app\n\nThe desktop app, VS Code and a phone never show a plugin the draft while it is typed, and send the prompt through the SDK or the bridge. MarginCue now takes those prompts as the person's once their app is attached, and shows the card when Enter is pressed, before Claude starts: the reading, the names checked against the code, the controls and the sketch, with Send and Send as written. A prompt with nothing to decide goes as soon as it is read.\n\nAlso: stars inside an option never reach the text; a pick-any row adds one extra per press; a name matched to the code shows as found; product names (Claude Desktop, GitHub Actions) are not taken for code names; no stray key names before the card; a choice mark is never shown half-streamed; the agent marks its choices as it makes them; experiment sketches never invent results.",
+        "tree": {
+          "sha": "9289bf9c7761c67773458a06a579087bf3a1aeca",
+          "url": "https://api.github.com/repos/fus3r/margincue/git/trees/9289bf9c7761c67773458a06a579087bf3a1aeca"
+        },
+        "url": "https://api.github.com/repos/fus3r/margincue/git/commits/2caf8bdeb3a2060e2598f3da6d2bec4e572b32b3",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/40115135?v=4",
+        "events_url": "https://api.github.com/users/fus3r/events{/privacy}",
+        "followers_url": "https://api.github.com/users/fus3r/followers",
+        "following_url": "https://api.github.com/users/fus3r/following{/other_user}",
+        "gists_url": "https://api.github.com/users/fus3r/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/fus3r",
+        "id": 40115135,
+        "login": "fus3r",
+        "node_id": "MDQ6VXNlcjQwMTE1MTM1",
+        "organizations_url": "https://api.github.com/users/fus3r/orgs",
+        "received_events_url": "https://api.github.com/users/fus3r/received_events",
+        "repos_url": "https://api.github.com/users/fus3r/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/fus3r/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/fus3r/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/fus3r",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/fus3r/margincue/commit/2caf8bdeb3a2060e2598f3da6d2bec4e572b32b3",
+      "node_id": "C_kwDOV5UBOtoAKDJjYWY4YmRlYjNhMjA2MGUyNTk4ZjNkYTZkMmJlYzRlNTcyYjMyYjM",
+      "parents": [
+        {
+          "html_url": "https://github.com/fus3r/margincue/commit/c4762948af2856e698efdf12c38ca29a7c99a31d",
+          "sha": "c4762948af2856e698efdf12c38ca29a7c99a31d",
+          "url": "https://api.github.com/repos/fus3r/margincue/commits/c4762948af2856e698efdf12c38ca29a7c99a31d"
+        }
+      ],
+      "sha": "2caf8bdeb3a2060e2598f3da6d2bec4e572b32b3",
+      "url": "https://api.github.com/repos/fus3r/margincue/commits/2caf8bdeb3a2060e2598f3da6d2bec4e572b32b3"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/40115135?v=4",
+        "events_url": "https://api.github.com/users/fus3r/events{/privacy}",
+        "followers_url": "https://api.github.com/users/fus3r/followers",
+        "following_url": "https://api.github.com/users/fus3r/following{/other_user}",
+        "gists_url": "https://api.github.com/users/fus3r/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/fus3r",
+        "id": 40115135,
+        "login": "fus3r",
+        "node_id": "MDQ6VXNlcjQwMTE1MTM1",
+        "organizations_url": "https://api.github.com/users/fus3r/orgs",
+        "received_events_url": "https://api.github.com/users/fus3r/received_events",
+        "repos_url": "https://api.github.com/users/fus3r/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/fus3r/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/fus3r/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/fus3r",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/fus3r/margincue/commits/c4762948af2856e698efdf12c38ca29a7c99a31d/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T15:30:33Z",
+          "email": "40115135+fus3r@users.noreply.github.com",
+          "name": "Riad Darwish"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T15:30:33Z",
+          "email": "40115135+fus3r@users.noreply.github.com",
+          "name": "Riad Darwish"
+        },
+        "message": "MarginCue v0.4.2: the card in the desktop app and VS Code\n\nThe desktop app and VS Code run Claude Code through its SDK, so a session there starts without a person and gains one when the app attaches. MarginCue now waits for that moment instead of treating the session as a script: the project is indexed for the name check, the first-run questions come, and the agent marks its choices. Scripts (claude -p, the SDK with no app) are still left alone.\n\nAlso: picks that are lists themselves stay apart in a decision (\"name, email, message; company and role\").",
+        "tree": {
+          "sha": "629ef73daf6988a5d3592aa28322b0845673e5ff",
+          "url": "https://api.github.com/repos/fus3r/margincue/git/trees/629ef73daf6988a5d3592aa28322b0845673e5ff"
+        },
+        "url": "https://api.github.com/repos/fus3r/margincue/git/commits/c4762948af2856e698efdf12c38ca29a7c99a31d",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/40115135?v=4",
+        "events_url": "https://api.github.com/users/fus3r/events{/privacy}",
+        "followers_url": "https://api.github.com/users/fus3r/followers",
+        "following_url": "https://api.github.com/users/fus3r/following{/other_user}",
+        "gists_url": "https://api.github.com/users/fus3r/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/fus3r",
+        "id": 40115135,
+        "login": "fus3r",
+        "node_id": "MDQ6VXNlcjQwMTE1MTM1",
+        "organizations_url": "https://api.github.com/users/fus3r/orgs",
+        "received_events_url": "https://api.github.com/users/fus3r/received_events",
+        "repos_url": "https://api.github.com/users/fus3r/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/fus3r/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/fus3r/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/fus3r",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/fus3r/margincue/commit/c4762948af2856e698efdf12c38ca29a7c99a31d",
+      "node_id": "C_kwDOV5UBOtoAKGM0NzYyOTQ4YWYyODU2ZTY5OGVmZGYxMmMzOGNhMjlhN2M5OWEzMWQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/fus3r/margincue/commit/676ae9df7bde3e3a563d0b3e28abe81b31b65c8b",
+          "sha": "676ae9df7bde3e3a563d0b3e28abe81b31b65c8b",
+          "url": "https://api.github.com/repos/fus3r/margincue/commits/676ae9df7bde3e3a563d0b3e28abe81b31b65c8b"
+        }
+      ],
+      "sha": "c4762948af2856e698efdf12c38ca29a7c99a31d",
+      "url": "https://api.github.com/repos/fus3r/margincue/commits/c4762948af2856e698efdf12c38ca29a7c99a31d"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/40115135?v=4",
+        "events_url": "https://api.github.com/users/fus3r/events{/privacy}",
+        "followers_url": "https://api.github.com/users/fus3r/followers",
+        "following_url": "https://api.github.com/users/fus3r/following{/other_user}",
+        "gists_url": "https://api.github.com/users/fus3r/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/fus3r",
+        "id": 40115135,
+        "login": "fus3r",
+        "node_id": "MDQ6VXNlcjQwMTE1MTM1",
+        "organizations_url": "https://api.github.com/users/fus3r/orgs",
+        "received_events_url": "https://api.github.com/users/fus3r/received_events",
+        "repos_url": "https://api.github.com/users/fus3r/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/fus3r/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/fus3r/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/fus3r",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/fus3r/margincue/commits/676ae9df7bde3e3a563d0b3e28abe81b31b65c8b/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T14:52:51Z",
+          "email": "40115135+fus3r@users.noreply.github.com",
+          "name": "Riad Darwish"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T14:52:51Z",
+          "email": "40115135+fus3r@users.noreply.github.com",
+          "name": "Riad Darwish"
+        },
+        "message": "MarginCue v0.4.1: leave scripted runs alone\n\nA scripted run (claude -p, codex exec) has nobody to switch a choice, so MarginCue adds nothing to it: no choice marks, no card, no receipt. Its output stays exactly as it would be without MarginCue.",
+        "tree": {
+          "sha": "cebd546edc90e49f73e42dec37ee6c79888dd74d",
+          "url": "https://api.github.com/repos/fus3r/margincue/git/trees/cebd546edc90e49f73e42dec37ee6c79888dd74d"
+        },
+        "url": "https://api.github.com/repos/fus3r/margincue/git/commits/676ae9df7bde3e3a563d0b3e28abe81b31b65c8b",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/40115135?v=4",
+        "events_url": "https://api.github.com/users/fus3r/events{/privacy}",
+        "followers_url": "https://api.github.com/users/fus3r/followers",
+        "following_url": "https://api.github.com/users/fus3r/following{/other_user}",
+        "gists_url": "https://api.github.com/users/fus3r/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/fus3r",
+        "id": 40115135,
+        "login": "fus3r",
+        "node_id": "MDQ6VXNlcjQwMTE1MTM1",
+        "organizations_url": "https://api.github.com/users/fus3r/orgs",
+        "received_events_url": "https://api.github.com/users/fus3r/received_events",
+        "repos_url": "https://api.github.com/users/fus3r/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/fus3r/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/fus3r/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/fus3r",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/fus3r/margincue/commit/676ae9df7bde3e3a563d0b3e28abe81b31b65c8b",
+      "node_id": "C_kwDOV5UBOtoAKDY3NmFlOWRmN2JkZTNlM2E1NjNkMGIzZTI4YWJlODFiMzFiNjVjOGI",
+      "parents": [
+        {
+          "html_url": "https://github.com/fus3r/margincue/commit/c45144e9ebe381703263bc63068cb9567b4846a5",
+          "sha": "c45144e9ebe381703263bc63068cb9567b4846a5",
+          "url": "https://api.github.com/repos/fus3r/margincue/commits/c45144e9ebe381703263bc63068cb9567b4846a5"
+        }
+      ],
+      "sha": "676ae9df7bde3e3a563d0b3e28abe81b31b65c8b",
+      "url": "https://api.github.com/repos/fus3r/margincue/commits/676ae9df7bde3e3a563d0b3e28abe81b31b65c8b"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/40115135?v=4",
+        "events_url": "https://api.github.com/users/fus3r/events{/privacy}",
+        "followers_url": "https://api.github.com/users/fus3r/followers",
+        "following_url": "https://api.github.com/users/fus3r/following{/other_user}",
+        "gists_url": "https://api.github.com/users/fus3r/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/fus3r",
+        "id": 40115135,
+        "login": "fus3r",
+        "node_id": "MDQ6VXNlcjQwMTE1MTM1",
+        "organizations_url": "https://api.github.com/users/fus3r/orgs",
+        "received_events_url": "https://api.github.com/users/fus3r/received_events",
+        "repos_url": "https://api.github.com/users/fus3r/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/fus3r/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/fus3r/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/fus3r",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/fus3r/margincue/commits/c45144e9ebe381703263bc63068cb9567b4846a5/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T14:47:36Z",
+          "email": "40115135+fus3r@users.noreply.github.com",
+          "name": "Riad Darwish"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T14:47:36Z",
+          "email": "40115135+fus3r@users.noreply.github.com",
+          "name": "Riad Darwish"
+        },
+        "message": "MarginCue v0.4: the card in Codex CLI\n\nCodex gets the same card as Claude Code. Press ctrl+g in Codex's prompt\nand MarginCue opens on the draft: how the agent will read it, your names\nchecked against the code, a control for each open choice, and a sketch.\nEnter hands the prompt back with its Decisions. During a turn, ctrl+g\nlists the agent's own choices as switches and writes the amendment that\nEnter sends into the running turn. After the turn, a receipt.\n\n- One-line install for Codex: npx -y github:fus3r/margincue setup.\n- Readings use the person's own Codex login: a one-off thread on the\n  lightest model, never saved to their history.\n- The Codex desktop app and IDE extension have no hook before Enter:\n  there the agent opens its reply with the card.\n- Node replaces the Apple-silicon-only Rust binary, so Codex support\n  runs on macOS, Linux and Windows.\n- Claude Code: streamed readings, sketches closed even when the model\n  leaves a line open, product names no longer mistaken for code names,\n  fixes for indexing outside git.",
+        "tree": {
+          "sha": "4e0351349b2041deabbaca7b071f32e70a84ac71",
+          "url": "https://api.github.com/repos/fus3r/margincue/git/trees/4e0351349b2041deabbaca7b071f32e70a84ac71"
+        },
+        "url": "https://api.github.com/repos/fus3r/margincue/git/commits/c45144e9ebe381703263bc63068cb9567b4846a5",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/40115135?v=4",
+        "events_url": "https://api.github.com/users/fus3r/events{/privacy}",
+        "followers_url": "https://api.github.com/users/fus3r/followers",
+        "following_url": "https://api.github.com/users/fus3r/following{/other_user}",
+        "gists_url": "https://api.github.com/users/fus3r/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/fus3r",
+        "id": 40115135,
+        "login": "fus3r",
+        "node_id": "MDQ6VXNlcjQwMTE1MTM1",
+        "organizations_url": "https://api.github.com/users/fus3r/orgs",
+        "received_events_url": "https://api.github.com/users/fus3r/received_events",
+        "repos_url": "https://api.github.com/users/fus3r/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/fus3r/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/fus3r/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/fus3r",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/fus3r/margincue/commit/c45144e9ebe381703263bc63068cb9567b4846a5",
+      "node_id": "C_kwDOV5UBOtoAKGM0NTE0NGU5ZWJlMzgxNzAzMjYzYmM2MzA2OGNiOTU2N2I0ODQ2YTU",
+      "parents": [
+        {
+          "html_url": "https://github.com/fus3r/margincue/commit/e7dae529bca8fc1433728984939ead916a40e008",
+          "sha": "e7dae529bca8fc1433728984939ead916a40e008",
+          "url": "https://api.github.com/repos/fus3r/margincue/commits/e7dae529bca8fc1433728984939ead916a40e008"
+        }
+      ],
+      "sha": "c45144e9ebe381703263bc63068cb9567b4846a5",
+      "url": "https://api.github.com/repos/fus3r/margincue/commits/c45144e9ebe381703263bc63068cb9567b4846a5"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/40115135?v=4",
+        "events_url": "https://api.github.com/users/fus3r/events{/privacy}",
+        "followers_url": "https://api.github.com/users/fus3r/followers",
+        "following_url": "https://api.github.com/users/fus3r/following{/other_user}",
+        "gists_url": "https://api.github.com/users/fus3r/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/fus3r",
+        "id": 40115135,
+        "login": "fus3r",
+        "node_id": "MDQ6VXNlcjQwMTE1MTM1",
+        "organizations_url": "https://api.github.com/users/fus3r/orgs",
+        "received_events_url": "https://api.github.com/users/fus3r/received_events",
+        "repos_url": "https://api.github.com/users/fus3r/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/fus3r/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/fus3r/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/fus3r",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/fus3r/margincue/commits/e7dae529bca8fc1433728984939ead916a40e008/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T13:35:19Z",
+          "email": "40115135+fus3r@users.noreply.github.com",
+          "name": "Riad Darwish"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T13:41:56Z",
+          "email": "40115135+fus3r@users.noreply.github.com",
+          "name": "Riad Darwish"
+        },
+        "message": "MarginCue v0.3: the card for Claude Code\n\nWhile you type: how the agent will read the prompt, your names checked\nagainst the code, a control for each open choice, and a sketch of the\nresult. While Claude works: its own choices become switches, then a\nreceipt lists who decided what.\n\n- One-line install from this repository's marketplace.\n- First-run questions set how deep each expert catalog goes.\n- Project profiles detected from the folder, files and libraries.\n- CI runs the tests on macOS, Linux and Windows; the card, receipt and\n  reply line are checked on the terminal, desktop, VS Code and mobile\n  surfaces.",
+        "tree": {
+          "sha": "37ba39196536dbdee67e66bb6d3a283242b4de79",
+          "url": "https://api.github.com/repos/fus3r/margincue/git/trees/37ba39196536dbdee67e66bb6d3a283242b4de79"
+        },
+        "url": "https://api.github.com/repos/fus3r/margincue/git/commits/e7dae529bca8fc1433728984939ead916a40e008",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/40115135?v=4",
+        "events_url": "https://api.github.com/users/fus3r/events{/privacy}",
+        "followers_url": "https://api.github.com/users/fus3r/followers",
+        "following_url": "https://api.github.com/users/fus3r/following{/other_user}",
+        "gists_url": "https://api.github.com/users/fus3r/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/fus3r",
+        "id": 40115135,
+        "login": "fus3r",
+        "node_id": "MDQ6VXNlcjQwMTE1MTM1",
+        "organizations_url": "https://api.github.com/users/fus3r/orgs",
+        "received_events_url": "https://api.github.com/users/fus3r/received_events",
+        "repos_url": "https://api.github.com/users/fus3r/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/fus3r/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/fus3r/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/fus3r",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/fus3r/margincue/commit/e7dae529bca8fc1433728984939ead916a40e008",
+      "node_id": "C_kwDOV5UBOtoAKGU3ZGFlNTI5YmNhOGZjMTQzMzcyODk4NDkzOWVhZDkxNmE0MGUwMDg",
+      "parents": [
+        {
+          "html_url": "https://github.com/fus3r/margincue/commit/efce83dccaa8c0a1e94c27bbf005b1912809daa1",
+          "sha": "efce83dccaa8c0a1e94c27bbf005b1912809daa1",
+          "url": "https://api.github.com/repos/fus3r/margincue/commits/efce83dccaa8c0a1e94c27bbf005b1912809daa1"
+        }
+      ],
+      "sha": "e7dae529bca8fc1433728984939ead916a40e008",
+      "url": "https://api.github.com/repos/fus3r/margincue/commits/e7dae529bca8fc1433728984939ead916a40e008"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/40115135?v=4",
+        "events_url": "https://api.github.com/users/fus3r/events{/privacy}",
+        "followers_url": "https://api.github.com/users/fus3r/followers",
+        "following_url": "https://api.github.com/users/fus3r/following{/other_user}",
+        "gists_url": "https://api.github.com/users/fus3r/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/fus3r",
+        "id": 40115135,
+        "login": "fus3r",
+        "node_id": "MDQ6VXNlcjQwMTE1MTM1",
+        "organizations_url": "https://api.github.com/users/fus3r/orgs",
+        "received_events_url": "https://api.github.com/users/fus3r/received_events",
+        "repos_url": "https://api.github.com/users/fus3r/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/fus3r/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/fus3r/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/fus3r",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/fus3r/margincue/commits/efce83dccaa8c0a1e94c27bbf005b1912809daa1/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T09:56:14Z",
+          "email": "40115135+fus3r@users.noreply.github.com",
+          "name": "Riad Darwish"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T09:56:14Z",
+          "email": "40115135+fus3r@users.noreply.github.com",
+          "name": "Riad Darwish"
+        },
+        "message": "Clarify Claude Code plugin path",
+        "tree": {
+          "sha": "516170284a72635282fe72a6c98b8cd3de32d2cd",
+          "url": "https://api.github.com/repos/fus3r/margincue/git/trees/516170284a72635282fe72a6c98b8cd3de32d2cd"
+        },
+        "url": "https://api.github.com/repos/fus3r/margincue/git/commits/efce83dccaa8c0a1e94c27bbf005b1912809daa1",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/40115135?v=4",
+        "events_url": "https://api.github.com/users/fus3r/events{/privacy}",
+        "followers_url": "https://api.github.com/users/fus3r/followers",
+        "following_url": "https://api.github.com/users/fus3r/following{/other_user}",
+        "gists_url": "https://api.github.com/users/fus3r/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/fus3r",
+        "id": 40115135,
+        "login": "fus3r",
+        "node_id": "MDQ6VXNlcjQwMTE1MTM1",
+        "organizations_url": "https://api.github.com/users/fus3r/orgs",
+        "received_events_url": "https://api.github.com/users/fus3r/received_events",
+        "repos_url": "https://api.github.com/users/fus3r/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/fus3r/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/fus3r/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/fus3r",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/fus3r/margincue/commit/efce83dccaa8c0a1e94c27bbf005b1912809daa1",
+      "node_id": "C_kwDOV5UBOtoAKGVmY2U4M2RjY2FhOGMwYTFlOTRjMjdiYmYwMDViMTkxMjgwOWRhYTE",
+      "parents": [
+        {
+          "html_url": "https://github.com/fus3r/margincue/commit/17a8678eae78a8a105315b1acfeae3538d608692",
+          "sha": "17a8678eae78a8a105315b1acfeae3538d608692",
+          "url": "https://api.github.com/repos/fus3r/margincue/commits/17a8678eae78a8a105315b1acfeae3538d608692"
+        }
+      ],
+      "sha": "efce83dccaa8c0a1e94c27bbf005b1912809daa1",
+      "url": "https://api.github.com/repos/fus3r/margincue/commits/efce83dccaa8c0a1e94c27bbf005b1912809daa1"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/40115135?v=4",
+        "events_url": "https://api.github.com/users/fus3r/events{/privacy}",
+        "followers_url": "https://api.github.com/users/fus3r/followers",
+        "following_url": "https://api.github.com/users/fus3r/following{/other_user}",
+        "gists_url": "https://api.github.com/users/fus3r/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/fus3r",
+        "id": 40115135,
+        "login": "fus3r",
+        "node_id": "MDQ6VXNlcjQwMTE1MTM1",
+        "organizations_url": "https://api.github.com/users/fus3r/orgs",
+        "received_events_url": "https://api.github.com/users/fus3r/received_events",
+        "repos_url": "https://api.github.com/users/fus3r/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/fus3r/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/fus3r/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/fus3r",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/fus3r/margincue/commits/17a8678eae78a8a105315b1acfeae3538d608692/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T22:47:29Z",
+          "email": "40115135+fus3r@users.noreply.github.com",
+          "name": "Riad Darwish"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T22:47:29Z",
+          "email": "40115135+fus3r@users.noreply.github.com",
+          "name": "Riad Darwish"
+        },
+        "message": "Simplify the README and remove the demo",
+        "tree": {
+          "sha": "369f0233f0a7084ecdee630f2f1f949736d051bc",
+          "url": "https://api.github.com/repos/fus3r/margincue/git/trees/369f0233f0a7084ecdee630f2f1f949736d051bc"
+        },
+        "url": "https://api.github.com/repos/fus3r/margincue/git/commits/17a8678eae78a8a105315b1acfeae3538d608692",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/40115135?v=4",
+        "events_url": "https://api.github.com/users/fus3r/events{/privacy}",
+        "followers_url": "https://api.github.com/users/fus3r/followers",
+        "following_url": "https://api.github.com/users/fus3r/following{/other_user}",
+        "gists_url": "https://api.github.com/users/fus3r/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/fus3r",
+        "id": 40115135,
+        "login": "fus3r",
+        "node_id": "MDQ6VXNlcjQwMTE1MTM1",
+        "organizations_url": "https://api.github.com/users/fus3r/orgs",
+        "received_events_url": "https://api.github.com/users/fus3r/received_events",
+        "repos_url": "https://api.github.com/users/fus3r/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/fus3r/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/fus3r/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/fus3r",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/fus3r/margincue/commit/17a8678eae78a8a105315b1acfeae3538d608692",
+      "node_id": "C_kwDOV5UBOtoAKDE3YTg2NzhlYWU3OGE4YTEwNTMxNWIxYWNmZWFlMzUzOGQ2MDg2OTI",
+      "parents": [
+        {
+          "html_url": "https://github.com/fus3r/margincue/commit/3457832c91d125a66d54d39a6876dafa02369371",
+          "sha": "3457832c91d125a66d54d39a6876dafa02369371",
+          "url": "https://api.github.com/repos/fus3r/margincue/commits/3457832c91d125a66d54d39a6876dafa02369371"
+        }
+      ],
+      "sha": "17a8678eae78a8a105315b1acfeae3538d608692",
+      "url": "https://api.github.com/repos/fus3r/margincue/commits/17a8678eae78a8a105315b1acfeae3538d608692"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/40115135?v=4",
+        "events_url": "https://api.github.com/users/fus3r/events{/privacy}",
+        "followers_url": "https://api.github.com/users/fus3r/followers",
+        "following_url": "https://api.github.com/users/fus3r/following{/other_user}",
+        "gists_url": "https://api.github.com/users/fus3r/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/fus3r",
+        "id": 40115135,
+        "login": "fus3r",
+        "node_id": "MDQ6VXNlcjQwMTE1MTM1",
+        "organizations_url": "https://api.github.com/users/fus3r/orgs",
+        "received_events_url": "https://api.github.com/users/fus3r/received_events",
+        "repos_url": "https://api.github.com/users/fus3r/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/fus3r/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/fus3r/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/fus3r",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/fus3r/margincue/commits/3457832c91d125a66d54d39a6876dafa02369371/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T22:32:42Z",
+          "email": "40115135+fus3r@users.noreply.github.com",
+          "name": "Riad Darwish"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T22:32:42Z",
+          "email": "40115135+fus3r@users.noreply.github.com",
+          "name": "Riad Darwish"
+        },
+        "message": "Add MarginCue for Claude Code and Codex CLI",
+        "tree": {
+          "sha": "89b589a4f61dd83ad2796b2ec34d476197c7b2c5",
+          "url": "https://api.github.com/repos/fus3r/margincue/git/trees/89b589a4f61dd83ad2796b2ec34d476197c7b2c5"
+        },
+        "url": "https://api.github.com/repos/fus3r/margincue/git/commits/3457832c91d125a66d54d39a6876dafa02369371",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/40115135?v=4",
+        "events_url": "https://api.github.com/users/fus3r/events{/privacy}",
+        "followers_url": "https://api.github.com/users/fus3r/followers",
+        "following_url": "https://api.github.com/users/fus3r/following{/other_user}",
+        "gists_url": "https://api.github.com/users/fus3r/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/fus3r",
+        "id": 40115135,
+        "login": "fus3r",
+        "node_id": "MDQ6VXNlcjQwMTE1MTM1",
+        "organizations_url": "https://api.github.com/users/fus3r/orgs",
+        "received_events_url": "https://api.github.com/users/fus3r/received_events",
+        "repos_url": "https://api.github.com/users/fus3r/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/fus3r/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/fus3r/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/fus3r",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/fus3r/margincue/commit/3457832c91d125a66d54d39a6876dafa02369371",
+      "node_id": "C_kwDOV5UBOtoAKDM0NTc4MzJjOTFkMTI1YTY2ZDU0ZDM5YTY4NzZkYWZhMDIzNjkzNzE",
+      "parents": [],
+      "sha": "3457832c91d125a66d54d39a6876dafa02369371",
+      "url": "https://api.github.com/repos/fus3r/margincue/commits/3457832c91d125a66d54d39a6876dafa02369371"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

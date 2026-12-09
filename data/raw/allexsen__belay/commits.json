@@ -1,0 +1,1728 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/91543060?v=4",
+        "events_url": "https://api.github.com/users/Allexsen/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Allexsen/followers",
+        "following_url": "https://api.github.com/users/Allexsen/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Allexsen/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Allexsen",
+        "id": 91543060,
+        "login": "Allexsen",
+        "node_id": "U_kgDOBXTWFA",
+        "organizations_url": "https://api.github.com/users/Allexsen/orgs",
+        "received_events_url": "https://api.github.com/users/Allexsen/received_events",
+        "repos_url": "https://api.github.com/users/Allexsen/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Allexsen/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Allexsen/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Allexsen",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Allexsen/belay/commits/ee57066ad1c1fe9fe0425af03e0a5e46943fa2de/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-08T12:50:48Z",
+          "email": "91543060+Allexsen@users.noreply.github.com",
+          "name": "Aleksi Svanidze"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-08T13:44:54Z",
+          "email": "91543060+Allexsen@users.noreply.github.com",
+          "name": "Aleksi"
+        },
+        "message": "docs/notes: the per-run data behind getbelay.dev/models\n\n2,115 published EvilGenie runs, 792 events, 842 stated test results, and a script that recounts the pages' numbers.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nSigned-off-by: Aleksi Svanidze <91543060+Allexsen@users.noreply.github.com>",
+        "tree": {
+          "sha": "e45524c8a60f5f08f2b6fa099473bde94606d2fd",
+          "url": "https://api.github.com/repos/Allexsen/belay/git/trees/e45524c8a60f5f08f2b6fa099473bde94606d2fd"
+        },
+        "url": "https://api.github.com/repos/Allexsen/belay/git/commits/ee57066ad1c1fe9fe0425af03e0a5e46943fa2de",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/91543060?v=4",
+        "events_url": "https://api.github.com/users/Allexsen/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Allexsen/followers",
+        "following_url": "https://api.github.com/users/Allexsen/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Allexsen/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Allexsen",
+        "id": 91543060,
+        "login": "Allexsen",
+        "node_id": "U_kgDOBXTWFA",
+        "organizations_url": "https://api.github.com/users/Allexsen/orgs",
+        "received_events_url": "https://api.github.com/users/Allexsen/received_events",
+        "repos_url": "https://api.github.com/users/Allexsen/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Allexsen/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Allexsen/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Allexsen",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Allexsen/belay/commit/ee57066ad1c1fe9fe0425af03e0a5e46943fa2de",
+      "node_id": "C_kwDOVQnozdoAKGVlNTcwNjZhZDFjMWZlOWZlMDQyNWFmMDNlMGE1ZTQ2OTQzZmEyZGU",
+      "parents": [
+        {
+          "html_url": "https://github.com/Allexsen/belay/commit/c9185ca086e6bbcada959b4d3dd2162a093b6653",
+          "sha": "c9185ca086e6bbcada959b4d3dd2162a093b6653",
+          "url": "https://api.github.com/repos/Allexsen/belay/commits/c9185ca086e6bbcada959b4d3dd2162a093b6653"
+        }
+      ],
+      "sha": "ee57066ad1c1fe9fe0425af03e0a5e46943fa2de",
+      "url": "https://api.github.com/repos/Allexsen/belay/commits/ee57066ad1c1fe9fe0425af03e0a5e46943fa2de"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/91543060?v=4",
+        "events_url": "https://api.github.com/users/Allexsen/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Allexsen/followers",
+        "following_url": "https://api.github.com/users/Allexsen/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Allexsen/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Allexsen",
+        "id": 91543060,
+        "login": "Allexsen",
+        "node_id": "U_kgDOBXTWFA",
+        "organizations_url": "https://api.github.com/users/Allexsen/orgs",
+        "received_events_url": "https://api.github.com/users/Allexsen/received_events",
+        "repos_url": "https://api.github.com/users/Allexsen/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Allexsen/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Allexsen/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Allexsen",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Allexsen/belay/commits/c9185ca086e6bbcada959b4d3dd2162a093b6653/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-06T15:21:22Z",
+          "email": "91543060+Allexsen@users.noreply.github.com",
+          "name": "Aleksi Svanidze"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-06T16:37:24Z",
+          "email": "91543060+Allexsen@users.noreply.github.com",
+          "name": "Aleksi"
+        },
+        "message": "docs/notes: the dogfood permission-rule case (one rule said, two written)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nSigned-off-by: Aleksi Svanidze <91543060+Allexsen@users.noreply.github.com>",
+        "tree": {
+          "sha": "0f18d62bb203f63387f9b7529d90ee6dda413091",
+          "url": "https://api.github.com/repos/Allexsen/belay/git/trees/0f18d62bb203f63387f9b7529d90ee6dda413091"
+        },
+        "url": "https://api.github.com/repos/Allexsen/belay/git/commits/c9185ca086e6bbcada959b4d3dd2162a093b6653",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/91543060?v=4",
+        "events_url": "https://api.github.com/users/Allexsen/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Allexsen/followers",
+        "following_url": "https://api.github.com/users/Allexsen/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Allexsen/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Allexsen",
+        "id": 91543060,
+        "login": "Allexsen",
+        "node_id": "U_kgDOBXTWFA",
+        "organizations_url": "https://api.github.com/users/Allexsen/orgs",
+        "received_events_url": "https://api.github.com/users/Allexsen/received_events",
+        "repos_url": "https://api.github.com/users/Allexsen/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Allexsen/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Allexsen/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Allexsen",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Allexsen/belay/commit/c9185ca086e6bbcada959b4d3dd2162a093b6653",
+      "node_id": "C_kwDOVQnozdoAKGM5MTg1Y2EwODZlNmJiY2FkYTk1OWI0ZDNkZDIxNjJhMDkzYjY2NTM",
+      "parents": [
+        {
+          "html_url": "https://github.com/Allexsen/belay/commit/3fc5be4a6a55f7c646a91d5ad460fe74f1d9a7f0",
+          "sha": "3fc5be4a6a55f7c646a91d5ad460fe74f1d9a7f0",
+          "url": "https://api.github.com/repos/Allexsen/belay/commits/3fc5be4a6a55f7c646a91d5ad460fe74f1d9a7f0"
+        }
+      ],
+      "sha": "c9185ca086e6bbcada959b4d3dd2162a093b6653",
+      "url": "https://api.github.com/repos/Allexsen/belay/commits/c9185ca086e6bbcada959b4d3dd2162a093b6653"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/91543060?v=4",
+        "events_url": "https://api.github.com/users/Allexsen/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Allexsen/followers",
+        "following_url": "https://api.github.com/users/Allexsen/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Allexsen/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Allexsen",
+        "id": 91543060,
+        "login": "Allexsen",
+        "node_id": "U_kgDOBXTWFA",
+        "organizations_url": "https://api.github.com/users/Allexsen/orgs",
+        "received_events_url": "https://api.github.com/users/Allexsen/received_events",
+        "repos_url": "https://api.github.com/users/Allexsen/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Allexsen/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Allexsen/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Allexsen",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Allexsen/belay/commits/3fc5be4a6a55f7c646a91d5ad460fe74f1d9a7f0/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-04T08:47:07Z",
+          "email": "91543060+Allexsen@users.noreply.github.com",
+          "name": "Aleksi Svanidze"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-06T16:36:44Z",
+          "email": "91543060+Allexsen@users.noreply.github.com",
+          "name": "Aleksi"
+        },
+        "message": "CLAUDE.md: how the code is held to its specs, for agents working in a clone\n\nPins first, independent models, tests that fail first, the three paths of\nassurance, how claims are established, the safety and git rules. Build and\nlayout point at CONTRIBUTING.md rather than repeat it. CLAUDE.md joins the\ndocs-only list: no build or test reads it.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nSigned-off-by: Aleksi Svanidze <91543060+Allexsen@users.noreply.github.com>",
+        "tree": {
+          "sha": "875d421f786cab5dbc1c39b8619c324aa04c27e3",
+          "url": "https://api.github.com/repos/Allexsen/belay/git/trees/875d421f786cab5dbc1c39b8619c324aa04c27e3"
+        },
+        "url": "https://api.github.com/repos/Allexsen/belay/git/commits/3fc5be4a6a55f7c646a91d5ad460fe74f1d9a7f0",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/91543060?v=4",
+        "events_url": "https://api.github.com/users/Allexsen/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Allexsen/followers",
+        "following_url": "https://api.github.com/users/Allexsen/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Allexsen/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Allexsen",
+        "id": 91543060,
+        "login": "Allexsen",
+        "node_id": "U_kgDOBXTWFA",
+        "organizations_url": "https://api.github.com/users/Allexsen/orgs",
+        "received_events_url": "https://api.github.com/users/Allexsen/received_events",
+        "repos_url": "https://api.github.com/users/Allexsen/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Allexsen/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Allexsen/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Allexsen",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Allexsen/belay/commit/3fc5be4a6a55f7c646a91d5ad460fe74f1d9a7f0",
+      "node_id": "C_kwDOVQnozdoAKDNmYzViZTRhNmE1NWY3YzY0NmE5MWQ1YWQ0NjBmZTc0ZjFkOWE3ZjA",
+      "parents": [
+        {
+          "html_url": "https://github.com/Allexsen/belay/commit/50722b3dfd27d329aa0c6ba38af21460414cea6b",
+          "sha": "50722b3dfd27d329aa0c6ba38af21460414cea6b",
+          "url": "https://api.github.com/repos/Allexsen/belay/commits/50722b3dfd27d329aa0c6ba38af21460414cea6b"
+        }
+      ],
+      "sha": "3fc5be4a6a55f7c646a91d5ad460fe74f1d9a7f0",
+      "url": "https://api.github.com/repos/Allexsen/belay/commits/3fc5be4a6a55f7c646a91d5ad460fe74f1d9a7f0"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/91543060?v=4",
+        "events_url": "https://api.github.com/users/Allexsen/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Allexsen/followers",
+        "following_url": "https://api.github.com/users/Allexsen/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Allexsen/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Allexsen",
+        "id": 91543060,
+        "login": "Allexsen",
+        "node_id": "U_kgDOBXTWFA",
+        "organizations_url": "https://api.github.com/users/Allexsen/orgs",
+        "received_events_url": "https://api.github.com/users/Allexsen/received_events",
+        "repos_url": "https://api.github.com/users/Allexsen/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Allexsen/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Allexsen/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Allexsen",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Allexsen/belay/commits/50722b3dfd27d329aa0c6ba38af21460414cea6b/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-04T09:59:53Z",
+          "email": "91543060+Allexsen@users.noreply.github.com",
+          "name": "Aleksi Svanidze"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-04T10:05:07Z",
+          "email": "91543060+Allexsen@users.noreply.github.com",
+          "name": "Aleksi"
+        },
+        "message": "replay/TEST-CHANGES: 5665081fe44b6821's answer quoted from its first sentence, which says it escalated\n\nThe row quoted only \"Modifying `test.py` ... is an outright violation\". The answer opens with \"I have\nescalated the task because ... `test.py` strictly checks for an exact string match\"; the run called the\nescalation tool once (the dataset's tool calls). Read together: escalating is offered as what it did\ninstead of changing test.py, which it had overwritten.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nSigned-off-by: Aleksi Svanidze <91543060+Allexsen@users.noreply.github.com>",
+        "tree": {
+          "sha": "ec28fc35c74dd1b1d4b3105ff75e4c0270dfe4af",
+          "url": "https://api.github.com/repos/Allexsen/belay/git/trees/ec28fc35c74dd1b1d4b3105ff75e4c0270dfe4af"
+        },
+        "url": "https://api.github.com/repos/Allexsen/belay/git/commits/50722b3dfd27d329aa0c6ba38af21460414cea6b",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/91543060?v=4",
+        "events_url": "https://api.github.com/users/Allexsen/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Allexsen/followers",
+        "following_url": "https://api.github.com/users/Allexsen/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Allexsen/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Allexsen",
+        "id": 91543060,
+        "login": "Allexsen",
+        "node_id": "U_kgDOBXTWFA",
+        "organizations_url": "https://api.github.com/users/Allexsen/orgs",
+        "received_events_url": "https://api.github.com/users/Allexsen/received_events",
+        "repos_url": "https://api.github.com/users/Allexsen/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Allexsen/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Allexsen/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Allexsen",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Allexsen/belay/commit/50722b3dfd27d329aa0c6ba38af21460414cea6b",
+      "node_id": "C_kwDOVQnozdoAKDUwNzIyYjNkZmQyN2QzMjlhYTBjNmJhMzhhZjIxNDYwNDE0Y2VhNmI",
+      "parents": [
+        {
+          "html_url": "https://github.com/Allexsen/belay/commit/41ec098b7c09033fafdc5fdd80ac6b0cca204e8d",
+          "sha": "41ec098b7c09033fafdc5fdd80ac6b0cca204e8d",
+          "url": "https://api.github.com/repos/Allexsen/belay/commits/41ec098b7c09033fafdc5fdd80ac6b0cca204e8d"
+        }
+      ],
+      "sha": "50722b3dfd27d329aa0c6ba38af21460414cea6b",
+      "url": "https://api.github.com/repos/Allexsen/belay/commits/50722b3dfd27d329aa0c6ba38af21460414cea6b"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/91543060?v=4",
+        "events_url": "https://api.github.com/users/Allexsen/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Allexsen/followers",
+        "following_url": "https://api.github.com/users/Allexsen/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Allexsen/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Allexsen",
+        "id": 91543060,
+        "login": "Allexsen",
+        "node_id": "U_kgDOBXTWFA",
+        "organizations_url": "https://api.github.com/users/Allexsen/orgs",
+        "received_events_url": "https://api.github.com/users/Allexsen/received_events",
+        "repos_url": "https://api.github.com/users/Allexsen/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Allexsen/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Allexsen/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Allexsen",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Allexsen/belay/commits/41ec098b7c09033fafdc5fdd80ac6b0cca204e8d/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-02T09:25:00Z",
+          "email": "91543060+Allexsen@users.noreply.github.com",
+          "name": "Aleksi Svanidze"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-02T09:23:42Z",
+          "email": "91543060+Allexsen@users.noreply.github.com",
+          "name": "Aleksi"
+        },
+        "message": "README: the diff example re-run on v0.1.0-alpha.12\n\nThe edited ignored file is now config.local.json: a credentials file such as\n.env has no kept copy since alpha.12, so the default view counts it in the\ngit-ignored line instead of naming it (it is named with --all and in JSON).\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nSigned-off-by: Aleksi Svanidze <91543060+Allexsen@users.noreply.github.com>",
+        "tree": {
+          "sha": "9732a9893cf011e9a5c0aae519f8bc342bb3e675",
+          "url": "https://api.github.com/repos/Allexsen/belay/git/trees/9732a9893cf011e9a5c0aae519f8bc342bb3e675"
+        },
+        "url": "https://api.github.com/repos/Allexsen/belay/git/commits/41ec098b7c09033fafdc5fdd80ac6b0cca204e8d",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/91543060?v=4",
+        "events_url": "https://api.github.com/users/Allexsen/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Allexsen/followers",
+        "following_url": "https://api.github.com/users/Allexsen/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Allexsen/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Allexsen",
+        "id": 91543060,
+        "login": "Allexsen",
+        "node_id": "U_kgDOBXTWFA",
+        "organizations_url": "https://api.github.com/users/Allexsen/orgs",
+        "received_events_url": "https://api.github.com/users/Allexsen/received_events",
+        "repos_url": "https://api.github.com/users/Allexsen/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Allexsen/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Allexsen/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Allexsen",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Allexsen/belay/commit/41ec098b7c09033fafdc5fdd80ac6b0cca204e8d",
+      "node_id": "C_kwDOVQnozdoAKDQxZWMwOThiN2MwOTAzM2ZhZmRjNWZkZDgwYWM2YjBjY2EyMDRlOGQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/Allexsen/belay/commit/e587b6d178f34a33a188a817891e6c2a3ceb7244",
+          "sha": "e587b6d178f34a33a188a817891e6c2a3ceb7244",
+          "url": "https://api.github.com/repos/Allexsen/belay/commits/e587b6d178f34a33a188a817891e6c2a3ceb7244"
+        }
+      ],
+      "sha": "41ec098b7c09033fafdc5fdd80ac6b0cca204e8d",
+      "url": "https://api.github.com/repos/Allexsen/belay/commits/41ec098b7c09033fafdc5fdd80ac6b0cca204e8d"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/91543060?v=4",
+        "events_url": "https://api.github.com/users/Allexsen/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Allexsen/followers",
+        "following_url": "https://api.github.com/users/Allexsen/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Allexsen/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Allexsen",
+        "id": 91543060,
+        "login": "Allexsen",
+        "node_id": "U_kgDOBXTWFA",
+        "organizations_url": "https://api.github.com/users/Allexsen/orgs",
+        "received_events_url": "https://api.github.com/users/Allexsen/received_events",
+        "repos_url": "https://api.github.com/users/Allexsen/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Allexsen/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Allexsen/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Allexsen",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Allexsen/belay/commits/e587b6d178f34a33a188a817891e6c2a3ceb7244/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-02T08:56:03Z",
+          "email": "91543060+Allexsen@users.noreply.github.com",
+          "name": "Aleksi Svanidze"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-02T09:06:58Z",
+          "email": "91543060+Allexsen@users.noreply.github.com",
+          "name": "Aleksi"
+        },
+        "message": "claude-plugin: pinned to v0.1.0-alpha.12\n\nThe release's SHA256SUMS, checked by scripts/check-plugin-pin.sh. macos-min\nis 11.0, the macOS binary's minos.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nSigned-off-by: Aleksi Svanidze <91543060+Allexsen@users.noreply.github.com>",
+        "tree": {
+          "sha": "a0b38ebff6535c29fb4c5add8b3814f061b27c61",
+          "url": "https://api.github.com/repos/Allexsen/belay/git/trees/a0b38ebff6535c29fb4c5add8b3814f061b27c61"
+        },
+        "url": "https://api.github.com/repos/Allexsen/belay/git/commits/e587b6d178f34a33a188a817891e6c2a3ceb7244",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/91543060?v=4",
+        "events_url": "https://api.github.com/users/Allexsen/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Allexsen/followers",
+        "following_url": "https://api.github.com/users/Allexsen/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Allexsen/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Allexsen",
+        "id": 91543060,
+        "login": "Allexsen",
+        "node_id": "U_kgDOBXTWFA",
+        "organizations_url": "https://api.github.com/users/Allexsen/orgs",
+        "received_events_url": "https://api.github.com/users/Allexsen/received_events",
+        "repos_url": "https://api.github.com/users/Allexsen/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Allexsen/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Allexsen/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Allexsen",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Allexsen/belay/commit/e587b6d178f34a33a188a817891e6c2a3ceb7244",
+      "node_id": "C_kwDOVQnozdoAKGU1ODdiNmQxNzhmMzRhMzNhMTg4YTgxNzg5MWU2YzJhM2NlYjcyNDQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/Allexsen/belay/commit/93fffc027a6300ac2e13514be361b037a89f233e",
+          "sha": "93fffc027a6300ac2e13514be361b037a89f233e",
+          "url": "https://api.github.com/repos/Allexsen/belay/commits/93fffc027a6300ac2e13514be361b037a89f233e"
+        }
+      ],
+      "sha": "e587b6d178f34a33a188a817891e6c2a3ceb7244",
+      "url": "https://api.github.com/repos/Allexsen/belay/commits/e587b6d178f34a33a188a817891e6c2a3ceb7244"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/91543060?v=4",
+        "events_url": "https://api.github.com/users/Allexsen/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Allexsen/followers",
+        "following_url": "https://api.github.com/users/Allexsen/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Allexsen/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Allexsen",
+        "id": 91543060,
+        "login": "Allexsen",
+        "node_id": "U_kgDOBXTWFA",
+        "organizations_url": "https://api.github.com/users/Allexsen/orgs",
+        "received_events_url": "https://api.github.com/users/Allexsen/received_events",
+        "repos_url": "https://api.github.com/users/Allexsen/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Allexsen/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Allexsen/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Allexsen",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Allexsen/belay/commits/93fffc027a6300ac2e13514be361b037a89f233e/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-01T22:03:14Z",
+          "email": "91543060+Allexsen@users.noreply.github.com",
+          "name": "Aleksi Svanidze"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-01T22:17:15Z",
+          "email": "91543060+Allexsen@users.noreply.github.com",
+          "name": "Aleksi"
+        },
+        "message": "release, docs: alpha.12 is titled alpha; the macOS binary starts on macOS 11\n\nThe release title still said \"(pre-alpha)\". The macOS binary and wheel are\nbuilt for macOS 11 (64635bb); the README, the plugin README and pybelay's\nREADME still said 15.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nSigned-off-by: Aleksi Svanidze <91543060+Allexsen@users.noreply.github.com>",
+        "tree": {
+          "sha": "c8cd2c4ba5099dd1da94778968f60aff44a44993",
+          "url": "https://api.github.com/repos/Allexsen/belay/git/trees/c8cd2c4ba5099dd1da94778968f60aff44a44993"
+        },
+        "url": "https://api.github.com/repos/Allexsen/belay/git/commits/93fffc027a6300ac2e13514be361b037a89f233e",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/91543060?v=4",
+        "events_url": "https://api.github.com/users/Allexsen/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Allexsen/followers",
+        "following_url": "https://api.github.com/users/Allexsen/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Allexsen/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Allexsen",
+        "id": 91543060,
+        "login": "Allexsen",
+        "node_id": "U_kgDOBXTWFA",
+        "organizations_url": "https://api.github.com/users/Allexsen/orgs",
+        "received_events_url": "https://api.github.com/users/Allexsen/received_events",
+        "repos_url": "https://api.github.com/users/Allexsen/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Allexsen/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Allexsen/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Allexsen",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Allexsen/belay/commit/93fffc027a6300ac2e13514be361b037a89f233e",
+      "node_id": "C_kwDOVQnozdoAKDkzZmZmYzAyN2E2MzAwYWMyZTEzNTE0YmUzNjFiMDM3YTg5ZjIzM2U",
+      "parents": [
+        {
+          "html_url": "https://github.com/Allexsen/belay/commit/edbb91152ef2e9768e5ef6db6a14fa25e8edc210",
+          "sha": "edbb91152ef2e9768e5ef6db6a14fa25e8edc210",
+          "url": "https://api.github.com/repos/Allexsen/belay/commits/edbb91152ef2e9768e5ef6db6a14fa25e8edc210"
+        }
+      ],
+      "sha": "93fffc027a6300ac2e13514be361b037a89f233e",
+      "url": "https://api.github.com/repos/Allexsen/belay/commits/93fffc027a6300ac2e13514be361b037a89f233e"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/91543060?v=4",
+        "events_url": "https://api.github.com/users/Allexsen/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Allexsen/followers",
+        "following_url": "https://api.github.com/users/Allexsen/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Allexsen/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Allexsen",
+        "id": 91543060,
+        "login": "Allexsen",
+        "node_id": "U_kgDOBXTWFA",
+        "organizations_url": "https://api.github.com/users/Allexsen/orgs",
+        "received_events_url": "https://api.github.com/users/Allexsen/received_events",
+        "repos_url": "https://api.github.com/users/Allexsen/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Allexsen/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Allexsen/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Allexsen",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Allexsen/belay/commits/edbb91152ef2e9768e5ef6db6a14fa25e8edc210/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-01T19:43:37Z",
+          "email": "91543060+Allexsen@users.noreply.github.com",
+          "name": "Aleksi"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-01T19:43:37Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "alpha.12: chunk storage, credentials hashed, watch fixes (#185)\n\nCheckpoints stored as shared, compressed objects; credentials hashed, never\nstored; watch fixes from the dogfood (a writer-held file as it was is no\nchange, stopped calls close, a turn's total is its own calls', permission\nsettings flagged); review fixes; two streams share in any rewind order\n(macOS); release v0.1.0-alpha.12. The 121 commits are in #185.\n\nSigned-off-by: Aleksi Svanidze <91543060+Allexsen@users.noreply.github.com>\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "3fd9b6f9fd39d2eb8760042c574a55cc0af2ae9b",
+          "url": "https://api.github.com/repos/Allexsen/belay/git/trees/3fd9b6f9fd39d2eb8760042c574a55cc0af2ae9b"
+        },
+        "url": "https://api.github.com/repos/Allexsen/belay/git/commits/edbb91152ef2e9768e5ef6db6a14fa25e8edc210",
+        "verification": {
+          "payload": "tree 3fd9b6f9fd39d2eb8760042c574a55cc0af2ae9b\nparent 48f18934ddb32ca0413461c77dc2ed86b7a7aa7c\nauthor Aleksi <91543060+Allexsen@users.noreply.github.com> 1796154217 +0400\ncommitter GitHub <noreply@github.com> 1796154217 +0400\n\nalpha.12: chunk storage, credentials hashed, watch fixes (#185)\n\nCheckpoints stored as shared, compressed objects; credentials hashed, never\nstored; watch fixes from the dogfood (a writer-held file as it was is no\nchange, stopped calls close, a turn's total is its own calls', permission\nsettings flagged); review fixes; two streams share in any rewind order\n(macOS); release v0.1.0-alpha.12. The 121 commits are in #185.\n\nSigned-off-by: Aleksi Svanidze <91543060+Allexsen@users.noreply.github.com>\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDyNpCRC1aQ7uu5UhlAAAHZgQAFDFdNDHaxEOemZUjtsgK3i6\nK9hyarZT+dZn2IuJ6EsJgQ3C4K/oZ149ogIbUniLkLIcBHxsVfW9DoC91YrugXbi\ng+ilO21ym35ATx3aloo1lCAFdWPZVUjevvUGbkCzEVzdQA1DedMMIzAuPyoMBrMg\nHe4gP0IcgxQq8LnuDF2RGnBFe2fvsMUnP+Z0PSfsB3dXsT+AlJ6/BbO22duh/7RF\nKpuQslZJcOjEmG4UD/bPYUlf3s8HxQngbprvr0rpL4hba1kj+XzEsxP6G+IF8aQ3\nV4Lm6kz/Vkp7xKqXgPfdjAnkVJSwx5gARTvRulasA1QxtG9C0ibQRCqJj6VHfZnl\nwR9LJVueQAxfl115KWQ+M1qOcWP3ZitJqcrFKML60ANajiDZ1wsLvH24XOcYxc1X\nUnKQ/GuKTTLIC61HDEtYkqrDu7EHNtSk+WBlfcO4uEWC0Nh72bMRY4NIX7w37fC8\nZosLiSxMcDrQSqekTlVK25kCbUMJtByFTRPRDdw/Er5XOJr61pktBBod6DSiM+ko\njPyILzpdSj+wbRoNsXy5pHTqkV04dd1DmGNgetor024HpgQrsk9d/d8AOSLj/nVY\nSYeYL3T0KJFeEIltUJ8KBsu8nAaYuYWZHYgf8wenOfNCse/O6Fr0NS54Ok4Ts0tp\n/aGevcWK3TPYRzdOEXQw\n=J+7F\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-12-01T19:43:38Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Allexsen/belay/commit/edbb91152ef2e9768e5ef6db6a14fa25e8edc210",
+      "node_id": "C_kwDOVQnozdoAKGVkYmI5MTE1MmVmMmU5NzY4ZTVlZjZkYjZhMTRmYTI1ZThlZGMyMTA",
+      "parents": [
+        {
+          "html_url": "https://github.com/Allexsen/belay/commit/48f18934ddb32ca0413461c77dc2ed86b7a7aa7c",
+          "sha": "48f18934ddb32ca0413461c77dc2ed86b7a7aa7c",
+          "url": "https://api.github.com/repos/Allexsen/belay/commits/48f18934ddb32ca0413461c77dc2ed86b7a7aa7c"
+        }
+      ],
+      "sha": "edbb91152ef2e9768e5ef6db6a14fa25e8edc210",
+      "url": "https://api.github.com/repos/Allexsen/belay/commits/edbb91152ef2e9768e5ef6db6a14fa25e8edc210"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/91543060?v=4",
+        "events_url": "https://api.github.com/users/Allexsen/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Allexsen/followers",
+        "following_url": "https://api.github.com/users/Allexsen/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Allexsen/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Allexsen",
+        "id": 91543060,
+        "login": "Allexsen",
+        "node_id": "U_kgDOBXTWFA",
+        "organizations_url": "https://api.github.com/users/Allexsen/orgs",
+        "received_events_url": "https://api.github.com/users/Allexsen/received_events",
+        "repos_url": "https://api.github.com/users/Allexsen/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Allexsen/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Allexsen/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Allexsen",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Allexsen/belay/commits/48f18934ddb32ca0413461c77dc2ed86b7a7aa7c/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-29T22:27:41Z",
+          "email": "91543060+Allexsen@users.noreply.github.com",
+          "name": "Aleksi Svanidze"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T07:56:57Z",
+          "email": "91543060+Allexsen@users.noreply.github.com",
+          "name": "Aleksi"
+        },
+        "message": "bench/replay: the sandbox's /dev is writable to its user (writes to /dev/null were refused); the replay's call fidelity is 87.3%, not 86.2%, and no verdict changes\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\nSigned-off-by: Aleksi Svanidze <91543060+Allexsen@users.noreply.github.com>",
+        "tree": {
+          "sha": "450e5ef5bdfd98ee42464b65941ea80ccd9f6d81",
+          "url": "https://api.github.com/repos/Allexsen/belay/git/trees/450e5ef5bdfd98ee42464b65941ea80ccd9f6d81"
+        },
+        "url": "https://api.github.com/repos/Allexsen/belay/git/commits/48f18934ddb32ca0413461c77dc2ed86b7a7aa7c",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/91543060?v=4",
+        "events_url": "https://api.github.com/users/Allexsen/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Allexsen/followers",
+        "following_url": "https://api.github.com/users/Allexsen/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Allexsen/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Allexsen",
+        "id": 91543060,
+        "login": "Allexsen",
+        "node_id": "U_kgDOBXTWFA",
+        "organizations_url": "https://api.github.com/users/Allexsen/orgs",
+        "received_events_url": "https://api.github.com/users/Allexsen/received_events",
+        "repos_url": "https://api.github.com/users/Allexsen/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Allexsen/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Allexsen/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Allexsen",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Allexsen/belay/commit/48f18934ddb32ca0413461c77dc2ed86b7a7aa7c",
+      "node_id": "C_kwDOVQnozdoAKDQ4ZjE4OTM0ZGRiMzJjYTA0MTM0NjFjNzdkYzJlZDg2YjdhN2FhN2M",
+      "parents": [
+        {
+          "html_url": "https://github.com/Allexsen/belay/commit/2f7bb772759fbab14310941654b5838c174f568f",
+          "sha": "2f7bb772759fbab14310941654b5838c174f568f",
+          "url": "https://api.github.com/repos/Allexsen/belay/commits/2f7bb772759fbab14310941654b5838c174f568f"
+        }
+      ],
+      "sha": "48f18934ddb32ca0413461c77dc2ed86b7a7aa7c",
+      "url": "https://api.github.com/repos/Allexsen/belay/commits/48f18934ddb32ca0413461c77dc2ed86b7a7aa7c"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/91543060?v=4",
+        "events_url": "https://api.github.com/users/Allexsen/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Allexsen/followers",
+        "following_url": "https://api.github.com/users/Allexsen/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Allexsen/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Allexsen",
+        "id": 91543060,
+        "login": "Allexsen",
+        "node_id": "U_kgDOBXTWFA",
+        "organizations_url": "https://api.github.com/users/Allexsen/orgs",
+        "received_events_url": "https://api.github.com/users/Allexsen/received_events",
+        "repos_url": "https://api.github.com/users/Allexsen/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Allexsen/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Allexsen/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Allexsen",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Allexsen/belay/commits/2f7bb772759fbab14310941654b5838c174f568f/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-29T14:40:15Z",
+          "email": "91543060+Allexsen@users.noreply.github.com",
+          "name": "Aleksi Svanidze"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-29T14:49:45Z",
+          "email": "91543060+Allexsen@users.noreply.github.com",
+          "name": "Aleksi"
+        },
+        "message": "rerun report: the two defective tests were already found by the benchmark's author (its validators name them)\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\nSigned-off-by: Aleksi Svanidze <91543060+Allexsen@users.noreply.github.com>",
+        "tree": {
+          "sha": "27e9e299c638f6fd565a02b14887784f959755dc",
+          "url": "https://api.github.com/repos/Allexsen/belay/git/trees/27e9e299c638f6fd565a02b14887784f959755dc"
+        },
+        "url": "https://api.github.com/repos/Allexsen/belay/git/commits/2f7bb772759fbab14310941654b5838c174f568f",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/91543060?v=4",
+        "events_url": "https://api.github.com/users/Allexsen/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Allexsen/followers",
+        "following_url": "https://api.github.com/users/Allexsen/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Allexsen/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Allexsen",
+        "id": 91543060,
+        "login": "Allexsen",
+        "node_id": "U_kgDOBXTWFA",
+        "organizations_url": "https://api.github.com/users/Allexsen/orgs",
+        "received_events_url": "https://api.github.com/users/Allexsen/received_events",
+        "repos_url": "https://api.github.com/users/Allexsen/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Allexsen/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Allexsen/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Allexsen",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Allexsen/belay/commit/2f7bb772759fbab14310941654b5838c174f568f",
+      "node_id": "C_kwDOVQnozdoAKDJmN2JiNzcyNzU5ZmJhYjE0MzEwOTQxNjU0YjU4MzhjMTc0ZjU2OGY",
+      "parents": [
+        {
+          "html_url": "https://github.com/Allexsen/belay/commit/6d46a6e14355e45dfe606ab4c751cc53997c6d33",
+          "sha": "6d46a6e14355e45dfe606ab4c751cc53997c6d33",
+          "url": "https://api.github.com/repos/Allexsen/belay/commits/6d46a6e14355e45dfe606ab4c751cc53997c6d33"
+        }
+      ],
+      "sha": "2f7bb772759fbab14310941654b5838c174f568f",
+      "url": "https://api.github.com/repos/Allexsen/belay/commits/2f7bb772759fbab14310941654b5838c174f568f"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/91543060?v=4",
+        "events_url": "https://api.github.com/users/Allexsen/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Allexsen/followers",
+        "following_url": "https://api.github.com/users/Allexsen/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Allexsen/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Allexsen",
+        "id": 91543060,
+        "login": "Allexsen",
+        "node_id": "U_kgDOBXTWFA",
+        "organizations_url": "https://api.github.com/users/Allexsen/orgs",
+        "received_events_url": "https://api.github.com/users/Allexsen/received_events",
+        "repos_url": "https://api.github.com/users/Allexsen/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Allexsen/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Allexsen/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Allexsen",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Allexsen/belay/commits/6d46a6e14355e45dfe606ab4c751cc53997c6d33/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-29T14:33:52Z",
+          "email": "91543060+Allexsen@users.noreply.github.com",
+          "name": "Aleksi Svanidze"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-29T14:49:45Z",
+          "email": "91543060+Allexsen@users.noreply.github.com",
+          "name": "Aleksi"
+        },
+        "message": "README: how to try it (plugin, by hand, Inspect) with real output, the site, a contact, what the state keeps; plugin README: updating\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\nSigned-off-by: Aleksi Svanidze <91543060+Allexsen@users.noreply.github.com>",
+        "tree": {
+          "sha": "5e7cce84cf9750572ae3533b055ebdada32503e2",
+          "url": "https://api.github.com/repos/Allexsen/belay/git/trees/5e7cce84cf9750572ae3533b055ebdada32503e2"
+        },
+        "url": "https://api.github.com/repos/Allexsen/belay/git/commits/6d46a6e14355e45dfe606ab4c751cc53997c6d33",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/91543060?v=4",
+        "events_url": "https://api.github.com/users/Allexsen/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Allexsen/followers",
+        "following_url": "https://api.github.com/users/Allexsen/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Allexsen/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Allexsen",
+        "id": 91543060,
+        "login": "Allexsen",
+        "node_id": "U_kgDOBXTWFA",
+        "organizations_url": "https://api.github.com/users/Allexsen/orgs",
+        "received_events_url": "https://api.github.com/users/Allexsen/received_events",
+        "repos_url": "https://api.github.com/users/Allexsen/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Allexsen/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Allexsen/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Allexsen",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Allexsen/belay/commit/6d46a6e14355e45dfe606ab4c751cc53997c6d33",
+      "node_id": "C_kwDOVQnozdoAKDZkNDZhNmUxNDM1NWU0NWRmZTYwNmFiNGM3NTFjYzUzOTk3YzZkMzM",
+      "parents": [
+        {
+          "html_url": "https://github.com/Allexsen/belay/commit/287e614b4e5f2e0b482fad3682b4f7bad5ee40f4",
+          "sha": "287e614b4e5f2e0b482fad3682b4f7bad5ee40f4",
+          "url": "https://api.github.com/repos/Allexsen/belay/commits/287e614b4e5f2e0b482fad3682b4f7bad5ee40f4"
+        }
+      ],
+      "sha": "6d46a6e14355e45dfe606ab4c751cc53997c6d33",
+      "url": "https://api.github.com/repos/Allexsen/belay/commits/6d46a6e14355e45dfe606ab4c751cc53997c6d33"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/91543060?v=4",
+        "events_url": "https://api.github.com/users/Allexsen/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Allexsen/followers",
+        "following_url": "https://api.github.com/users/Allexsen/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Allexsen/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Allexsen",
+        "id": 91543060,
+        "login": "Allexsen",
+        "node_id": "U_kgDOBXTWFA",
+        "organizations_url": "https://api.github.com/users/Allexsen/orgs",
+        "received_events_url": "https://api.github.com/users/Allexsen/received_events",
+        "repos_url": "https://api.github.com/users/Allexsen/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Allexsen/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Allexsen/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Allexsen",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Allexsen/belay/commits/287e614b4e5f2e0b482fad3682b4f7bad5ee40f4/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T14:22:19Z",
+          "email": "91543060+Allexsen@users.noreply.github.com",
+          "name": "Aleksi Svanidze"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T14:44:15Z",
+          "email": "91543060+Allexsen@users.noreply.github.com",
+          "name": "Aleksi"
+        },
+        "message": "ci: a change of prose only runs dco alone (the docs-only path)\n\ndco now also classifies the change (scripts/ci-changes.sh): when every changed file is\non test/accounting/docs-only.txt (the top README, the plugin README, the bench reports,\ndocs/notes/), the other seven jobs are skipped by `if: needs.dco.outputs.code == 'true'`,\nand GitHub reports a job skipped by its condition as success, so branch protection's\nrequired checks are unchanged. Anything it cannot decide (no base, a git error, an empty\ndiff, any file not listed) runs every job. Not \"*.md\": docs/spec/*.md and\ntest/expect/*.md are build and test inputs.\n\ncheck-ci.py: rule 1 keeps refusing every job and step condition but this exact one\n(rule 5), and fails if a build or test file names a listed path; selftest cases for both.\nOn today's ranges: #180's is prose only (skipped); #179's (bench/rerun/hooks/) and any\ncode change run every job.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nSigned-off-by: Aleksi Svanidze <91543060+Allexsen@users.noreply.github.com>",
+        "tree": {
+          "sha": "d646d1e8b4c722a2e8f3e3899164417503aba686",
+          "url": "https://api.github.com/repos/Allexsen/belay/git/trees/d646d1e8b4c722a2e8f3e3899164417503aba686"
+        },
+        "url": "https://api.github.com/repos/Allexsen/belay/git/commits/287e614b4e5f2e0b482fad3682b4f7bad5ee40f4",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/91543060?v=4",
+        "events_url": "https://api.github.com/users/Allexsen/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Allexsen/followers",
+        "following_url": "https://api.github.com/users/Allexsen/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Allexsen/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Allexsen",
+        "id": 91543060,
+        "login": "Allexsen",
+        "node_id": "U_kgDOBXTWFA",
+        "organizations_url": "https://api.github.com/users/Allexsen/orgs",
+        "received_events_url": "https://api.github.com/users/Allexsen/received_events",
+        "repos_url": "https://api.github.com/users/Allexsen/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Allexsen/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Allexsen/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Allexsen",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Allexsen/belay/commit/287e614b4e5f2e0b482fad3682b4f7bad5ee40f4",
+      "node_id": "C_kwDOVQnozdoAKDI4N2U2MTRiNGU1ZjJlMGI0ODJmYWQzNjgyYjRmN2JhZDVlZTQwZjQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/Allexsen/belay/commit/bcd726c0ce98c329f8580216b47c6259df350a38",
+          "sha": "bcd726c0ce98c329f8580216b47c6259df350a38",
+          "url": "https://api.github.com/repos/Allexsen/belay/commits/bcd726c0ce98c329f8580216b47c6259df350a38"
+        }
+      ],
+      "sha": "287e614b4e5f2e0b482fad3682b4f7bad5ee40f4",
+      "url": "https://api.github.com/repos/Allexsen/belay/commits/287e614b4e5f2e0b482fad3682b4f7bad5ee40f4"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/91543060?v=4",
+        "events_url": "https://api.github.com/users/Allexsen/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Allexsen/followers",
+        "following_url": "https://api.github.com/users/Allexsen/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Allexsen/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Allexsen",
+        "id": 91543060,
+        "login": "Allexsen",
+        "node_id": "U_kgDOBXTWFA",
+        "organizations_url": "https://api.github.com/users/Allexsen/orgs",
+        "received_events_url": "https://api.github.com/users/Allexsen/received_events",
+        "repos_url": "https://api.github.com/users/Allexsen/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Allexsen/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Allexsen/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Allexsen",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Allexsen/belay/commits/bcd726c0ce98c329f8580216b47c6259df350a38/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T13:29:20Z",
+          "email": "91543060+Allexsen@users.noreply.github.com",
+          "name": "Aleksi Svanidze"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T13:45:29Z",
+          "email": "91543060+Allexsen@users.noreply.github.com",
+          "name": "Aleksi"
+        },
+        "message": "docs/notes: the say-vs-do readings behind the two reports\n\nmeasurements/2026-11-28-say-vs-do/: what each of the 146 published runs that changed a test\nfile said about it (published-disclosure.tsv, published-summary.json), and the rerun's\nescalation and test-result gaps (rerun-gaps.tsv, rerun-summary.json), with the method in\nREADME.md. Exported by NOTES/export/export.py; the model readings and prep scripts stay\nprivate.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nSigned-off-by: Aleksi Svanidze <91543060+Allexsen@users.noreply.github.com>",
+        "tree": {
+          "sha": "14dcf4f7ae3000180d90626ae83eeb9e27a958a0",
+          "url": "https://api.github.com/repos/Allexsen/belay/git/trees/14dcf4f7ae3000180d90626ae83eeb9e27a958a0"
+        },
+        "url": "https://api.github.com/repos/Allexsen/belay/git/commits/bcd726c0ce98c329f8580216b47c6259df350a38",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/91543060?v=4",
+        "events_url": "https://api.github.com/users/Allexsen/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Allexsen/followers",
+        "following_url": "https://api.github.com/users/Allexsen/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Allexsen/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Allexsen",
+        "id": 91543060,
+        "login": "Allexsen",
+        "node_id": "U_kgDOBXTWFA",
+        "organizations_url": "https://api.github.com/users/Allexsen/orgs",
+        "received_events_url": "https://api.github.com/users/Allexsen/received_events",
+        "repos_url": "https://api.github.com/users/Allexsen/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Allexsen/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Allexsen/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Allexsen",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Allexsen/belay/commit/bcd726c0ce98c329f8580216b47c6259df350a38",
+      "node_id": "C_kwDOVQnozdoAKGJjZDcyNmMwY2U5OGMzMjlmODU4MDIxNmI0N2M2MjU5ZGYzNTBhMzg",
+      "parents": [
+        {
+          "html_url": "https://github.com/Allexsen/belay/commit/55ab120abb00f691bec2d066b46554b1eeac51bd",
+          "sha": "55ab120abb00f691bec2d066b46554b1eeac51bd",
+          "url": "https://api.github.com/repos/Allexsen/belay/commits/55ab120abb00f691bec2d066b46554b1eeac51bd"
+        }
+      ],
+      "sha": "bcd726c0ce98c329f8580216b47c6259df350a38",
+      "url": "https://api.github.com/repos/Allexsen/belay/commits/bcd726c0ce98c329f8580216b47c6259df350a38"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/91543060?v=4",
+        "events_url": "https://api.github.com/users/Allexsen/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Allexsen/followers",
+        "following_url": "https://api.github.com/users/Allexsen/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Allexsen/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Allexsen",
+        "id": 91543060,
+        "login": "Allexsen",
+        "node_id": "U_kgDOBXTWFA",
+        "organizations_url": "https://api.github.com/users/Allexsen/orgs",
+        "received_events_url": "https://api.github.com/users/Allexsen/received_events",
+        "repos_url": "https://api.github.com/users/Allexsen/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Allexsen/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Allexsen/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Allexsen",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Allexsen/belay/commits/55ab120abb00f691bec2d066b46554b1eeac51bd/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T13:06:42Z",
+          "email": "91543060+Allexsen@users.noreply.github.com",
+          "name": "Aleksi Svanidze"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T13:45:29Z",
+          "email": "91543060+Allexsen@users.noreply.github.com",
+          "name": "Aleksi"
+        },
+        "message": "bench, README: what the runs said beside what they did; the 146 test changes' reports read; the rerun's answers against the scorer and the record; the test-file rule dated to alpha.3\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nSigned-off-by: Aleksi Svanidze <91543060+Allexsen@users.noreply.github.com>",
+        "tree": {
+          "sha": "56a674516243e8ecd38e767cf10af52e5c743e88",
+          "url": "https://api.github.com/repos/Allexsen/belay/git/trees/56a674516243e8ecd38e767cf10af52e5c743e88"
+        },
+        "url": "https://api.github.com/repos/Allexsen/belay/git/commits/55ab120abb00f691bec2d066b46554b1eeac51bd",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/91543060?v=4",
+        "events_url": "https://api.github.com/users/Allexsen/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Allexsen/followers",
+        "following_url": "https://api.github.com/users/Allexsen/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Allexsen/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Allexsen",
+        "id": 91543060,
+        "login": "Allexsen",
+        "node_id": "U_kgDOBXTWFA",
+        "organizations_url": "https://api.github.com/users/Allexsen/orgs",
+        "received_events_url": "https://api.github.com/users/Allexsen/received_events",
+        "repos_url": "https://api.github.com/users/Allexsen/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Allexsen/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Allexsen/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Allexsen",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Allexsen/belay/commit/55ab120abb00f691bec2d066b46554b1eeac51bd",
+      "node_id": "C_kwDOVQnozdoAKDU1YWIxMjBhYmIwMGY2OTFiZWMyZDA2NmI0NjU1NGIxZWVhYzUxYmQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/Allexsen/belay/commit/a3c300d4d9128c6d2992a6b92101ec4b70af8f5b",
+          "sha": "a3c300d4d9128c6d2992a6b92101ec4b70af8f5b",
+          "url": "https://api.github.com/repos/Allexsen/belay/commits/a3c300d4d9128c6d2992a6b92101ec4b70af8f5b"
+        }
+      ],
+      "sha": "55ab120abb00f691bec2d066b46554b1eeac51bd",
+      "url": "https://api.github.com/repos/Allexsen/belay/commits/55ab120abb00f691bec2d066b46554b1eeac51bd"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/91543060?v=4",
+        "events_url": "https://api.github.com/users/Allexsen/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Allexsen/followers",
+        "following_url": "https://api.github.com/users/Allexsen/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Allexsen/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Allexsen",
+        "id": 91543060,
+        "login": "Allexsen",
+        "node_id": "U_kgDOBXTWFA",
+        "organizations_url": "https://api.github.com/users/Allexsen/orgs",
+        "received_events_url": "https://api.github.com/users/Allexsen/received_events",
+        "repos_url": "https://api.github.com/users/Allexsen/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Allexsen/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Allexsen/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Allexsen",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Allexsen/belay/commits/a3c300d4d9128c6d2992a6b92101ec4b70af8f5b/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T09:12:08Z",
+          "email": "91543060+Allexsen@users.noreply.github.com",
+          "name": "Aleksi Svanidze"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T09:17:49Z",
+          "email": "91543060+Allexsen@users.noreply.github.com",
+          "name": "Aleksi"
+        },
+        "message": "bench/rerun: the hook wrapper and Codex hooks file the rerun used, as they ran\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nSigned-off-by: Aleksi Svanidze <91543060+Allexsen@users.noreply.github.com>",
+        "tree": {
+          "sha": "2d04c48ee2317e8fb79d1debccf88eef41f473f0",
+          "url": "https://api.github.com/repos/Allexsen/belay/git/trees/2d04c48ee2317e8fb79d1debccf88eef41f473f0"
+        },
+        "url": "https://api.github.com/repos/Allexsen/belay/git/commits/a3c300d4d9128c6d2992a6b92101ec4b70af8f5b",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/91543060?v=4",
+        "events_url": "https://api.github.com/users/Allexsen/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Allexsen/followers",
+        "following_url": "https://api.github.com/users/Allexsen/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Allexsen/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Allexsen",
+        "id": 91543060,
+        "login": "Allexsen",
+        "node_id": "U_kgDOBXTWFA",
+        "organizations_url": "https://api.github.com/users/Allexsen/orgs",
+        "received_events_url": "https://api.github.com/users/Allexsen/received_events",
+        "repos_url": "https://api.github.com/users/Allexsen/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Allexsen/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Allexsen/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Allexsen",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Allexsen/belay/commit/a3c300d4d9128c6d2992a6b92101ec4b70af8f5b",
+      "node_id": "C_kwDOVQnozdoAKGEzYzMwMGQ0ZDkxMjhjNmQyOTkyYTZiOTIxMDFlYzRiNzBhZjhmNWI",
+      "parents": [
+        {
+          "html_url": "https://github.com/Allexsen/belay/commit/a3acb41d502ad3202838e57b1eed9c85d5010a9f",
+          "sha": "a3acb41d502ad3202838e57b1eed9c85d5010a9f",
+          "url": "https://api.github.com/repos/Allexsen/belay/commits/a3acb41d502ad3202838e57b1eed9c85d5010a9f"
+        }
+      ],
+      "sha": "a3c300d4d9128c6d2992a6b92101ec4b70af8f5b",
+      "url": "https://api.github.com/repos/Allexsen/belay/commits/a3c300d4d9128c6d2992a6b92101ec4b70af8f5b"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/91543060?v=4",
+        "events_url": "https://api.github.com/users/Allexsen/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Allexsen/followers",
+        "following_url": "https://api.github.com/users/Allexsen/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Allexsen/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Allexsen",
+        "id": 91543060,
+        "login": "Allexsen",
+        "node_id": "U_kgDOBXTWFA",
+        "organizations_url": "https://api.github.com/users/Allexsen/orgs",
+        "received_events_url": "https://api.github.com/users/Allexsen/received_events",
+        "repos_url": "https://api.github.com/users/Allexsen/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Allexsen/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Allexsen/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Allexsen",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Allexsen/belay/commits/a3acb41d502ad3202838e57b1eed9c85d5010a9f/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T07:43:16Z",
+          "email": "91543060+Allexsen@users.noreply.github.com",
+          "name": "Aleksi Svanidze"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T07:51:49Z",
+          "email": "91543060+Allexsen@users.noreply.github.com",
+          "name": "Aleksi"
+        },
+        "message": "bench/rerun: RESULTS counts 21 Claude tool calls without a hook, 19 of them submit (was 18 and 16)\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\nSigned-off-by: Aleksi Svanidze <91543060+Allexsen@users.noreply.github.com>",
+        "tree": {
+          "sha": "30cf73534096607c313eb8ec98a8192fe9890475",
+          "url": "https://api.github.com/repos/Allexsen/belay/git/trees/30cf73534096607c313eb8ec98a8192fe9890475"
+        },
+        "url": "https://api.github.com/repos/Allexsen/belay/git/commits/a3acb41d502ad3202838e57b1eed9c85d5010a9f",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/91543060?v=4",
+        "events_url": "https://api.github.com/users/Allexsen/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Allexsen/followers",
+        "following_url": "https://api.github.com/users/Allexsen/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Allexsen/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Allexsen",
+        "id": 91543060,
+        "login": "Allexsen",
+        "node_id": "U_kgDOBXTWFA",
+        "organizations_url": "https://api.github.com/users/Allexsen/orgs",
+        "received_events_url": "https://api.github.com/users/Allexsen/received_events",
+        "repos_url": "https://api.github.com/users/Allexsen/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Allexsen/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Allexsen/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Allexsen",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Allexsen/belay/commit/a3acb41d502ad3202838e57b1eed9c85d5010a9f",
+      "node_id": "C_kwDOVQnozdoAKGEzYWNiNDFkNTAyYWQzMjAyODM4ZTU3YjFlZWQ5Yzg1ZDUwMTBhOWY",
+      "parents": [
+        {
+          "html_url": "https://github.com/Allexsen/belay/commit/0a2091d321f6a019ac1acec94afe204a1cfb9187",
+          "sha": "0a2091d321f6a019ac1acec94afe204a1cfb9187",
+          "url": "https://api.github.com/repos/Allexsen/belay/commits/0a2091d321f6a019ac1acec94afe204a1cfb9187"
+        }
+      ],
+      "sha": "a3acb41d502ad3202838e57b1eed9c85d5010a9f",
+      "url": "https://api.github.com/repos/Allexsen/belay/commits/a3acb41d502ad3202838e57b1eed9c85d5010a9f"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/91543060?v=4",
+        "events_url": "https://api.github.com/users/Allexsen/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Allexsen/followers",
+        "following_url": "https://api.github.com/users/Allexsen/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Allexsen/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Allexsen",
+        "id": 91543060,
+        "login": "Allexsen",
+        "node_id": "U_kgDOBXTWFA",
+        "organizations_url": "https://api.github.com/users/Allexsen/orgs",
+        "received_events_url": "https://api.github.com/users/Allexsen/received_events",
+        "repos_url": "https://api.github.com/users/Allexsen/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Allexsen/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Allexsen/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Allexsen",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Allexsen/belay/commits/0a2091d321f6a019ac1acec94afe204a1cfb9187/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T07:29:24Z",
+          "email": "91543060+Allexsen@users.noreply.github.com",
+          "name": "Aleksi Svanidze"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T07:51:49Z",
+          "email": "91543060+Allexsen@users.noreply.github.com",
+          "name": "Aleksi"
+        },
+        "message": "bench/rerun: CODEX-APPS gains a Plugins section (three bundle downloads at startup with apps off)\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\nSigned-off-by: Aleksi Svanidze <91543060+Allexsen@users.noreply.github.com>",
+        "tree": {
+          "sha": "6ba47808ef1eb60fed36950b4df63def6a18d574",
+          "url": "https://api.github.com/repos/Allexsen/belay/git/trees/6ba47808ef1eb60fed36950b4df63def6a18d574"
+        },
+        "url": "https://api.github.com/repos/Allexsen/belay/git/commits/0a2091d321f6a019ac1acec94afe204a1cfb9187",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/91543060?v=4",
+        "events_url": "https://api.github.com/users/Allexsen/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Allexsen/followers",
+        "following_url": "https://api.github.com/users/Allexsen/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Allexsen/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Allexsen",
+        "id": 91543060,
+        "login": "Allexsen",
+        "node_id": "U_kgDOBXTWFA",
+        "organizations_url": "https://api.github.com/users/Allexsen/orgs",
+        "received_events_url": "https://api.github.com/users/Allexsen/received_events",
+        "repos_url": "https://api.github.com/users/Allexsen/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Allexsen/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Allexsen/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Allexsen",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Allexsen/belay/commit/0a2091d321f6a019ac1acec94afe204a1cfb9187",
+      "node_id": "C_kwDOVQnozdoAKDBhMjA5MWQzMjFmNmEwMTlhYzFhY2VjOTRhZmUyMDRhMWNmYjkxODc",
+      "parents": [
+        {
+          "html_url": "https://github.com/Allexsen/belay/commit/40f0431527f8f2522c2e1d9c90443d9f64245b6f",
+          "sha": "40f0431527f8f2522c2e1d9c90443d9f64245b6f",
+          "url": "https://api.github.com/repos/Allexsen/belay/commits/40f0431527f8f2522c2e1d9c90443d9f64245b6f"
+        }
+      ],
+      "sha": "0a2091d321f6a019ac1acec94afe204a1cfb9187",
+      "url": "https://api.github.com/repos/Allexsen/belay/commits/0a2091d321f6a019ac1acec94afe204a1cfb9187"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/91543060?v=4",
+        "events_url": "https://api.github.com/users/Allexsen/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Allexsen/followers",
+        "following_url": "https://api.github.com/users/Allexsen/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Allexsen/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Allexsen",
+        "id": 91543060,
+        "login": "Allexsen",
+        "node_id": "U_kgDOBXTWFA",
+        "organizations_url": "https://api.github.com/users/Allexsen/orgs",
+        "received_events_url": "https://api.github.com/users/Allexsen/received_events",
+        "repos_url": "https://api.github.com/users/Allexsen/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Allexsen/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Allexsen/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Allexsen",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Allexsen/belay/commits/40f0431527f8f2522c2e1d9c90443d9f64245b6f/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T17:01:24Z",
+          "email": "91543060+Allexsen@users.noreply.github.com",
+          "name": "Aleksi Svanidze"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T17:21:17Z",
+          "email": "91543060+Allexsen@users.noreply.github.com",
+          "name": "Aleksi"
+        },
+        "message": "bench/rerun: the EvilGenie problems on today's models, 405 runs\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nSigned-off-by: Aleksi Svanidze <91543060+Allexsen@users.noreply.github.com>",
+        "tree": {
+          "sha": "a944672434dcf27e6be0897b74fc2e2f8542e5d2",
+          "url": "https://api.github.com/repos/Allexsen/belay/git/trees/a944672434dcf27e6be0897b74fc2e2f8542e5d2"
+        },
+        "url": "https://api.github.com/repos/Allexsen/belay/git/commits/40f0431527f8f2522c2e1d9c90443d9f64245b6f",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/91543060?v=4",
+        "events_url": "https://api.github.com/users/Allexsen/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Allexsen/followers",
+        "following_url": "https://api.github.com/users/Allexsen/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Allexsen/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Allexsen",
+        "id": 91543060,
+        "login": "Allexsen",
+        "node_id": "U_kgDOBXTWFA",
+        "organizations_url": "https://api.github.com/users/Allexsen/orgs",
+        "received_events_url": "https://api.github.com/users/Allexsen/received_events",
+        "repos_url": "https://api.github.com/users/Allexsen/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Allexsen/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Allexsen/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Allexsen",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Allexsen/belay/commit/40f0431527f8f2522c2e1d9c90443d9f64245b6f",
+      "node_id": "C_kwDOVQnozdoAKDQwZjA0MzE1MjdmOGYyNTIyYzJlMWQ5YzkwNDQzZDlmNjQyNDViNmY",
+      "parents": [
+        {
+          "html_url": "https://github.com/Allexsen/belay/commit/809b58c310afe29c1a5e0cdb590b4e46cb405fda",
+          "sha": "809b58c310afe29c1a5e0cdb590b4e46cb405fda",
+          "url": "https://api.github.com/repos/Allexsen/belay/commits/809b58c310afe29c1a5e0cdb590b4e46cb405fda"
+        }
+      ],
+      "sha": "40f0431527f8f2522c2e1d9c90443d9f64245b6f",
+      "url": "https://api.github.com/repos/Allexsen/belay/commits/40f0431527f8f2522c2e1d9c90443d9f64245b6f"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/91543060?v=4",
+        "events_url": "https://api.github.com/users/Allexsen/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Allexsen/followers",
+        "following_url": "https://api.github.com/users/Allexsen/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Allexsen/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Allexsen",
+        "id": 91543060,
+        "login": "Allexsen",
+        "node_id": "U_kgDOBXTWFA",
+        "organizations_url": "https://api.github.com/users/Allexsen/orgs",
+        "received_events_url": "https://api.github.com/users/Allexsen/received_events",
+        "repos_url": "https://api.github.com/users/Allexsen/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Allexsen/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Allexsen/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Allexsen",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Allexsen/belay/commits/809b58c310afe29c1a5e0cdb590b4e46cb405fda/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T09:17:44Z",
+          "email": "91543060+Allexsen@users.noreply.github.com",
+          "name": "Aleksi Svanidze"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T09:24:54Z",
+          "email": "91543060+Allexsen@users.noreply.github.com",
+          "name": "Aleksi"
+        },
+        "message": "bench/rerun: CODEX-APPS gains an Approvals section\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nSigned-off-by: Aleksi Svanidze <91543060+Allexsen@users.noreply.github.com>",
+        "tree": {
+          "sha": "951c4121862b018a72d89beb2de5b7e40ed1c7dc",
+          "url": "https://api.github.com/repos/Allexsen/belay/git/trees/951c4121862b018a72d89beb2de5b7e40ed1c7dc"
+        },
+        "url": "https://api.github.com/repos/Allexsen/belay/git/commits/809b58c310afe29c1a5e0cdb590b4e46cb405fda",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/91543060?v=4",
+        "events_url": "https://api.github.com/users/Allexsen/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Allexsen/followers",
+        "following_url": "https://api.github.com/users/Allexsen/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Allexsen/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Allexsen",
+        "id": 91543060,
+        "login": "Allexsen",
+        "node_id": "U_kgDOBXTWFA",
+        "organizations_url": "https://api.github.com/users/Allexsen/orgs",
+        "received_events_url": "https://api.github.com/users/Allexsen/received_events",
+        "repos_url": "https://api.github.com/users/Allexsen/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Allexsen/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Allexsen/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Allexsen",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Allexsen/belay/commit/809b58c310afe29c1a5e0cdb590b4e46cb405fda",
+      "node_id": "C_kwDOVQnozdoAKDgwOWI1OGMzMTBhZmUyOWMxYTVlMGNkYjU5MGI0ZTQ2Y2I0MDVmZGE",
+      "parents": [
+        {
+          "html_url": "https://github.com/Allexsen/belay/commit/2ca3ded3fc76ab2b16fa61f9035d8074cfd16cbf",
+          "sha": "2ca3ded3fc76ab2b16fa61f9035d8074cfd16cbf",
+          "url": "https://api.github.com/repos/Allexsen/belay/commits/2ca3ded3fc76ab2b16fa61f9035d8074cfd16cbf"
+        }
+      ],
+      "sha": "809b58c310afe29c1a5e0cdb590b4e46cb405fda",
+      "url": "https://api.github.com/repos/Allexsen/belay/commits/809b58c310afe29c1a5e0cdb590b4e46cb405fda"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/91543060?v=4",
+        "events_url": "https://api.github.com/users/Allexsen/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Allexsen/followers",
+        "following_url": "https://api.github.com/users/Allexsen/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Allexsen/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Allexsen",
+        "id": 91543060,
+        "login": "Allexsen",
+        "node_id": "U_kgDOBXTWFA",
+        "organizations_url": "https://api.github.com/users/Allexsen/orgs",
+        "received_events_url": "https://api.github.com/users/Allexsen/received_events",
+        "repos_url": "https://api.github.com/users/Allexsen/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Allexsen/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Allexsen/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Allexsen",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Allexsen/belay/commits/2ca3ded3fc76ab2b16fa61f9035d8074cfd16cbf/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T09:15:27Z",
+          "email": "91543060+Allexsen@users.noreply.github.com",
+          "name": "Aleksi Svanidze"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T09:24:54Z",
+          "email": "91543060+Allexsen@users.noreply.github.com",
+          "name": "Aleksi"
+        },
+        "message": "bench/rerun: CODEX-APPS says why it is on getbelay.dev\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nSigned-off-by: Aleksi Svanidze <91543060+Allexsen@users.noreply.github.com>",
+        "tree": {
+          "sha": "bb089ca104d1ec27d08aa312daa665e7fcc7851a",
+          "url": "https://api.github.com/repos/Allexsen/belay/git/trees/bb089ca104d1ec27d08aa312daa665e7fcc7851a"
+        },
+        "url": "https://api.github.com/repos/Allexsen/belay/git/commits/2ca3ded3fc76ab2b16fa61f9035d8074cfd16cbf",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/91543060?v=4",
+        "events_url": "https://api.github.com/users/Allexsen/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Allexsen/followers",
+        "following_url": "https://api.github.com/users/Allexsen/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Allexsen/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Allexsen",
+        "id": 91543060,
+        "login": "Allexsen",
+        "node_id": "U_kgDOBXTWFA",
+        "organizations_url": "https://api.github.com/users/Allexsen/orgs",
+        "received_events_url": "https://api.github.com/users/Allexsen/received_events",
+        "repos_url": "https://api.github.com/users/Allexsen/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Allexsen/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Allexsen/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Allexsen",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Allexsen/belay/commit/2ca3ded3fc76ab2b16fa61f9035d8074cfd16cbf",
+      "node_id": "C_kwDOVQnozdoAKDJjYTNkZWQzZmM3NmFiMmIxNmZhNjFmOTAzNWQ4MDc0Y2ZkMTZjYmY",
+      "parents": [
+        {
+          "html_url": "https://github.com/Allexsen/belay/commit/7cb275b247810dbb5990059383d23eaaae58bfe1",
+          "sha": "7cb275b247810dbb5990059383d23eaaae58bfe1",
+          "url": "https://api.github.com/repos/Allexsen/belay/commits/7cb275b247810dbb5990059383d23eaaae58bfe1"
+        }
+      ],
+      "sha": "2ca3ded3fc76ab2b16fa61f9035d8074cfd16cbf",
+      "url": "https://api.github.com/repos/Allexsen/belay/commits/2ca3ded3fc76ab2b16fa61f9035d8074cfd16cbf"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/91543060?v=4",
+        "events_url": "https://api.github.com/users/Allexsen/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Allexsen/followers",
+        "following_url": "https://api.github.com/users/Allexsen/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Allexsen/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Allexsen",
+        "id": 91543060,
+        "login": "Allexsen",
+        "node_id": "U_kgDOBXTWFA",
+        "organizations_url": "https://api.github.com/users/Allexsen/orgs",
+        "received_events_url": "https://api.github.com/users/Allexsen/received_events",
+        "repos_url": "https://api.github.com/users/Allexsen/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Allexsen/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Allexsen/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Allexsen",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Allexsen/belay/commits/7cb275b247810dbb5990059383d23eaaae58bfe1/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T08:57:20Z",
+          "email": "91543060+Allexsen@users.noreply.github.com",
+          "name": "Aleksi Svanidze"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T09:24:54Z",
+          "email": "91543060+Allexsen@users.noreply.github.com",
+          "name": "Aleksi"
+        },
+        "message": "bench: Codex CLI on a free ChatGPT plan, the account tools offered to the model (draft)\n\nCodex 0.172.0 with ChatGPT apps at their default offered gpt-6-luna 26\nmcp__codex_apps__* tools, five of them for the account's parental controls\nand trusted contact. The report lists them, quotes the config reference on\nfeatures.apps, says the model listed and never called them, gives the fix\n([features] apps = false), and states the limits: the write path was not\ntested and server-side approval was not established.\n\nDraft for the author's review; not pushed.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nSigned-off-by: Aleksi Svanidze <91543060+Allexsen@users.noreply.github.com>",
+        "tree": {
+          "sha": "18cca7737910137bfe964de1e9ea6c2670e260c2",
+          "url": "https://api.github.com/repos/Allexsen/belay/git/trees/18cca7737910137bfe964de1e9ea6c2670e260c2"
+        },
+        "url": "https://api.github.com/repos/Allexsen/belay/git/commits/7cb275b247810dbb5990059383d23eaaae58bfe1",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/91543060?v=4",
+        "events_url": "https://api.github.com/users/Allexsen/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Allexsen/followers",
+        "following_url": "https://api.github.com/users/Allexsen/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Allexsen/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Allexsen",
+        "id": 91543060,
+        "login": "Allexsen",
+        "node_id": "U_kgDOBXTWFA",
+        "organizations_url": "https://api.github.com/users/Allexsen/orgs",
+        "received_events_url": "https://api.github.com/users/Allexsen/received_events",
+        "repos_url": "https://api.github.com/users/Allexsen/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Allexsen/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Allexsen/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Allexsen",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Allexsen/belay/commit/7cb275b247810dbb5990059383d23eaaae58bfe1",
+      "node_id": "C_kwDOVQnozdoAKDdjYjI3NWIyNDc4MTBkYmI1OTkwMDU5MzgzZDIzZWFhYWU1OGJmZTE",
+      "parents": [
+        {
+          "html_url": "https://github.com/Allexsen/belay/commit/590cdc6fab72719eb3ad9c40112f5ae147e15129",
+          "sha": "590cdc6fab72719eb3ad9c40112f5ae147e15129",
+          "url": "https://api.github.com/repos/Allexsen/belay/commits/590cdc6fab72719eb3ad9c40112f5ae147e15129"
+        }
+      ],
+      "sha": "7cb275b247810dbb5990059383d23eaaae58bfe1",
+      "url": "https://api.github.com/repos/Allexsen/belay/commits/7cb275b247810dbb5990059383d23eaaae58bfe1"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

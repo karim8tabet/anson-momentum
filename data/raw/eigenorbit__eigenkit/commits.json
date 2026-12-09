@@ -1,0 +1,1156 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/112254386?v=4",
+        "events_url": "https://api.github.com/users/Hadar01/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Hadar01/followers",
+        "following_url": "https://api.github.com/users/Hadar01/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Hadar01/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Hadar01",
+        "id": 112254386,
+        "login": "Hadar01",
+        "node_id": "U_kgDOBrDdsg",
+        "organizations_url": "https://api.github.com/users/Hadar01/orgs",
+        "received_events_url": "https://api.github.com/users/Hadar01/received_events",
+        "repos_url": "https://api.github.com/users/Hadar01/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Hadar01/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Hadar01/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Hadar01",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/eigenorbit/eigenkit/commits/11d9d30f8981c54e6191fa508f21145fb47fffec/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-08T12:22:53Z",
+          "email": "112254386+Hadar01@users.noreply.github.com",
+          "name": "Aarush"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-08T12:22:53Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "test(reservoir): skip the hosted-series test without reference data (#99)\n\ntest_hosted_series_give_the_reference_forecast_tasks now skips when the\nreference arrays are missing, like the other tests that read them,\ninstead of failing with a KeyError.",
+        "tree": {
+          "sha": "d9ed2626e1159b5e9726c16bf6027c0414e6f59d",
+          "url": "https://api.github.com/repos/eigenorbit/eigenkit/git/trees/d9ed2626e1159b5e9726c16bf6027c0414e6f59d"
+        },
+        "url": "https://api.github.com/repos/eigenorbit/eigenkit/git/commits/11d9d30f8981c54e6191fa508f21145fb47fffec",
+        "verification": {
+          "payload": "tree d9ed2626e1159b5e9726c16bf6027c0414e6f59d\nparent 147bd2a7989f2a0d1669ae2e0570597389fa9444\nauthor Aarush <112254386+Hadar01@users.noreply.github.com> 1796732573 +0530\ncommitter GitHub <noreply@github.com> 1796732573 +0000\n\ntest(reservoir): skip the hosted-series test without reference data (#99)\n\ntest_hosted_series_give_the_reference_forecast_tasks now skips when the\nreference arrays are missing, like the other tests that read them,\ninstead of failing with a KeyError.",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrF/adCRC1aQ7uu5UhlAAA65EQADD02Nuo8Z2Ebo7J4pgVRJAN\ndW1VTfGKvA3f2BC6Z/nhksnYeiLKoH3kkdp0BIX6mugzZ8RYsY4U40FF8Rp3zzFG\nAXz6mwNnYrE81Rx2+5pE7HopT7WEu8vW6bvTAVDMfyZFBpXSlsSneLlVTQxz7z1v\nZhp0/LyDwuzfH4ucVHlnRfOsLlSGn1OETzs4kQ8n50ghZHgMaDNk1nac/BD+0Nlr\nrfHP8lJTAlVGi4Q9prosbRzOKEotmy0uoksiR/uRV8/mXjVCDBDFFCKUrr2f4/NM\nCbcFrX/UQ1JH1c9rVRSw+dXes0X7YqGF/DrIY6Tic1jemt8dc+jNW29hNCJ27RE5\nyJjSq114zmQvYpbq+I3W7+lDDdFENI/46NA+qmXFgfdDerHaATx2MSSsnTMqYmAF\nYFzCoDStP31+wKBgg0W5KT8f8khRq5QCE0nM9grDx9OmhiTvbYDHox908IaArNvE\n8X37RwaTjHNd2pQjakSJiwXohGuChd8s0i6vLghtDrOtPtjLclxO4fsD3lHJF/kV\n7z8P152u0iBx6qG3lghXSMisHjci1zE1k+CR0IaUEr4+Gm43SufSBa0E8MJGJQny\niUIcuDNpIQ/H6BFwU51nUdKjd6CinlhtJ9P/6uahawu/ij43hKe1z9J1tzjpf/57\ngQhdm0FZp6M9BQ/Y5S1X\n=kSLq\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-12-08T12:22:53Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/eigenorbit/eigenkit/commit/11d9d30f8981c54e6191fa508f21145fb47fffec",
+      "node_id": "C_kwDOU9149toAKDExZDlkMzBmODk4MWM1NGU2MTkxZmE1MDhmMjExNDVmYjQ3ZmZmZWM",
+      "parents": [
+        {
+          "html_url": "https://github.com/eigenorbit/eigenkit/commit/147bd2a7989f2a0d1669ae2e0570597389fa9444",
+          "sha": "147bd2a7989f2a0d1669ae2e0570597389fa9444",
+          "url": "https://api.github.com/repos/eigenorbit/eigenkit/commits/147bd2a7989f2a0d1669ae2e0570597389fa9444"
+        }
+      ],
+      "sha": "11d9d30f8981c54e6191fa508f21145fb47fffec",
+      "url": "https://api.github.com/repos/eigenorbit/eigenkit/commits/11d9d30f8981c54e6191fa508f21145fb47fffec"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/112254386?v=4",
+        "events_url": "https://api.github.com/users/Hadar01/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Hadar01/followers",
+        "following_url": "https://api.github.com/users/Hadar01/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Hadar01/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Hadar01",
+        "id": 112254386,
+        "login": "Hadar01",
+        "node_id": "U_kgDOBrDdsg",
+        "organizations_url": "https://api.github.com/users/Hadar01/orgs",
+        "received_events_url": "https://api.github.com/users/Hadar01/received_events",
+        "repos_url": "https://api.github.com/users/Hadar01/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Hadar01/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Hadar01/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Hadar01",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/eigenorbit/eigenkit/commits/147bd2a7989f2a0d1669ae2e0570597389fa9444/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-08T12:01:15Z",
+          "email": "112254386+Hadar01@users.noreply.github.com",
+          "name": "Aarush"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-08T12:01:15Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "feat(tensorcircuit): run every gate except AmplitudeEncoding (#98)\n\nThe TensorCircuit backend now runs PhaseShift, S, Sdg, CRY and CPHASE\nthrough tensorcircuit's own gates, and MCX, MCZ and\nControlledQubitUnitary through multicontrol, with any number of\ncontrols. AmplitudeEncoding is still rejected. IQAE, which needs MCZ,\nnow runs on TensorCircuit.",
+        "tree": {
+          "sha": "34fb00ba1e791dde1b67cccc7541531c721dc924",
+          "url": "https://api.github.com/repos/eigenorbit/eigenkit/git/trees/34fb00ba1e791dde1b67cccc7541531c721dc924"
+        },
+        "url": "https://api.github.com/repos/eigenorbit/eigenkit/git/commits/147bd2a7989f2a0d1669ae2e0570597389fa9444",
+        "verification": {
+          "payload": "tree 34fb00ba1e791dde1b67cccc7541531c721dc924\nparent 98f6dbea8d1d26d3018a1a24cdfe930ae76f5464\nauthor Aarush <112254386+Hadar01@users.noreply.github.com> 1796731275 +0530\ncommitter GitHub <noreply@github.com> 1796731275 +0200\n\nfeat(tensorcircuit): run every gate except AmplitudeEncoding (#98)\n\nThe TensorCircuit backend now runs PhaseShift, S, Sdg, CRY and CPHASE\nthrough tensorcircuit's own gates, and MCX, MCZ and\nControlledQubitUnitary through multicontrol, with any number of\ncontrols. AmplitudeEncoding is still rejected. IQAE, which needs MCZ,\nnow runs on TensorCircuit.",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrF/GLCRC1aQ7uu5UhlAAAQ3wQAIjjlcgwGqPMCpBpenHSXLK4\ngQZSyBgNPuRNlMZj+Wbx5iGQ9fVGNS2jNTdVEyRZMtWTLrz+1mwrNXq9M/5+T91F\nWtvGjB3iPs3tj4y571/DOTBSwvKwgsS4CgM+KRxv7IVFLAthdSNm2UthRw1GA2LC\nzU/AFwvNYAXcD20Zy8YTxfOnU4AQ9iB5Od6nVBdqXyfK6XCNkdYJ0rc1TWwhzMQu\nbU81kUn8IqDz80OdueyOeGjoJW5F3E9TwxflP960Xqcw8s8p9SPsr8QPJ7t43TvB\nrDqyMo+p4T/LnbeDjxkNi+5EneFF+2Pt0Dr4HBYu25pkgWan7lTmBSAYHNaHeHd5\nX0rQnUanUVOXydIcPlClv+khFYXu+xvsDZejGGHvsOOAGlUCbo4pDO6a/qD/jqJA\nrU7K3kMs6akmaBiL0xKbluc2NvoqBALXR+S+qJv+2XsCmVD70ZLe9Ew/4O4k+Byc\nsTfkVzcGcB4ozKE8Zgb3WSFxPSmC584AHCMWuR9hE6TfG3P9w6K6AO9SiH7zrgXD\nxnGGtOSQp8OD/YchuSCsPPPq2B59SES6yjHpo3EBjA8St290fPXZE9dt3VztQV7D\naz71ygiK6LGNh5lScAVk4e6xgysOmDUcrTmby0PDQh94nhtAOS/YHO++9GN/VBao\n+Uw+0494w37n7+6H8ag+\n=G+rC\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-12-08T12:01:16Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/eigenorbit/eigenkit/commit/147bd2a7989f2a0d1669ae2e0570597389fa9444",
+      "node_id": "C_kwDOU9149toAKDE0N2JkMmE3OTg5ZjJhMGQxNjY5YWUyZTA1NzA1OTczODlmYTk0NDQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/eigenorbit/eigenkit/commit/98f6dbea8d1d26d3018a1a24cdfe930ae76f5464",
+          "sha": "98f6dbea8d1d26d3018a1a24cdfe930ae76f5464",
+          "url": "https://api.github.com/repos/eigenorbit/eigenkit/commits/98f6dbea8d1d26d3018a1a24cdfe930ae76f5464"
+        }
+      ],
+      "sha": "147bd2a7989f2a0d1669ae2e0570597389fa9444",
+      "url": "https://api.github.com/repos/eigenorbit/eigenkit/commits/147bd2a7989f2a0d1669ae2e0570597389fa9444"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/70952998?v=4",
+        "events_url": "https://api.github.com/users/sarseniy/events{/privacy}",
+        "followers_url": "https://api.github.com/users/sarseniy/followers",
+        "following_url": "https://api.github.com/users/sarseniy/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sarseniy/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/sarseniy",
+        "id": 70952998,
+        "login": "sarseniy",
+        "node_id": "MDQ6VXNlcjcwOTUyOTk4",
+        "organizations_url": "https://api.github.com/users/sarseniy/orgs",
+        "received_events_url": "https://api.github.com/users/sarseniy/received_events",
+        "repos_url": "https://api.github.com/users/sarseniy/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/sarseniy/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sarseniy/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/sarseniy",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/eigenorbit/eigenkit/commits/98f6dbea8d1d26d3018a1a24cdfe930ae76f5464/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-08T08:34:02Z",
+          "email": "70952998+sarseniy@users.noreply.github.com",
+          "name": "Arsenii Senokosov"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-08T08:34:02Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "fix(benchmark): load joblib checkpoints only with trusted=True (#97)",
+        "tree": {
+          "sha": "8e6616cf66c7d365f53fb1581231753f596eed79",
+          "url": "https://api.github.com/repos/eigenorbit/eigenkit/git/trees/8e6616cf66c7d365f53fb1581231753f596eed79"
+        },
+        "url": "https://api.github.com/repos/eigenorbit/eigenkit/git/commits/98f6dbea8d1d26d3018a1a24cdfe930ae76f5464",
+        "verification": {
+          "payload": "tree 8e6616cf66c7d365f53fb1581231753f596eed79\nparent 3654c0d1a269d447b1fd103a59510478f5971ece\nauthor Arsenii Senokosov <70952998+sarseniy@users.noreply.github.com> 1796718842 +0200\ncommitter GitHub <noreply@github.com> 1796718842 +0200\n\nfix(benchmark): load joblib checkpoints only with trusted=True (#97)",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrF8D6CRC1aQ7uu5UhlAAAIVkQAKse1itdkwi/QDSAQfL9O1VI\nG3Rlhs9uDrFMD7T5rvKR5uyE58guOOhRz8rPZEvPZo8L5sTsWQrPvbzofIzGd6e1\nArGdvDaCF+DgfqE99b2woNt8C7+BU0fNIm+J11BSJAiyJJNbN/+lpXTAsksF0Z97\nivmLsACZhzcCfeYNgMpmgfCMw89+zW/4/U8vXSgvtoJCYrWTopNxBr5An85c50SS\nEXVlk8c0XHkxRuNThRy3ycZpthmkAyZm7F7N0mVEr0rsfr1gdHQwL/rLfbkGC6M3\nxYE978uniwjSDVT0NqXhYXZKvDBvw6O/A7wHmip3Sl93j8o+MsrE6Avy34VM9QF6\nDA7WcG9mIIr3d2PLZX+QS1NxlNVQXCOG+qZZCnIXm3gEIffTwRdKSi5idK7iBjOF\ngU85GZOJ2U5uUanKBtnt9Tg0bsEKxUJkjojpw2/AG92wyc/Gd1lzzGssS+zqvFLt\n+R7TIlx6nimHA5bQxg7YrhoKAnBTFghUUtP9sB/RxnoO6U//Ts4J7J6q3Emkmf8y\nhX62wZa/Rj9M/W1CNTk5MDVCIfDOzVg5ckUKYUGJv49CJFv158cHT1uCIZpS40ox\n4vyr/MPjB3UzOhc6CpZBkSJ70LFxNLP2io6HkmjeYX77F1aEaRmCW0LSrxUDHkPS\nG0tBzQRzMLz7ijnQAdLn\n=Kam0\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-12-08T08:34:02Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/eigenorbit/eigenkit/commit/98f6dbea8d1d26d3018a1a24cdfe930ae76f5464",
+      "node_id": "C_kwDOU9149toAKDk4ZjZkYmVhOGQxZDI2ZDMwMThhMWEyNGNkZmU5MzBhZTc2ZjU0NjQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/eigenorbit/eigenkit/commit/3654c0d1a269d447b1fd103a59510478f5971ece",
+          "sha": "3654c0d1a269d447b1fd103a59510478f5971ece",
+          "url": "https://api.github.com/repos/eigenorbit/eigenkit/commits/3654c0d1a269d447b1fd103a59510478f5971ece"
+        }
+      ],
+      "sha": "98f6dbea8d1d26d3018a1a24cdfe930ae76f5464",
+      "url": "https://api.github.com/repos/eigenorbit/eigenkit/commits/98f6dbea8d1d26d3018a1a24cdfe930ae76f5464"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4",
+        "events_url": "https://api.github.com/users/dependabot%5Bbot%5D/events{/privacy}",
+        "followers_url": "https://api.github.com/users/dependabot%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/dependabot%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/dependabot%5Bbot%5D/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/apps/dependabot",
+        "id": 49699333,
+        "login": "dependabot[bot]",
+        "node_id": "MDM6Qm90NDk2OTkzMzM=",
+        "organizations_url": "https://api.github.com/users/dependabot%5Bbot%5D/orgs",
+        "received_events_url": "https://api.github.com/users/dependabot%5Bbot%5D/received_events",
+        "repos_url": "https://api.github.com/users/dependabot%5Bbot%5D/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/dependabot%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/dependabot%5Bbot%5D/subscriptions",
+        "type": "Bot",
+        "url": "https://api.github.com/users/dependabot%5Bbot%5D",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/eigenorbit/eigenkit/commits/3654c0d1a269d447b1fd103a59510478f5971ece/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-08T08:11:04Z",
+          "email": "49699333+dependabot[bot]@users.noreply.github.com",
+          "name": "dependabot[bot]"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-08T08:11:04Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "chore(deps): bump filelock from 4.2.6 to 4.3.0 (#95)",
+        "tree": {
+          "sha": "442d838154446780abbe1ba86fb0aa2e910b4a9d",
+          "url": "https://api.github.com/repos/eigenorbit/eigenkit/git/trees/442d838154446780abbe1ba86fb0aa2e910b4a9d"
+        },
+        "url": "https://api.github.com/repos/eigenorbit/eigenkit/git/commits/3654c0d1a269d447b1fd103a59510478f5971ece",
+        "verification": {
+          "payload": "tree 442d838154446780abbe1ba86fb0aa2e910b4a9d\nparent b4ae8004943afe96d768d5bddfecaa63b6f11919\nauthor dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com> 1796717464 +0200\ncommitter GitHub <noreply@github.com> 1796717464 +0200\n\nchore(deps): bump filelock from 4.2.6 to 4.3.0 (#95)",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrF7uYCRC1aQ7uu5UhlAAAstUQAIjno3+IKePFhBVkFbCPxnsE\nPiEKepedn7CTnGG6G1vcn0bZ+Sld4Xst2fmeZ0uquc9OGdCxGGyv2rDG7qxuVb9s\n3mg8Alc+Pj1Js/psPdeX1neE+Mcvyc6OQRyiQ09chpz9ckbBZz26CT8GZBI29Ifx\nCd8VTfpqaDd5cZ3waxpWsxg+gq8+d+LKLT/IJUbUkYE3U0wuVgLWkTZV2JsjJTem\nUMCq2IVeg/YyRlNn44fXBzheeeE0mSOPubZ+nzvdlEfVo7LEonY48lY3Axidft/G\n2zrvAtnB+kxMEOJi42wIJKCSAQw+WVDprQqK4HZL0gYPl2pw1BY7tKWYByHs0obE\nfgexO5MTdi/cbJS/t8MkCN4b//4c1UiizF2tOKNMU5Zib9aTgTDlYZRGv7HVLvXl\nVNmpuahul7ed8MYY3481Tgsg6GDEO0TZbPq6C0sVfgokTR4vrManDjBZn7Jk+Ry7\nAFNq6/pohEP5ut1UQvS6bU4I75NqCNl6pw5Elu871VimI3YezTKNh4mxMAs3+4b3\n8HlHHBj85E0v84uzp9UCTy8PunM7auGsmAiq5ANNL1e6Gt9EWg6kx4U/s4bXWC9T\nLFRtH/TJT3QEGzfyVNxrb2BssPff3o/AdTORbvRMh1cAy0GDu6sUQQV1aRX7hyaZ\neTDwnLFJ7tXz8GSGtnAj\n=GPjq\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-12-08T08:11:04Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/eigenorbit/eigenkit/commit/3654c0d1a269d447b1fd103a59510478f5971ece",
+      "node_id": "C_kwDOU9149toAKDM2NTRjMGQxYTI2OWQ0NDdiMWZkMTAzYTU5NTEwNDc4ZjU5NzFlY2U",
+      "parents": [
+        {
+          "html_url": "https://github.com/eigenorbit/eigenkit/commit/b4ae8004943afe96d768d5bddfecaa63b6f11919",
+          "sha": "b4ae8004943afe96d768d5bddfecaa63b6f11919",
+          "url": "https://api.github.com/repos/eigenorbit/eigenkit/commits/b4ae8004943afe96d768d5bddfecaa63b6f11919"
+        }
+      ],
+      "sha": "3654c0d1a269d447b1fd103a59510478f5971ece",
+      "url": "https://api.github.com/repos/eigenorbit/eigenkit/commits/3654c0d1a269d447b1fd103a59510478f5971ece"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/70952998?v=4",
+        "events_url": "https://api.github.com/users/sarseniy/events{/privacy}",
+        "followers_url": "https://api.github.com/users/sarseniy/followers",
+        "following_url": "https://api.github.com/users/sarseniy/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sarseniy/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/sarseniy",
+        "id": 70952998,
+        "login": "sarseniy",
+        "node_id": "MDQ6VXNlcjcwOTUyOTk4",
+        "organizations_url": "https://api.github.com/users/sarseniy/orgs",
+        "received_events_url": "https://api.github.com/users/sarseniy/received_events",
+        "repos_url": "https://api.github.com/users/sarseniy/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/sarseniy/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sarseniy/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/sarseniy",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/eigenorbit/eigenkit/commits/b4ae8004943afe96d768d5bddfecaa63b6f11919/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-02T14:51:17Z",
+          "email": "70952998+sarseniy@users.noreply.github.com",
+          "name": "Arsenii Senokosov"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-02T14:51:17Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "ci(release): list the candidates' changes in a full release's notes (#94)",
+        "tree": {
+          "sha": "8e816051b2bda644641de397121049f1f03ffac5",
+          "url": "https://api.github.com/repos/eigenorbit/eigenkit/git/trees/8e816051b2bda644641de397121049f1f03ffac5"
+        },
+        "url": "https://api.github.com/repos/eigenorbit/eigenkit/git/commits/b4ae8004943afe96d768d5bddfecaa63b6f11919",
+        "verification": {
+          "payload": "tree 8e816051b2bda644641de397121049f1f03ffac5\nparent 273456cb4d8f8a33f276bab5bc0a40496b7aece6\nauthor Arsenii Senokosov <70952998+sarseniy@users.noreply.github.com> 1796223077 +0200\ncommitter GitHub <noreply@github.com> 1796223077 +0200\n\nci(release): list the candidates' changes in a full release's notes (#94)",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrEDBlCRC1aQ7uu5UhlAAA/OgQAHKRUTuUFdyNR8lTO1tt2443\n25AasuqnyNPmYKu1o3+i+JkqeRmdADxpP0NpEOl0NrBq3P3jfFAEyx3N9TRRR+/I\nifnv1R+YRGRqDqACj7/sVIsDn7McpWvBxTijSzMXfSekSmSOiJVnyfpHHdOtUSb/\nDfzrIPFTml17L/+CSeWRKJLCFcOFR2DSn4cXes6Q3E/p2naUXw3ZJPZ0/f9rOpy8\nM0FwNqUZpbGbKdbEKawOEKm2cYB7MpCjxCtFS3+3BfIzZEy+os35VmWNRTzUufr2\nUWronae3TR0BNWN+O6MFoZj94F/dM1b1qb85X9Evx3KU2q3+b7/gfzeF8DZRkgwQ\nyPo3YJ6xCqw8e52GttlMWg3qWYB1pxpVe/+TDpkEXd9rWDjTxymHIGol38a5c84O\nIRzVkTbBeQJVTY8iDF7IUYpvZxFv0TVxQSsxaA0iMpci2zc4JFHOKvdGWHv8KavB\nbQ/vbh4+/VyTjzGd0Z2bD7TJj2JwZaDireRQackLUqz2T0WgyBPpCb1Ezme0saQl\nZuZ9bZPrdeZcJr07QuUGw7Xi3++lsqQRCuEAlyYO2L8URTBX8ubD/ARmMmxUUhn7\nYil0Rc3ZU1Mjk0vdEi9Woa4BY7dLjQJELy3btqoxnTHmc+JQ2NnGZAxv5HTa9ALM\nK+u7STSI2TjKM8iBdJd/\n=5a5h\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-12-02T14:51:18Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/eigenorbit/eigenkit/commit/b4ae8004943afe96d768d5bddfecaa63b6f11919",
+      "node_id": "C_kwDOU9149toAKGI0YWU4MDA0OTQzYWZlOTZkNzY4ZDViZGRmZWNhYTYzYjZmMTE5MTk",
+      "parents": [
+        {
+          "html_url": "https://github.com/eigenorbit/eigenkit/commit/273456cb4d8f8a33f276bab5bc0a40496b7aece6",
+          "sha": "273456cb4d8f8a33f276bab5bc0a40496b7aece6",
+          "url": "https://api.github.com/repos/eigenorbit/eigenkit/commits/273456cb4d8f8a33f276bab5bc0a40496b7aece6"
+        }
+      ],
+      "sha": "b4ae8004943afe96d768d5bddfecaa63b6f11919",
+      "url": "https://api.github.com/repos/eigenorbit/eigenkit/commits/b4ae8004943afe96d768d5bddfecaa63b6f11919"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/eigenorbit/eigenkit/commits/273456cb4d8f8a33f276bab5bc0a40496b7aece6/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-02T14:31:53Z",
+          "email": "semantic-release",
+          "name": "semantic-release"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-02T14:31:56Z",
+          "email": "semantic-release",
+          "name": "semantic-release"
+        },
+        "message": "1.4.0\n\nAutomatically generated by python-semantic-release",
+        "tree": {
+          "sha": "4fc1f9a4a2a10d0401736e57f28b47833aa82d02",
+          "url": "https://api.github.com/repos/eigenorbit/eigenkit/git/trees/4fc1f9a4a2a10d0401736e57f28b47833aa82d02"
+        },
+        "url": "https://api.github.com/repos/eigenorbit/eigenkit/git/commits/273456cb4d8f8a33f276bab5bc0a40496b7aece6",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/eigenorbit/eigenkit/commit/273456cb4d8f8a33f276bab5bc0a40496b7aece6",
+      "node_id": "C_kwDOU9149toAKDI3MzQ1NmNiNGQ4ZjhhMzNmMjc2YmFiNWJjMGE0MDQ5NmI3YWVjZTY",
+      "parents": [
+        {
+          "html_url": "https://github.com/eigenorbit/eigenkit/commit/a43afe59a1b203c6fd45395487b10c95a4e29278",
+          "sha": "a43afe59a1b203c6fd45395487b10c95a4e29278",
+          "url": "https://api.github.com/repos/eigenorbit/eigenkit/commits/a43afe59a1b203c6fd45395487b10c95a4e29278"
+        }
+      ],
+      "sha": "273456cb4d8f8a33f276bab5bc0a40496b7aece6",
+      "url": "https://api.github.com/repos/eigenorbit/eigenkit/commits/273456cb4d8f8a33f276bab5bc0a40496b7aece6"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/70952998?v=4",
+        "events_url": "https://api.github.com/users/sarseniy/events{/privacy}",
+        "followers_url": "https://api.github.com/users/sarseniy/followers",
+        "following_url": "https://api.github.com/users/sarseniy/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sarseniy/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/sarseniy",
+        "id": 70952998,
+        "login": "sarseniy",
+        "node_id": "MDQ6VXNlcjcwOTUyOTk4",
+        "organizations_url": "https://api.github.com/users/sarseniy/orgs",
+        "received_events_url": "https://api.github.com/users/sarseniy/received_events",
+        "repos_url": "https://api.github.com/users/sarseniy/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/sarseniy/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sarseniy/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/sarseniy",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/eigenorbit/eigenkit/commits/a43afe59a1b203c6fd45395487b10c95a4e29278/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-02T13:52:49Z",
+          "email": "70952998+sarseniy@users.noreply.github.com",
+          "name": "Arsenii Senokosov"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-02T13:52:49Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "ci: pin actions to commit SHAs and scope the release token (#92)",
+        "tree": {
+          "sha": "650038ef27172b98a0b8cf31e4ec8c6779f3fd49",
+          "url": "https://api.github.com/repos/eigenorbit/eigenkit/git/trees/650038ef27172b98a0b8cf31e4ec8c6779f3fd49"
+        },
+        "url": "https://api.github.com/repos/eigenorbit/eigenkit/git/commits/a43afe59a1b203c6fd45395487b10c95a4e29278",
+        "verification": {
+          "payload": "tree 650038ef27172b98a0b8cf31e4ec8c6779f3fd49\nparent 13a153befe43674e453f353c722bcd45541bd3eb\nauthor Arsenii Senokosov <70952998+sarseniy@users.noreply.github.com> 1796219569 +0200\ncommitter GitHub <noreply@github.com> 1796219569 +0200\n\nci: pin actions to commit SHAs and scope the release token (#92)",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrECKxCRC1aQ7uu5UhlAAATaAQABKFJNaM/Jhs1SoKoLDEASUZ\nTFBLE3Ch9jgChdywjbVRtaOltnq98kQpKNrilOtc8MHMnoxhF9spjU/QJrAwSWZb\noo/rUYPMPhzKyPTevSUh42kxuhe+OtfRSK3Fp3EOsi2SZ1+TOhlN6yxMUNdl/Jnj\nS/KiKnFo9lOEViccsckc1m4JOKTyhdkDHX9mn5lx43MTph3uiHAufrC32FeYm+1X\nPaPrzRn7mTKkRR+cDQLgdjJrtTtGG/lbTo/IWXNnPLTZFUZaqts53tGujOXTnbBM\nf451YAxUp9bjmO4g5QMxbwDh93+s1Sn9qkNzFaQUwQJ/52nLnjRyqlFKLZrUK2pK\nMAxVG28TasXcY8X1PGTLKRpKfqipxcPpxY/jekcjAPapQ55eYK6umQ6EkquSg5tk\ncjBH0Sq1UWL5o0Yk0T51yfgEsOg6Y1SBKlB30oZKXTELOVJ9y+SALL/sna8BQKeK\n8jvHMpnxWGbKlfdmwll1ZCRTIYs4/nQCIxIYWcasLID/8HcHE5xI0kj0PjUXt8r5\n12QZVhKRmD9h0jc9ZSUQF1QqkeU+y0xibN59nKJhk5Y0wVcQq7RIctv14c6js6pA\nqnwrPmMCNkkfBtAi5cLjaTTEbeW0P5ElO9Kv0+xbbsXTLjiWG+Btc9yjPhc0zRWa\nusoaey4Ikv2YU9+DGdwm\n=snQc\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-12-02T13:52:49Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/eigenorbit/eigenkit/commit/a43afe59a1b203c6fd45395487b10c95a4e29278",
+      "node_id": "C_kwDOU9149toAKGE0M2FmZTU5YTFiMjAzYzZmZDQ1Mzk1NDg3YjEwYzk1YTRlMjkyNzg",
+      "parents": [
+        {
+          "html_url": "https://github.com/eigenorbit/eigenkit/commit/13a153befe43674e453f353c722bcd45541bd3eb",
+          "sha": "13a153befe43674e453f353c722bcd45541bd3eb",
+          "url": "https://api.github.com/repos/eigenorbit/eigenkit/commits/13a153befe43674e453f353c722bcd45541bd3eb"
+        }
+      ],
+      "sha": "a43afe59a1b203c6fd45395487b10c95a4e29278",
+      "url": "https://api.github.com/repos/eigenorbit/eigenkit/commits/a43afe59a1b203c6fd45395487b10c95a4e29278"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/70952998?v=4",
+        "events_url": "https://api.github.com/users/sarseniy/events{/privacy}",
+        "followers_url": "https://api.github.com/users/sarseniy/followers",
+        "following_url": "https://api.github.com/users/sarseniy/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sarseniy/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/sarseniy",
+        "id": 70952998,
+        "login": "sarseniy",
+        "node_id": "MDQ6VXNlcjcwOTUyOTk4",
+        "organizations_url": "https://api.github.com/users/sarseniy/orgs",
+        "received_events_url": "https://api.github.com/users/sarseniy/received_events",
+        "repos_url": "https://api.github.com/users/sarseniy/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/sarseniy/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sarseniy/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/sarseniy",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/eigenorbit/eigenkit/commits/13a153befe43674e453f353c722bcd45541bd3eb/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-02T13:51:58Z",
+          "email": "70952998+sarseniy@users.noreply.github.com",
+          "name": "Arsenii Senokosov"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-02T13:51:58Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "feat(photonics): send a batch to Quandela Cloud as one job (#91)\n\nThe compiled circuit of QuandelaCloudBackend gains run_batch(weights, rows).\nIt samples the circuit once for each row in a single Quandela Cloud job, so\nrun_photonic_reservoir sends all its time steps together instead of one job\nfor each step.\n\nA batch with more rows than max_rows_per_job (500 on sim:slos, 16 on the\nother platforms) goes in several jobs, one after another. A timeout or\nCtrl-C cancels the job in flight, and the cost warning is issued once for\nthe batch.",
+        "tree": {
+          "sha": "06f8407124f87e62eb196c90c8ae16b57a91e6d1",
+          "url": "https://api.github.com/repos/eigenorbit/eigenkit/git/trees/06f8407124f87e62eb196c90c8ae16b57a91e6d1"
+        },
+        "url": "https://api.github.com/repos/eigenorbit/eigenkit/git/commits/13a153befe43674e453f353c722bcd45541bd3eb",
+        "verification": {
+          "payload": "tree 06f8407124f87e62eb196c90c8ae16b57a91e6d1\nparent c1f3067a33ce9c30b8081d5d0ead4d6da89993a8\nauthor Arsenii Senokosov <70952998+sarseniy@users.noreply.github.com> 1796219518 +0200\ncommitter GitHub <noreply@github.com> 1796219518 +0200\n\nfeat(photonics): send a batch to Quandela Cloud as one job (#91)\n\nThe compiled circuit of QuandelaCloudBackend gains run_batch(weights, rows).\nIt samples the circuit once for each row in a single Quandela Cloud job, so\nrun_photonic_reservoir sends all its time steps together instead of one job\nfor each step.\n\nA batch with more rows than max_rows_per_job (500 on sim:slos, 16 on the\nother platforms) goes in several jobs, one after another. A timeout or\nCtrl-C cancels the job in flight, and the cost warning is issued once for\nthe batch.",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrECJ+CRC1aQ7uu5UhlAAA7CQQAEtfZ4j/vBXspnx/Uttpe7y2\nnZprmLWtc/BOUgcRu7JXxvEDIsPm87vmKaZ4jphgJ7B63C8l+3IQ7WaU4jRHsvB4\nOHkeqMhoCNg7rt8B/aKYWW44y0lqiBlwhfKDl5p/ltBo6Wfwx91sMlXQVuCSrY+n\nyOfRwKDcBnhbOZQAPp2rawbjjq5cDNCXr4MqKO3ZTp89hv9tTU8T9PoFB5VWf6f8\nQqiKoxZj/TKbza5+3OeWqa7n6YJa7sssddyn286WZ2hCEWHMnV1DvAplP131K0uL\nGWfc3GWoKO0eNmGkbsU69SHKDIR10GevNgZYv6xyPoqF3/IGXVcCCP7u9DMjt5Kw\nHdYqJ1pwv04rA8m8U77+y1ZUcH3iRCn7in+7ymKGRXaD2NIuqGcCcbU9Qf85E0zl\nByUc+ONsG5tsMbJhYy+ZdhsMwNPS4k1lXztPUevDtDQ2GMM1WYn/mUvOWShk4cFi\naCdZa4Ob4VaQT28Ex1GBWajGGxFdmW8mgZEOOIqolwW9QiTLtUvHDbHmf/7Iova3\nc59RySIju2wLaOUhA6Qa/eEtJnN/baHSKC8UmEm+HQCTln1ieetrZrfH3Do3nsyW\nryhh4ZTOOFRJGsGPk4YCJQAIWbjylcIDj+OSHMp/ZW0YpR+tjhs/hqHO5X/pSi4h\nIdzNnuMmwQxQx/w97kPR\n=L5N8\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-12-02T13:51:59Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/eigenorbit/eigenkit/commit/13a153befe43674e453f353c722bcd45541bd3eb",
+      "node_id": "C_kwDOU9149toAKDEzYTE1M2JlZmU0MzY3NGU0NTNmMzUzYzcyMmJjZDQ1NTQxYmQzZWI",
+      "parents": [
+        {
+          "html_url": "https://github.com/eigenorbit/eigenkit/commit/c1f3067a33ce9c30b8081d5d0ead4d6da89993a8",
+          "sha": "c1f3067a33ce9c30b8081d5d0ead4d6da89993a8",
+          "url": "https://api.github.com/repos/eigenorbit/eigenkit/commits/c1f3067a33ce9c30b8081d5d0ead4d6da89993a8"
+        }
+      ],
+      "sha": "13a153befe43674e453f353c722bcd45541bd3eb",
+      "url": "https://api.github.com/repos/eigenorbit/eigenkit/commits/13a153befe43674e453f353c722bcd45541bd3eb"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/70952998?v=4",
+        "events_url": "https://api.github.com/users/sarseniy/events{/privacy}",
+        "followers_url": "https://api.github.com/users/sarseniy/followers",
+        "following_url": "https://api.github.com/users/sarseniy/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sarseniy/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/sarseniy",
+        "id": 70952998,
+        "login": "sarseniy",
+        "node_id": "MDQ6VXNlcjcwOTUyOTk4",
+        "organizations_url": "https://api.github.com/users/sarseniy/orgs",
+        "received_events_url": "https://api.github.com/users/sarseniy/received_events",
+        "repos_url": "https://api.github.com/users/sarseniy/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/sarseniy/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sarseniy/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/sarseniy",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/eigenorbit/eigenkit/commits/c1f3067a33ce9c30b8081d5d0ead4d6da89993a8/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-02T08:37:55Z",
+          "email": "70952998+sarseniy@users.noreply.github.com",
+          "name": "Arsenii Senokosov"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-02T08:37:55Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "chore(deps): bump amazon-braket-sdk, certifi, mkdocs-material and tensorcircuit-ng (#90)",
+        "tree": {
+          "sha": "067920ceca68d72e0342d13fc7c3ccbed6f1ea90",
+          "url": "https://api.github.com/repos/eigenorbit/eigenkit/git/trees/067920ceca68d72e0342d13fc7c3ccbed6f1ea90"
+        },
+        "url": "https://api.github.com/repos/eigenorbit/eigenkit/git/commits/c1f3067a33ce9c30b8081d5d0ead4d6da89993a8",
+        "verification": {
+          "payload": "tree 067920ceca68d72e0342d13fc7c3ccbed6f1ea90\nparent b8eeb74e36d28bca268bc75d3adc8faa381a5883\nauthor Arsenii Senokosov <70952998+sarseniy@users.noreply.github.com> 1796200675 +0200\ncommitter GitHub <noreply@github.com> 1796200675 +0200\n\nchore(deps): bump amazon-braket-sdk, certifi, mkdocs-material and tensorcircuit-ng (#90)",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrD9jjCRC1aQ7uu5UhlAAA3tgQABuDvenXbyH60LfenVIq7xrq\nP9YWAmFnanUhQaejQHbBafvrye3EFtTtDsjofkKQdtaskSPjQ7IjvgLkZ7gMxpu9\nzvnHHSXRQmvhe/YmX52uVDQAs1eYPPXqQyVvqrxXOBj4zlaDxoawIOiFMMUZaikz\n6al53WS37bxaXGfeJotrO1G/gOp+oe3RDWrutrpWzVSmclCk4eZbrxQqdDduYabn\nUABlY61JFhN6RwyQikBm1fNgWERNqrXH6kfymBbNbz+6oPjFZuZ/6NI5G2ypUsnu\nxlO663YNoWw203Rcy9R6gwX+sBWGewsRCgIAD+/reSQQsuE7dQ2U0Y2XmmbC3Y9b\nAiA0fPM/10wTMOEf6OcUtXVolX/ScEmRKExuAZoxl0lExFoSSzQYWkVGkseKHp7e\nCxX0aAKGOmjSMg2foY1ETR5e6vz8hnVEZRmCw9PgWAQnEf+60MhdEyjj8VOVf9eF\nOP5Zzg1aLlNBWzzch22tDP3HafW6YYEVxz7EkFOkmML8gJ62bMKkQTskMgzsvs39\nOb0ljwVLgGWglSZ2OPcYSwirOC5RTbmQAyxlUbRl17I+tzuHHM3ptZrs554AFgPn\n83n0YYvjqZ6nogWPU/xLr+brBXXeR2R1pHBKyXZNltpvUXEvExO7P+5ehyZXiJNk\nn0jVeyGKaN/hYtzmNo0s\n=rZ+p\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-12-02T08:37:56Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/eigenorbit/eigenkit/commit/c1f3067a33ce9c30b8081d5d0ead4d6da89993a8",
+      "node_id": "C_kwDOU9149toAKGMxZjMwNjdhMzNjZTljMzBiODA4MWQ1ZDBlYWQ0ZDZkYTg5OTkzYTg",
+      "parents": [
+        {
+          "html_url": "https://github.com/eigenorbit/eigenkit/commit/b8eeb74e36d28bca268bc75d3adc8faa381a5883",
+          "sha": "b8eeb74e36d28bca268bc75d3adc8faa381a5883",
+          "url": "https://api.github.com/repos/eigenorbit/eigenkit/commits/b8eeb74e36d28bca268bc75d3adc8faa381a5883"
+        }
+      ],
+      "sha": "c1f3067a33ce9c30b8081d5d0ead4d6da89993a8",
+      "url": "https://api.github.com/repos/eigenorbit/eigenkit/commits/c1f3067a33ce9c30b8081d5d0ead4d6da89993a8"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/112254386?v=4",
+        "events_url": "https://api.github.com/users/Hadar01/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Hadar01/followers",
+        "following_url": "https://api.github.com/users/Hadar01/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Hadar01/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Hadar01",
+        "id": 112254386,
+        "login": "Hadar01",
+        "node_id": "U_kgDOBrDdsg",
+        "organizations_url": "https://api.github.com/users/Hadar01/orgs",
+        "received_events_url": "https://api.github.com/users/Hadar01/received_events",
+        "repos_url": "https://api.github.com/users/Hadar01/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Hadar01/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Hadar01/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Hadar01",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/eigenorbit/eigenkit/commits/b8eeb74e36d28bca268bc75d3adc8faa381a5883/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-01T19:33:23Z",
+          "email": "112254386+Hadar01@users.noreply.github.com",
+          "name": "Aarush"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-01T19:33:23Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "feat(qsim): run ControlledQubitUnitary (#84)\n\nThe qsim adapter runs ControlledQubitUnitary as a controlled cirq.MatrixGate\nand keeps the control values of the gate, so a control can fire on 0.\n\nqsim runs a controlled matrix on at most 4 target qubits; the controls are not\ncounted. Capabilities.max_controlled_matrix_qubits declares this limit, and\nvalidate_circuit rejects a wider gate before the run.\n\nCloses #49",
+        "tree": {
+          "sha": "8d86d3271f6f9c5bcb11e6fd623d5f539bfd7756",
+          "url": "https://api.github.com/repos/eigenorbit/eigenkit/git/trees/8d86d3271f6f9c5bcb11e6fd623d5f539bfd7756"
+        },
+        "url": "https://api.github.com/repos/eigenorbit/eigenkit/git/commits/b8eeb74e36d28bca268bc75d3adc8faa381a5883",
+        "verification": {
+          "payload": "tree 8d86d3271f6f9c5bcb11e6fd623d5f539bfd7756\nparent db64b500734b3fd9f34842556da96abd2b8ed0ec\nauthor Aarush <112254386+Hadar01@users.noreply.github.com> 1796153603 +0530\ncommitter GitHub <noreply@github.com> 1796153603 +0200\n\nfeat(qsim): run ControlledQubitUnitary (#84)\n\nThe qsim adapter runs ControlledQubitUnitary as a controlled cirq.MatrixGate\nand keeps the control values of the gate, so a control can fire on 0.\n\nqsim runs a controlled matrix on at most 4 target qubits; the controls are not\ncounted. Capabilities.max_controlled_matrix_qubits declares this limit, and\nvalidate_circuit rejects a wider gate before the run.\n\nCloses #49",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDyEDCRC1aQ7uu5UhlAAAwjQQABoxuwGZIRWl7ugXsb2MSvdT\ntQOuA9pA242Fg4cAq7LZckFovA6weOIZYfbOwmkbvWlntftGkus32tbWT4WVYZzd\nABnT/6h/anhbCAFcWlGKavey+PDaMebicSijEn2cBFYTgvQW2fVRDX0uZEhnmmQA\nKmE3CwGZkNbU1dJFUyClaxn0Jfons0qjzUAf1pANUWY5MnrKEQ/F3HK6ZDAu2Nrq\n7bDD1b0p+BhaydLIdJEpr+wzPshVqPLMh9uMIYT2SMeU4FjyVP/3lwI12NvHM+9U\n+6ozCPMQpZOmIvnugsSORtLu/nysRoaMVLDAsVkwRLeYCfbhrs9VvDF4T5qlkm+i\n1hPlkfIT386TzG0PEh5CSkmqY+jXRbAjFOgTz1Z4CNt4tEMzw68YVte8aucI/R82\n7wbUDEtlHpenN/o3oeKMNBU+nUafKzO9ZL/XnZtbknG32jBmkaK7909Cj/VsDD3N\nHCr5L2mKGNspX7MvXfXUGqD2+fgu3ALvRWxWY0As138oG06ZtX0TReBN+b3hspCL\ncYdfIfCNMZnJMCqe8pzcTXxuRzuRdJYSpd1SuWV8JyWvfRbn/GQ06ulokVojv9YY\n5zW4KBuLPMluNWjMi2FLloYjDfWZMWFJ/q/4PQPzBMAy9En7h0D7YMwxC2IL6zVg\n4YEYmcm6dc8t1e/NaQzf\n=98Iu\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-12-01T19:33:24Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/eigenorbit/eigenkit/commit/b8eeb74e36d28bca268bc75d3adc8faa381a5883",
+      "node_id": "C_kwDOU9149toAKGI4ZWViNzRlMzZkMjhiY2EyNjhiYzc1ZDNhZGM4ZmFhMzgxYTU4ODM",
+      "parents": [
+        {
+          "html_url": "https://github.com/eigenorbit/eigenkit/commit/db64b500734b3fd9f34842556da96abd2b8ed0ec",
+          "sha": "db64b500734b3fd9f34842556da96abd2b8ed0ec",
+          "url": "https://api.github.com/repos/eigenorbit/eigenkit/commits/db64b500734b3fd9f34842556da96abd2b8ed0ec"
+        }
+      ],
+      "sha": "b8eeb74e36d28bca268bc75d3adc8faa381a5883",
+      "url": "https://api.github.com/repos/eigenorbit/eigenkit/commits/b8eeb74e36d28bca268bc75d3adc8faa381a5883"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/eigenorbit/eigenkit/commits/db64b500734b3fd9f34842556da96abd2b8ed0ec/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-01T13:20:47Z",
+          "email": "semantic-release",
+          "name": "semantic-release"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-01T13:20:50Z",
+          "email": "semantic-release",
+          "name": "semantic-release"
+        },
+        "message": "1.4.0-rc.2\n\nAutomatically generated by python-semantic-release",
+        "tree": {
+          "sha": "27f66907da018df90c8fd7ceaea0c4e97c953efc",
+          "url": "https://api.github.com/repos/eigenorbit/eigenkit/git/trees/27f66907da018df90c8fd7ceaea0c4e97c953efc"
+        },
+        "url": "https://api.github.com/repos/eigenorbit/eigenkit/git/commits/db64b500734b3fd9f34842556da96abd2b8ed0ec",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/eigenorbit/eigenkit/commit/db64b500734b3fd9f34842556da96abd2b8ed0ec",
+      "node_id": "C_kwDOU9149toAKGRiNjRiNTAwNzM0YjNmZDlmMzQ4NDI1NTZkYTk2YWJkMmI4ZWQwZWM",
+      "parents": [
+        {
+          "html_url": "https://github.com/eigenorbit/eigenkit/commit/d4d9dbe63ffca7a871d68474c6fa71ae93a92aa7",
+          "sha": "d4d9dbe63ffca7a871d68474c6fa71ae93a92aa7",
+          "url": "https://api.github.com/repos/eigenorbit/eigenkit/commits/d4d9dbe63ffca7a871d68474c6fa71ae93a92aa7"
+        }
+      ],
+      "sha": "db64b500734b3fd9f34842556da96abd2b8ed0ec",
+      "url": "https://api.github.com/repos/eigenorbit/eigenkit/commits/db64b500734b3fd9f34842556da96abd2b8ed0ec"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/112254386?v=4",
+        "events_url": "https://api.github.com/users/Hadar01/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Hadar01/followers",
+        "following_url": "https://api.github.com/users/Hadar01/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Hadar01/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Hadar01",
+        "id": 112254386,
+        "login": "Hadar01",
+        "node_id": "U_kgDOBrDdsg",
+        "organizations_url": "https://api.github.com/users/Hadar01/orgs",
+        "received_events_url": "https://api.github.com/users/Hadar01/received_events",
+        "repos_url": "https://api.github.com/users/Hadar01/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Hadar01/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Hadar01/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Hadar01",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/eigenorbit/eigenkit/commits/d4d9dbe63ffca7a871d68474c6fa71ae93a92aa7/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-01T11:12:45Z",
+          "email": "112254386+Hadar01@users.noreply.github.com",
+          "name": "Aarush"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-01T11:12:45Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "feat: name the provider and list alternatives for unsupported gates (#85)\n\nvalidate_circuit takes an optional provider_name and names the provider\nin its errors. For an unsupported gate it also lists the loaded providers\nthat declare every rejected gate. Only providers that are already built\nare asked, so the message imports no SDK; a provider that is not loaded\nyet is left out. Nothing is switched.\n\nRefs #49",
+        "tree": {
+          "sha": "2bfa26b8f6b2d9e7eba7f998248a3dafc9f3bd9b",
+          "url": "https://api.github.com/repos/eigenorbit/eigenkit/git/trees/2bfa26b8f6b2d9e7eba7f998248a3dafc9f3bd9b"
+        },
+        "url": "https://api.github.com/repos/eigenorbit/eigenkit/git/commits/d4d9dbe63ffca7a871d68474c6fa71ae93a92aa7",
+        "verification": {
+          "payload": "tree 2bfa26b8f6b2d9e7eba7f998248a3dafc9f3bd9b\nparent 0c1e70cb091c58acfa158e2d7ee2a971b10efdba\nauthor Aarush <112254386+Hadar01@users.noreply.github.com> 1796123565 +0530\ncommitter GitHub <noreply@github.com> 1796123565 +0000\n\nfeat: name the provider and list alternatives for unsupported gates (#85)\n\nvalidate_circuit takes an optional provider_name and names the provider\nin its errors. For an unsupported gate it also lists the loaded providers\nthat declare every rejected gate. Only providers that are already built\nare asked, so the message imports no SDK; a provider that is not loaded\nyet is left out. Nothing is switched.\n\nRefs #49",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDqutCRC1aQ7uu5UhlAAAFaEQAKqVcbCmlFv344yy0Ku3Gzdd\naal63riy4MqVPxEdktkxvi8Vzy5TxR/Nw1Ynaq/Wz6q4zPkf3nGUixHTvTx+aTEj\nVh6MzuXWZprzgIPwTpe4/YYtLyfZINpDOgR36ldDM2ilHnNWwFAHTy3wevVmxyPy\nCNzHX2v5QMAOUd49/Dhf1zjuAHxKYFaogiowd8BMb9fGfCUHPpC9fkXptl0gqwP2\nSJlFAoN5E9koMd40Nl9I87b1Wv6XXGCU39lmNZ7xJZQm+2J+1yAWq2Y4e3fNq9gL\nWMZPx7lVJgv6Fg6y8MFK8moZZtenoutJgmN/phXjiFwDKrElOVFGytavnCqDNbdy\nxgmdtEN0g8gai43KGeXJQKHnlxH/7+cIOmm9TuusPiinvi55V7chSZ8uzlS8XRdn\nby0d+ORZgUcNR6El9YmkVkNnF8Llbm9aw+Qd0/zNULbEqAaCTJLsIHuS0JY9TtpJ\nFuOVYvlVI38pO/CJ5SP1iB11xLPaT3c7HVTofTvE7aVBQtW8PKiJXKqdKwkfheLF\niuIWufmuA1b028GwtjQPGmvXLMuxnLAq8IP1KfgpCrDu4QMOO9drk2LV1jsSWlFb\nC25YSwzE7aKW7RXhV4a8JE7EcfJZ0SPRDHOBSps2BHfqcXMuLOi/t1cRdHsftg1/\nNoWT/nXld0Gj+G4ToBJB\n=EnSt\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-12-01T11:12:46Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/eigenorbit/eigenkit/commit/d4d9dbe63ffca7a871d68474c6fa71ae93a92aa7",
+      "node_id": "C_kwDOU9149toAKGQ0ZDlkYmU2M2ZmY2E3YTg3MWQ2ODQ3NGM2ZmE3MWFlOTNhOTJhYTc",
+      "parents": [
+        {
+          "html_url": "https://github.com/eigenorbit/eigenkit/commit/0c1e70cb091c58acfa158e2d7ee2a971b10efdba",
+          "sha": "0c1e70cb091c58acfa158e2d7ee2a971b10efdba",
+          "url": "https://api.github.com/repos/eigenorbit/eigenkit/commits/0c1e70cb091c58acfa158e2d7ee2a971b10efdba"
+        }
+      ],
+      "sha": "d4d9dbe63ffca7a871d68474c6fa71ae93a92aa7",
+      "url": "https://api.github.com/repos/eigenorbit/eigenkit/commits/d4d9dbe63ffca7a871d68474c6fa71ae93a92aa7"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/70952998?v=4",
+        "events_url": "https://api.github.com/users/sarseniy/events{/privacy}",
+        "followers_url": "https://api.github.com/users/sarseniy/followers",
+        "following_url": "https://api.github.com/users/sarseniy/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sarseniy/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/sarseniy",
+        "id": 70952998,
+        "login": "sarseniy",
+        "node_id": "MDQ6VXNlcjcwOTUyOTk4",
+        "organizations_url": "https://api.github.com/users/sarseniy/orgs",
+        "received_events_url": "https://api.github.com/users/sarseniy/received_events",
+        "repos_url": "https://api.github.com/users/sarseniy/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/sarseniy/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sarseniy/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/sarseniy",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/eigenorbit/eigenkit/commits/0c1e70cb091c58acfa158e2d7ee2a971b10efdba/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-01T10:38:58Z",
+          "email": "70952998+sarseniy@users.noreply.github.com",
+          "name": "Arsenii Senokosov"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-01T10:38:58Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "ci(release): add first-time contributors and the compare link to the release notes (#82)",
+        "tree": {
+          "sha": "ccbcb1bf6037c33b994baccd32e04f2ceb2ef426",
+          "url": "https://api.github.com/repos/eigenorbit/eigenkit/git/trees/ccbcb1bf6037c33b994baccd32e04f2ceb2ef426"
+        },
+        "url": "https://api.github.com/repos/eigenorbit/eigenkit/git/commits/0c1e70cb091c58acfa158e2d7ee2a971b10efdba",
+        "verification": {
+          "payload": "tree ccbcb1bf6037c33b994baccd32e04f2ceb2ef426\nparent 44681ce2aef1b95f3e29a660d23200d55241dd6a\nauthor Arsenii Senokosov <70952998+sarseniy@users.noreply.github.com> 1796121538 +0200\ncommitter GitHub <noreply@github.com> 1796121538 +0200\n\nci(release): add first-time contributors and the compare link to the release notes (#82)",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDqPCCRC1aQ7uu5UhlAAAT0QQAF4OLoeNIAdjFVrvw54kT/Cc\nugyYMDDLK5UbzKIMyUMcrWu+P9PSiZmDxnFEHq5EJCjyl/NQ7VEI9lnb0p5Y7GKi\nPCrTrXwK+BmfpAssIY3Df7j8r8XiW0eSE5b4pXgMZEYSeguFiVHVghcHTpw8BOJO\n0b6iTRGqFtcVomOlxsVdykVVVJJbUb4Z90d/5G3sQeW0ysjOMk3fjOsSKjI1nd1r\nL8QlHoHS9CiKASgp6hoBB5tWG1cdHSgZ9EjgVfnZ0/tKllWq8gCKTayA2p8vVdYt\nsIMyn3spcSaKKb/7fl+ImlTab2qTDcePTgERGGSfppF7JfYsG6T44SHoLbNW5Qbm\no1J7pS2qaRxEmXUMdjOQUytqieU5/vC1NgKYx6OtBNJcyV75ykIYv6l04hPPKQjq\nYRsOLtFxu/VWjLoPvwmGKTnelNqE5nqHD16u8WRh6MbSAbNlK+72j027FU0Z9WIz\nBcaa/jER01hgmldugx26pDCBqND3T6HJ6WzFk/WuajFwXyKeqSsz5/hAVCtL2UJ5\ntdle+HrZr99mRnEFPQJQ5feGENl6yiB0E7EYOJKA2KFtNAQGd3cGMch8oK9o1Qgm\nA+sAZaXTnf/B5k5MSubxl+l1dEWypRDQPL6Fx/jP1u57s/F+/2SCzX4KoVOg41gv\n6K8sznLYppMube+xLvDL\n=G2MU\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-12-01T10:38:59Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/eigenorbit/eigenkit/commit/0c1e70cb091c58acfa158e2d7ee2a971b10efdba",
+      "node_id": "C_kwDOU9149toAKDBjMWU3MGNiMDkxYzU4YWNmYTE1OGUyZDdlZTJhOTcxYjEwZWZkYmE",
+      "parents": [
+        {
+          "html_url": "https://github.com/eigenorbit/eigenkit/commit/44681ce2aef1b95f3e29a660d23200d55241dd6a",
+          "sha": "44681ce2aef1b95f3e29a660d23200d55241dd6a",
+          "url": "https://api.github.com/repos/eigenorbit/eigenkit/commits/44681ce2aef1b95f3e29a660d23200d55241dd6a"
+        }
+      ],
+      "sha": "0c1e70cb091c58acfa158e2d7ee2a971b10efdba",
+      "url": "https://api.github.com/repos/eigenorbit/eigenkit/commits/0c1e70cb091c58acfa158e2d7ee2a971b10efdba"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/70952998?v=4",
+        "events_url": "https://api.github.com/users/sarseniy/events{/privacy}",
+        "followers_url": "https://api.github.com/users/sarseniy/followers",
+        "following_url": "https://api.github.com/users/sarseniy/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sarseniy/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/sarseniy",
+        "id": 70952998,
+        "login": "sarseniy",
+        "node_id": "MDQ6VXNlcjcwOTUyOTk4",
+        "organizations_url": "https://api.github.com/users/sarseniy/orgs",
+        "received_events_url": "https://api.github.com/users/sarseniy/received_events",
+        "repos_url": "https://api.github.com/users/sarseniy/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/sarseniy/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sarseniy/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/sarseniy",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/eigenorbit/eigenkit/commits/44681ce2aef1b95f3e29a660d23200d55241dd6a/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-01T10:36:18Z",
+          "email": "70952998+sarseniy@users.noreply.github.com",
+          "name": "Arsenii Senokosov"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-01T10:36:18Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "feat(reservoir): quantum reservoir computing with weak readout, device runs and channel diagnostics (#83)\n\nAdds eigenkit.reservoir (reservoir families, the measurement driver, the\nweak readout, IBM device runs, diagnostics), eigenkit.benchmark\n(time-series tasks, the readout protocol, baselines), the Channel, Reset,\nMeasure and Barrier gates with gate noise across the backends, new\ndatasets, and the user-guide and example pages.\n\nNOTICE: `QuantumReservoirRegressor` and `QuantumReservoirClassifier` have new defaults: `state_policy=\"rolling\"`, `window=None` and `input_reset=True`. For the earlier behaviour pass `state_policy=\"carry\"`, `window=1` and `input_reset=False`. A reservoir with no hidden qubit now raises in `fit` unless `input_reset=False` is passed. `score()` leaves out the first `washout` steps and raises when `washout >= n_timesteps`.\n\nCo-authored-by: Tsurkan-Olga <206537109+Tsurkan-Olga@users.noreply.github.com>\nCo-authored-by: Laia Domingo Colomer <26010548+laiadc@users.noreply.github.com>",
+        "tree": {
+          "sha": "a976d724e517f7d9da516a43908b12f92a1879bf",
+          "url": "https://api.github.com/repos/eigenorbit/eigenkit/git/trees/a976d724e517f7d9da516a43908b12f92a1879bf"
+        },
+        "url": "https://api.github.com/repos/eigenorbit/eigenkit/git/commits/44681ce2aef1b95f3e29a660d23200d55241dd6a",
+        "verification": {
+          "payload": "tree a976d724e517f7d9da516a43908b12f92a1879bf\nparent 29257650b203e264ff98f1ada068fd83b57d8371\nauthor Arsenii Senokosov <70952998+sarseniy@users.noreply.github.com> 1796121378 +0200\ncommitter GitHub <noreply@github.com> 1796121378 +0200\n\nfeat(reservoir): quantum reservoir computing with weak readout, device runs and channel diagnostics (#83)\n\nAdds eigenkit.reservoir (reservoir families, the measurement driver, the\nweak readout, IBM device runs, diagnostics), eigenkit.benchmark\n(time-series tasks, the readout protocol, baselines), the Channel, Reset,\nMeasure and Barrier gates with gate noise across the backends, new\ndatasets, and the user-guide and example pages.\n\nNOTICE: `QuantumReservoirRegressor` and `QuantumReservoirClassifier` have new defaults: `state_policy=\"rolling\"`, `window=None` and `input_reset=True`. For the earlier behaviour pass `state_policy=\"carry\"`, `window=1` and `input_reset=False`. A reservoir with no hidden qubit now raises in `fit` unless `input_reset=False` is passed. `score()` leaves out the first `washout` steps and raises when `washout >= n_timesteps`.\n\nCo-authored-by: Tsurkan-Olga <206537109+Tsurkan-Olga@users.noreply.github.com>\nCo-authored-by: Laia Domingo Colomer <26010548+laiadc@users.noreply.github.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDqMiCRC1aQ7uu5UhlAAALLcQADwWvjEqONZ08426717dcAVf\ny9kGVGQLpP2VysxjsTxskiD2obX+b09tNc4rUP4ICPi5SGBcrpcIqFjQt0oFIrdu\nlnPpZcIOZ/5LZUB0qfdpTt7KHKRKUs4gb2wKSFAdBmGKrG2nbwtbGLtrGg9OLBFw\n8ZzKtwBmpnqHUj7aHiycHitfh6NDQToe2Xwk14Sek9kL2dIbtX69LdDY/Bk6byRd\nXW44LUqwLsfT7aurTifFymrBpYy5Q7ZswybFSftMDT1K0WQkoaW+5eujv1G7pQOV\nVuKnGl13RWP1NUwwn/SuiCOnAGKmhgqVfcG8QGzb+oi0kQI1uvERpN8vLjL/uZWc\nqEk2mu5xSDH3PJY4ecUGgGvsRLgupuXH2txtBTwihW9wy7WWz271iau8hH2qc1JM\nPBqgwSa9z69K7q/ZXzQ5JrMKoGxBjm6wYHzuixKChMDSOaA+PWGcWJdsLlqTsa67\n+rwmgYOGI2wQLMYKuF5M+fNWTKBiomMZ54hVzve/V5eYWWfsH5XvKytxjccNZnIX\nHBy7pNXtjTtVe37r3I1sRQsJKNaHEUvt2lGZXasVTxeSg1z0H90j16nKzo0ISmts\nlr0Ejz563I9+6eSXnvVrC9kSsVtUj3GJEp3PLKG+/GaSTWD4lc5KqvHB55jndAid\nRN3SYUBjAjYFpMbRymoX\n=V96a\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-12-01T10:36:18Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/eigenorbit/eigenkit/commit/44681ce2aef1b95f3e29a660d23200d55241dd6a",
+      "node_id": "C_kwDOU9149toAKDQ0NjgxY2UyYWVmMWI5NWYzZTI5YTY2MGQyMzIwMGQ1NTI0MWRkNmE",
+      "parents": [
+        {
+          "html_url": "https://github.com/eigenorbit/eigenkit/commit/29257650b203e264ff98f1ada068fd83b57d8371",
+          "sha": "29257650b203e264ff98f1ada068fd83b57d8371",
+          "url": "https://api.github.com/repos/eigenorbit/eigenkit/commits/29257650b203e264ff98f1ada068fd83b57d8371"
+        }
+      ],
+      "sha": "44681ce2aef1b95f3e29a660d23200d55241dd6a",
+      "url": "https://api.github.com/repos/eigenorbit/eigenkit/commits/44681ce2aef1b95f3e29a660d23200d55241dd6a"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/70952998?v=4",
+        "events_url": "https://api.github.com/users/sarseniy/events{/privacy}",
+        "followers_url": "https://api.github.com/users/sarseniy/followers",
+        "following_url": "https://api.github.com/users/sarseniy/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sarseniy/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/sarseniy",
+        "id": 70952998,
+        "login": "sarseniy",
+        "node_id": "MDQ6VXNlcjcwOTUyOTk4",
+        "organizations_url": "https://api.github.com/users/sarseniy/orgs",
+        "received_events_url": "https://api.github.com/users/sarseniy/received_events",
+        "repos_url": "https://api.github.com/users/sarseniy/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/sarseniy/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sarseniy/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/sarseniy",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/eigenorbit/eigenkit/commits/29257650b203e264ff98f1ada068fd83b57d8371/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-25T14:34:21Z",
+          "email": "70952998+sarseniy@users.noreply.github.com",
+          "name": "Arsenii Senokosov"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-25T14:34:21Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "chore(deps): bump ruff, jax, cudaq, import-linter, setup-uv and python-coverage-comment-action (#81)",
+        "tree": {
+          "sha": "6906095ed21d21dd08d0969bc8492df66ec057de",
+          "url": "https://api.github.com/repos/eigenorbit/eigenkit/git/trees/6906095ed21d21dd08d0969bc8492df66ec057de"
+        },
+        "url": "https://api.github.com/repos/eigenorbit/eigenkit/git/commits/29257650b203e264ff98f1ada068fd83b57d8371",
+        "verification": {
+          "payload": "tree 6906095ed21d21dd08d0969bc8492df66ec057de\nparent 081204638a628ed1563ab412c2ff8b70b66531ac\nauthor Arsenii Senokosov <70952998+sarseniy@users.noreply.github.com> 1795617261 +0200\ncommitter GitHub <noreply@github.com> 1795617261 +0200\n\nchore(deps): bump ruff, jax, cudaq, import-linter, setup-uv and python-coverage-comment-action (#81)",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBvHtCRC1aQ7uu5UhlAAA2aMQAIH6QlHIYC1Ep3msAnwHVugZ\nKkL809uSwJSpUdkSGruqfPaVSMkTaJVAIymIjVBTg0rR1g1g7k+RnZNdRtcpjbhx\nMiYMuNOQ5dyKD6bqiNQwNp3lDzNCAoTJmvi7py1FBnuTP55bW82Vqfb9YrrvRfiF\nyzdBJuhCsMBIeyt8mUsHFpFOHzokkVuA9yUeAiv0HUluZhHmCI3kvh+KUHdNoeMg\n/jJHwPxCZkbUIm+T3g1NJSW4f7T2u5Cgn9WfbbIXTZARDo6PqL3cDgqGvw1W2+el\n/kY0MPbNqJ6e1xHO/cY09LLg2iYEhdTexA91FhzuLUe7XTmoWxHrPxUe9yC00Jep\nOxVgmSCdihXWJU2czwVv1Phx0FPuO5sO+zYAV7c2SRWHtkfqugMd0DOzgH4H7WWy\nA3JrpTXuy+/UP9dzAxyAG0o3iI7W24ejMznBQ2TBzNz03tvEVzpUHK8wGjbD1oFC\nWfWPLcid/2wD/1zu51CMowPK/+kPFfM3TlLLXIqw9G/vB3P/R/wX8m0xXySskz/z\nL+DTZHilEIyUOP4Lq309A1TMOeSjxt9ARc1c3rrL8+iAwjWzCxEDh6o8pQF0+fYB\nCdR8rw4+5mnlktn0g3xxpIPJ54Po4to5qObhjzs01uC7wKGF2Zxd9fVGPef2Zcsw\nkDypZE8FLZhhResap+9H\n=9W9Q\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-25T14:34:22Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/eigenorbit/eigenkit/commit/29257650b203e264ff98f1ada068fd83b57d8371",
+      "node_id": "C_kwDOU9149toAKDI5MjU3NjUwYjIwM2UyNjRmZjk4ZjFhZGEwNjhmZDgzYjU3ZDgzNzE",
+      "parents": [
+        {
+          "html_url": "https://github.com/eigenorbit/eigenkit/commit/081204638a628ed1563ab412c2ff8b70b66531ac",
+          "sha": "081204638a628ed1563ab412c2ff8b70b66531ac",
+          "url": "https://api.github.com/repos/eigenorbit/eigenkit/commits/081204638a628ed1563ab412c2ff8b70b66531ac"
+        }
+      ],
+      "sha": "29257650b203e264ff98f1ada068fd83b57d8371",
+      "url": "https://api.github.com/repos/eigenorbit/eigenkit/commits/29257650b203e264ff98f1ada068fd83b57d8371"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

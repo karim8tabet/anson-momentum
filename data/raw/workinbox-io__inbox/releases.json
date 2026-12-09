@@ -1,0 +1,48 @@
+{
+  "body": [
+    {
+      "assets": [],
+      "assets_url": "https://api.github.com/repos/workinbox-io/inbox/releases/462283044/assets",
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/34458752?v=4",
+        "events_url": "https://api.github.com/users/jakub-kalamarz/events{/privacy}",
+        "followers_url": "https://api.github.com/users/jakub-kalamarz/followers",
+        "following_url": "https://api.github.com/users/jakub-kalamarz/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jakub-kalamarz/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/jakub-kalamarz",
+        "id": 34458752,
+        "login": "jakub-kalamarz",
+        "node_id": "MDQ6VXNlcjM0NDU4NzUy",
+        "organizations_url": "https://api.github.com/users/jakub-kalamarz/orgs",
+        "received_events_url": "https://api.github.com/users/jakub-kalamarz/received_events",
+        "repos_url": "https://api.github.com/users/jakub-kalamarz/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/jakub-kalamarz/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jakub-kalamarz/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/jakub-kalamarz",
+        "user_view_type": "public"
+      },
+      "body": "The first public Work Inbox release includes:\n\n- **CRM** with a deal pipeline, clients, companies, tasks, and reporting.\n- **Knowledge base** with searchable articles and semantic search.\n- **Calendar** updates to the time grid, month view, and event editor.\n- **Command palette** updates for finding and running workspace actions.\n- **Chat notifications** for direct messages, mentions, and thread replies, grouped in the notification center.\n\n## Self-hosted upgrades\n\n1. Download the [tagged source](https://github.com/workinbox-io/inbox/archive/refs/tags/v0.0.1.tar.gz) and carry over your Cloudflare configuration.\n2. Create a Vectorize index in the same Cloudflare account if you do not already have one. Use 1024 dimensions and cosine similarity.\n\n   ```sh\n   pnpm exec wrangler vectorize create inbox-knowledge --dimensions=1024 --metric=cosine\n   ```\n\n   In `wrangler.jsonc`, bind the index to `KNOWLEDGE_INDEX`. If you use a different index name, set `index_name` to match it.\n\n   ```json\n   \"vectorize\": [{ \"binding\": \"KNOWLEDGE_INDEX\", \"index_name\": \"inbox-knowledge\" }]\n   ```\n\n3. Run `pnpm run deploy` against your self-hosted configuration. It applies pending D1 migrations to the database bound as `DB` before deploying the Worker. Migrations `0050–0054` add the knowledge-base schema, CRM records and client activity, and support for chat system messages.\n\nSee the [self-hosting guide in the tagged source](https://github.com/workinbox-io/inbox/blob/v0.0.1/src/content/docs/self-host.md) for setup and deployment.\n",
+      "created_at": "2026-11-29T10:56:08Z",
+      "draft": false,
+      "html_url": "https://github.com/workinbox-io/inbox/releases/tag/v0.0.1",
+      "id": 462283044,
+      "immutable": false,
+      "name": "Work Inbox v0.0.1",
+      "node_id": "RE_kwDOVnbuvc4bjeEk",
+      "prerelease": false,
+      "published_at": "2026-11-29T11:02:32Z",
+      "tag_name": "v0.0.1",
+      "tarball_url": "https://api.github.com/repos/workinbox-io/inbox/tarball/v0.0.1",
+      "target_commitish": "27e3de7ebc6713688b49a3fb1f4c5f978661b515",
+      "updated_at": "2026-11-29T11:02:32Z",
+      "upload_url": "https://uploads.github.com/repos/workinbox-io/inbox/releases/462283044/assets{?name,label}",
+      "url": "https://api.github.com/repos/workinbox-io/inbox/releases/462283044",
+      "zipball_url": "https://api.github.com/repos/workinbox-io/inbox/zipball/v0.0.1"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

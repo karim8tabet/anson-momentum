@@ -1,0 +1,656 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/1806772?v=4",
+        "events_url": "https://api.github.com/users/dh1011/events{/privacy}",
+        "followers_url": "https://api.github.com/users/dh1011/followers",
+        "following_url": "https://api.github.com/users/dh1011/following{/other_user}",
+        "gists_url": "https://api.github.com/users/dh1011/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/dh1011",
+        "id": 1806772,
+        "login": "dh1011",
+        "node_id": "MDQ6VXNlcjE4MDY3NzI=",
+        "organizations_url": "https://api.github.com/users/dh1011/orgs",
+        "received_events_url": "https://api.github.com/users/dh1011/received_events",
+        "repos_url": "https://api.github.com/users/dh1011/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/dh1011/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/dh1011/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/dh1011",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/dh1011/clam/commits/d19b91eee2654636eac407281c96799f0502263e/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T05:03:50Z",
+          "email": "1806772+dh1011@users.noreply.github.com",
+          "name": "Duy Hua"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T05:03:50Z",
+          "email": "1806772+dh1011@users.noreply.github.com",
+          "name": "Duy Hua"
+        },
+        "message": "README: centered header with links, and a short list of what clam does",
+        "tree": {
+          "sha": "6e9b9adb204ad3835ebb750731b0799abbdedad8",
+          "url": "https://api.github.com/repos/dh1011/clam/git/trees/6e9b9adb204ad3835ebb750731b0799abbdedad8"
+        },
+        "url": "https://api.github.com/repos/dh1011/clam/git/commits/d19b91eee2654636eac407281c96799f0502263e",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/1806772?v=4",
+        "events_url": "https://api.github.com/users/dh1011/events{/privacy}",
+        "followers_url": "https://api.github.com/users/dh1011/followers",
+        "following_url": "https://api.github.com/users/dh1011/following{/other_user}",
+        "gists_url": "https://api.github.com/users/dh1011/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/dh1011",
+        "id": 1806772,
+        "login": "dh1011",
+        "node_id": "MDQ6VXNlcjE4MDY3NzI=",
+        "organizations_url": "https://api.github.com/users/dh1011/orgs",
+        "received_events_url": "https://api.github.com/users/dh1011/received_events",
+        "repos_url": "https://api.github.com/users/dh1011/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/dh1011/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/dh1011/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/dh1011",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/dh1011/clam/commit/d19b91eee2654636eac407281c96799f0502263e",
+      "node_id": "C_kwDOV9Y4E9oAKGQxOWI5MWVlZTI2NTQ2MzZlYWM0MDcyODFjOTY3OTlmMDUwMjI2M2U",
+      "parents": [
+        {
+          "html_url": "https://github.com/dh1011/clam/commit/108ef219de1d32bf7e03ea7fde0bd1de4d265355",
+          "sha": "108ef219de1d32bf7e03ea7fde0bd1de4d265355",
+          "url": "https://api.github.com/repos/dh1011/clam/commits/108ef219de1d32bf7e03ea7fde0bd1de4d265355"
+        }
+      ],
+      "sha": "d19b91eee2654636eac407281c96799f0502263e",
+      "url": "https://api.github.com/repos/dh1011/clam/commits/d19b91eee2654636eac407281c96799f0502263e"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/1806772?v=4",
+        "events_url": "https://api.github.com/users/dh1011/events{/privacy}",
+        "followers_url": "https://api.github.com/users/dh1011/followers",
+        "following_url": "https://api.github.com/users/dh1011/following{/other_user}",
+        "gists_url": "https://api.github.com/users/dh1011/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/dh1011",
+        "id": 1806772,
+        "login": "dh1011",
+        "node_id": "MDQ6VXNlcjE4MDY3NzI=",
+        "organizations_url": "https://api.github.com/users/dh1011/orgs",
+        "received_events_url": "https://api.github.com/users/dh1011/received_events",
+        "repos_url": "https://api.github.com/users/dh1011/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/dh1011/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/dh1011/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/dh1011",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/dh1011/clam/commits/108ef219de1d32bf7e03ea7fde0bd1de4d265355/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T05:01:57Z",
+          "email": "1806772+dh1011@users.noreply.github.com",
+          "name": "Duy Hua"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T05:01:57Z",
+          "email": "1806772+dh1011@users.noreply.github.com",
+          "name": "Duy Hua"
+        },
+        "message": "Site: logo header, GitHub icon, flowchart for how it works\n\nReplaces the man-page running header with the logo and name, swaps the\nSEE ALSO links for a GitHub icon (llms.txt stays linked from the head),\nand draws the request flow as an SVG chart instead of ASCII.",
+        "tree": {
+          "sha": "58b8cd5b5af055f46bcc007e93644c5d2949212b",
+          "url": "https://api.github.com/repos/dh1011/clam/git/trees/58b8cd5b5af055f46bcc007e93644c5d2949212b"
+        },
+        "url": "https://api.github.com/repos/dh1011/clam/git/commits/108ef219de1d32bf7e03ea7fde0bd1de4d265355",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/1806772?v=4",
+        "events_url": "https://api.github.com/users/dh1011/events{/privacy}",
+        "followers_url": "https://api.github.com/users/dh1011/followers",
+        "following_url": "https://api.github.com/users/dh1011/following{/other_user}",
+        "gists_url": "https://api.github.com/users/dh1011/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/dh1011",
+        "id": 1806772,
+        "login": "dh1011",
+        "node_id": "MDQ6VXNlcjE4MDY3NzI=",
+        "organizations_url": "https://api.github.com/users/dh1011/orgs",
+        "received_events_url": "https://api.github.com/users/dh1011/received_events",
+        "repos_url": "https://api.github.com/users/dh1011/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/dh1011/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/dh1011/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/dh1011",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/dh1011/clam/commit/108ef219de1d32bf7e03ea7fde0bd1de4d265355",
+      "node_id": "C_kwDOV9Y4E9oAKDEwOGVmMjE5ZGUxZDMyYmY3ZTAzZWE3ZmRlMGJkMWRlNGQyNjUzNTU",
+      "parents": [
+        {
+          "html_url": "https://github.com/dh1011/clam/commit/ef23a69fdacd5c083d19e8a34da260ec5a87ddbb",
+          "sha": "ef23a69fdacd5c083d19e8a34da260ec5a87ddbb",
+          "url": "https://api.github.com/repos/dh1011/clam/commits/ef23a69fdacd5c083d19e8a34da260ec5a87ddbb"
+        }
+      ],
+      "sha": "108ef219de1d32bf7e03ea7fde0bd1de4d265355",
+      "url": "https://api.github.com/repos/dh1011/clam/commits/108ef219de1d32bf7e03ea7fde0bd1de4d265355"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/1806772?v=4",
+        "events_url": "https://api.github.com/users/dh1011/events{/privacy}",
+        "followers_url": "https://api.github.com/users/dh1011/followers",
+        "following_url": "https://api.github.com/users/dh1011/following{/other_user}",
+        "gists_url": "https://api.github.com/users/dh1011/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/dh1011",
+        "id": 1806772,
+        "login": "dh1011",
+        "node_id": "MDQ6VXNlcjE4MDY3NzI=",
+        "organizations_url": "https://api.github.com/users/dh1011/orgs",
+        "received_events_url": "https://api.github.com/users/dh1011/received_events",
+        "repos_url": "https://api.github.com/users/dh1011/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/dh1011/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/dh1011/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/dh1011",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/dh1011/clam/commits/ef23a69fdacd5c083d19e8a34da260ec5a87ddbb/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T04:55:02Z",
+          "email": "1806772+dh1011@users.noreply.github.com",
+          "name": "Duy Hua"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T04:55:02Z",
+          "email": "1806772+dh1011@users.noreply.github.com",
+          "name": "Duy Hua"
+        },
+        "message": "Link the source repo from the site",
+        "tree": {
+          "sha": "807a4ec890ac8127f42f01f14154ef56142f4784",
+          "url": "https://api.github.com/repos/dh1011/clam/git/trees/807a4ec890ac8127f42f01f14154ef56142f4784"
+        },
+        "url": "https://api.github.com/repos/dh1011/clam/git/commits/ef23a69fdacd5c083d19e8a34da260ec5a87ddbb",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/1806772?v=4",
+        "events_url": "https://api.github.com/users/dh1011/events{/privacy}",
+        "followers_url": "https://api.github.com/users/dh1011/followers",
+        "following_url": "https://api.github.com/users/dh1011/following{/other_user}",
+        "gists_url": "https://api.github.com/users/dh1011/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/dh1011",
+        "id": 1806772,
+        "login": "dh1011",
+        "node_id": "MDQ6VXNlcjE4MDY3NzI=",
+        "organizations_url": "https://api.github.com/users/dh1011/orgs",
+        "received_events_url": "https://api.github.com/users/dh1011/received_events",
+        "repos_url": "https://api.github.com/users/dh1011/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/dh1011/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/dh1011/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/dh1011",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/dh1011/clam/commit/ef23a69fdacd5c083d19e8a34da260ec5a87ddbb",
+      "node_id": "C_kwDOV9Y4E9oAKGVmMjNhNjlmZGFjZDVjMDgzZDE5ZThhMzRkYTI2MGVjNWE4N2RkYmI",
+      "parents": [
+        {
+          "html_url": "https://github.com/dh1011/clam/commit/a29915f8c1850b7f62c18f790a389cce08ad0a5f",
+          "sha": "a29915f8c1850b7f62c18f790a389cce08ad0a5f",
+          "url": "https://api.github.com/repos/dh1011/clam/commits/a29915f8c1850b7f62c18f790a389cce08ad0a5f"
+        }
+      ],
+      "sha": "ef23a69fdacd5c083d19e8a34da260ec5a87ddbb",
+      "url": "https://api.github.com/repos/dh1011/clam/commits/ef23a69fdacd5c083d19e8a34da260ec5a87ddbb"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/1806772?v=4",
+        "events_url": "https://api.github.com/users/dh1011/events{/privacy}",
+        "followers_url": "https://api.github.com/users/dh1011/followers",
+        "following_url": "https://api.github.com/users/dh1011/following{/other_user}",
+        "gists_url": "https://api.github.com/users/dh1011/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/dh1011",
+        "id": 1806772,
+        "login": "dh1011",
+        "node_id": "MDQ6VXNlcjE4MDY3NzI=",
+        "organizations_url": "https://api.github.com/users/dh1011/orgs",
+        "received_events_url": "https://api.github.com/users/dh1011/received_events",
+        "repos_url": "https://api.github.com/users/dh1011/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/dh1011/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/dh1011/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/dh1011",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/dh1011/clam/commits/a29915f8c1850b7f62c18f790a389cce08ad0a5f/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T04:51:02Z",
+          "email": "1806772+dh1011@users.noreply.github.com",
+          "name": "Duy Hua"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T04:51:02Z",
+          "email": "1806772+dh1011@users.noreply.github.com",
+          "name": "Duy Hua"
+        },
+        "message": "Headline: call an AI agent right from your shell",
+        "tree": {
+          "sha": "1c783bb7721f24a2c85a157e4ced26fd2b5c133f",
+          "url": "https://api.github.com/repos/dh1011/clam/git/trees/1c783bb7721f24a2c85a157e4ced26fd2b5c133f"
+        },
+        "url": "https://api.github.com/repos/dh1011/clam/git/commits/a29915f8c1850b7f62c18f790a389cce08ad0a5f",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/1806772?v=4",
+        "events_url": "https://api.github.com/users/dh1011/events{/privacy}",
+        "followers_url": "https://api.github.com/users/dh1011/followers",
+        "following_url": "https://api.github.com/users/dh1011/following{/other_user}",
+        "gists_url": "https://api.github.com/users/dh1011/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/dh1011",
+        "id": 1806772,
+        "login": "dh1011",
+        "node_id": "MDQ6VXNlcjE4MDY3NzI=",
+        "organizations_url": "https://api.github.com/users/dh1011/orgs",
+        "received_events_url": "https://api.github.com/users/dh1011/received_events",
+        "repos_url": "https://api.github.com/users/dh1011/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/dh1011/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/dh1011/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/dh1011",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/dh1011/clam/commit/a29915f8c1850b7f62c18f790a389cce08ad0a5f",
+      "node_id": "C_kwDOV9Y4E9oAKGEyOTkxNWY4YzE4NTBiN2Y2MmMxOGY3OTBhMzg5Y2NlMDhhZDBhNWY",
+      "parents": [
+        {
+          "html_url": "https://github.com/dh1011/clam/commit/6b89153e9e3e0e572d4a558a6b60a9e64b8e255b",
+          "sha": "6b89153e9e3e0e572d4a558a6b60a9e64b8e255b",
+          "url": "https://api.github.com/repos/dh1011/clam/commits/6b89153e9e3e0e572d4a558a6b60a9e64b8e255b"
+        }
+      ],
+      "sha": "a29915f8c1850b7f62c18f790a389cce08ad0a5f",
+      "url": "https://api.github.com/repos/dh1011/clam/commits/a29915f8c1850b7f62c18f790a389cce08ad0a5f"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/1806772?v=4",
+        "events_url": "https://api.github.com/users/dh1011/events{/privacy}",
+        "followers_url": "https://api.github.com/users/dh1011/followers",
+        "following_url": "https://api.github.com/users/dh1011/following{/other_user}",
+        "gists_url": "https://api.github.com/users/dh1011/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/dh1011",
+        "id": 1806772,
+        "login": "dh1011",
+        "node_id": "MDQ6VXNlcjE4MDY3NzI=",
+        "organizations_url": "https://api.github.com/users/dh1011/orgs",
+        "received_events_url": "https://api.github.com/users/dh1011/received_events",
+        "repos_url": "https://api.github.com/users/dh1011/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/dh1011/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/dh1011/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/dh1011",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/dh1011/clam/commits/6b89153e9e3e0e572d4a558a6b60a9e64b8e255b/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T04:46:10Z",
+          "email": "1806772+dh1011@users.noreply.github.com",
+          "name": "Duy Hua"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T04:46:10Z",
+          "email": "1806772+dh1011@users.noreply.github.com",
+          "name": "Duy Hua"
+        },
+        "message": "Pitch clam as calling an agent from the shell\n\nThe site, README, llms.txt and share card now lead with what clam is\nfor: calling an LLM or coding agent from the prompt without getting in\nthe way of regular commands.",
+        "tree": {
+          "sha": "1c06819180e2bc77c1f16ef96f80fd2c2e6c1965",
+          "url": "https://api.github.com/repos/dh1011/clam/git/trees/1c06819180e2bc77c1f16ef96f80fd2c2e6c1965"
+        },
+        "url": "https://api.github.com/repos/dh1011/clam/git/commits/6b89153e9e3e0e572d4a558a6b60a9e64b8e255b",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/1806772?v=4",
+        "events_url": "https://api.github.com/users/dh1011/events{/privacy}",
+        "followers_url": "https://api.github.com/users/dh1011/followers",
+        "following_url": "https://api.github.com/users/dh1011/following{/other_user}",
+        "gists_url": "https://api.github.com/users/dh1011/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/dh1011",
+        "id": 1806772,
+        "login": "dh1011",
+        "node_id": "MDQ6VXNlcjE4MDY3NzI=",
+        "organizations_url": "https://api.github.com/users/dh1011/orgs",
+        "received_events_url": "https://api.github.com/users/dh1011/received_events",
+        "repos_url": "https://api.github.com/users/dh1011/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/dh1011/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/dh1011/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/dh1011",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/dh1011/clam/commit/6b89153e9e3e0e572d4a558a6b60a9e64b8e255b",
+      "node_id": "C_kwDOV9Y4E9oAKDZiODkxNTNlOWUzZTBlNTcyZDRhNTU4YTZiNjBhOWU2NGI4ZTI1NWI",
+      "parents": [
+        {
+          "html_url": "https://github.com/dh1011/clam/commit/e2f8d09f52d986e408463e2521ca6ad233c60601",
+          "sha": "e2f8d09f52d986e408463e2521ca6ad233c60601",
+          "url": "https://api.github.com/repos/dh1011/clam/commits/e2f8d09f52d986e408463e2521ca6ad233c60601"
+        }
+      ],
+      "sha": "6b89153e9e3e0e572d4a558a6b60a9e64b8e255b",
+      "url": "https://api.github.com/repos/dh1011/clam/commits/6b89153e9e3e0e572d4a558a6b60a9e64b8e255b"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/1806772?v=4",
+        "events_url": "https://api.github.com/users/dh1011/events{/privacy}",
+        "followers_url": "https://api.github.com/users/dh1011/followers",
+        "following_url": "https://api.github.com/users/dh1011/following{/other_user}",
+        "gists_url": "https://api.github.com/users/dh1011/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/dh1011",
+        "id": 1806772,
+        "login": "dh1011",
+        "node_id": "MDQ6VXNlcjE4MDY3NzI=",
+        "organizations_url": "https://api.github.com/users/dh1011/orgs",
+        "received_events_url": "https://api.github.com/users/dh1011/received_events",
+        "repos_url": "https://api.github.com/users/dh1011/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/dh1011/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/dh1011/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/dh1011",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/dh1011/clam/commits/e2f8d09f52d986e408463e2521ca6ad233c60601/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T04:36:52Z",
+          "email": "1806772+dh1011@users.noreply.github.com",
+          "name": "Duy Hua"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T04:36:52Z",
+          "email": "1806772+dh1011@users.noreply.github.com",
+          "name": "Duy Hua"
+        },
+        "message": "Move the website to duy.run/clam on Vercel\n\nThe site is deployed with make deploy-site to the Vercel project clam,\nserved under /clam, and duy.run proxies /clam to it.",
+        "tree": {
+          "sha": "d840973e31bd511f08361f3b4783734fdce9b3dd",
+          "url": "https://api.github.com/repos/dh1011/clam/git/trees/d840973e31bd511f08361f3b4783734fdce9b3dd"
+        },
+        "url": "https://api.github.com/repos/dh1011/clam/git/commits/e2f8d09f52d986e408463e2521ca6ad233c60601",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/1806772?v=4",
+        "events_url": "https://api.github.com/users/dh1011/events{/privacy}",
+        "followers_url": "https://api.github.com/users/dh1011/followers",
+        "following_url": "https://api.github.com/users/dh1011/following{/other_user}",
+        "gists_url": "https://api.github.com/users/dh1011/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/dh1011",
+        "id": 1806772,
+        "login": "dh1011",
+        "node_id": "MDQ6VXNlcjE4MDY3NzI=",
+        "organizations_url": "https://api.github.com/users/dh1011/orgs",
+        "received_events_url": "https://api.github.com/users/dh1011/received_events",
+        "repos_url": "https://api.github.com/users/dh1011/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/dh1011/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/dh1011/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/dh1011",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/dh1011/clam/commit/e2f8d09f52d986e408463e2521ca6ad233c60601",
+      "node_id": "C_kwDOV9Y4E9oAKGUyZjhkMDlmNTJkOTg2ZTQwODQ2M2UyNTIxY2E2YWQyMzNjNjA2MDE",
+      "parents": [
+        {
+          "html_url": "https://github.com/dh1011/clam/commit/4301b9cfccf941efcc6b7d37ef4dd70c10b836b7",
+          "sha": "4301b9cfccf941efcc6b7d37ef4dd70c10b836b7",
+          "url": "https://api.github.com/repos/dh1011/clam/commits/4301b9cfccf941efcc6b7d37ef4dd70c10b836b7"
+        }
+      ],
+      "sha": "e2f8d09f52d986e408463e2521ca6ad233c60601",
+      "url": "https://api.github.com/repos/dh1011/clam/commits/e2f8d09f52d986e408463e2521ca6ad233c60601"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/1806772?v=4",
+        "events_url": "https://api.github.com/users/dh1011/events{/privacy}",
+        "followers_url": "https://api.github.com/users/dh1011/followers",
+        "following_url": "https://api.github.com/users/dh1011/following{/other_user}",
+        "gists_url": "https://api.github.com/users/dh1011/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/dh1011",
+        "id": 1806772,
+        "login": "dh1011",
+        "node_id": "MDQ6VXNlcjE4MDY3NzI=",
+        "organizations_url": "https://api.github.com/users/dh1011/orgs",
+        "received_events_url": "https://api.github.com/users/dh1011/received_events",
+        "repos_url": "https://api.github.com/users/dh1011/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/dh1011/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/dh1011/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/dh1011",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/dh1011/clam/commits/4301b9cfccf941efcc6b7d37ef4dd70c10b836b7/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T01:23:19Z",
+          "email": "1806772+dh1011@users.noreply.github.com",
+          "name": "dh1011"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T01:23:19Z",
+          "email": "1806772+dh1011@users.noreply.github.com",
+          "name": "dh1011"
+        },
+        "message": "Improve discoverability: site metadata, share card, llms.txt links",
+        "tree": {
+          "sha": "3409b52ea9895a8b3031329658b78205eb0b1a12",
+          "url": "https://api.github.com/repos/dh1011/clam/git/trees/3409b52ea9895a8b3031329658b78205eb0b1a12"
+        },
+        "url": "https://api.github.com/repos/dh1011/clam/git/commits/4301b9cfccf941efcc6b7d37ef4dd70c10b836b7",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/1806772?v=4",
+        "events_url": "https://api.github.com/users/dh1011/events{/privacy}",
+        "followers_url": "https://api.github.com/users/dh1011/followers",
+        "following_url": "https://api.github.com/users/dh1011/following{/other_user}",
+        "gists_url": "https://api.github.com/users/dh1011/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/dh1011",
+        "id": 1806772,
+        "login": "dh1011",
+        "node_id": "MDQ6VXNlcjE4MDY3NzI=",
+        "organizations_url": "https://api.github.com/users/dh1011/orgs",
+        "received_events_url": "https://api.github.com/users/dh1011/received_events",
+        "repos_url": "https://api.github.com/users/dh1011/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/dh1011/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/dh1011/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/dh1011",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/dh1011/clam/commit/4301b9cfccf941efcc6b7d37ef4dd70c10b836b7",
+      "node_id": "C_kwDOV9Y4E9oAKDQzMDFiOWNmY2NmOTQxZWZjYzZiN2QzN2VmNGRkNzBjMTBiODM2Yjc",
+      "parents": [
+        {
+          "html_url": "https://github.com/dh1011/clam/commit/d5b827fd150ef90de0152a7e11df45f234f2961f",
+          "sha": "d5b827fd150ef90de0152a7e11df45f234f2961f",
+          "url": "https://api.github.com/repos/dh1011/clam/commits/d5b827fd150ef90de0152a7e11df45f234f2961f"
+        }
+      ],
+      "sha": "4301b9cfccf941efcc6b7d37ef4dd70c10b836b7",
+      "url": "https://api.github.com/repos/dh1011/clam/commits/4301b9cfccf941efcc6b7d37ef4dd70c10b836b7"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/1806772?v=4",
+        "events_url": "https://api.github.com/users/dh1011/events{/privacy}",
+        "followers_url": "https://api.github.com/users/dh1011/followers",
+        "following_url": "https://api.github.com/users/dh1011/following{/other_user}",
+        "gists_url": "https://api.github.com/users/dh1011/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/dh1011",
+        "id": 1806772,
+        "login": "dh1011",
+        "node_id": "MDQ6VXNlcjE4MDY3NzI=",
+        "organizations_url": "https://api.github.com/users/dh1011/orgs",
+        "received_events_url": "https://api.github.com/users/dh1011/received_events",
+        "repos_url": "https://api.github.com/users/dh1011/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/dh1011/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/dh1011/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/dh1011",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/dh1011/clam/commits/d5b827fd150ef90de0152a7e11df45f234f2961f/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T19:53:38Z",
+          "email": "1806772+dh1011@users.noreply.github.com",
+          "name": "dh1011"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T19:53:38Z",
+          "email": "1806772+dh1011@users.noreply.github.com",
+          "name": "dh1011"
+        },
+        "message": "clam: a natural-language assistant for your shell",
+        "tree": {
+          "sha": "f60a9a0f572647a564f58e41d4099627d1fbc7ed",
+          "url": "https://api.github.com/repos/dh1011/clam/git/trees/f60a9a0f572647a564f58e41d4099627d1fbc7ed"
+        },
+        "url": "https://api.github.com/repos/dh1011/clam/git/commits/d5b827fd150ef90de0152a7e11df45f234f2961f",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/1806772?v=4",
+        "events_url": "https://api.github.com/users/dh1011/events{/privacy}",
+        "followers_url": "https://api.github.com/users/dh1011/followers",
+        "following_url": "https://api.github.com/users/dh1011/following{/other_user}",
+        "gists_url": "https://api.github.com/users/dh1011/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/dh1011",
+        "id": 1806772,
+        "login": "dh1011",
+        "node_id": "MDQ6VXNlcjE4MDY3NzI=",
+        "organizations_url": "https://api.github.com/users/dh1011/orgs",
+        "received_events_url": "https://api.github.com/users/dh1011/received_events",
+        "repos_url": "https://api.github.com/users/dh1011/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/dh1011/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/dh1011/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/dh1011",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/dh1011/clam/commit/d5b827fd150ef90de0152a7e11df45f234f2961f",
+      "node_id": "C_kwDOV9Y4E9oAKGQ1YjgyN2ZkMTUwZWY5MGRlMDE1MmE3ZTExZGY0NWYyMzRmMjk2MWY",
+      "parents": [],
+      "sha": "d5b827fd150ef90de0152a7e11df45f234f2961f",
+      "url": "https://api.github.com/repos/dh1011/clam/commits/d5b827fd150ef90de0152a7e11df45f234f2961f"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

@@ -1,0 +1,132 @@
+{
+  "body": [
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/pyrex41/fenrir/commits/a89bf40a79f018c896ff7e6cdb2932aecb23490f/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-25T17:44:14Z",
+          "email": "reuben.brooks@facilitygrid.com",
+          "name": "pyrex41"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-25T17:44:14Z",
+          "email": "reuben.brooks@facilitygrid.com",
+          "name": "pyrex41"
+        },
+        "message": "Show the pipeline at the top of the README.\n\nA reader can see the path from a .fen file to the comparison without opening the longer walkthrough.\n\nCo-authored-by: Cursor <cursoragent@cursor.com>",
+        "tree": {
+          "sha": "7be99552bbe573cebb1139bc364268e51f3b9cf6",
+          "url": "https://api.github.com/repos/pyrex41/fenrir/git/trees/7be99552bbe573cebb1139bc364268e51f3b9cf6"
+        },
+        "url": "https://api.github.com/repos/pyrex41/fenrir/git/commits/a89bf40a79f018c896ff7e6cdb2932aecb23490f",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/pyrex41/fenrir/commit/a89bf40a79f018c896ff7e6cdb2932aecb23490f",
+      "node_id": "C_kwDOU6ZwYtoAKGE4OWJmNDBhNzlmMDE4Yzg5NmZmN2U2Y2RiMjkzMmFlY2IyMzQ5MGY",
+      "parents": [
+        {
+          "html_url": "https://github.com/pyrex41/fenrir/commit/a7671d5de654c543678b96e81ee7f409ef2ecf38",
+          "sha": "a7671d5de654c543678b96e81ee7f409ef2ecf38",
+          "url": "https://api.github.com/repos/pyrex41/fenrir/commits/a7671d5de654c543678b96e81ee7f409ef2ecf38"
+        }
+      ],
+      "sha": "a89bf40a79f018c896ff7e6cdb2932aecb23490f",
+      "url": "https://api.github.com/repos/pyrex41/fenrir/commits/a89bf40a79f018c896ff7e6cdb2932aecb23490f"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/pyrex41/fenrir/commits/a7671d5de654c543678b96e81ee7f409ef2ecf38/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-25T17:42:14Z",
+          "email": "reuben.brooks@facilitygrid.com",
+          "name": "pyrex41"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-25T17:42:14Z",
+          "email": "reuben.brooks@facilitygrid.com",
+          "name": "pyrex41"
+        },
+        "message": "Add a map for walking the repository.\n\nThe directories are stages of one pipeline, and the durable-job host is a different program from the remote supervisor.\n\nCo-authored-by: Cursor <cursoragent@cursor.com>",
+        "tree": {
+          "sha": "1efc5ad76cb8e050c08b115e16d4a7c5044160d8",
+          "url": "https://api.github.com/repos/pyrex41/fenrir/git/trees/1efc5ad76cb8e050c08b115e16d4a7c5044160d8"
+        },
+        "url": "https://api.github.com/repos/pyrex41/fenrir/git/commits/a7671d5de654c543678b96e81ee7f409ef2ecf38",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/pyrex41/fenrir/commit/a7671d5de654c543678b96e81ee7f409ef2ecf38",
+      "node_id": "C_kwDOU6ZwYtoAKGE3NjcxZDVkZTY1NGM1NDM2NzhiOTZlODFlZTdmNDA5ZWYyZWNmMzg",
+      "parents": [
+        {
+          "html_url": "https://github.com/pyrex41/fenrir/commit/8f8991dd046cfbdca337c9172f00e060063604fb",
+          "sha": "8f8991dd046cfbdca337c9172f00e060063604fb",
+          "url": "https://api.github.com/repos/pyrex41/fenrir/commits/8f8991dd046cfbdca337c9172f00e060063604fb"
+        }
+      ],
+      "sha": "a7671d5de654c543678b96e81ee7f409ef2ecf38",
+      "url": "https://api.github.com/repos/pyrex41/fenrir/commits/a7671d5de654c543678b96e81ee7f409ef2ecf38"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/pyrex41/fenrir/commits/8f8991dd046cfbdca337c9172f00e060063604fb/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-25T17:42:14Z",
+          "email": "reuben.brooks@facilitygrid.com",
+          "name": "pyrex41"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-25T17:42:14Z",
+          "email": "reuben.brooks@facilitygrid.com",
+          "name": "pyrex41"
+        },
+        "message": "Move the Shen harness onto Shen/JIT 0.12.\n\nThe 0.12 process and result constructors replace the 0.7 list shapes, and macOS now builds the same pinned sources as Linux instead of a prebuilt 0.7 tarball.\n\nCo-authored-by: Cursor <cursoragent@cursor.com>",
+        "tree": {
+          "sha": "d552b344697ba6df58b85cbb7a9ea0e458cbd9c0",
+          "url": "https://api.github.com/repos/pyrex41/fenrir/git/trees/d552b344697ba6df58b85cbb7a9ea0e458cbd9c0"
+        },
+        "url": "https://api.github.com/repos/pyrex41/fenrir/git/commits/8f8991dd046cfbdca337c9172f00e060063604fb",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/pyrex41/fenrir/commit/8f8991dd046cfbdca337c9172f00e060063604fb",
+      "node_id": "C_kwDOU6ZwYtoAKDhmODk5MWRkMDQ2Y2ZiZGNhMzM3YzkxNzJmMDBlMDYwMDYzNjA0ZmI",
+      "parents": [
+        {
+          "html_url": "https://github.com/pyrex41/fenrir/commit/da55d436f40bc15aedd16eed2305f4694d2bc6e7",
+          "sha": "da55d436f40bc15aedd16eed2305f4694d2bc6e7",
+          "url": "https://api.github.com/repos/pyrex41/fenrir/commits/da55d436f40bc15aedd16eed2305f4694d2bc6e7"
+        }
+      ],
+      "sha": "8f8991dd046cfbdca337c9172f00e060063604fb",
+      "url": "https://api.github.com/repos/pyrex41/fenrir/commits/8f8991dd046cfbdca337c9172f00e060063604fb"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

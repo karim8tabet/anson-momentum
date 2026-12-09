@@ -1,0 +1,48 @@
+{
+  "body": [
+    {
+      "assets": [],
+      "assets_url": "https://api.github.com/repos/AdityaJandu/rpc-dart/releases/468952474/assets",
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/169387974?v=4",
+        "events_url": "https://api.github.com/users/AdityaJandu/events{/privacy}",
+        "followers_url": "https://api.github.com/users/AdityaJandu/followers",
+        "following_url": "https://api.github.com/users/AdityaJandu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AdityaJandu/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/AdityaJandu",
+        "id": 169387974,
+        "login": "AdityaJandu",
+        "node_id": "U_kgDOChinxg",
+        "organizations_url": "https://api.github.com/users/AdityaJandu/orgs",
+        "received_events_url": "https://api.github.com/users/AdityaJandu/received_events",
+        "repos_url": "https://api.github.com/users/AdityaJandu/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/AdityaJandu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AdityaJandu/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/AdityaJandu",
+        "user_view_type": "public"
+      },
+      "body": "## Highlights\n\nFirst stable **v1.0.0** lockstep release across all 9 packages (`@rpc-dart/core`, `@rpc-dart/trpc-adapter`, `@rpc-dart/orpc-adapter`, `@rpc-dart/dart-generator`, `rpc-dart`, `trpc_dart`, `trpc_flutter`, `orpc_dart`, `orpc_flutter`) with full monorepo hardening for **tRPC v11** and **oRPC**.\n\n### Monorepo & CLI hardening\n- **Config-relative paths:** `tsconfig`, `entry`, `dart.outDir`, `dart.packagePath`, and `baseline` resolve relative to `rpc-dart.config.{ts,json}` across all 7 commands (`generate`, `watch`, `check`, `diff`, `clean`, `doctor`, `init`).\n- **Cross-package `watch` & monorepo `init`:** `watch` tracks imported non-`node_modules` workspace TypeScript files, queues saves during active runs, and recovers from transient errors. `init` discovers `apps/*` and `packages/*` Dart/Flutter targets and picks the nearest `tsconfig.json`.\n- **Safe writes & version drift:** Rejects duplicate/overlapping targets, validates manifest paths stay inside `outDir`, serializes concurrent `generate` calls with a per-output lockfile, and flags `generatorVersion` drift in `check`.\n- **Multi-target `diff` & compatibility matrix:** Per-target snapshots (`ir.snapshot.<name>.json`), fixed `optional -> required` check, nested `$ref` dereferencing, scalar inputs, enums, typed errors, protocol changes, stream resume metadata, and explicit `impact` (`source` | `wire` | `both` | `none`).\n\n### Compiler fixes\n- Fixed `TypeClassifier` for optional/nullable `boolean` fields and nullable unions.\n- Scoped sealed oRPC error variant class names to their enclosing union to prevent `ambiguous_export` when multiple procedures share an error code.\n- Generated Dart now emits `@override` on `watch(...)` and flow-control braces in `toJson()` for strict `package:lints/recommended.yaml` compliance.\n\n### Docs & migration\n- Updated monorepo & CI guide: `docs/guides/monorepo-and-ci.md`\n- v0.3.0 -> v1.0.0 migration guide: `docs/guides/migrating-to-v1.md`\n- Full PR: https://github.com/AdityaJandu/rpc-dart/pull/11",
+      "created_at": "2026-12-04T09:42:58Z",
+      "draft": false,
+      "html_url": "https://github.com/AdityaJandu/rpc-dart/releases/tag/v1.0.0",
+      "id": 468952474,
+      "immutable": false,
+      "name": "v1.0.0 — Stable Release",
+      "node_id": "RE_kwDOVvA33M4b86Wa",
+      "prerelease": false,
+      "published_at": "2026-12-04T09:44:07Z",
+      "tag_name": "v1.0.0",
+      "tarball_url": "https://api.github.com/repos/AdityaJandu/rpc-dart/tarball/v1.0.0",
+      "target_commitish": "main",
+      "updated_at": "2026-12-04T09:44:07Z",
+      "upload_url": "https://uploads.github.com/repos/AdityaJandu/rpc-dart/releases/468952474/assets{?name,label}",
+      "url": "https://api.github.com/repos/AdityaJandu/rpc-dart/releases/468952474",
+      "zipball_url": "https://api.github.com/repos/AdityaJandu/rpc-dart/zipball/v1.0.0"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

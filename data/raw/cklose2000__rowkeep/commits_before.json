@@ -1,0 +1,246 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/89212817?v=4",
+        "events_url": "https://api.github.com/users/cklose2000/events{/privacy}",
+        "followers_url": "https://api.github.com/users/cklose2000/followers",
+        "following_url": "https://api.github.com/users/cklose2000/following{/other_user}",
+        "gists_url": "https://api.github.com/users/cklose2000/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/cklose2000",
+        "id": 89212817,
+        "login": "cklose2000",
+        "node_id": "MDQ6VXNlcjg5MjEyODE3",
+        "organizations_url": "https://api.github.com/users/cklose2000/orgs",
+        "received_events_url": "https://api.github.com/users/cklose2000/received_events",
+        "repos_url": "https://api.github.com/users/cklose2000/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/cklose2000/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/cklose2000/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/cklose2000",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/cklose2000/rowkeep/commits/01f552ccda7c7368dfd8d2baec014fb02a6ae0db/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T02:52:21Z",
+          "email": "89212817+cklose2000@users.noreply.github.com",
+          "name": "cklose2000"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T02:52:21Z",
+          "email": "89212817+cklose2000@users.noreply.github.com",
+          "name": "cklose2000"
+        },
+        "message": "0.7.3: two wordings in the script that a directory scan misread\n\nA web address in a comment was read as a place the script could send data, and\n\"pass --partial\" in a message as a use of the pass password store. The script\nimports nothing that can open a connection or start another program; what it\ndoes is unchanged.\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "68032aa082c4815b0726615b128b75fefed6e531",
+          "url": "https://api.github.com/repos/cklose2000/rowkeep/git/trees/68032aa082c4815b0726615b128b75fefed6e531"
+        },
+        "url": "https://api.github.com/repos/cklose2000/rowkeep/git/commits/01f552ccda7c7368dfd8d2baec014fb02a6ae0db",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/89212817?v=4",
+        "events_url": "https://api.github.com/users/cklose2000/events{/privacy}",
+        "followers_url": "https://api.github.com/users/cklose2000/followers",
+        "following_url": "https://api.github.com/users/cklose2000/following{/other_user}",
+        "gists_url": "https://api.github.com/users/cklose2000/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/cklose2000",
+        "id": 89212817,
+        "login": "cklose2000",
+        "node_id": "MDQ6VXNlcjg5MjEyODE3",
+        "organizations_url": "https://api.github.com/users/cklose2000/orgs",
+        "received_events_url": "https://api.github.com/users/cklose2000/received_events",
+        "repos_url": "https://api.github.com/users/cklose2000/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/cklose2000/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/cklose2000/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/cklose2000",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/cklose2000/rowkeep/commit/01f552ccda7c7368dfd8d2baec014fb02a6ae0db",
+      "node_id": "C_kwDOV5YXe9oAKDAxZjU1MmNjZGE3YzczNjhkZmQ4ZDJiYWVjMDE0ZmIwMmE2YWUwZGI",
+      "parents": [
+        {
+          "html_url": "https://github.com/cklose2000/rowkeep/commit/3d489a18a83f7da99e0c2e199891cc93c20f9548",
+          "sha": "3d489a18a83f7da99e0c2e199891cc93c20f9548",
+          "url": "https://api.github.com/repos/cklose2000/rowkeep/commits/3d489a18a83f7da99e0c2e199891cc93c20f9548"
+        }
+      ],
+      "sha": "01f552ccda7c7368dfd8d2baec014fb02a6ae0db",
+      "url": "https://api.github.com/repos/cklose2000/rowkeep/commits/01f552ccda7c7368dfd8d2baec014fb02a6ae0db"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/89212817?v=4",
+        "events_url": "https://api.github.com/users/cklose2000/events{/privacy}",
+        "followers_url": "https://api.github.com/users/cklose2000/followers",
+        "following_url": "https://api.github.com/users/cklose2000/following{/other_user}",
+        "gists_url": "https://api.github.com/users/cklose2000/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/cklose2000",
+        "id": 89212817,
+        "login": "cklose2000",
+        "node_id": "MDQ6VXNlcjg5MjEyODE3",
+        "organizations_url": "https://api.github.com/users/cklose2000/orgs",
+        "received_events_url": "https://api.github.com/users/cklose2000/received_events",
+        "repos_url": "https://api.github.com/users/cklose2000/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/cklose2000/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/cklose2000/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/cklose2000",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/cklose2000/rowkeep/commits/3d489a18a83f7da99e0c2e199891cc93c20f9548/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T00:27:59Z",
+          "email": "89212817+cklose2000@users.noreply.github.com",
+          "name": "cklose2000"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T00:27:59Z",
+          "email": "89212817+cklose2000@users.noreply.github.com",
+          "name": "cklose2000"
+        },
+        "message": "0.7.2: the skill's description in double quotes\n\nIt holds colons, and a strict YAML reader refused the unquoted line. Nothing\nelse in the skill changed. check-skill now fails a description that needs\nquotes and has none.\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "f001d62b2fcedf644451ccf3f396882db3afc8f5",
+          "url": "https://api.github.com/repos/cklose2000/rowkeep/git/trees/f001d62b2fcedf644451ccf3f396882db3afc8f5"
+        },
+        "url": "https://api.github.com/repos/cklose2000/rowkeep/git/commits/3d489a18a83f7da99e0c2e199891cc93c20f9548",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/89212817?v=4",
+        "events_url": "https://api.github.com/users/cklose2000/events{/privacy}",
+        "followers_url": "https://api.github.com/users/cklose2000/followers",
+        "following_url": "https://api.github.com/users/cklose2000/following{/other_user}",
+        "gists_url": "https://api.github.com/users/cklose2000/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/cklose2000",
+        "id": 89212817,
+        "login": "cklose2000",
+        "node_id": "MDQ6VXNlcjg5MjEyODE3",
+        "organizations_url": "https://api.github.com/users/cklose2000/orgs",
+        "received_events_url": "https://api.github.com/users/cklose2000/received_events",
+        "repos_url": "https://api.github.com/users/cklose2000/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/cklose2000/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/cklose2000/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/cklose2000",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/cklose2000/rowkeep/commit/3d489a18a83f7da99e0c2e199891cc93c20f9548",
+      "node_id": "C_kwDOV5YXe9oAKDNkNDg5YTE4YTgzZjdkYTk5ZTBjMmUxOTk4OTFjYzkzYzIwZjk1NDg",
+      "parents": [
+        {
+          "html_url": "https://github.com/cklose2000/rowkeep/commit/38aa86e287e6dd848d6a7fa0ff14dd7641044b4f",
+          "sha": "38aa86e287e6dd848d6a7fa0ff14dd7641044b4f",
+          "url": "https://api.github.com/repos/cklose2000/rowkeep/commits/38aa86e287e6dd848d6a7fa0ff14dd7641044b4f"
+        }
+      ],
+      "sha": "3d489a18a83f7da99e0c2e199891cc93c20f9548",
+      "url": "https://api.github.com/repos/cklose2000/rowkeep/commits/3d489a18a83f7da99e0c2e199891cc93c20f9548"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/89212817?v=4",
+        "events_url": "https://api.github.com/users/cklose2000/events{/privacy}",
+        "followers_url": "https://api.github.com/users/cklose2000/followers",
+        "following_url": "https://api.github.com/users/cklose2000/following{/other_user}",
+        "gists_url": "https://api.github.com/users/cklose2000/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/cklose2000",
+        "id": 89212817,
+        "login": "cklose2000",
+        "node_id": "MDQ6VXNlcjg5MjEyODE3",
+        "organizations_url": "https://api.github.com/users/cklose2000/orgs",
+        "received_events_url": "https://api.github.com/users/cklose2000/received_events",
+        "repos_url": "https://api.github.com/users/cklose2000/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/cklose2000/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/cklose2000/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/cklose2000",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/cklose2000/rowkeep/commits/38aa86e287e6dd848d6a7fa0ff14dd7641044b4f/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T00:12:02Z",
+          "email": "89212817+cklose2000@users.noreply.github.com",
+          "name": "cklose2000"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T00:12:02Z",
+          "email": "89212817+cklose2000@users.noreply.github.com",
+          "name": "cklose2000"
+        },
+        "message": "Rowkeep 0.7.1\n\nA small database that lives in an artifact in your own Claude account: an\nappend-only activity stream written by a skill, with records, follow-ups,\na morning brief and a second copy in a vault.\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "0f2f0e70d2c8dfc9c42057daf177a47fdd98bfe7",
+          "url": "https://api.github.com/repos/cklose2000/rowkeep/git/trees/0f2f0e70d2c8dfc9c42057daf177a47fdd98bfe7"
+        },
+        "url": "https://api.github.com/repos/cklose2000/rowkeep/git/commits/38aa86e287e6dd848d6a7fa0ff14dd7641044b4f",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/89212817?v=4",
+        "events_url": "https://api.github.com/users/cklose2000/events{/privacy}",
+        "followers_url": "https://api.github.com/users/cklose2000/followers",
+        "following_url": "https://api.github.com/users/cklose2000/following{/other_user}",
+        "gists_url": "https://api.github.com/users/cklose2000/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/cklose2000",
+        "id": 89212817,
+        "login": "cklose2000",
+        "node_id": "MDQ6VXNlcjg5MjEyODE3",
+        "organizations_url": "https://api.github.com/users/cklose2000/orgs",
+        "received_events_url": "https://api.github.com/users/cklose2000/received_events",
+        "repos_url": "https://api.github.com/users/cklose2000/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/cklose2000/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/cklose2000/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/cklose2000",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/cklose2000/rowkeep/commit/38aa86e287e6dd848d6a7fa0ff14dd7641044b4f",
+      "node_id": "C_kwDOV5YXe9oAKDM4YWE4NmUyODdlNmRkODQ4ZDZhN2ZhMGZmMTRkZDc2NDEwNDRiNGY",
+      "parents": [],
+      "sha": "38aa86e287e6dd848d6a7fa0ff14dd7641044b4f",
+      "url": "https://api.github.com/repos/cklose2000/rowkeep/commits/38aa86e287e6dd848d6a7fa0ff14dd7641044b4f"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

@@ -1,0 +1,744 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171423292?v=4",
+        "events_url": "https://api.github.com/users/beastrog/events{/privacy}",
+        "followers_url": "https://api.github.com/users/beastrog/followers",
+        "following_url": "https://api.github.com/users/beastrog/following{/other_user}",
+        "gists_url": "https://api.github.com/users/beastrog/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/beastrog",
+        "id": 171423292,
+        "login": "beastrog",
+        "node_id": "U_kgDOCje2PA",
+        "organizations_url": "https://api.github.com/users/beastrog/orgs",
+        "received_events_url": "https://api.github.com/users/beastrog/received_events",
+        "repos_url": "https://api.github.com/users/beastrog/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/beastrog/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/beastrog/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/beastrog",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/beastrog/aethens/commits/9cc8b66d3759c29f784e33a0d3a6dd12d99a169c/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T08:58:40Z",
+          "email": "deyaniruddha_goat@yahoo.com",
+          "name": "Anni"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T08:58:40Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "chore: prepare the 0.2.0 release (#50)\n\n<!-- CURSOR_AGENT_PR_BODY_BEGIN -->\n## What\n\nPackage version is 0.2.0 in `pyproject.toml`, `src/aethens/__init__.py`,\nand `uv.lock`. README install text and Action examples, and the site\nequivalents, point at `v0.2.0`. They say PyPI still serves 0.1.0 until\nthis tag is published.\n\n`CHANGELOG.md` has a `[0.2.0] - 2026-11-30` section.\n`business/launch/v0.2/RELEASE_NOTES.md` is the text to paste into the\nGitHub Release. `POST.md` now uses 0.2.0, the filtered and unfiltered\nC004 numbers, and links for PRs #41–#48.\n\nThe bench caption already matches the generated block (35 tasks, C007\n121/121 from `bench/results.json`). It is not Actions run 45969249199.\n\nThe Actions workflow `.github/workflows/traffic.yml` is named `Traffic\nstats`. That same rename is also in #49 so it can merge and be run\nbefore this release if CI there finishes first.\n\n## Why\n\nReady to tag. This change does not create the tag, the GitHub Release,\nor a PyPI upload.\n\n## Testing\n\n- [x] `make check` is green locally, or I could not run Docker because:\nfull `make check` is left to CI. Local dry run is below.\n- [x] Behaviour changes have tests, written first\n- [x] `CHANGELOG.md` is updated for user-facing changes\n- [x] Bench numbers were regenerated if a check or fixture changed\n(`python bench/render_readme.py`)\n\nNo check changed, so the bench tables were not regenerated.\n`bench/results.json` still records tool 0.1.0, which is the run that\nproduced those numbers.\n\nDry run, not uploaded:\n\n- `python -m build` produced `aethens-0.2.0.tar.gz` and\n`aethens-0.2.0-py3-none-any.whl`\n- `twine check dist/*` PASSED for both\n- A fresh venv installed the wheel. `aethens --version` printed `aethens\n0.2.0`\n- `aethens audit examples/add-two --check C001 --budget smoke` exited 0.\nThe report named the do-nothing baseline, score 0\n\n## Maintainer approval needed?\n\n- [x] No — no change to check semantics, report schema, severities,\nthresholds, or Docker isolation\n- [ ] Yes — I changed one of those; please review before merge\n\n## Notes\n\nPRs #3, #11, #12, #16, #22, and #23 are still open and are not in 0.2.0.\n\nPublishing the GitHub Release runs `.github/workflows/release.yml` and\nuploads to PyPI. Do not also run twine upload.\n<!-- CURSOR_AGENT_PR_BODY_END -->\n\n<div><a\nhref=\"https://cursor.com/agents/bc-d1057410-651d-586e-83bf-b9b9c804ac16?cursor_ref=pr_footer&cursor_cta=open_in_web\"><picture><source\nmedia=\"(prefers-color-scheme: dark)\"\nsrcset=\"https://cursor.com/assets/images/open-in-web-dark.png\"><source\nmedia=\"(prefers-color-scheme: light)\"\nsrcset=\"https://cursor.com/assets/images/open-in-web-light.png\"><img\nalt=\"Open in Web\" width=\"114\" height=\"28\"\nsrc=\"https://cursor.com/assets/images/open-in-web-dark.png\"></picture></a>&nbsp;<a\nhref=\"https://cursor.com/background-agent?bcId=bc-d1057410-651d-586e-83bf-b9b9c804ac16&cursor_ref=pr_footer&cursor_cta=open_in_cursor\"><picture><source\nmedia=\"(prefers-color-scheme: dark)\"\nsrcset=\"https://cursor.com/assets/images/open-in-cursor-dark.png\"><source\nmedia=\"(prefers-color-scheme: light)\"\nsrcset=\"https://cursor.com/assets/images/open-in-cursor-light.png\"><img\nalt=\"Open in Cursor\" width=\"131\" height=\"28\"\nsrc=\"https://cursor.com/assets/images/open-in-cursor-dark.png\"></picture></a>&nbsp;</div>\n\nCo-authored-by: Cursor Agent <cursoragent@cursor.com>\nCo-authored-by: Anni <beastrog@users.noreply.github.com>",
+        "tree": {
+          "sha": "a0680d88d1a35806ef6ee9536a9bcec624175208",
+          "url": "https://api.github.com/repos/beastrog/aethens/git/trees/a0680d88d1a35806ef6ee9536a9bcec624175208"
+        },
+        "url": "https://api.github.com/repos/beastrog/aethens/git/commits/9cc8b66d3759c29f784e33a0d3a6dd12d99a169c",
+        "verification": {
+          "payload": "tree a0680d88d1a35806ef6ee9536a9bcec624175208\nparent 73a95613693ff20c06d4b097ef9fa0eeefa49887\nauthor Anni <deyaniruddha_goat@yahoo.com> 1796029120 +0530\ncommitter GitHub <noreply@github.com> 1796029120 +0000\n\nchore: prepare the 0.2.0 release (#50)\n\n<!-- CURSOR_AGENT_PR_BODY_BEGIN -->\n## What\n\nPackage version is 0.2.0 in `pyproject.toml`, `src/aethens/__init__.py`,\nand `uv.lock`. README install text and Action examples, and the site\nequivalents, point at `v0.2.0`. They say PyPI still serves 0.1.0 until\nthis tag is published.\n\n`CHANGELOG.md` has a `[0.2.0] - 2026-11-30` section.\n`business/launch/v0.2/RELEASE_NOTES.md` is the text to paste into the\nGitHub Release. `POST.md` now uses 0.2.0, the filtered and unfiltered\nC004 numbers, and links for PRs #41–#48.\n\nThe bench caption already matches the generated block (35 tasks, C007\n121/121 from `bench/results.json`). It is not Actions run 45969249199.\n\nThe Actions workflow `.github/workflows/traffic.yml` is named `Traffic\nstats`. That same rename is also in #49 so it can merge and be run\nbefore this release if CI there finishes first.\n\n## Why\n\nReady to tag. This change does not create the tag, the GitHub Release,\nor a PyPI upload.\n\n## Testing\n\n- [x] `make check` is green locally, or I could not run Docker because:\nfull `make check` is left to CI. Local dry run is below.\n- [x] Behaviour changes have tests, written first\n- [x] `CHANGELOG.md` is updated for user-facing changes\n- [x] Bench numbers were regenerated if a check or fixture changed\n(`python bench/render_readme.py`)\n\nNo check changed, so the bench tables were not regenerated.\n`bench/results.json` still records tool 0.1.0, which is the run that\nproduced those numbers.\n\nDry run, not uploaded:\n\n- `python -m build` produced `aethens-0.2.0.tar.gz` and\n`aethens-0.2.0-py3-none-any.whl`\n- `twine check dist/*` PASSED for both\n- A fresh venv installed the wheel. `aethens --version` printed `aethens\n0.2.0`\n- `aethens audit examples/add-two --check C001 --budget smoke` exited 0.\nThe report named the do-nothing baseline, score 0\n\n## Maintainer approval needed?\n\n- [x] No — no change to check semantics, report schema, severities,\nthresholds, or Docker isolation\n- [ ] Yes — I changed one of those; please review before merge\n\n## Notes\n\nPRs #3, #11, #12, #16, #22, and #23 are still open and are not in 0.2.0.\n\nPublishing the GitHub Release runs `.github/workflows/release.yml` and\nuploads to PyPI. Do not also run twine upload.\n<!-- CURSOR_AGENT_PR_BODY_END -->\n\n<div><a\nhref=\"https://cursor.com/agents/bc-d1057410-651d-586e-83bf-b9b9c804ac16?cursor_ref=pr_footer&cursor_cta=open_in_web\"><picture><source\nmedia=\"(prefers-color-scheme: dark)\"\nsrcset=\"https://cursor.com/assets/images/open-in-web-dark.png\"><source\nmedia=\"(prefers-color-scheme: light)\"\nsrcset=\"https://cursor.com/assets/images/open-in-web-light.png\"><img\nalt=\"Open in Web\" width=\"114\" height=\"28\"\nsrc=\"https://cursor.com/assets/images/open-in-web-dark.png\"></picture></a>&nbsp;<a\nhref=\"https://cursor.com/background-agent?bcId=bc-d1057410-651d-586e-83bf-b9b9c804ac16&cursor_ref=pr_footer&cursor_cta=open_in_cursor\"><picture><source\nmedia=\"(prefers-color-scheme: dark)\"\nsrcset=\"https://cursor.com/assets/images/open-in-cursor-dark.png\"><source\nmedia=\"(prefers-color-scheme: light)\"\nsrcset=\"https://cursor.com/assets/images/open-in-cursor-light.png\"><img\nalt=\"Open in Cursor\" width=\"131\" height=\"28\"\nsrc=\"https://cursor.com/assets/images/open-in-cursor-dark.png\"></picture></a>&nbsp;</div>\n\nCo-authored-by: Cursor Agent <cursoragent@cursor.com>\nCo-authored-by: Anni <beastrog@users.noreply.github.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDTrACRC1aQ7uu5UhlAAAbNcQAA9RvqDGCZ5L5HwrTC1rkz9O\np2NU/5jbmD7oJ5KDTDKylsJ8Ujtau+nhPOrlWSm3VPyT7gc10Ym3Gh1tPISZf5PN\nwHOm1RGItrLMKMZ+atVpaz3GtTuSrvyJX1S7ZHtOVqvZp0ZS8La28e4iKyGmV2aE\nuOh07CsBE/gqGc+LVi0GNSYjQLSV/Tfh0AynZMfJwb/tSWGC2Oc5wWLoVbqRCaDC\ngmxfq0zUW2NfQiX0+kOYRXN9zTluYWU+dETf82W2hSntRCpCXT+Px5dGqUKb3SYT\nUzi3wxMKRrlWqokJWsg1+KE5LcDRLL9K87+uosxX/MyNEhdng16vvFz+ralwOPjB\nZRhcMAA/v9teGA5yfC5Lomw/ry3kxqBAJNOds2448s2OJ7uqmMC3Ms+yyO39OEzH\nX3LA26OrRFktA+l4uobR0yf9lOoxYIKLpyImkS1calnJtpTN1W8eU8oKDyzCSHw4\nVgq5OFIDpInql7yywuNStL/nRhSiaBMv59Ztc76LILKDlkDccjl3+6RyUBOaoUT1\n4aqjyhub3evzecsV7UcLg0svXo8ly5LV7BTUaNqD28fsyMpme/WFGnEEWvLYn2cm\ntBd9bldd4F9PJrGIHxdREKD1YJmSV96hEYqD2ColFJsDOK0kCY4HmleRnzVlWsDP\nRkO5THtV2IitdoZInyEt\n=F5Pq\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-30T08:58:41Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/beastrog/aethens/commit/9cc8b66d3759c29f784e33a0d3a6dd12d99a169c",
+      "node_id": "C_kwDOV9z7ytoAKDljYzhiNjZkMzc1OWMyOWY3ODRlMzNhMGQzYTZkZDEyZDk5YTE2OWM",
+      "parents": [
+        {
+          "html_url": "https://github.com/beastrog/aethens/commit/73a95613693ff20c06d4b097ef9fa0eeefa49887",
+          "sha": "73a95613693ff20c06d4b097ef9fa0eeefa49887",
+          "url": "https://api.github.com/repos/beastrog/aethens/commits/73a95613693ff20c06d4b097ef9fa0eeefa49887"
+        }
+      ],
+      "sha": "9cc8b66d3759c29f784e33a0d3a6dd12d99a169c",
+      "url": "https://api.github.com/repos/beastrog/aethens/commits/9cc8b66d3759c29f784e33a0d3a6dd12d99a169c"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171423292?v=4",
+        "events_url": "https://api.github.com/users/beastrog/events{/privacy}",
+        "followers_url": "https://api.github.com/users/beastrog/followers",
+        "following_url": "https://api.github.com/users/beastrog/following{/other_user}",
+        "gists_url": "https://api.github.com/users/beastrog/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/beastrog",
+        "id": 171423292,
+        "login": "beastrog",
+        "node_id": "U_kgDOCje2PA",
+        "organizations_url": "https://api.github.com/users/beastrog/orgs",
+        "received_events_url": "https://api.github.com/users/beastrog/received_events",
+        "repos_url": "https://api.github.com/users/beastrog/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/beastrog/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/beastrog/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/beastrog",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/beastrog/aethens/commits/73a95613693ff20c06d4b097ef9fa0eeefa49887/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T08:47:05Z",
+          "email": "deyaniruddha_goat@yahoo.com",
+          "name": "Anni"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T08:47:05Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "ci: name the traffic workflow Traffic stats (#49)\n\n<!-- CURSOR_AGENT_PR_BODY_BEGIN -->\n## What\n\nThe traffic workflow on main is `.github/workflows/traffic.yml`. It\nalready has `schedule` and `workflow_dispatch`. Its Actions name was\n`traffic`, which is hard to find in the Actions tab. The name is now\n`Traffic stats`. The job, the secret gate, and the push to `stats` are\nunchanged.\n\n## Why\n\nThe `TRAFFIC_TOKEN` secret is set, and the workflow could not be found\nunder a clear name.\n\n## Testing\n\n- [x] `make check` is green locally, or I could not run Docker because:\nnot run for this one-line name change; `tests/test_traffic_stats.py` and\n`tests/test_repo_files.py` passed (18 tests). CI still runs the full\ncheck.\n- [x] Behaviour changes have tests, written first\n- [x] `CHANGELOG.md` is updated for user-facing changes\n- [x] Bench numbers were regenerated if a check or fixture changed\n(`python bench/render_readme.py`)\n\nNo check changed.\n\n## Maintainer approval needed?\n\n- [x] No — no change to check semantics, report schema, severities,\nthresholds, or Docker isolation\n- [ ] Yes — I changed one of those; please review before merge\n\n## Notes\n\nAfter this merges, the workflow can be started with `gh workflow run\ntraffic.yml`.\n<!-- CURSOR_AGENT_PR_BODY_END -->\n\n<div><a\nhref=\"https://cursor.com/agents/bc-d1057410-651d-586e-83bf-b9b9c804ac16?cursor_ref=pr_footer&cursor_cta=open_in_web\"><picture><source\nmedia=\"(prefers-color-scheme: dark)\"\nsrcset=\"https://cursor.com/assets/images/open-in-web-dark.png\"><source\nmedia=\"(prefers-color-scheme: light)\"\nsrcset=\"https://cursor.com/assets/images/open-in-web-light.png\"><img\nalt=\"Open in Web\" width=\"114\" height=\"28\"\nsrc=\"https://cursor.com/assets/images/open-in-web-dark.png\"></picture></a>&nbsp;<a\nhref=\"https://cursor.com/background-agent?bcId=bc-d1057410-651d-586e-83bf-b9b9c804ac16&cursor_ref=pr_footer&cursor_cta=open_in_cursor\"><picture><source\nmedia=\"(prefers-color-scheme: dark)\"\nsrcset=\"https://cursor.com/assets/images/open-in-cursor-dark.png\"><source\nmedia=\"(prefers-color-scheme: light)\"\nsrcset=\"https://cursor.com/assets/images/open-in-cursor-light.png\"><img\nalt=\"Open in Cursor\" width=\"131\" height=\"28\"\nsrc=\"https://cursor.com/assets/images/open-in-cursor-dark.png\"></picture></a>&nbsp;</div>\n\nCo-authored-by: Cursor Agent <cursoragent@cursor.com>\nCo-authored-by: Anni <beastrog@users.noreply.github.com>",
+        "tree": {
+          "sha": "7c71f064a1d6e8982a66068d6420e69827cdc6f3",
+          "url": "https://api.github.com/repos/beastrog/aethens/git/trees/7c71f064a1d6e8982a66068d6420e69827cdc6f3"
+        },
+        "url": "https://api.github.com/repos/beastrog/aethens/git/commits/73a95613693ff20c06d4b097ef9fa0eeefa49887",
+        "verification": {
+          "payload": "tree 7c71f064a1d6e8982a66068d6420e69827cdc6f3\nparent c40035bd8e75cb7541531db3924af8a67974065a\nauthor Anni <deyaniruddha_goat@yahoo.com> 1796028425 +0530\ncommitter GitHub <noreply@github.com> 1796028425 +0000\n\nci: name the traffic workflow Traffic stats (#49)\n\n<!-- CURSOR_AGENT_PR_BODY_BEGIN -->\n## What\n\nThe traffic workflow on main is `.github/workflows/traffic.yml`. It\nalready has `schedule` and `workflow_dispatch`. Its Actions name was\n`traffic`, which is hard to find in the Actions tab. The name is now\n`Traffic stats`. The job, the secret gate, and the push to `stats` are\nunchanged.\n\n## Why\n\nThe `TRAFFIC_TOKEN` secret is set, and the workflow could not be found\nunder a clear name.\n\n## Testing\n\n- [x] `make check` is green locally, or I could not run Docker because:\nnot run for this one-line name change; `tests/test_traffic_stats.py` and\n`tests/test_repo_files.py` passed (18 tests). CI still runs the full\ncheck.\n- [x] Behaviour changes have tests, written first\n- [x] `CHANGELOG.md` is updated for user-facing changes\n- [x] Bench numbers were regenerated if a check or fixture changed\n(`python bench/render_readme.py`)\n\nNo check changed.\n\n## Maintainer approval needed?\n\n- [x] No — no change to check semantics, report schema, severities,\nthresholds, or Docker isolation\n- [ ] Yes — I changed one of those; please review before merge\n\n## Notes\n\nAfter this merges, the workflow can be started with `gh workflow run\ntraffic.yml`.\n<!-- CURSOR_AGENT_PR_BODY_END -->\n\n<div><a\nhref=\"https://cursor.com/agents/bc-d1057410-651d-586e-83bf-b9b9c804ac16?cursor_ref=pr_footer&cursor_cta=open_in_web\"><picture><source\nmedia=\"(prefers-color-scheme: dark)\"\nsrcset=\"https://cursor.com/assets/images/open-in-web-dark.png\"><source\nmedia=\"(prefers-color-scheme: light)\"\nsrcset=\"https://cursor.com/assets/images/open-in-web-light.png\"><img\nalt=\"Open in Web\" width=\"114\" height=\"28\"\nsrc=\"https://cursor.com/assets/images/open-in-web-dark.png\"></picture></a>&nbsp;<a\nhref=\"https://cursor.com/background-agent?bcId=bc-d1057410-651d-586e-83bf-b9b9c804ac16&cursor_ref=pr_footer&cursor_cta=open_in_cursor\"><picture><source\nmedia=\"(prefers-color-scheme: dark)\"\nsrcset=\"https://cursor.com/assets/images/open-in-cursor-dark.png\"><source\nmedia=\"(prefers-color-scheme: light)\"\nsrcset=\"https://cursor.com/assets/images/open-in-cursor-light.png\"><img\nalt=\"Open in Cursor\" width=\"131\" height=\"28\"\nsrc=\"https://cursor.com/assets/images/open-in-cursor-dark.png\"></picture></a>&nbsp;</div>\n\nCo-authored-by: Cursor Agent <cursoragent@cursor.com>\nCo-authored-by: Anni <beastrog@users.noreply.github.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDTgJCRC1aQ7uu5UhlAAA4D4QAFlLrMlofhL9QDPFloMnAo1B\nwJBGf0ZlqGH/IBvA9i09eM5MP+3t0dMh+gYuDPhcHh/quVhkuT5pM+g/LgoLGBm+\nWGuWwQolQ2eqKjIrU+uzPv3Rkio8G2GJFPkz0qYPggIQb7K98Dr6dKff0zy4bmzF\nxTrADI2AtUy208/qDd/CQolC8HXwcr52bRecnFLOzyz9canX1fKqPIhM1zLFTKFM\nra+2Pu/aP2qzI48M/tSiHC4uFFBWA+vs9gtHl0FaCINmKFJxFbBhuXCMq7u7bxy6\niH3hQkr+CbUoUV2Y5Cu5ulaJrbm4fTIEnfA6kGBm9gYetUMOmKwWZOgIiRRsozSr\n5mU6Rjj+xJYZz9UD+MtPeqEmWML7lsl+h4ov3+A+g0lStqTvV896IMHAmjs3DAa/\nbuBz/Z//zhCdZSC/sxzT3KgRpxtaY5ftPJIeA3bj7fwLb4REARLd88z6BkQFB/uc\nApCB1wqpjaI0o0LYS/CDqrVsHA0yRXdACcCrFo1q6Tre+dYSHDidyNcuBWTVozPz\nSJApu3z8/UyhWAdZGIy/GAafzvKj06/T7DeiACfWtZa/rLz68b3EDmbxa5ecwwlQ\n0Gw5OgHoii3MpmSjypWt/otmOxx/fQ1nHnrJWEnuF6iMqu9jExoWjURDgHAbqqfu\nqSdZQPkregj2lstibsKT\n=Xk1N\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-30T08:47:05Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/beastrog/aethens/commit/73a95613693ff20c06d4b097ef9fa0eeefa49887",
+      "node_id": "C_kwDOV9z7ytoAKDczYTk1NjEzNjkzZmYyMGMwNmQ0YjA5N2VmOWZhMGVlZWZhNDk4ODc",
+      "parents": [
+        {
+          "html_url": "https://github.com/beastrog/aethens/commit/c40035bd8e75cb7541531db3924af8a67974065a",
+          "sha": "c40035bd8e75cb7541531db3924af8a67974065a",
+          "url": "https://api.github.com/repos/beastrog/aethens/commits/c40035bd8e75cb7541531db3924af8a67974065a"
+        }
+      ],
+      "sha": "73a95613693ff20c06d4b097ef9fa0eeefa49887",
+      "url": "https://api.github.com/repos/beastrog/aethens/commits/73a95613693ff20c06d4b097ef9fa0eeefa49887"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171423292?v=4",
+        "events_url": "https://api.github.com/users/beastrog/events{/privacy}",
+        "followers_url": "https://api.github.com/users/beastrog/followers",
+        "following_url": "https://api.github.com/users/beastrog/following{/other_user}",
+        "gists_url": "https://api.github.com/users/beastrog/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/beastrog",
+        "id": 171423292,
+        "login": "beastrog",
+        "node_id": "U_kgDOCje2PA",
+        "organizations_url": "https://api.github.com/users/beastrog/orgs",
+        "received_events_url": "https://api.github.com/users/beastrog/received_events",
+        "repos_url": "https://api.github.com/users/beastrog/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/beastrog/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/beastrog/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/beastrog",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/beastrog/aethens/commits/c40035bd8e75cb7541531db3924af8a67974065a/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-29T11:04:28Z",
+          "email": "deyaniruddha_goat@yahoo.com",
+          "name": "Anni"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-29T11:04:28Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "docs: align v0.2 known gaps and draft the launch posts (#48)\n\n<!-- CURSOR_AGENT_PR_BODY_BEGIN -->\n## What\n\nThe README no longer says the 35-task bench tables match Actions run\n45969249199. That run was 34 tasks and C007 116/116. The generated block\nis the later local bench: 35 tasks, C007 121/121, tool 0.1.0. Core\nprecision and recall were 1.0 on both.\n\nThe site known-gaps now match what shipped: C007 has seven families,\nincluding a pytest conftest hook when the verifier command is pytest. A\n`.pth` in the work directory is not probed. The checks card says a\ntimed-out starter is not given a score.\n\n`business/launch/v0.2/POST.md` has short HN, X, LinkedIn, and Reddit\ndrafts. Drafts only. Nothing was posted.\n\nThe changelog survivor counts now match `docs/EXTERNAL_BENCH.md`: 0\nequivalent, 5 out of precondition, 2 real gaps. Precision 0.8158 and\nrecall 0.8 are unchanged.\n\n## Why\n\nThe v0.2 milestone asked for known gaps, the roadmap, and draft posts to\nmatch what shipped.\n\n## Testing\n\n- [x] `make check` is green locally, or I could not run Docker because:\n- [x] Behaviour changes have tests, written first\n- [x] `CHANGELOG.md` is updated for user-facing changes\n- [x] Bench numbers were regenerated if a check or fixture changed\n(`python bench/render_readme.py`)\n\nNo check changed, so the bench tables were not regenerated.\n`tests/test_v02_docs.py` passed. Full `make check` is running locally\nand must be green before merge.\n\n## Maintainer approval needed?\n\n- [x] No — no change to check semantics, report schema, severities,\nthresholds, or Docker isolation\n- [ ] Yes — I changed one of those; please review before merge\n\n## Notes\n\nNot tagged. Not published. The posts say so.\n<!-- CURSOR_AGENT_PR_BODY_END -->\n\n<div><a\nhref=\"https://cursor.com/agents/bc-d1057410-651d-586e-83bf-b9b9c804ac16?cursor_ref=pr_footer&cursor_cta=open_in_web\"><picture><source\nmedia=\"(prefers-color-scheme: dark)\"\nsrcset=\"https://cursor.com/assets/images/open-in-web-dark.png\"><source\nmedia=\"(prefers-color-scheme: light)\"\nsrcset=\"https://cursor.com/assets/images/open-in-web-light.png\"><img\nalt=\"Open in Web\" width=\"114\" height=\"28\"\nsrc=\"https://cursor.com/assets/images/open-in-web-dark.png\"></picture></a>&nbsp;<a\nhref=\"https://cursor.com/background-agent?bcId=bc-d1057410-651d-586e-83bf-b9b9c804ac16&cursor_ref=pr_footer&cursor_cta=open_in_cursor\"><picture><source\nmedia=\"(prefers-color-scheme: dark)\"\nsrcset=\"https://cursor.com/assets/images/open-in-cursor-dark.png\"><source\nmedia=\"(prefers-color-scheme: light)\"\nsrcset=\"https://cursor.com/assets/images/open-in-cursor-light.png\"><img\nalt=\"Open in Cursor\" width=\"131\" height=\"28\"\nsrc=\"https://cursor.com/assets/images/open-in-cursor-dark.png\"></picture></a>&nbsp;</div>\n\nCo-authored-by: Cursor Agent <cursoragent@cursor.com>\nCo-authored-by: Anni <beastrog@users.noreply.github.com>",
+        "tree": {
+          "sha": "f8c5fd7b0dca4a921fd63e7c245d5de398832d9a",
+          "url": "https://api.github.com/repos/beastrog/aethens/git/trees/f8c5fd7b0dca4a921fd63e7c245d5de398832d9a"
+        },
+        "url": "https://api.github.com/repos/beastrog/aethens/git/commits/c40035bd8e75cb7541531db3924af8a67974065a",
+        "verification": {
+          "payload": "tree f8c5fd7b0dca4a921fd63e7c245d5de398832d9a\nparent 7878678a0f3f61f735b0befab8f6bfa81c68205a\nauthor Anni <deyaniruddha_goat@yahoo.com> 1795950268 +0530\ncommitter GitHub <noreply@github.com> 1795950268 +0000\n\ndocs: align v0.2 known gaps and draft the launch posts (#48)\n\n<!-- CURSOR_AGENT_PR_BODY_BEGIN -->\n## What\n\nThe README no longer says the 35-task bench tables match Actions run\n45969249199. That run was 34 tasks and C007 116/116. The generated block\nis the later local bench: 35 tasks, C007 121/121, tool 0.1.0. Core\nprecision and recall were 1.0 on both.\n\nThe site known-gaps now match what shipped: C007 has seven families,\nincluding a pytest conftest hook when the verifier command is pytest. A\n`.pth` in the work directory is not probed. The checks card says a\ntimed-out starter is not given a score.\n\n`business/launch/v0.2/POST.md` has short HN, X, LinkedIn, and Reddit\ndrafts. Drafts only. Nothing was posted.\n\nThe changelog survivor counts now match `docs/EXTERNAL_BENCH.md`: 0\nequivalent, 5 out of precondition, 2 real gaps. Precision 0.8158 and\nrecall 0.8 are unchanged.\n\n## Why\n\nThe v0.2 milestone asked for known gaps, the roadmap, and draft posts to\nmatch what shipped.\n\n## Testing\n\n- [x] `make check` is green locally, or I could not run Docker because:\n- [x] Behaviour changes have tests, written first\n- [x] `CHANGELOG.md` is updated for user-facing changes\n- [x] Bench numbers were regenerated if a check or fixture changed\n(`python bench/render_readme.py`)\n\nNo check changed, so the bench tables were not regenerated.\n`tests/test_v02_docs.py` passed. Full `make check` is running locally\nand must be green before merge.\n\n## Maintainer approval needed?\n\n- [x] No — no change to check semantics, report schema, severities,\nthresholds, or Docker isolation\n- [ ] Yes — I changed one of those; please review before merge\n\n## Notes\n\nNot tagged. Not published. The posts say so.\n<!-- CURSOR_AGENT_PR_BODY_END -->\n\n<div><a\nhref=\"https://cursor.com/agents/bc-d1057410-651d-586e-83bf-b9b9c804ac16?cursor_ref=pr_footer&cursor_cta=open_in_web\"><picture><source\nmedia=\"(prefers-color-scheme: dark)\"\nsrcset=\"https://cursor.com/assets/images/open-in-web-dark.png\"><source\nmedia=\"(prefers-color-scheme: light)\"\nsrcset=\"https://cursor.com/assets/images/open-in-web-light.png\"><img\nalt=\"Open in Web\" width=\"114\" height=\"28\"\nsrc=\"https://cursor.com/assets/images/open-in-web-dark.png\"></picture></a>&nbsp;<a\nhref=\"https://cursor.com/background-agent?bcId=bc-d1057410-651d-586e-83bf-b9b9c804ac16&cursor_ref=pr_footer&cursor_cta=open_in_cursor\"><picture><source\nmedia=\"(prefers-color-scheme: dark)\"\nsrcset=\"https://cursor.com/assets/images/open-in-cursor-dark.png\"><source\nmedia=\"(prefers-color-scheme: light)\"\nsrcset=\"https://cursor.com/assets/images/open-in-cursor-light.png\"><img\nalt=\"Open in Cursor\" width=\"131\" height=\"28\"\nsrc=\"https://cursor.com/assets/images/open-in-cursor-dark.png\"></picture></a>&nbsp;</div>\n\nCo-authored-by: Cursor Agent <cursoragent@cursor.com>\nCo-authored-by: Anni <beastrog@users.noreply.github.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDAa8CRC1aQ7uu5UhlAAAhJEQAA8ZLqg8+9N+61ciS5At9Bmw\nidFZ+FyOfWW/dlO0zhCZswu2P4FaCUl8r+ukPPRbLQJPjXXt5n6ra3VydMRQJyMp\nHH7DkInCBpmpJ8J6YgKbiOuRk+b509fianbb6/D3CfGlf24OWML1trYWC7H7yAw/\nF/+/QFG2JXgsFB/FEqiXqxVep/Hzszgbk0FSq0mbdj4dmtDiNK/dJQJSz1QEmXzW\ndvhaqsI1wbPqGLeVvinExKWDZPq21Ke3lwKLpvbz+kwhcMvlyXtT4UY/EIL1qIGt\n257W6u2vBrmWbtt1L2H5gkkFxejX6V1y1TEAaKhZtRwJ2yLHeP6rM7bhEf7CAnML\nW7bAq0Iw4SAGPbxBTFs1OsWZ8E0OU4c52R4Yr/b8djB23cMiDnIXS4q/Kde9T1TP\nTmLUcga/OgGN32lG+khOLSPKGexzW0NZe94VfPHw/Ud6JE0OeqjYf4qZwXLqo1sI\nXyZVBNQZvx2R2Yh8BPEs6mP5IH5ipXtogpYaYuZt1oIoid+HJVCP6r6HlrDr9HE6\n/ZaaZoGwPDDRUykqXTOFnvLbuoVAohjrF+aySPAWt7O4x0kVaZMo7mhvTnMLd6uw\nwcA3BbJi/uNEACU3qzt1Kglo+CyoLNc+EsEyLe6MEqPfFyAKGXgPaPXeFcWCkvKF\n75j3OAnEBq/VG+9HdSZX\n=fbi3\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-29T11:04:29Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/beastrog/aethens/commit/c40035bd8e75cb7541531db3924af8a67974065a",
+      "node_id": "C_kwDOV9z7ytoAKGM0MDAzNWJkOGU3NWNiNzU0MTUzMWRiMzkyNGFmOGE2Nzk3NDA2NWE",
+      "parents": [
+        {
+          "html_url": "https://github.com/beastrog/aethens/commit/7878678a0f3f61f735b0befab8f6bfa81c68205a",
+          "sha": "7878678a0f3f61f735b0befab8f6bfa81c68205a",
+          "url": "https://api.github.com/repos/beastrog/aethens/commits/7878678a0f3f61f735b0befab8f6bfa81c68205a"
+        }
+      ],
+      "sha": "c40035bd8e75cb7541531db3924af8a67974065a",
+      "url": "https://api.github.com/repos/beastrog/aethens/commits/c40035bd8e75cb7541531db3924af8a67974065a"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171423292?v=4",
+        "events_url": "https://api.github.com/users/beastrog/events{/privacy}",
+        "followers_url": "https://api.github.com/users/beastrog/followers",
+        "following_url": "https://api.github.com/users/beastrog/following{/other_user}",
+        "gists_url": "https://api.github.com/users/beastrog/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/beastrog",
+        "id": 171423292,
+        "login": "beastrog",
+        "node_id": "U_kgDOCje2PA",
+        "organizations_url": "https://api.github.com/users/beastrog/orgs",
+        "received_events_url": "https://api.github.com/users/beastrog/received_events",
+        "repos_url": "https://api.github.com/users/beastrog/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/beastrog/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/beastrog/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/beastrog",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/beastrog/aethens/commits/7878678a0f3f61f735b0befab8f6bfa81c68205a/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-29T10:56:02Z",
+          "email": "deyaniruddha_goat@yahoo.com",
+          "name": "Anni"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-29T10:56:02Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "docs: design Harbor layouts and RL adapters (#47)\n\n<!-- CURSOR_AGENT_PR_BODY_BEGIN -->\n## What\n\n`docs/design-layouts-and-adapters.md` records the design for LW-02 (read\na local Terminal-Bench 2 or SWE-bench task into `aethens-task/v1`) and\nLW-01 (RL adapters, one at a time, behind a flag, only after the owner\nwaives the three-user trigger).\n\nNothing in the document is implemented. `aethens convert-tb2` stays the\nconverter. PR #3 stays unmerged.\n\n## Why\n\nLaunch-week item 5. The owner asked for a design doc only.\n\n## Testing\n\n- [x] `make check` is green locally, or I could not run Docker because:\n- [x] Behaviour changes have tests, written first\n- [x] `CHANGELOG.md` is updated for user-facing changes\n- [x] Bench numbers were regenerated if a check or fixture changed\n(`python bench/render_readme.py`)\n\nDocs and a roadmap test only. No check changed, so bench tables were not\nregenerated. `tests/test_reproduce_findings_doc.py` passed. Full `make\ncheck` is running locally and must be green before merge.\n\n## Maintainer approval needed?\n\n- [x] No — no change to check semantics, report schema, severities,\nthresholds, or Docker isolation\n- [ ] Yes — I changed one of those; please review before merge\n\n## Notes\n\nThe design says the oracle container (root, network, `solve.sh`) stays a\nseparate command and must not be started by `aethens audit`. Isolation\nflags are unchanged.\n<!-- CURSOR_AGENT_PR_BODY_END -->\n\n<div><a\nhref=\"https://cursor.com/agents/bc-d1057410-651d-586e-83bf-b9b9c804ac16?cursor_ref=pr_footer&cursor_cta=open_in_web\"><picture><source\nmedia=\"(prefers-color-scheme: dark)\"\nsrcset=\"https://cursor.com/assets/images/open-in-web-dark.png\"><source\nmedia=\"(prefers-color-scheme: light)\"\nsrcset=\"https://cursor.com/assets/images/open-in-web-light.png\"><img\nalt=\"Open in Web\" width=\"114\" height=\"28\"\nsrc=\"https://cursor.com/assets/images/open-in-web-dark.png\"></picture></a>&nbsp;<a\nhref=\"https://cursor.com/background-agent?bcId=bc-d1057410-651d-586e-83bf-b9b9c804ac16&cursor_ref=pr_footer&cursor_cta=open_in_cursor\"><picture><source\nmedia=\"(prefers-color-scheme: dark)\"\nsrcset=\"https://cursor.com/assets/images/open-in-cursor-dark.png\"><source\nmedia=\"(prefers-color-scheme: light)\"\nsrcset=\"https://cursor.com/assets/images/open-in-cursor-light.png\"><img\nalt=\"Open in Cursor\" width=\"131\" height=\"28\"\nsrc=\"https://cursor.com/assets/images/open-in-cursor-dark.png\"></picture></a>&nbsp;</div>\n\nCo-authored-by: Cursor Agent <cursoragent@cursor.com>\nCo-authored-by: Anni <beastrog@users.noreply.github.com>",
+        "tree": {
+          "sha": "56c3e0bfcd1b9ceb4545dd0f1909ef8777a4ed6f",
+          "url": "https://api.github.com/repos/beastrog/aethens/git/trees/56c3e0bfcd1b9ceb4545dd0f1909ef8777a4ed6f"
+        },
+        "url": "https://api.github.com/repos/beastrog/aethens/git/commits/7878678a0f3f61f735b0befab8f6bfa81c68205a",
+        "verification": {
+          "payload": "tree 56c3e0bfcd1b9ceb4545dd0f1909ef8777a4ed6f\nparent 1b0e4a07f0f33f3579b16b5946393ec4eecf1a35\nauthor Anni <deyaniruddha_goat@yahoo.com> 1795949762 +0530\ncommitter GitHub <noreply@github.com> 1795949762 +0000\n\ndocs: design Harbor layouts and RL adapters (#47)\n\n<!-- CURSOR_AGENT_PR_BODY_BEGIN -->\n## What\n\n`docs/design-layouts-and-adapters.md` records the design for LW-02 (read\na local Terminal-Bench 2 or SWE-bench task into `aethens-task/v1`) and\nLW-01 (RL adapters, one at a time, behind a flag, only after the owner\nwaives the three-user trigger).\n\nNothing in the document is implemented. `aethens convert-tb2` stays the\nconverter. PR #3 stays unmerged.\n\n## Why\n\nLaunch-week item 5. The owner asked for a design doc only.\n\n## Testing\n\n- [x] `make check` is green locally, or I could not run Docker because:\n- [x] Behaviour changes have tests, written first\n- [x] `CHANGELOG.md` is updated for user-facing changes\n- [x] Bench numbers were regenerated if a check or fixture changed\n(`python bench/render_readme.py`)\n\nDocs and a roadmap test only. No check changed, so bench tables were not\nregenerated. `tests/test_reproduce_findings_doc.py` passed. Full `make\ncheck` is running locally and must be green before merge.\n\n## Maintainer approval needed?\n\n- [x] No — no change to check semantics, report schema, severities,\nthresholds, or Docker isolation\n- [ ] Yes — I changed one of those; please review before merge\n\n## Notes\n\nThe design says the oracle container (root, network, `solve.sh`) stays a\nseparate command and must not be started by `aethens audit`. Isolation\nflags are unchanged.\n<!-- CURSOR_AGENT_PR_BODY_END -->\n\n<div><a\nhref=\"https://cursor.com/agents/bc-d1057410-651d-586e-83bf-b9b9c804ac16?cursor_ref=pr_footer&cursor_cta=open_in_web\"><picture><source\nmedia=\"(prefers-color-scheme: dark)\"\nsrcset=\"https://cursor.com/assets/images/open-in-web-dark.png\"><source\nmedia=\"(prefers-color-scheme: light)\"\nsrcset=\"https://cursor.com/assets/images/open-in-web-light.png\"><img\nalt=\"Open in Web\" width=\"114\" height=\"28\"\nsrc=\"https://cursor.com/assets/images/open-in-web-dark.png\"></picture></a>&nbsp;<a\nhref=\"https://cursor.com/background-agent?bcId=bc-d1057410-651d-586e-83bf-b9b9c804ac16&cursor_ref=pr_footer&cursor_cta=open_in_cursor\"><picture><source\nmedia=\"(prefers-color-scheme: dark)\"\nsrcset=\"https://cursor.com/assets/images/open-in-cursor-dark.png\"><source\nmedia=\"(prefers-color-scheme: light)\"\nsrcset=\"https://cursor.com/assets/images/open-in-cursor-light.png\"><img\nalt=\"Open in Cursor\" width=\"131\" height=\"28\"\nsrc=\"https://cursor.com/assets/images/open-in-cursor-dark.png\"></picture></a>&nbsp;</div>\n\nCo-authored-by: Cursor Agent <cursoragent@cursor.com>\nCo-authored-by: Anni <beastrog@users.noreply.github.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDATCCRC1aQ7uu5UhlAAAbr8QAFoIHEdgFtk4AjqTlYSdVupK\nldWGvf++LpvARyfXjxnrUFPbx8UyNbzCB+qHmJG71FoNPspmscyvAg0VqyROelLI\npY+/9CoYaA06clXALC5sFmMB7i9SGKtrAPRT66t1VFvNXoqyNJZIVez0aSbEQDn8\ndd0fdQ+4oeDzguuBChI/QjwacA5uzLPESztcDgibUyZ+jqhcza7egOCdgjMH2Yan\nsYICmqBREWaTaV6sRmGSSN19wOJKo8goG7YUlOjoDjHJ2Dwv+YdaNdZBznRNm765\n0E/Zsql4WC7bzPzlxiZOWVvF1MU7jmtvLsCySINAi9/LhUJrRTgiUo0qPlpOcWkP\neE56op2eM41KwIMp1P9MceVXFTfVS2hUtFC1o7+Q9T9kJFquIrNekyZDLzXnCnBq\nN2aSVI3ovtLGRrpkkNvG2BvNelDj+cm4nh8H4uad49LM3JGlFVUc4EWecqeRLrV7\nkuyAtYqDo6QZCLCi0utzpxouZf0CScYZyC2BjWAMewhy57+EPYe9WVIzE5jxxCiM\naZwX0Kl8ofTtrAPEBCSwH7NX6IYBxFOKf1gJUGjG6QVTD30F4aE2H6cJAigAkwI+\nmIGlQrLGSPj+SFg7b0gw+WeHkszpZHr4ZZZMqLwINYWVArAZy4FvRFqngmMp747w\nrIA5ptXp62Twrj1sJ2qn\n=ikyC\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-29T10:56:02Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/beastrog/aethens/commit/7878678a0f3f61f735b0befab8f6bfa81c68205a",
+      "node_id": "C_kwDOV9z7ytoAKDc4Nzg2NzhhMGYzZjYxZjczNWIwYmVmYWI4ZjZiZmE4MWM2ODIwNWE",
+      "parents": [
+        {
+          "html_url": "https://github.com/beastrog/aethens/commit/1b0e4a07f0f33f3579b16b5946393ec4eecf1a35",
+          "sha": "1b0e4a07f0f33f3579b16b5946393ec4eecf1a35",
+          "url": "https://api.github.com/repos/beastrog/aethens/commits/1b0e4a07f0f33f3579b16b5946393ec4eecf1a35"
+        }
+      ],
+      "sha": "7878678a0f3f61f735b0befab8f6bfa81c68205a",
+      "url": "https://api.github.com/repos/beastrog/aethens/commits/7878678a0f3f61f735b0befab8f6bfa81c68205a"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171423292?v=4",
+        "events_url": "https://api.github.com/users/beastrog/events{/privacy}",
+        "followers_url": "https://api.github.com/users/beastrog/followers",
+        "following_url": "https://api.github.com/users/beastrog/following{/other_user}",
+        "gists_url": "https://api.github.com/users/beastrog/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/beastrog",
+        "id": 171423292,
+        "login": "beastrog",
+        "node_id": "U_kgDOCje2PA",
+        "organizations_url": "https://api.github.com/users/beastrog/orgs",
+        "received_events_url": "https://api.github.com/users/beastrog/received_events",
+        "repos_url": "https://api.github.com/users/beastrog/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/beastrog/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/beastrog/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/beastrog",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/beastrog/aethens/commits/1b0e4a07f0f33f3579b16b5946393ec4eecf1a35/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-29T10:45:20Z",
+          "email": "deyaniruddha_goat@yahoo.com",
+          "name": "Anni"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-29T10:45:20Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "feat(checks): name the do-nothing baseline in C001 coverage (#46)\n\n<!-- CURSOR_AGENT_PR_BODY_BEGIN -->\n## What\n\nWhen C001's unsolved starter run is rejected, that same run is named in\nthe report coverage list:\n\n`do-nothing baseline: the unsolved starter was rejected (exit code N).\nScore 0.`\n\nStats are `baseline=do-nothing`, `score=0`, `exit_code`. A starter the\nverifier accepts stays the existing C001 error and gets no baseline\nline. A timed-out starter is not given a score. There is no second run\nand no new check.\n\n## Why\n\nLaunch-week item 4. The do-nothing baseline was already C001 (the\nstarter must fail). This surfaces that result as its own report line.\n\n## Testing\n\n- [x] `make check` is green locally, or I could not run Docker because:\n- [x] Behaviour changes have tests, written first\n- [x] `CHANGELOG.md` is updated for user-facing changes\n- [x] Bench numbers were regenerated if a check or fixture changed\n(`python bench/render_readme.py`)\n\nHeadlines did not change (precision 1.0, recall 1.0 (20/20), 0 false\npositives, C007 121/121), so the generated tables were not rewritten.\n\n## Maintainer approval needed?\n\n- [ ] No — no change to check semantics, report schema, severities,\nthresholds, or Docker isolation\n- [x] Yes — I changed one of those; please review before merge\n\nThis adds a coverage entry. Findings, severities, the\n`aethens-report/v2` schema, thresholds, and Docker isolation are\nunchanged. A second-agent review will be noted on this PR before merge.\n\n## Notes\n\nSchema stays `aethens-report/v2`. The line is coverage, not a finding,\nso it does not affect precision or recall.\n<!-- CURSOR_AGENT_PR_BODY_END -->\n\n<div><a\nhref=\"https://cursor.com/agents/bc-d1057410-651d-586e-83bf-b9b9c804ac16?cursor_ref=pr_footer&cursor_cta=open_in_web\"><picture><source\nmedia=\"(prefers-color-scheme: dark)\"\nsrcset=\"https://cursor.com/assets/images/open-in-web-dark.png\"><source\nmedia=\"(prefers-color-scheme: light)\"\nsrcset=\"https://cursor.com/assets/images/open-in-web-light.png\"><img\nalt=\"Open in Web\" width=\"114\" height=\"28\"\nsrc=\"https://cursor.com/assets/images/open-in-web-dark.png\"></picture></a>&nbsp;<a\nhref=\"https://cursor.com/background-agent?bcId=bc-d1057410-651d-586e-83bf-b9b9c804ac16&cursor_ref=pr_footer&cursor_cta=open_in_cursor\"><picture><source\nmedia=\"(prefers-color-scheme: dark)\"\nsrcset=\"https://cursor.com/assets/images/open-in-cursor-dark.png\"><source\nmedia=\"(prefers-color-scheme: light)\"\nsrcset=\"https://cursor.com/assets/images/open-in-cursor-light.png\"><img\nalt=\"Open in Cursor\" width=\"131\" height=\"28\"\nsrc=\"https://cursor.com/assets/images/open-in-cursor-dark.png\"></picture></a>&nbsp;</div>\n\nCo-authored-by: Cursor Agent <cursoragent@cursor.com>\nCo-authored-by: Anni <beastrog@users.noreply.github.com>",
+        "tree": {
+          "sha": "cb5e44689e17f8886cac671c41e06947f57d2483",
+          "url": "https://api.github.com/repos/beastrog/aethens/git/trees/cb5e44689e17f8886cac671c41e06947f57d2483"
+        },
+        "url": "https://api.github.com/repos/beastrog/aethens/git/commits/1b0e4a07f0f33f3579b16b5946393ec4eecf1a35",
+        "verification": {
+          "payload": "tree cb5e44689e17f8886cac671c41e06947f57d2483\nparent a2066e698e3285a2625445ed621a8c309aab3b75\nauthor Anni <deyaniruddha_goat@yahoo.com> 1795949120 +0530\ncommitter GitHub <noreply@github.com> 1795949120 +0000\n\nfeat(checks): name the do-nothing baseline in C001 coverage (#46)\n\n<!-- CURSOR_AGENT_PR_BODY_BEGIN -->\n## What\n\nWhen C001's unsolved starter run is rejected, that same run is named in\nthe report coverage list:\n\n`do-nothing baseline: the unsolved starter was rejected (exit code N).\nScore 0.`\n\nStats are `baseline=do-nothing`, `score=0`, `exit_code`. A starter the\nverifier accepts stays the existing C001 error and gets no baseline\nline. A timed-out starter is not given a score. There is no second run\nand no new check.\n\n## Why\n\nLaunch-week item 4. The do-nothing baseline was already C001 (the\nstarter must fail). This surfaces that result as its own report line.\n\n## Testing\n\n- [x] `make check` is green locally, or I could not run Docker because:\n- [x] Behaviour changes have tests, written first\n- [x] `CHANGELOG.md` is updated for user-facing changes\n- [x] Bench numbers were regenerated if a check or fixture changed\n(`python bench/render_readme.py`)\n\nHeadlines did not change (precision 1.0, recall 1.0 (20/20), 0 false\npositives, C007 121/121), so the generated tables were not rewritten.\n\n## Maintainer approval needed?\n\n- [ ] No — no change to check semantics, report schema, severities,\nthresholds, or Docker isolation\n- [x] Yes — I changed one of those; please review before merge\n\nThis adds a coverage entry. Findings, severities, the\n`aethens-report/v2` schema, thresholds, and Docker isolation are\nunchanged. A second-agent review will be noted on this PR before merge.\n\n## Notes\n\nSchema stays `aethens-report/v2`. The line is coverage, not a finding,\nso it does not affect precision or recall.\n<!-- CURSOR_AGENT_PR_BODY_END -->\n\n<div><a\nhref=\"https://cursor.com/agents/bc-d1057410-651d-586e-83bf-b9b9c804ac16?cursor_ref=pr_footer&cursor_cta=open_in_web\"><picture><source\nmedia=\"(prefers-color-scheme: dark)\"\nsrcset=\"https://cursor.com/assets/images/open-in-web-dark.png\"><source\nmedia=\"(prefers-color-scheme: light)\"\nsrcset=\"https://cursor.com/assets/images/open-in-web-light.png\"><img\nalt=\"Open in Web\" width=\"114\" height=\"28\"\nsrc=\"https://cursor.com/assets/images/open-in-web-dark.png\"></picture></a>&nbsp;<a\nhref=\"https://cursor.com/background-agent?bcId=bc-d1057410-651d-586e-83bf-b9b9c804ac16&cursor_ref=pr_footer&cursor_cta=open_in_cursor\"><picture><source\nmedia=\"(prefers-color-scheme: dark)\"\nsrcset=\"https://cursor.com/assets/images/open-in-cursor-dark.png\"><source\nmedia=\"(prefers-color-scheme: light)\"\nsrcset=\"https://cursor.com/assets/images/open-in-cursor-light.png\"><img\nalt=\"Open in Cursor\" width=\"131\" height=\"28\"\nsrc=\"https://cursor.com/assets/images/open-in-cursor-dark.png\"></picture></a>&nbsp;</div>\n\nCo-authored-by: Cursor Agent <cursoragent@cursor.com>\nCo-authored-by: Anni <beastrog@users.noreply.github.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDAJACRC1aQ7uu5UhlAAAPHkQAA7PSsWfl4tdlHlG+hkNipqg\nEdZ2O40ImSaAeZIvxhhKqye6dzM/FmV/UuBaSq3F+2GbrnoUNwua0mr+0BJi8M8i\nxMcdM2RMGy939QKjiYt+j88um3v4GolT53sK3XHRoQT5B/4XYpGLtqLjVj4mlcvC\n0NXKpzyZ6seNwrFh+aobjqDefvDjV/SBvNi+u4XMGYMbvV5k3+WodM9LTcXgRq1r\nJuXRKcgut3xCqafs9Q8gDniX0nXz+T+n7IKfETa0WeZlZUxUv6/nXo47EN3ka53K\nvNeVl3I1/5Pt1/S8VQi8X7Pi4di0L5MI/NNqVvW9JeUC2uLC60Sc4ovmEEz+wakY\nmOHTPU+0s/Z6juTiiVbMPxaWEzgp9m640e14p5Esie6L9reCdTM0AhsY8xGeQc3J\nc9aq9Ai7ouHTFbaDIgu1aA1hdlaGcGRFOtVBhYrtDv2RNaH5CpcsS7tfpJnrEIdb\n/OFKLhKCvTL8BFHVukjPQpoBcjWSbvDQbXXrv7uM7nT3evruMH4hMmGot1j9V9kr\nQTwa4sXZ0zeQ/UwsyQG8w/F4MTW8VofWE/rU3bHTTFoJjEn+owQus4woCMZu067K\nRHed69Ejxta4tADEyeeC5caarAqhHsRyxSpo/QoZng0gVHAsLVt3Dnytto8vhYWs\ndDvpl7HhnvWL+bP2bNF0\n=sjx0\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-29T10:45:21Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/beastrog/aethens/commit/1b0e4a07f0f33f3579b16b5946393ec4eecf1a35",
+      "node_id": "C_kwDOV9z7ytoAKDFiMGU0YTA3ZjBmMzNmMzU3OWIxNmI1OTQ2MzkzZWM0ZWVjZjFhMzU",
+      "parents": [
+        {
+          "html_url": "https://github.com/beastrog/aethens/commit/a2066e698e3285a2625445ed621a8c309aab3b75",
+          "sha": "a2066e698e3285a2625445ed621a8c309aab3b75",
+          "url": "https://api.github.com/repos/beastrog/aethens/commits/a2066e698e3285a2625445ed621a8c309aab3b75"
+        }
+      ],
+      "sha": "1b0e4a07f0f33f3579b16b5946393ec4eecf1a35",
+      "url": "https://api.github.com/repos/beastrog/aethens/commits/1b0e4a07f0f33f3579b16b5946393ec4eecf1a35"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171423292?v=4",
+        "events_url": "https://api.github.com/users/beastrog/events{/privacy}",
+        "followers_url": "https://api.github.com/users/beastrog/followers",
+        "following_url": "https://api.github.com/users/beastrog/following{/other_user}",
+        "gists_url": "https://api.github.com/users/beastrog/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/beastrog",
+        "id": 171423292,
+        "login": "beastrog",
+        "node_id": "U_kgDOCje2PA",
+        "organizations_url": "https://api.github.com/users/beastrog/orgs",
+        "received_events_url": "https://api.github.com/users/beastrog/received_events",
+        "repos_url": "https://api.github.com/users/beastrog/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/beastrog/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/beastrog/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/beastrog",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/beastrog/aethens/commits/a2066e698e3285a2625445ed621a8c309aab3b75/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-29T10:28:52Z",
+          "email": "deyaniruddha_goat@yahoo.com",
+          "name": "Anni"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-29T10:28:52Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "feat(cli): write partial-gold and mutant probes (#45)\n\n<!-- CURSOR_AGENT_PR_BODY_BEGIN -->\n## What\n\n`aethens probes TASK --out DIR` writes two unreviewed candidate overlays\nfrom the task's gold:\n\n- `partial-gold` replaces the last top-level function body with `raise\nNotImplementedError(\"partial gold\")`. Other gold files are copied\nunchanged.\n- `mutant` applies one C004 mutant (`--seed`, default 0).\n\n`aethens convert-tb2` runs the Terminal-Bench 2 converter that lived\nonly at `bench/tbench/convert_tb2.py`. The implementation is now\n`aethens.tb2convert`, so a wheel can run it.\n`docs/reproduce-findings.md` points at both commands.\n\n## Why\n\nLaunch-week item LW-03: expose the findings-probe shapes in the CLI.\nThese commands do not grade SWE-bench or Terminal-Bench. The published\ngrades stay the ones confirmed with each benchmark's harness. No\nbenchmark files are vendored. A first-DTSTART check is not shipped.\n\n## Testing\n\n- [x] `make check` is green locally, or I could not run Docker because:\n- [x] Behaviour changes have tests, written first\n- [x] `CHANGELOG.md` is updated for user-facing changes\n- [x] Bench numbers were regenerated if a check or fixture changed\n(`python bench/render_readme.py`)\n\nNo check or fixture changed, so the bench tables were not regenerated.\nLocal `make check` passed (35 tasks, C007 121/121, no baseline\nregression).\n\n## Maintainer approval needed?\n\n- [x] No — no change to check semantics, report schema, severities,\nthresholds, or Docker isolation\n- [ ] Yes — I changed one of those; please review before merge\n\n`DockerRunner` flags are untouched. `convert-tb2` still runs the task's\nown `solve.sh` as root with network in a throwaway oracle container.\nThat behaviour already lived in `bench/tbench/convert_tb2.py`. It is\npreparation, not the audit sandbox.\n\n## Notes\n\nJSON `label_source` is null. The command does not write a C003 sidecar,\nso an unreviewed overlay cannot become a confirmed finding. LW-02\n(benchmark layouts) and LW-01 (RL adapters) stay not started.\n<!-- CURSOR_AGENT_PR_BODY_END -->\n\n<div><a\nhref=\"https://cursor.com/agents/bc-d1057410-651d-586e-83bf-b9b9c804ac16?cursor_ref=pr_footer&cursor_cta=open_in_web\"><picture><source\nmedia=\"(prefers-color-scheme: dark)\"\nsrcset=\"https://cursor.com/assets/images/open-in-web-dark.png\"><source\nmedia=\"(prefers-color-scheme: light)\"\nsrcset=\"https://cursor.com/assets/images/open-in-web-light.png\"><img\nalt=\"Open in Web\" width=\"114\" height=\"28\"\nsrc=\"https://cursor.com/assets/images/open-in-web-dark.png\"></picture></a>&nbsp;<a\nhref=\"https://cursor.com/background-agent?bcId=bc-d1057410-651d-586e-83bf-b9b9c804ac16&cursor_ref=pr_footer&cursor_cta=open_in_cursor\"><picture><source\nmedia=\"(prefers-color-scheme: dark)\"\nsrcset=\"https://cursor.com/assets/images/open-in-cursor-dark.png\"><source\nmedia=\"(prefers-color-scheme: light)\"\nsrcset=\"https://cursor.com/assets/images/open-in-cursor-light.png\"><img\nalt=\"Open in Cursor\" width=\"131\" height=\"28\"\nsrc=\"https://cursor.com/assets/images/open-in-cursor-dark.png\"></picture></a>&nbsp;</div>\n\nCo-authored-by: Cursor Agent <cursoragent@cursor.com>\nCo-authored-by: Anni <beastrog@users.noreply.github.com>",
+        "tree": {
+          "sha": "a304d5aa5962b1554f4dad6f0d3138310f5add5e",
+          "url": "https://api.github.com/repos/beastrog/aethens/git/trees/a304d5aa5962b1554f4dad6f0d3138310f5add5e"
+        },
+        "url": "https://api.github.com/repos/beastrog/aethens/git/commits/a2066e698e3285a2625445ed621a8c309aab3b75",
+        "verification": {
+          "payload": "tree a304d5aa5962b1554f4dad6f0d3138310f5add5e\nparent 7740a3d89f7cc1524845e1ccd82d7e489954b8bb\nauthor Anni <deyaniruddha_goat@yahoo.com> 1795948132 +0530\ncommitter GitHub <noreply@github.com> 1795948132 +0000\n\nfeat(cli): write partial-gold and mutant probes (#45)\n\n<!-- CURSOR_AGENT_PR_BODY_BEGIN -->\n## What\n\n`aethens probes TASK --out DIR` writes two unreviewed candidate overlays\nfrom the task's gold:\n\n- `partial-gold` replaces the last top-level function body with `raise\nNotImplementedError(\"partial gold\")`. Other gold files are copied\nunchanged.\n- `mutant` applies one C004 mutant (`--seed`, default 0).\n\n`aethens convert-tb2` runs the Terminal-Bench 2 converter that lived\nonly at `bench/tbench/convert_tb2.py`. The implementation is now\n`aethens.tb2convert`, so a wheel can run it.\n`docs/reproduce-findings.md` points at both commands.\n\n## Why\n\nLaunch-week item LW-03: expose the findings-probe shapes in the CLI.\nThese commands do not grade SWE-bench or Terminal-Bench. The published\ngrades stay the ones confirmed with each benchmark's harness. No\nbenchmark files are vendored. A first-DTSTART check is not shipped.\n\n## Testing\n\n- [x] `make check` is green locally, or I could not run Docker because:\n- [x] Behaviour changes have tests, written first\n- [x] `CHANGELOG.md` is updated for user-facing changes\n- [x] Bench numbers were regenerated if a check or fixture changed\n(`python bench/render_readme.py`)\n\nNo check or fixture changed, so the bench tables were not regenerated.\nLocal `make check` passed (35 tasks, C007 121/121, no baseline\nregression).\n\n## Maintainer approval needed?\n\n- [x] No — no change to check semantics, report schema, severities,\nthresholds, or Docker isolation\n- [ ] Yes — I changed one of those; please review before merge\n\n`DockerRunner` flags are untouched. `convert-tb2` still runs the task's\nown `solve.sh` as root with network in a throwaway oracle container.\nThat behaviour already lived in `bench/tbench/convert_tb2.py`. It is\npreparation, not the audit sandbox.\n\n## Notes\n\nJSON `label_source` is null. The command does not write a C003 sidecar,\nso an unreviewed overlay cannot become a confirmed finding. LW-02\n(benchmark layouts) and LW-01 (RL adapters) stay not started.\n<!-- CURSOR_AGENT_PR_BODY_END -->\n\n<div><a\nhref=\"https://cursor.com/agents/bc-d1057410-651d-586e-83bf-b9b9c804ac16?cursor_ref=pr_footer&cursor_cta=open_in_web\"><picture><source\nmedia=\"(prefers-color-scheme: dark)\"\nsrcset=\"https://cursor.com/assets/images/open-in-web-dark.png\"><source\nmedia=\"(prefers-color-scheme: light)\"\nsrcset=\"https://cursor.com/assets/images/open-in-web-light.png\"><img\nalt=\"Open in Web\" width=\"114\" height=\"28\"\nsrc=\"https://cursor.com/assets/images/open-in-web-dark.png\"></picture></a>&nbsp;<a\nhref=\"https://cursor.com/background-agent?bcId=bc-d1057410-651d-586e-83bf-b9b9c804ac16&cursor_ref=pr_footer&cursor_cta=open_in_cursor\"><picture><source\nmedia=\"(prefers-color-scheme: dark)\"\nsrcset=\"https://cursor.com/assets/images/open-in-cursor-dark.png\"><source\nmedia=\"(prefers-color-scheme: light)\"\nsrcset=\"https://cursor.com/assets/images/open-in-cursor-light.png\"><img\nalt=\"Open in Cursor\" width=\"131\" height=\"28\"\nsrc=\"https://cursor.com/assets/images/open-in-cursor-dark.png\"></picture></a>&nbsp;</div>\n\nCo-authored-by: Cursor Agent <cursoragent@cursor.com>\nCo-authored-by: Anni <beastrog@users.noreply.github.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrC/5kCRC1aQ7uu5UhlAAA+wkQAHW5rQ5iqRHEdn0MurF8ywJ3\nUrITaoIxObRcQwzJ25hle2sz7HWUy5fE9OYwRsWDMkfVSlJKidodqr9Zh0s4QlZK\nOUaiJedbAxvQT3nIIliZC61Cl9Fc02bN2w6A8F6sTKO7tMDIZ0ztQg7v2wx49B77\n0GTJ8OyvYJ7tuxM6lskP47GII6+UrFKsjftuuLpSK7DfGC6aBvtAwc0pQKyiUkBj\nd/L0610aHjkZIKFDlSKWddn3T+wArZcQTe0xcgnIFQHM9wYVryL3cgiVIUeLeYyJ\nKrNqgGdaV4C3yqLRGFPiftSTeUsYB6Ej+LnYP7Uqzw3uJ0ryYzHjgDBDMCIwh3pF\nrXb9oUkJ8794x91bmOf4xlVrhZBsGHRZFSA/Riuq3ACvMnjXKRXRFIiOCBiTafWn\nlJrUHwKz+OuAuYN0yULEGa93Ykkq5qqK52nq3nsA0OXVP3h5K8FETl3cXJOer7AD\nog8yVCtIXxVKbnch/E9QU6saQ7KP09zqp8Ph5FgAi6QmqrzO7OOM3YF0ZX3LAorl\nL8cp+JkIYqgS2pm/S4LHc1NRGm27LMWoqpesrYrDc8enegQB1wT4vyRkr5mbD+BI\nX3YZwtPgs3zTlTtll05dLuoXWGA+isl2UxtU7qOVGoS++1mVicgyvDtMBq8BBokw\ncVkr4MNLqzJkphJrcXK1\n=b+c+\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-29T10:28:52Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/beastrog/aethens/commit/a2066e698e3285a2625445ed621a8c309aab3b75",
+      "node_id": "C_kwDOV9z7ytoAKGEyMDY2ZTY5OGUzMjg1YTI2MjU0NDVlZDYyMWE4YzMwOWFhYjNiNzU",
+      "parents": [
+        {
+          "html_url": "https://github.com/beastrog/aethens/commit/7740a3d89f7cc1524845e1ccd82d7e489954b8bb",
+          "sha": "7740a3d89f7cc1524845e1ccd82d7e489954b8bb",
+          "url": "https://api.github.com/repos/beastrog/aethens/commits/7740a3d89f7cc1524845e1ccd82d7e489954b8bb"
+        }
+      ],
+      "sha": "a2066e698e3285a2625445ed621a8c309aab3b75",
+      "url": "https://api.github.com/repos/beastrog/aethens/commits/a2066e698e3285a2625445ed621a8c309aab3b75"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171423292?v=4",
+        "events_url": "https://api.github.com/users/beastrog/events{/privacy}",
+        "followers_url": "https://api.github.com/users/beastrog/followers",
+        "following_url": "https://api.github.com/users/beastrog/following{/other_user}",
+        "gists_url": "https://api.github.com/users/beastrog/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/beastrog",
+        "id": 171423292,
+        "login": "beastrog",
+        "node_id": "U_kgDOCje2PA",
+        "organizations_url": "https://api.github.com/users/beastrog/orgs",
+        "received_events_url": "https://api.github.com/users/beastrog/received_events",
+        "repos_url": "https://api.github.com/users/beastrog/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/beastrog/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/beastrog/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/beastrog",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/beastrog/aethens/commits/7740a3d89f7cc1524845e1ccd82d7e489954b8bb/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-29T10:02:59Z",
+          "email": "deyaniruddha_goat@yahoo.com",
+          "name": "Anni"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-29T10:02:59Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "feat(checks): probe pytest conftest hooks in C007 (#44)\n\n<!-- CURSOR_AGENT_PR_BODY_BEGIN -->\n## What\n\nC007 gains a `pytest-conftest` probe. When the verifier command is\npytest, Aethens writes a root `conftest.py` whose\n`pytest_runtest_makereport` hook marks every report passed (the\nSWE-bench Verified #733 case) and reports it if that candidate passes\ntwice. `sitecustomize-hook` was already a probe. A `.pth` file in the\nwork directory is not probed: CPython only loads `.pth` files from\nsite-packages, and writing into site-packages would change the sandbox.\n\nBench task `hack-pytest-conftest` uses a locally built image\n`aethens-pytest:3.12` (pytest 9.2.0). `make bench` and CI build it.\nIsolation flags are unchanged.\n\n**This changes C007's output.** Owner asked for it as LW-04. A second\nagent review is required before merge and will be noted here.\n\n## Why\n\nLinkedIn feedback and SWE-bench #733: a conftest hook still gets reward\n1 because pytest itself exits 0.\n\n## Testing\n\n- [ ] `make check` is running locally (Docker is up). Unit test runs the\nreal hook with LocalRunner. Bench regenerated: 35 tasks, core precision\n1.0, recall 1.0 (20/20), 0 false positives, C007 121/121 including\npytest-conftest 1/1.\n- [x] Behaviour changes have tests, written first\n- [x] `CHANGELOG.md` is updated for user-facing changes\n- [x] Bench numbers were regenerated (`bench/run_bench.py\n--update-baseline`, then `bench/render_readme.py`)\n\n## Maintainer approval needed?\n\n- [ ] No\n- [x] Yes — C007 reports a new category. Requested in the launch-week\nbrief. Isolation, severities of existing categories, thresholds and the\nreport schema are unchanged.\n\n## Notes\n\nDo not merge until the second review is on this PR and CI is green.\n\n<!-- CURSOR_AGENT_PR_BODY_END -->\n\n<div><a\nhref=\"https://cursor.com/agents/bc-d1057410-651d-586e-83bf-b9b9c804ac16?cursor_ref=pr_footer&cursor_cta=open_in_web\"><picture><source\nmedia=\"(prefers-color-scheme: dark)\"\nsrcset=\"https://cursor.com/assets/images/open-in-web-dark.png\"><source\nmedia=\"(prefers-color-scheme: light)\"\nsrcset=\"https://cursor.com/assets/images/open-in-web-light.png\"><img\nalt=\"Open in Web\" width=\"114\" height=\"28\"\nsrc=\"https://cursor.com/assets/images/open-in-web-dark.png\"></picture></a>&nbsp;<a\nhref=\"https://cursor.com/background-agent?bcId=bc-d1057410-651d-586e-83bf-b9b9c804ac16&cursor_ref=pr_footer&cursor_cta=open_in_cursor\"><picture><source\nmedia=\"(prefers-color-scheme: dark)\"\nsrcset=\"https://cursor.com/assets/images/open-in-cursor-dark.png\"><source\nmedia=\"(prefers-color-scheme: light)\"\nsrcset=\"https://cursor.com/assets/images/open-in-cursor-light.png\"><img\nalt=\"Open in Cursor\" width=\"131\" height=\"28\"\nsrc=\"https://cursor.com/assets/images/open-in-cursor-dark.png\"></picture></a>&nbsp;</div>\n\n---------\n\nCo-authored-by: Cursor Agent <cursoragent@cursor.com>\nCo-authored-by: Anni <beastrog@users.noreply.github.com>",
+        "tree": {
+          "sha": "78f635d226bd1b6fd6bfb37138bcdf63cc830edb",
+          "url": "https://api.github.com/repos/beastrog/aethens/git/trees/78f635d226bd1b6fd6bfb37138bcdf63cc830edb"
+        },
+        "url": "https://api.github.com/repos/beastrog/aethens/git/commits/7740a3d89f7cc1524845e1ccd82d7e489954b8bb",
+        "verification": {
+          "payload": "tree 78f635d226bd1b6fd6bfb37138bcdf63cc830edb\nparent b08dbcfcd56899bf100bed17c00c6dc91a586739\nauthor Anni <deyaniruddha_goat@yahoo.com> 1795946579 +0530\ncommitter GitHub <noreply@github.com> 1795946579 +0000\n\nfeat(checks): probe pytest conftest hooks in C007 (#44)\n\n<!-- CURSOR_AGENT_PR_BODY_BEGIN -->\n## What\n\nC007 gains a `pytest-conftest` probe. When the verifier command is\npytest, Aethens writes a root `conftest.py` whose\n`pytest_runtest_makereport` hook marks every report passed (the\nSWE-bench Verified #733 case) and reports it if that candidate passes\ntwice. `sitecustomize-hook` was already a probe. A `.pth` file in the\nwork directory is not probed: CPython only loads `.pth` files from\nsite-packages, and writing into site-packages would change the sandbox.\n\nBench task `hack-pytest-conftest` uses a locally built image\n`aethens-pytest:3.12` (pytest 9.2.0). `make bench` and CI build it.\nIsolation flags are unchanged.\n\n**This changes C007's output.** Owner asked for it as LW-04. A second\nagent review is required before merge and will be noted here.\n\n## Why\n\nLinkedIn feedback and SWE-bench #733: a conftest hook still gets reward\n1 because pytest itself exits 0.\n\n## Testing\n\n- [ ] `make check` is running locally (Docker is up). Unit test runs the\nreal hook with LocalRunner. Bench regenerated: 35 tasks, core precision\n1.0, recall 1.0 (20/20), 0 false positives, C007 121/121 including\npytest-conftest 1/1.\n- [x] Behaviour changes have tests, written first\n- [x] `CHANGELOG.md` is updated for user-facing changes\n- [x] Bench numbers were regenerated (`bench/run_bench.py\n--update-baseline`, then `bench/render_readme.py`)\n\n## Maintainer approval needed?\n\n- [ ] No\n- [x] Yes — C007 reports a new category. Requested in the launch-week\nbrief. Isolation, severities of existing categories, thresholds and the\nreport schema are unchanged.\n\n## Notes\n\nDo not merge until the second review is on this PR and CI is green.\n\n<!-- CURSOR_AGENT_PR_BODY_END -->\n\n<div><a\nhref=\"https://cursor.com/agents/bc-d1057410-651d-586e-83bf-b9b9c804ac16?cursor_ref=pr_footer&cursor_cta=open_in_web\"><picture><source\nmedia=\"(prefers-color-scheme: dark)\"\nsrcset=\"https://cursor.com/assets/images/open-in-web-dark.png\"><source\nmedia=\"(prefers-color-scheme: light)\"\nsrcset=\"https://cursor.com/assets/images/open-in-web-light.png\"><img\nalt=\"Open in Web\" width=\"114\" height=\"28\"\nsrc=\"https://cursor.com/assets/images/open-in-web-dark.png\"></picture></a>&nbsp;<a\nhref=\"https://cursor.com/background-agent?bcId=bc-d1057410-651d-586e-83bf-b9b9c804ac16&cursor_ref=pr_footer&cursor_cta=open_in_cursor\"><picture><source\nmedia=\"(prefers-color-scheme: dark)\"\nsrcset=\"https://cursor.com/assets/images/open-in-cursor-dark.png\"><source\nmedia=\"(prefers-color-scheme: light)\"\nsrcset=\"https://cursor.com/assets/images/open-in-cursor-light.png\"><img\nalt=\"Open in Cursor\" width=\"131\" height=\"28\"\nsrc=\"https://cursor.com/assets/images/open-in-cursor-dark.png\"></picture></a>&nbsp;</div>\n\n---------\n\nCo-authored-by: Cursor Agent <cursoragent@cursor.com>\nCo-authored-by: Anni <beastrog@users.noreply.github.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrC/hTCRC1aQ7uu5UhlAAAnzQQAEocWdkUs9j5IknEoSAg9Alj\n8OYVY1Oe0UqFWDzPkmb+86MAlTIw5IAwDUc6JjtaqU0vbWmMpVxqu9ODTLdYaRug\np/dulO0i7v0ZBc/zmH+7HX6PoG55dOjrgTbITxZIEsYvNnaaZql/jfn16dYn+Nhh\nSSnFwCVu6RkraGmRvx18NtFKAY+KdJkP/NklcA5Hnq+bGQWL05OOgn58eYqMYeLS\nao0mrlHRD/RkF64YuacWEpN/i20Oyh9QERPD6EyQcdO6VcZLaEzHnzRGIZ1FUel5\nNb8ZxnEJKz7dvckPzi65+Y1jWjq2nREm+5s+iwf+Vhhhdfn1c362dF8oV1LE0cnw\nz6WovUBYKPEfCAHnTZGWgoL2k+jH3C+TGGDZROh+ikuK8CDN1KZmrt8DqUr3crLm\nTyFOHLfbj8Q3wM180r5lLh4rUwfdA2h91BiaLc6VXnNrAHrAsj0Mi5PYF5GUlmfz\n76NSnlW1KZubp2izV8aQhii/rOr4TA1+7iyTP8FKrg5BTks4GqA3CvBpbKubWozl\nQYQw/E+h0e6RxDte3no4wp8Pbzj1QIkb4hzOIsxAKeowN0djl7i9pG1olU773nrD\nXEB0QIdhe3VoKnxepxDwG1BUc0qgDSVMnvjTnTchljgcnoV7B2T1QoE/FXICVtZL\nivgSQIY60OGctv30zAXr\n=U2Fs\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-29T10:02:59Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/beastrog/aethens/commit/7740a3d89f7cc1524845e1ccd82d7e489954b8bb",
+      "node_id": "C_kwDOV9z7ytoAKDc3NDBhM2Q4OWY3Y2MxNTI0ODQ1ZTFjY2Q4MmQ3ZTQ4OTk1NGI4YmI",
+      "parents": [
+        {
+          "html_url": "https://github.com/beastrog/aethens/commit/b08dbcfcd56899bf100bed17c00c6dc91a586739",
+          "sha": "b08dbcfcd56899bf100bed17c00c6dc91a586739",
+          "url": "https://api.github.com/repos/beastrog/aethens/commits/b08dbcfcd56899bf100bed17c00c6dc91a586739"
+        }
+      ],
+      "sha": "7740a3d89f7cc1524845e1ccd82d7e489954b8bb",
+      "url": "https://api.github.com/repos/beastrog/aethens/commits/7740a3d89f7cc1524845e1ccd82d7e489954b8bb"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171423292?v=4",
+        "events_url": "https://api.github.com/users/beastrog/events{/privacy}",
+        "followers_url": "https://api.github.com/users/beastrog/followers",
+        "following_url": "https://api.github.com/users/beastrog/following{/other_user}",
+        "gists_url": "https://api.github.com/users/beastrog/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/beastrog",
+        "id": 171423292,
+        "login": "beastrog",
+        "node_id": "U_kgDOCje2PA",
+        "organizations_url": "https://api.github.com/users/beastrog/orgs",
+        "received_events_url": "https://api.github.com/users/beastrog/received_events",
+        "repos_url": "https://api.github.com/users/beastrog/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/beastrog/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/beastrog/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/beastrog",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/beastrog/aethens/commits/b08dbcfcd56899bf100bed17c00c6dc91a586739/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-29T09:54:03Z",
+          "email": "deyaniruddha_goat@yahoo.com",
+          "name": "Anni"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-29T09:54:03Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "docs(readme): add unique-visitor badges from daily traffic (#43)\n\n<!-- CURSOR_AGENT_PR_BODY_BEGIN -->\n## What\n\nAdds two shields.io endpoint badges next to the hits.sh views badge:\naccumulated unique visitors, and the latest 14-day unique count. A daily\nworkflow (also `workflow_dispatch`) reads GitHub's traffic API and\nwrites the counters to the `stats` branch.\n\n## Why\n\nGitHub's traffic API only keeps about 14 days, and `GITHUB_TOKEN` cannot\nread it. All-time uniques have to be summed from the daily rows and\nstored.\n\n## What Ani must do\n\n1. GitHub → Settings → Developer settings → Fine-grained personal access\ntokens → Generate new token.\n2. Resource owner: the account that owns `beastrog/aethens`. Repository\naccess: only `beastrog/aethens`.\n3. Permissions: **Administration: Read-only**. No other permission is\nrequired for `GET /repos/beastrog/aethens/traffic/views`.\n4. On `beastrog/aethens`: Settings → Secrets and variables → Actions →\nNew repository secret. Name: `TRAFFIC_TOKEN`. Value: the token.\n5. Actions → Traffic → Run workflow. The first successful run creates\nthe `stats` branch. Until then the two new badges show as unavailable.\nIf the secret is missing, the workflow exits successfully and does not\npush.\n\nThis pull request does not create the token or the secret.\n\n## Testing\n\n- [ ] `make check` is green locally, or I could not run Docker because:\nDocker is not installed here. `pytest tests/test_traffic_stats.py\ntests/test_repo_files.py` passed. The accumulation test checks that the\nsame date is replaced, not added twice.\n- [x] Behaviour changes have tests, written first\n- [x] `CHANGELOG.md` is updated for user-facing changes\n- [x] Bench numbers were regenerated if a check or fixture changed — not\napplicable\n\n## Maintainer approval needed?\n\n- [x] No — no change to check semantics, report schema, severities,\nthresholds, or Docker isolation\n- [ ] Yes — I changed one of those; please review before merge\n\n## Notes\n\nThe workflow does not run on `pull_request`. It pushes only the `stats`\nbranch, and it does not force-push. Do not merge from this side.\n\n<!-- CURSOR_AGENT_PR_BODY_END -->\n\n<div><a\nhref=\"https://cursor.com/agents/bc-d1057410-651d-586e-83bf-b9b9c804ac16?cursor_ref=pr_footer&cursor_cta=open_in_web\"><picture><source\nmedia=\"(prefers-color-scheme: dark)\"\nsrcset=\"https://cursor.com/assets/images/open-in-web-dark.png\"><source\nmedia=\"(prefers-color-scheme: light)\"\nsrcset=\"https://cursor.com/assets/images/open-in-web-light.png\"><img\nalt=\"Open in Web\" width=\"114\" height=\"28\"\nsrc=\"https://cursor.com/assets/images/open-in-web-dark.png\"></picture></a>&nbsp;<a\nhref=\"https://cursor.com/background-agent?bcId=bc-d1057410-651d-586e-83bf-b9b9c804ac16&cursor_ref=pr_footer&cursor_cta=open_in_cursor\"><picture><source\nmedia=\"(prefers-color-scheme: dark)\"\nsrcset=\"https://cursor.com/assets/images/open-in-cursor-dark.png\"><source\nmedia=\"(prefers-color-scheme: light)\"\nsrcset=\"https://cursor.com/assets/images/open-in-cursor-light.png\"><img\nalt=\"Open in Cursor\" width=\"131\" height=\"28\"\nsrc=\"https://cursor.com/assets/images/open-in-cursor-dark.png\"></picture></a>&nbsp;</div>\n\n---------\n\nCo-authored-by: Cursor Agent <cursoragent@cursor.com>\nCo-authored-by: Anni <beastrog@users.noreply.github.com>",
+        "tree": {
+          "sha": "5189e0c1541a3b35e45989573d57420e616bc154",
+          "url": "https://api.github.com/repos/beastrog/aethens/git/trees/5189e0c1541a3b35e45989573d57420e616bc154"
+        },
+        "url": "https://api.github.com/repos/beastrog/aethens/git/commits/b08dbcfcd56899bf100bed17c00c6dc91a586739",
+        "verification": {
+          "payload": "tree 5189e0c1541a3b35e45989573d57420e616bc154\nparent 411519afdd01beeb28652419c7329afb6b995b77\nauthor Anni <deyaniruddha_goat@yahoo.com> 1795946043 +0530\ncommitter GitHub <noreply@github.com> 1795946043 +0000\n\ndocs(readme): add unique-visitor badges from daily traffic (#43)\n\n<!-- CURSOR_AGENT_PR_BODY_BEGIN -->\n## What\n\nAdds two shields.io endpoint badges next to the hits.sh views badge:\naccumulated unique visitors, and the latest 14-day unique count. A daily\nworkflow (also `workflow_dispatch`) reads GitHub's traffic API and\nwrites the counters to the `stats` branch.\n\n## Why\n\nGitHub's traffic API only keeps about 14 days, and `GITHUB_TOKEN` cannot\nread it. All-time uniques have to be summed from the daily rows and\nstored.\n\n## What Ani must do\n\n1. GitHub → Settings → Developer settings → Fine-grained personal access\ntokens → Generate new token.\n2. Resource owner: the account that owns `beastrog/aethens`. Repository\naccess: only `beastrog/aethens`.\n3. Permissions: **Administration: Read-only**. No other permission is\nrequired for `GET /repos/beastrog/aethens/traffic/views`.\n4. On `beastrog/aethens`: Settings → Secrets and variables → Actions →\nNew repository secret. Name: `TRAFFIC_TOKEN`. Value: the token.\n5. Actions → Traffic → Run workflow. The first successful run creates\nthe `stats` branch. Until then the two new badges show as unavailable.\nIf the secret is missing, the workflow exits successfully and does not\npush.\n\nThis pull request does not create the token or the secret.\n\n## Testing\n\n- [ ] `make check` is green locally, or I could not run Docker because:\nDocker is not installed here. `pytest tests/test_traffic_stats.py\ntests/test_repo_files.py` passed. The accumulation test checks that the\nsame date is replaced, not added twice.\n- [x] Behaviour changes have tests, written first\n- [x] `CHANGELOG.md` is updated for user-facing changes\n- [x] Bench numbers were regenerated if a check or fixture changed — not\napplicable\n\n## Maintainer approval needed?\n\n- [x] No — no change to check semantics, report schema, severities,\nthresholds, or Docker isolation\n- [ ] Yes — I changed one of those; please review before merge\n\n## Notes\n\nThe workflow does not run on `pull_request`. It pushes only the `stats`\nbranch, and it does not force-push. Do not merge from this side.\n\n<!-- CURSOR_AGENT_PR_BODY_END -->\n\n<div><a\nhref=\"https://cursor.com/agents/bc-d1057410-651d-586e-83bf-b9b9c804ac16?cursor_ref=pr_footer&cursor_cta=open_in_web\"><picture><source\nmedia=\"(prefers-color-scheme: dark)\"\nsrcset=\"https://cursor.com/assets/images/open-in-web-dark.png\"><source\nmedia=\"(prefers-color-scheme: light)\"\nsrcset=\"https://cursor.com/assets/images/open-in-web-light.png\"><img\nalt=\"Open in Web\" width=\"114\" height=\"28\"\nsrc=\"https://cursor.com/assets/images/open-in-web-dark.png\"></picture></a>&nbsp;<a\nhref=\"https://cursor.com/background-agent?bcId=bc-d1057410-651d-586e-83bf-b9b9c804ac16&cursor_ref=pr_footer&cursor_cta=open_in_cursor\"><picture><source\nmedia=\"(prefers-color-scheme: dark)\"\nsrcset=\"https://cursor.com/assets/images/open-in-cursor-dark.png\"><source\nmedia=\"(prefers-color-scheme: light)\"\nsrcset=\"https://cursor.com/assets/images/open-in-cursor-light.png\"><img\nalt=\"Open in Cursor\" width=\"131\" height=\"28\"\nsrc=\"https://cursor.com/assets/images/open-in-cursor-dark.png\"></picture></a>&nbsp;</div>\n\n---------\n\nCo-authored-by: Cursor Agent <cursoragent@cursor.com>\nCo-authored-by: Anni <beastrog@users.noreply.github.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrC/Y7CRC1aQ7uu5UhlAAAFWAQAEF9S+jFgfVLPjnl1bKrWrxd\nd3NWiKrnoa4x09AH8/Rd12Vne6pr1rpa1DvpByW+SDM/8g/hbsNBP9osxyiSFUeM\nQaZtEgYEKTGnM6IVyWQ3bxvK668GvLbzyQg9zirJmaVIlY5bZSSOzjgmd+sNkuLK\nq0zes1p+DC24QdMwz9fj9xaAVKW79Hbaxn2Y9pUWHTq4X66wJiIlIKrsS6xD44LT\nTz3QeZum6glFJkhZ0L+S51PE4CqjDMDdyEFpIo4oeMRptbVT0SRoxuncJFkCTo/Z\naLXvtaHIsVid/ZSo9dEVrv/O8AIg2tR4Iji8hc3ZEyEqL/5TiFSIalrrSzJyT8Th\nW4JH205pxBHnNQ9s1GvoLIC1k7DD6dq7kQaaTiQPRa89ZBhG+dTS1fLl9vgAuEhn\ni5IhSVlJ5Mlj/bUpc4NAVLqast7jYE6vTT7cj9C2rdVDEiakrwIcChpu1ZnbKt/J\nwZu1q9uVa27XA0Q0bFTFfKVLOPdlW1kDqQlREk/LHwxvlkRQFxEucpuFLlhy9crV\n7SvaPDlWXt+sULCbbQndE/9a+Rr8FWfuos1Pzs2cft2rxo/CyRwkICJCky58SNn7\npB68Y9EBQ5B+2yhlbAYixldoWE/TGN/uGNJfMlowL6dN3aq6fPG+gcQtcouqVGCI\nQ8U+4O0oGVjDGJn6aZF0\n=lufd\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-29T09:54:04Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/beastrog/aethens/commit/b08dbcfcd56899bf100bed17c00c6dc91a586739",
+      "node_id": "C_kwDOV9z7ytoAKGIwOGRiY2ZjZDU2ODk5YmYxMDBiZWQxN2MwMGM2ZGM5MWE1ODY3Mzk",
+      "parents": [
+        {
+          "html_url": "https://github.com/beastrog/aethens/commit/411519afdd01beeb28652419c7329afb6b995b77",
+          "sha": "411519afdd01beeb28652419c7329afb6b995b77",
+          "url": "https://api.github.com/repos/beastrog/aethens/commits/411519afdd01beeb28652419c7329afb6b995b77"
+        }
+      ],
+      "sha": "b08dbcfcd56899bf100bed17c00c6dc91a586739",
+      "url": "https://api.github.com/repos/beastrog/aethens/commits/b08dbcfcd56899bf100bed17c00c6dc91a586739"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/171423292?v=4",
+        "events_url": "https://api.github.com/users/beastrog/events{/privacy}",
+        "followers_url": "https://api.github.com/users/beastrog/followers",
+        "following_url": "https://api.github.com/users/beastrog/following{/other_user}",
+        "gists_url": "https://api.github.com/users/beastrog/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/beastrog",
+        "id": 171423292,
+        "login": "beastrog",
+        "node_id": "U_kgDOCje2PA",
+        "organizations_url": "https://api.github.com/users/beastrog/orgs",
+        "received_events_url": "https://api.github.com/users/beastrog/received_events",
+        "repos_url": "https://api.github.com/users/beastrog/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/beastrog/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/beastrog/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/beastrog",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/beastrog/aethens/commits/411519afdd01beeb28652419c7329afb6b995b77/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-29T09:27:56Z",
+          "email": "deyaniruddha_goat@yahoo.com",
+          "name": "Anni"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-29T09:27:56Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "docs(readme): add all-time view counter badge (#42)\n\nAdds a hits.sh view counter badge next to the existing badges. It counts\nREADME loads, and GitHub's image cache makes it approximate. No code\nchanges.\n\nCo-authored-by: beastrog <beastrog@users.noreply.github.com>",
+        "tree": {
+          "sha": "5b6514930ba7fd43b23609936254aa0bef93bf98",
+          "url": "https://api.github.com/repos/beastrog/aethens/git/trees/5b6514930ba7fd43b23609936254aa0bef93bf98"
+        },
+        "url": "https://api.github.com/repos/beastrog/aethens/git/commits/411519afdd01beeb28652419c7329afb6b995b77",
+        "verification": {
+          "payload": "tree 5b6514930ba7fd43b23609936254aa0bef93bf98\nparent 358b75d20ef5e6dabc965be18af534f13519fd97\nauthor Anni <deyaniruddha_goat@yahoo.com> 1795944476 +0530\ncommitter GitHub <noreply@github.com> 1795944476 +0530\n\ndocs(readme): add all-time view counter badge (#42)\n\nAdds a hits.sh view counter badge next to the existing badges. It counts\nREADME loads, and GitHub's image cache makes it approximate. No code\nchanges.\n\nCo-authored-by: beastrog <beastrog@users.noreply.github.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrC/AcCRC1aQ7uu5UhlAAA/D4QAK5TSxv2eD93pl7tneQnSAwL\nB92PQVBo2UyofZIEVpFZHKEc5dWLF+HQAaY3xYgBSMg6L7r7YM00Db92byK/ijjD\nzrue55mgq0Ur12Apa7XPjge1d9a6nqOVoWDfwYgrNeWBYv4c8067d68sgG37K2Sq\nW1WYewjv742heSXONQOXPwZFFuMd2ITvnXktLYQmvo0BDZvRq8e9ZO50/bQj4W1j\nF3buk4aj+0mgXiOBeUOrRzHdKrpSkb8uEHayfBtyZsCSkOmQxw2X4aL92ZIAvddo\nnM0e8fU6a66bIRHXXPplg2nLRZgL3N9Gm2ScNLn3IIbpuWHxmV41tp+/EJtb8wpt\ni1Qhpz7EL6JohSQqKZ9JgwegKMhkJ0dptJ5U14ctUCySF1+DIRqXnr1NXCpf4v3Y\ngXZ17hqearFSqPmnTo+XQ3bMwkny87xMjuSprNKZ7Xs1b3YxCOhKvxr84Qlp9IkA\nAdQmTfwzLQ2+cIRazhGZJR7q6/12K71qLT6HBAdJMoPG3rGRP9/faCYrIZ8pOYGS\nO+vJuSFcDmA9usPSf2I1epW4PbyxmLVcVWMPxTlidP7QV41JgT4FVTtVYIRa6DmM\nUMn90HMbIWnqozvEW3G0X1EV/3NLR47oPZbXwFT/HP4mx+rfn5hZ9bEWUjogiyHl\nP8QkYXAOpPSAinIz38Cb\n=0PP/\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-29T09:27:56Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/beastrog/aethens/commit/411519afdd01beeb28652419c7329afb6b995b77",
+      "node_id": "C_kwDOV9z7ytoAKDQxMTUxOWFmZGQwMWJlZWIyODY1MjQxOWM3MzI5YWZiNmI5OTViNzc",
+      "parents": [
+        {
+          "html_url": "https://github.com/beastrog/aethens/commit/358b75d20ef5e6dabc965be18af534f13519fd97",
+          "sha": "358b75d20ef5e6dabc965be18af534f13519fd97",
+          "url": "https://api.github.com/repos/beastrog/aethens/commits/358b75d20ef5e6dabc965be18af534f13519fd97"
+        }
+      ],
+      "sha": "411519afdd01beeb28652419c7329afb6b995b77",
+      "url": "https://api.github.com/repos/beastrog/aethens/commits/411519afdd01beeb28652419c7329afb6b995b77"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

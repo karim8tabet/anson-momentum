@@ -1,0 +1,744 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/145430110?v=4",
+        "events_url": "https://api.github.com/users/natsu0529/events{/privacy}",
+        "followers_url": "https://api.github.com/users/natsu0529/followers",
+        "following_url": "https://api.github.com/users/natsu0529/following{/other_user}",
+        "gists_url": "https://api.github.com/users/natsu0529/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/natsu0529",
+        "id": 145430110,
+        "login": "natsu0529",
+        "node_id": "U_kgDOCKsWXg",
+        "organizations_url": "https://api.github.com/users/natsu0529/orgs",
+        "received_events_url": "https://api.github.com/users/natsu0529/received_events",
+        "repos_url": "https://api.github.com/users/natsu0529/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/natsu0529/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/natsu0529/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/natsu0529",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/natsu0529/mac-alpha-zero/commits/d29854498c30daa4c7d17e34c7cd4b9e5544f5c3/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-01T12:44:49Z",
+          "email": "145430110+natsu0529@users.noreply.github.com",
+          "name": "Natsuhiro Suzuki"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-01T12:44:49Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Add a tutorial that adds tic-tac-toe in one file and trains it (#45)\n\ndocs/custom-game.md walks through adding a game: single-game NumPy rules,\nbatched MLX rules, an equivalence test, the observation and symmetries,\ntraining with runner.run, and how to tell whether it learned.\n\nexamples/tictactoe.py holds the whole game in 240 lines (77 of rules),\nplus an exact solver used for a perfect opponent and a perfect-move rate\nover all 4,520 reachable positions with a move to make. On the M5, three\nminutes with --symmetries draw every evaluation game against perfect\nplay without search; the raw policy picks a perfect move in 92.7% of\npositions and 16-simulation search in 97.5%.\n\nThe README's first screen and feature list now link the tutorial.",
+        "tree": {
+          "sha": "2db19783974af6aa593beb34aa487e11ff2e234d",
+          "url": "https://api.github.com/repos/natsu0529/mac-alpha-zero/git/trees/2db19783974af6aa593beb34aa487e11ff2e234d"
+        },
+        "url": "https://api.github.com/repos/natsu0529/mac-alpha-zero/git/commits/d29854498c30daa4c7d17e34c7cd4b9e5544f5c3",
+        "verification": {
+          "payload": "tree 2db19783974af6aa593beb34aa487e11ff2e234d\nparent b159d9e1dae82c292bd0509ce376c3fea73d3cb4\nauthor Natsuhiro Suzuki <145430110+natsu0529@users.noreply.github.com> 1796129089 +0900\ncommitter GitHub <noreply@github.com> 1796129089 +0900\n\nAdd a tutorial that adds tic-tac-toe in one file and trains it (#45)\n\ndocs/custom-game.md walks through adding a game: single-game NumPy rules,\nbatched MLX rules, an equivalence test, the observation and symmetries,\ntraining with runner.run, and how to tell whether it learned.\n\nexamples/tictactoe.py holds the whole game in 240 lines (77 of rules),\nplus an exact solver used for a perfect opponent and a perfect-move rate\nover all 4,520 reachable positions with a move to make. On the M5, three\nminutes with --symmetries draw every evaluation game against perfect\nplay without search; the raw policy picks a perfect move in 92.7% of\npositions and 16-simulation search in 97.5%.\n\nThe README's first screen and feature list now link the tutorial.",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDsFBCRC1aQ7uu5UhlAAAFu0QAANR5inUfl1TASTPGf9ppiFA\noLYq5MQxSkHtsHXDD6J/gyuM1Noh6TNXfdgtyZToUEXqEenYo2HfivY3vtRMwh9k\n9JFHg/i82elXgD49pY6XTe6d3jcL9xg53TEp4WxdFkWxpxptqYE3FxDb99pzR99+\nxVFebVAdVTzLyqNWzWF3IfsT0gP71SmvdWZ6w6tR4j1TQF0p/zpWE2PP7IlesnWQ\nwuFtXg8Y1/0NgSl4hBWT95r1hSFgoOwiGWjUJGM5OBfd2Ae8YgBj8Wn9326j/N7E\nnUSUjZ2XonElilHRWPi4mjdlM60sBzDRdkd3yspcIGPXTnHHp5ZpBodLbAM5M2TO\n69jFJtDH/Jd3XzTtpHpDJDWwiVCWWrN8/79W/yngAAlRk2fgoDc1WoBQu3m+z/8B\nyaFNvphTeJtYZeY/2/01luotuLigjbK35+3IpzOjroqXEdsw4R9DdNdPPsOqyYq0\nQITkxXB08e4zXbPt2s6TH2bPucRpUst5L3hAuXdweD37lFVTmKz4GcCLlDGbVv2Q\nQylXizpi+zSVluFF8lh+cQHVq7qhTY+PBAB0TB1a+1X+ZPiIvFBNNBmnn45PaUJ6\nnmuf5KwZRJrZk2QP4ykH5MfJPkeJOlNCmq/boujjr2cJ/aDbkpifF3yCbq8z5HVL\n+9KC/y4el4G7dmT8stB8\n=1v0z\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-12-01T12:44:50Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/natsu0529/mac-alpha-zero/commit/d29854498c30daa4c7d17e34c7cd4b9e5544f5c3",
+      "node_id": "C_kwDOVyIeJNoAKGQyOTg1NDQ5OGMzMGRhYTRjN2QxN2UzNGM3Y2Q0YjllNTU0NGY1YzM",
+      "parents": [
+        {
+          "html_url": "https://github.com/natsu0529/mac-alpha-zero/commit/b159d9e1dae82c292bd0509ce376c3fea73d3cb4",
+          "sha": "b159d9e1dae82c292bd0509ce376c3fea73d3cb4",
+          "url": "https://api.github.com/repos/natsu0529/mac-alpha-zero/commits/b159d9e1dae82c292bd0509ce376c3fea73d3cb4"
+        }
+      ],
+      "sha": "d29854498c30daa4c7d17e34c7cd4b9e5544f5c3",
+      "url": "https://api.github.com/repos/natsu0529/mac-alpha-zero/commits/d29854498c30daa4c7d17e34c7cd4b9e5544f5c3"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/145430110?v=4",
+        "events_url": "https://api.github.com/users/natsu0529/events{/privacy}",
+        "followers_url": "https://api.github.com/users/natsu0529/followers",
+        "following_url": "https://api.github.com/users/natsu0529/following{/other_user}",
+        "gists_url": "https://api.github.com/users/natsu0529/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/natsu0529",
+        "id": 145430110,
+        "login": "natsu0529",
+        "node_id": "U_kgDOCKsWXg",
+        "organizations_url": "https://api.github.com/users/natsu0529/orgs",
+        "received_events_url": "https://api.github.com/users/natsu0529/received_events",
+        "repos_url": "https://api.github.com/users/natsu0529/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/natsu0529/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/natsu0529/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/natsu0529",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/natsu0529/mac-alpha-zero/commits/b159d9e1dae82c292bd0509ce376c3fea73d3cb4/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-01T11:18:06Z",
+          "email": "145430110+natsu0529@users.noreply.github.com",
+          "name": "Natsuhiro Suzuki"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-01T11:18:06Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Put the try-it command and the one-night result on the README's first screen (#44)\n\nThe README now opens with one sentence, a recorded win of the v0.1.2\nagent against Edax level 5, the uvx command, and three lines: the\none-night Edax result, the search speed against mctx, and a pointer to\nthe game interface. Install details, tables and reproduction commands\nfollow below.\n\nThe GIF game was recorded with benchmarks/othello_gif.py at 512\nsimulations. Seeds were tried in order from 0; seed 0 lost 29-35 and\nseed 1, the first win, is shown (36-28). The results section now leads\nwith the one-night run, then search speed, then the two-hour runs.",
+        "tree": {
+          "sha": "e7f46c656dc00bea94789cb3406b140224982f82",
+          "url": "https://api.github.com/repos/natsu0529/mac-alpha-zero/git/trees/e7f46c656dc00bea94789cb3406b140224982f82"
+        },
+        "url": "https://api.github.com/repos/natsu0529/mac-alpha-zero/git/commits/b159d9e1dae82c292bd0509ce376c3fea73d3cb4",
+        "verification": {
+          "payload": "tree e7f46c656dc00bea94789cb3406b140224982f82\nparent a5fa3380ded9644586408e08257ff5c9e0c484cc\nauthor Natsuhiro Suzuki <145430110+natsu0529@users.noreply.github.com> 1796123886 +0900\ncommitter GitHub <noreply@github.com> 1796123886 +0900\n\nPut the try-it command and the one-night result on the README's first screen (#44)\n\nThe README now opens with one sentence, a recorded win of the v0.1.2\nagent against Edax level 5, the uvx command, and three lines: the\none-night Edax result, the search speed against mctx, and a pointer to\nthe game interface. Install details, tables and reproduction commands\nfollow below.\n\nThe GIF game was recorded with benchmarks/othello_gif.py at 512\nsimulations. Seeds were tried in order from 0; seed 0 lost 29-35 and\nseed 1, the first win, is shown (36-28). The results section now leads\nwith the one-night run, then search speed, then the two-hour runs.",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDqzuCRC1aQ7uu5UhlAAAWm8QAEv41pXS5wKSv0Sr8wjzfe9i\nGQDt/PuDhL/AcO39OAwS8QpWWPfhLYCuVA+Oxa0/IvEBYDVNHm/1q957NpCIVTGn\neVud6JwSYqOpts8R5eQhJ3AFGZze2FePeZYAz0H/DPxd9JfBO6r931icDP8fHq6o\ndwxvI7qiYoT+QVASgKdC/brA8N+WYP2ISt5Dbpf1Dti18tc7mRRFhgKkidmqfR7x\n/PGW/RnN06vJuLjjPAC1fXCpwQqn07PICJVh28uR9tDHJ1J6B+SYY38T2I6xaDtB\nEzQu3jKfV9jW3lOrp+Y3veh9t3s6cTmG4FBsWNtXQlKFIioyOLf8i+7Rk9OAuOCv\noIm6OPhyqNpsm9DBhohFV/j9hiWmujneW3bkiFnTj/UOc5JpavTAw2unT3QGE2Uo\n7Lm0dBoc/8ShUpNu2hT5FetDdI4O8W/f2t1dUsbAb/KOMmPK1qMyUGEcDNIQc+G4\nmHg9MoroATRt9xB/zbUS1k9OynwZGsrgKCmrEd6fCGCeMcMjuUFxdldN5Wj90sd0\nt6iWOl6IkIfUj9e7kBsA3Va4D6y19PVMzI4sDgo6TtbKf20cIoyXTS4dOfxqFIQ2\ndENfXKuWuFQnzPbYfPiXWgIaLsnAwks4JbcfcScvULlKqsGNQIytmqIfle6baCTM\nyjAYZn44qcxNGb91ul+T\n=umeN\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-12-01T11:18:07Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/natsu0529/mac-alpha-zero/commit/b159d9e1dae82c292bd0509ce376c3fea73d3cb4",
+      "node_id": "C_kwDOVyIeJNoAKGIxNTlkOWUxZGFlODJjMjkyYmQwNTA5Y2UzNzZjM2ZlYTczZDNjYjQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/natsu0529/mac-alpha-zero/commit/a5fa3380ded9644586408e08257ff5c9e0c484cc",
+          "sha": "a5fa3380ded9644586408e08257ff5c9e0c484cc",
+          "url": "https://api.github.com/repos/natsu0529/mac-alpha-zero/commits/a5fa3380ded9644586408e08257ff5c9e0c484cc"
+        }
+      ],
+      "sha": "b159d9e1dae82c292bd0509ce376c3fea73d3cb4",
+      "url": "https://api.github.com/repos/natsu0529/mac-alpha-zero/commits/b159d9e1dae82c292bd0509ce376c3fea73d3cb4"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/145430110?v=4",
+        "events_url": "https://api.github.com/users/natsu0529/events{/privacy}",
+        "followers_url": "https://api.github.com/users/natsu0529/followers",
+        "following_url": "https://api.github.com/users/natsu0529/following{/other_user}",
+        "gists_url": "https://api.github.com/users/natsu0529/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/natsu0529",
+        "id": 145430110,
+        "login": "natsu0529",
+        "node_id": "U_kgDOCKsWXg",
+        "organizations_url": "https://api.github.com/users/natsu0529/orgs",
+        "received_events_url": "https://api.github.com/users/natsu0529/received_events",
+        "repos_url": "https://api.github.com/users/natsu0529/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/natsu0529/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/natsu0529/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/natsu0529",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/natsu0529/mac-alpha-zero/commits/a5fa3380ded9644586408e08257ff5c9e0c484cc/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-01T10:22:00Z",
+          "email": "145430110+natsu0529@users.noreply.github.com",
+          "name": "Natsuhiro Suzuki"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-01T10:22:00Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Make the one-night Othello agent the default for play othello (#43)\n\n`mac-alpha-zero play othello` now downloads the 8-hour weights from the\nv0.1.2 release (SHA-256 490a771b...) instead of the two-hour v0.1.0\nweights. At 512 simulations they score 0.735 against Edax level 4 and\n0.555 against level 5. The README's reproduction command now checks\nthose two cells. The version moves to 0.1.2.\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "eb57ddef25351467258fe1be4dd6030b25ff640c",
+          "url": "https://api.github.com/repos/natsu0529/mac-alpha-zero/git/trees/eb57ddef25351467258fe1be4dd6030b25ff640c"
+        },
+        "url": "https://api.github.com/repos/natsu0529/mac-alpha-zero/git/commits/a5fa3380ded9644586408e08257ff5c9e0c484cc",
+        "verification": {
+          "payload": "tree eb57ddef25351467258fe1be4dd6030b25ff640c\nparent 612aa21dc6576144d8221cfbd0fd7a954c20e494\nauthor Natsuhiro Suzuki <145430110+natsu0529@users.noreply.github.com> 1796120520 +0900\ncommitter GitHub <noreply@github.com> 1796120520 +0900\n\nMake the one-night Othello agent the default for play othello (#43)\n\n`mac-alpha-zero play othello` now downloads the 8-hour weights from the\nv0.1.2 release (SHA-256 490a771b...) instead of the two-hour v0.1.0\nweights. At 512 simulations they score 0.735 against Edax level 4 and\n0.555 against level 5. The README's reproduction command now checks\nthose two cells. The version moves to 0.1.2.\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDp/ICRC1aQ7uu5UhlAAAzPMQAKqaMO5kW2kPAdC6uYqAK2b9\n2YoiR2rZMa6PqTAlEQYbKvbAYSLDTFRSt+KvvJv7enTbqsBGStxRt8mhHM3R2kkB\nbtw/KbCVHZjwcNqIjaH65Lg9OXTmQK0KK9OmPDSdxAU9vWhejbC1lU8u55ljbSHq\nQwkY9EvRjxyr9eZWfeT08bCltyC36LgsMWy1wGoYje/Ix8GxeSqhAyTnC/4h80Ao\nk6gchoFUIXjiGxEIlDUAwJRWySeF9i0WkrGxUrJnAw6xJuXY+L/+3pVcJerUGykb\njqSfKmZMzpDokCwgSLweKcO/OtZ0PQgdi0pFZvvD+FJTTqBlUNw8GEQe3du17lpf\nk6/zCmVXvJ0qo/RAMxqjgUcLzZWpayELWh+DdevEALhUWmm/XVGUxdYOYT44du6r\ngjmQMgVvAxX4pa/DeC8I2eMiyKAkKS9fXwT3rhpXruNvtEQxDYDkaBSR6lg352dd\nF83lue3KvHvnzjq4SQf1NtFwubBMnla2feoqqj8OFLKjMXpKiGnjswmnWi5MzjI7\nj2tdCHkELEctDpr8fo4bkG2CK/hmTKxi7Jd4rGX8or0x9jpcZYSnlZu5FEFU/Pv7\nu84JOTG/J1vxdhdo21SAyCOXonRaJI2tVfbaOSSsrvWECSxtdljwIsuT1oh7bkZA\nKEyHXCX6wH8GvH/TYih+\n=e14k\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-12-01T10:22:00Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/natsu0529/mac-alpha-zero/commit/a5fa3380ded9644586408e08257ff5c9e0c484cc",
+      "node_id": "C_kwDOVyIeJNoAKGE1ZmEzMzgwZGVkOTY0NDU4NjQwOGUwODI1N2ZmNWM5ZTBjNDg0Y2M",
+      "parents": [
+        {
+          "html_url": "https://github.com/natsu0529/mac-alpha-zero/commit/612aa21dc6576144d8221cfbd0fd7a954c20e494",
+          "sha": "612aa21dc6576144d8221cfbd0fd7a954c20e494",
+          "url": "https://api.github.com/repos/natsu0529/mac-alpha-zero/commits/612aa21dc6576144d8221cfbd0fd7a954c20e494"
+        }
+      ],
+      "sha": "a5fa3380ded9644586408e08257ff5c9e0c484cc",
+      "url": "https://api.github.com/repos/natsu0529/mac-alpha-zero/commits/a5fa3380ded9644586408e08257ff5c9e0c484cc"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/145430110?v=4",
+        "events_url": "https://api.github.com/users/natsu0529/events{/privacy}",
+        "followers_url": "https://api.github.com/users/natsu0529/followers",
+        "following_url": "https://api.github.com/users/natsu0529/following{/other_user}",
+        "gists_url": "https://api.github.com/users/natsu0529/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/natsu0529",
+        "id": 145430110,
+        "login": "natsu0529",
+        "node_id": "U_kgDOCKsWXg",
+        "organizations_url": "https://api.github.com/users/natsu0529/orgs",
+        "received_events_url": "https://api.github.com/users/natsu0529/received_events",
+        "repos_url": "https://api.github.com/users/natsu0529/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/natsu0529/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/natsu0529/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/natsu0529",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/natsu0529/mac-alpha-zero/commits/612aa21dc6576144d8221cfbd0fd7a954c20e494/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-01T10:08:27Z",
+          "email": "145430110+natsu0529@users.noreply.github.com",
+          "name": "Natsuhiro Suzuki"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-01T10:08:27Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Record one night of Othello training against Edax levels 1-5 (#42)\n\nAn 8-hour run (seed 0, symmetries, 64x4 network) was evaluated against\nEdax 4.6 levels 1-5 every 200 iterations. At 512 simulations the final\nagent scores 0.735 against level 4 and 0.555 against level 5 (0.590 on a\nsecond opening set). Strength plateaus after about 5 hours.\n\nAdds the evaluation log, the strength plot, a ROADMAP section with the\nfull tables and a short README summary. The plot legend moves beside the\naxes when there are more than three Edax levels.\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "ee00c721cf9e61c4e5e1187eb808d2dfcfcbbdda",
+          "url": "https://api.github.com/repos/natsu0529/mac-alpha-zero/git/trees/ee00c721cf9e61c4e5e1187eb808d2dfcfcbbdda"
+        },
+        "url": "https://api.github.com/repos/natsu0529/mac-alpha-zero/git/commits/612aa21dc6576144d8221cfbd0fd7a954c20e494",
+        "verification": {
+          "payload": "tree ee00c721cf9e61c4e5e1187eb808d2dfcfcbbdda\nparent 0c4df0a66cf235560914ac242570c0cd33cebc82\nauthor Natsuhiro Suzuki <145430110+natsu0529@users.noreply.github.com> 1796119707 +0900\ncommitter GitHub <noreply@github.com> 1796119707 +0900\n\nRecord one night of Othello training against Edax levels 1-5 (#42)\n\nAn 8-hour run (seed 0, symmetries, 64x4 network) was evaluated against\nEdax 4.6 levels 1-5 every 200 iterations. At 512 simulations the final\nagent scores 0.735 against level 4 and 0.555 against level 5 (0.590 on a\nsecond opening set). Strength plateaus after about 5 hours.\n\nAdds the evaluation log, the strength plot, a ROADMAP section with the\nfull tables and a short README summary. The plot legend moves beside the\naxes when there are more than three Edax levels.\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDpybCRC1aQ7uu5UhlAAArEIQAJhlqFm2VuDToIjfQp1WuPD5\n7SRXBjmkhJTE2tVtUJOsjzEzpoJvV6cjg3HjvYR3GmR3pIKAkZ2LzKvusV+axRzE\n0gl5OXzDA7hQ50hZj9b+LRL36DkjVpT76BdqZSJe4faGe+4F0fwWaE4bFLM6Rdv2\nNaV5AT9LXUpKDSh6wFMOwuBYmhszDcvp1Xpb6pAqeqCNq79715XbdfQsxFKofh+O\nLkdRpWSBJrjaBhuG8jnxL4ctVaK9hyRbePyFwrW5UmLSQp/e0keV/0qKuDs/ikay\nSwQSmzty6EE8EnE7YVKzLhpAN8l/MmlvVPcj72cChguzeFsU7UKg5qgNMZ9yJPdg\nLKt10brZRsgZ7Rql4CoivZZc4stYGBTfFJCZLgvGqZEPSdl8xPwwlQl9w0sln3dz\nXC1ydsXq9/qqrNRg+h8Xf8ihoXss6YBo5lKLCpe/q4Cf1ALPgxLcXNtYrKm/UqsC\nNIzjwsfYg3a/F/GgzdenO9jWqOzi26ZICcIZ+JNxl2ogv7XJEdCv7GGhm9eFNeSK\nSvCh2gFgIIb7kctI5yetRqsSIvGRP9XLlcKdSbl1h6wHnZuuTQxe8cHoKBpd7SP3\npB2uh7idGEVELNl0ioo27RQfYwb7A9aLv0wDx6aVmLTJsE2L9duF09oqJ0MwSH6u\nRvNXQKajpnrxwdjJqqlO\n=lmXk\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-12-01T10:08:27Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/natsu0529/mac-alpha-zero/commit/612aa21dc6576144d8221cfbd0fd7a954c20e494",
+      "node_id": "C_kwDOVyIeJNoAKDYxMmFhMjFkYzY1NzYxNDRkODIyMWNmYmQwZmQ3YTk1NGMyMGU0OTQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/natsu0529/mac-alpha-zero/commit/0c4df0a66cf235560914ac242570c0cd33cebc82",
+          "sha": "0c4df0a66cf235560914ac242570c0cd33cebc82",
+          "url": "https://api.github.com/repos/natsu0529/mac-alpha-zero/commits/0c4df0a66cf235560914ac242570c0cd33cebc82"
+        }
+      ],
+      "sha": "612aa21dc6576144d8221cfbd0fd7a954c20e494",
+      "url": "https://api.github.com/repos/natsu0529/mac-alpha-zero/commits/612aa21dc6576144d8221cfbd0fd7a954c20e494"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/145430110?v=4",
+        "events_url": "https://api.github.com/users/natsu0529/events{/privacy}",
+        "followers_url": "https://api.github.com/users/natsu0529/followers",
+        "following_url": "https://api.github.com/users/natsu0529/following{/other_user}",
+        "gists_url": "https://api.github.com/users/natsu0529/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/natsu0529",
+        "id": 145430110,
+        "login": "natsu0529",
+        "node_id": "U_kgDOCKsWXg",
+        "organizations_url": "https://api.github.com/users/natsu0529/orgs",
+        "received_events_url": "https://api.github.com/users/natsu0529/received_events",
+        "repos_url": "https://api.github.com/users/natsu0529/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/natsu0529/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/natsu0529/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/natsu0529",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/natsu0529/mac-alpha-zero/commits/0c4df0a66cf235560914ac242570c0cd33cebc82/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-29T18:37:42Z",
+          "email": "145430110+natsu0529@users.noreply.github.com",
+          "name": "Natsuhiro Suzuki"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-29T18:37:42Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Play the released Othello agent with one command (#41)\n\n`uvx mac-alpha-zero play othello` downloads the v0.1.0 weights once into\n~/.cache/mac-alpha-zero/, checks their SHA-256 and starts a terminal game.\nThe game loop moves from examples/play_othello.py into the package, and the\nexample becomes a thin wrapper. Bump the version to 0.1.1.\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "78d3c70a8b62a76f9065a3345d626d1c475ecd21",
+          "url": "https://api.github.com/repos/natsu0529/mac-alpha-zero/git/trees/78d3c70a8b62a76f9065a3345d626d1c475ecd21"
+        },
+        "url": "https://api.github.com/repos/natsu0529/mac-alpha-zero/git/commits/0c4df0a66cf235560914ac242570c0cd33cebc82",
+        "verification": {
+          "payload": "tree 78d3c70a8b62a76f9065a3345d626d1c475ecd21\nparent fcf47ae00c92acb812e794bebd0d7224b0b25e31\nauthor Natsuhiro Suzuki <145430110+natsu0529@users.noreply.github.com> 1795977462 +0900\ncommitter GitHub <noreply@github.com> 1795977462 +0900\n\nPlay the released Othello agent with one command (#41)\n\n`uvx mac-alpha-zero play othello` downloads the v0.1.0 weights once into\n~/.cache/mac-alpha-zero/, checks their SHA-256 and starts a terminal game.\nThe game loop moves from examples/play_othello.py into the package, and the\nexample becomes a thin wrapper. Bump the version to 0.1.1.\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDHD2CRC1aQ7uu5UhlAAAb2UQAGeQ6U0PhuDcrH1mCiZihmJq\n/smK5KXO8aYP+16gNp3i5fPrD9KPoilV7gPwaXaEo92W7eolUHI1VVqpbZohL8xE\ndE+eh/98EGs2Tbq6rgPm2AIgoi2dG+tPpOa1no0o98vcLCJ77tGD47qqPWJDoiYy\nbosNOKOkBBVkxUWQmOI1E4tL7icnXvQBjeyyJr0xMfDKJzT/zISSpNADJJTBpQot\n3vHUkK7qvTHo2PPOPPOIsFRcQoDd7n8SrmUHRdYtKZzmB1XFhRDLqVtsIF6PRuxr\nSxHttzhhDJ+Sqg1J19Yt1TAqDYzT/RbofLlPbmznBEPyc06M+N2+9D/CGbyqDWeZ\nyD3nIpebm4igTh4A0AzjYD+m/igGHXHYV/LJC+FdnzZ7/NnsphVNz6FsftUG83DL\nvK5eD12Z7cVGawrYJdofgg/bAcqYb7znnwlOgUtSnaC0QIK5rzyevaQEOFgIgJ7Q\nlPAZFOWGoEJqqYQU4GTIhhWiM84vw4z3l/HtvjLtPTmLKCT67DdmpV3KW8TiM7az\nYKp8UgYbWeFbK81w1EJ3eIIVbXOIkx8mIV//FbskUswhSJ7UuPjlFpr/0pFfDOgf\n4Vi6Exen9ESHDrt+xTUsKE0xKn2sPkN3MB6pOJA0TYb3e18Rnxv75/izvrtl3FNm\nGVPKo5RAA+gowtt1LbJe\n=c8je\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-29T18:37:42Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/natsu0529/mac-alpha-zero/commit/0c4df0a66cf235560914ac242570c0cd33cebc82",
+      "node_id": "C_kwDOVyIeJNoAKDBjNGRmMGE2NmNmMjM1NTYwOTE0YWMyNDI1NzBjMGNkMzNjZWJjODI",
+      "parents": [
+        {
+          "html_url": "https://github.com/natsu0529/mac-alpha-zero/commit/fcf47ae00c92acb812e794bebd0d7224b0b25e31",
+          "sha": "fcf47ae00c92acb812e794bebd0d7224b0b25e31",
+          "url": "https://api.github.com/repos/natsu0529/mac-alpha-zero/commits/fcf47ae00c92acb812e794bebd0d7224b0b25e31"
+        }
+      ],
+      "sha": "0c4df0a66cf235560914ac242570c0cd33cebc82",
+      "url": "https://api.github.com/repos/natsu0529/mac-alpha-zero/commits/0c4df0a66cf235560914ac242570c0cd33cebc82"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/145430110?v=4",
+        "events_url": "https://api.github.com/users/natsu0529/events{/privacy}",
+        "followers_url": "https://api.github.com/users/natsu0529/followers",
+        "following_url": "https://api.github.com/users/natsu0529/following{/other_user}",
+        "gists_url": "https://api.github.com/users/natsu0529/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/natsu0529",
+        "id": 145430110,
+        "login": "natsu0529",
+        "node_id": "U_kgDOCKsWXg",
+        "organizations_url": "https://api.github.com/users/natsu0529/orgs",
+        "received_events_url": "https://api.github.com/users/natsu0529/received_events",
+        "repos_url": "https://api.github.com/users/natsu0529/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/natsu0529/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/natsu0529/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/natsu0529",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/natsu0529/mac-alpha-zero/commits/fcf47ae00c92acb812e794bebd0d7224b0b25e31/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T15:43:31Z",
+          "email": "145430110+natsu0529@users.noreply.github.com",
+          "name": "Natsuhiro Suzuki"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T15:43:31Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Add a one-command Apple Silicon report for quickstarts and search speed (#35)\n\n* Add a one-command Apple Silicon report for quickstarts and search speed\n\nbenchmarks/mac_report.py runs the Connect4 and Othello quickstarts under\ncaffeinate and time -l, then search_speed.py for the Metal kernels and\npure MLX with and without the 64x4 network, and prints Markdown tables\nfor issues #10 and #31. Parsing is tested on captured output.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n* Name the quickstart training budget in the report heading\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n---------\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "7e73043c9e39094198da769995f0a430847b4730",
+          "url": "https://api.github.com/repos/natsu0529/mac-alpha-zero/git/trees/7e73043c9e39094198da769995f0a430847b4730"
+        },
+        "url": "https://api.github.com/repos/natsu0529/mac-alpha-zero/git/commits/fcf47ae00c92acb812e794bebd0d7224b0b25e31",
+        "verification": {
+          "payload": "tree 7e73043c9e39094198da769995f0a430847b4730\nparent d301682db6b47518f0d99f953cbceeaf66d023c1\nauthor Natsuhiro Suzuki <145430110+natsu0529@users.noreply.github.com> 1795794211 +0900\ncommitter GitHub <noreply@github.com> 1795794211 +0900\n\nAdd a one-command Apple Silicon report for quickstarts and search speed (#35)\n\n* Add a one-command Apple Silicon report for quickstarts and search speed\n\nbenchmarks/mac_report.py runs the Connect4 and Othello quickstarts under\ncaffeinate and time -l, then search_speed.py for the Metal kernels and\npure MLX with and without the 64x4 network, and prints Markdown tables\nfor issues #10 and #31. Parsing is tested on captured output.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n* Name the quickstart training budget in the report heading\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n---------\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCaUjCRC1aQ7uu5UhlAAAmXwQABDb+dAj/00os5RXKEcL8Smz\nBByHY7OXB3obdmjfzfraLxY3rU5QdemDR1gTyY7gMv5ZD6SWFBbfPn0JQlBjdm14\nGo8MsrqDiBeewBHRfzw3sJoRmHlZQYhVfuXjPW1IGTHM5Lo+q8Qx0k/fOuodI9b3\nT2rhDotUIg9NUwucx8NOnosz1O4PIXsFx2DyCYMSkBsRlCiLrn1NNqc6vtgWph1/\nA0edOPaAMiR4Dhc1RKZBtTnZAIOkN4qHAqpyMEzRsr9tBX4Ufeg52ZcYeNo7pGFW\n2u1225QFaHlTSSp9LjoClXm/T/BfSoKeFujCa3j2PP+M+r+KtLtOQ00PEm2kA3EC\n1SpP7MV1Yt3oY0h4P6QDECqFtIuy3uAqrU4HpyhdClVDR3P+kzgR8SqUl9Ry6UyV\neXG+QAvqrDYqT1HwD4gWH9O2hhqybIAmT+TeyqQuqGnVOztWMrGTQghzOuvy8Vc4\n84nYW8niNXnJQSrUQ4oOEYlr36g/2uigjiKb7h5dnq//RcpEr/DrgVNXOFIHEE2G\nRubGr12NxBLkdgszejX3v9J+uBaa5U2AHY2CBMB946HwGdgPZ6MCYeG+z5ceyshU\nEdfPU85ZrAxQIcLw2ql6yGgZ/0K0vRi3+KcXuDoDHEixHEJv4PSQupAPak40cCXO\ncmUn4WkyaXyFn2tuAWaS\n=lOno\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-27T15:43:32Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/natsu0529/mac-alpha-zero/commit/fcf47ae00c92acb812e794bebd0d7224b0b25e31",
+      "node_id": "C_kwDOVyIeJNoAKGZjZjQ3YWUwMGM5MmFjYjgxMmU3OTRiZWJkMGQ3MjI0YjBiMjVlMzE",
+      "parents": [
+        {
+          "html_url": "https://github.com/natsu0529/mac-alpha-zero/commit/d301682db6b47518f0d99f953cbceeaf66d023c1",
+          "sha": "d301682db6b47518f0d99f953cbceeaf66d023c1",
+          "url": "https://api.github.com/repos/natsu0529/mac-alpha-zero/commits/d301682db6b47518f0d99f953cbceeaf66d023c1"
+        }
+      ],
+      "sha": "fcf47ae00c92acb812e794bebd0d7224b0b25e31",
+      "url": "https://api.github.com/repos/natsu0529/mac-alpha-zero/commits/fcf47ae00c92acb812e794bebd0d7224b0b25e31"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/145430110?v=4",
+        "events_url": "https://api.github.com/users/natsu0529/events{/privacy}",
+        "followers_url": "https://api.github.com/users/natsu0529/followers",
+        "following_url": "https://api.github.com/users/natsu0529/following{/other_user}",
+        "gists_url": "https://api.github.com/users/natsu0529/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/natsu0529",
+        "id": 145430110,
+        "login": "natsu0529",
+        "node_id": "U_kgDOCKsWXg",
+        "organizations_url": "https://api.github.com/users/natsu0529/orgs",
+        "received_events_url": "https://api.github.com/users/natsu0529/received_events",
+        "repos_url": "https://api.github.com/users/natsu0529/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/natsu0529/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/natsu0529/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/natsu0529",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/natsu0529/mac-alpha-zero/commits/d301682db6b47518f0d99f953cbceeaf66d023c1/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T15:43:07Z",
+          "email": "145430110+natsu0529@users.noreply.github.com",
+          "name": "Natsuhiro Suzuki"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T15:43:07Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Add reference chess rules checked against published perft counts (#34)\n\nStart M2 with the single-game oracle that a fast move generator will be\ntested against: full move generation (castling, en passant,\nunderpromotion), checkmate, stalemate and automatic draws by threefold\nrepetition, the 50-move rule and insufficient material. Actions use\nAlphaZero's 8x8x73 encoding seen from the player to move. FEN, UCI and\nperft helpers support the tests.\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "d985bfa220a9ee30f8857a7d40a81ab379b8c172",
+          "url": "https://api.github.com/repos/natsu0529/mac-alpha-zero/git/trees/d985bfa220a9ee30f8857a7d40a81ab379b8c172"
+        },
+        "url": "https://api.github.com/repos/natsu0529/mac-alpha-zero/git/commits/d301682db6b47518f0d99f953cbceeaf66d023c1",
+        "verification": {
+          "payload": "tree d985bfa220a9ee30f8857a7d40a81ab379b8c172\nparent 8d6342a2a874a1522b945523e149c87d5f51b302\nauthor Natsuhiro Suzuki <145430110+natsu0529@users.noreply.github.com> 1795794187 +0900\ncommitter GitHub <noreply@github.com> 1795794187 +0900\n\nAdd reference chess rules checked against published perft counts (#34)\n\nStart M2 with the single-game oracle that a fast move generator will be\ntested against: full move generation (castling, en passant,\nunderpromotion), checkmate, stalemate and automatic draws by threefold\nrepetition, the 50-move rule and insufficient material. Actions use\nAlphaZero's 8x8x73 encoding seen from the player to move. FEN, UCI and\nperft helpers support the tests.\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCaULCRC1aQ7uu5UhlAAAyyAQAIQCL0Q1nEVEhf49UtY5OZ9A\njlkQtrrVcKdjMHXN5s9MdABkn8iJ/C6euPYutqsQ3Uf9Gk1wYnZ2TMBrGyz9k7pg\nSWMfTxzdyOXtsW9ISQFzSGyqJ07oWVCpWQf+nh87JR1NE86p2MmG53liRPpb7Bxq\nYfTk/LY/aYmbnPTpP7Mgzx4VxIFURPHfqfdeBTIVEZIPG+Xa4qGbGcpKm+whY8XS\nNBmKeoVfPWkNWSWeu9oyXAmb1++YFdedPmLUFLXgL+t4bj5nXEOBexOZbZDHiDMc\nH0i3Esmz6cT+LmlXCMZya3wxu0CRd88aGW72ffgcVTV28B4N07hEVaHKEoa4WOGW\nVGYnV+/jyVRZb+NPYG8lsZicFoAVN04FRDKo/RcN3d4zmwTHxJo8v0cYZI7N+Aj6\nX/zFetAETqiGIXTmRETXO7B01fcKSKSIwi2tsYNId4En5sBHD0IMwxAFM/abFKXN\nZ4FfNRznrwSSpPNVYbMHNSbUdROX84U5fjG4swbllaEQug+iMxQTFqni30gBr3bI\ndisSvRmYOYIRESoLK5Frvy8prrZmK9UXcN89HRY7Z05UhZBK6aKyMKCnbXGOUTlH\nyV5WdmlsfIKrzxooW/IcxKY64R9CYLYOAqFqhChz6jc9neJ+S6qM5lZD1gGmz1yy\ns4Mpq0UOZyUI3rN8AO3z\n=rvwt\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-27T15:43:07Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/natsu0529/mac-alpha-zero/commit/d301682db6b47518f0d99f953cbceeaf66d023c1",
+      "node_id": "C_kwDOVyIeJNoAKGQzMDE2ODJkYjZiNDc1MThmMGQ5OWY5NTNjYmNlZWFmNjZkMDIzYzE",
+      "parents": [
+        {
+          "html_url": "https://github.com/natsu0529/mac-alpha-zero/commit/8d6342a2a874a1522b945523e149c87d5f51b302",
+          "sha": "8d6342a2a874a1522b945523e149c87d5f51b302",
+          "url": "https://api.github.com/repos/natsu0529/mac-alpha-zero/commits/8d6342a2a874a1522b945523e149c87d5f51b302"
+        }
+      ],
+      "sha": "d301682db6b47518f0d99f953cbceeaf66d023c1",
+      "url": "https://api.github.com/repos/natsu0529/mac-alpha-zero/commits/d301682db6b47518f0d99f953cbceeaf66d023c1"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/145430110?v=4",
+        "events_url": "https://api.github.com/users/natsu0529/events{/privacy}",
+        "followers_url": "https://api.github.com/users/natsu0529/followers",
+        "following_url": "https://api.github.com/users/natsu0529/following{/other_user}",
+        "gists_url": "https://api.github.com/users/natsu0529/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/natsu0529",
+        "id": 145430110,
+        "login": "natsu0529",
+        "node_id": "U_kgDOCKsWXg",
+        "organizations_url": "https://api.github.com/users/natsu0529/orgs",
+        "received_events_url": "https://api.github.com/users/natsu0529/received_events",
+        "repos_url": "https://api.github.com/users/natsu0529/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/natsu0529/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/natsu0529/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/natsu0529",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/natsu0529/mac-alpha-zero/commits/8d6342a2a874a1522b945523e149c87d5f51b302/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T15:42:55Z",
+          "email": "145430110+natsu0529@users.noreply.github.com",
+          "name": "Natsuhiro Suzuki"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T15:42:55Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Point the ROADMAP's launch write-ups at the open issue #30 (#33)\n\n#12 tracked the v0.1 release and is closed. The articles and posts\nmoved to #30.\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "b7a947f994666e3f1b73be3b219ccc6a39153a77",
+          "url": "https://api.github.com/repos/natsu0529/mac-alpha-zero/git/trees/b7a947f994666e3f1b73be3b219ccc6a39153a77"
+        },
+        "url": "https://api.github.com/repos/natsu0529/mac-alpha-zero/git/commits/8d6342a2a874a1522b945523e149c87d5f51b302",
+        "verification": {
+          "payload": "tree b7a947f994666e3f1b73be3b219ccc6a39153a77\nparent fc320f08ba8361d7ed858927373ab963ff9707f4\nauthor Natsuhiro Suzuki <145430110+natsu0529@users.noreply.github.com> 1795794175 +0900\ncommitter GitHub <noreply@github.com> 1795794175 +0900\n\nPoint the ROADMAP's launch write-ups at the open issue #30 (#33)\n\n#12 tracked the v0.1 release and is closed. The articles and posts\nmoved to #30.\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCaT/CRC1aQ7uu5UhlAAAn9kQACjLjufYlf7MzJcNUTmmKg4y\nZm53Ode7DlTIYarzPpYq0rGxp6+YhjmGfktQSA16CB5k/NF1JEsvEFvfOlA+V/Wm\nwgmUPGYY5DJgsFWOsoZzJ2jGsq7fMWxXQZHApan0EdNLl0f4dZfSPwYuYWbYGe6h\nZ2AoKbk4XAzSmRS608cb2tXdeqU3chgzeWnn6HRNuyRBKe42Ji5vekXjh6RlsF+o\nLFHzatVctZkB1fzRz474D9JTnWj9FleSVf7T3a3zbrsf3HR8+n7Tjf1f/bBvItEP\nTUxnIf3vkXmw7neiAu3vfY5pTv5A2/r2lpEOeIJIzaUsNBi3FpH4rXKI85v6498o\nxvNhZB/97HInpMdoS77DTh4Ad02P+TNTKY4MuPV/KIQwerhe9vIV66lAiOzDsIxz\nbIRNcxPSoMdWjAeK/13u8JDgT3PYzFPtzhhFhvmX4UPOECskwxHZjZdcNtnjUOJ4\ndyBz1PI1Ea+Hu+8ICnuBVnNBdiqH7+1SFd0FkWCr2S7w+1nZWXZIb2yTcRTLeuDv\nl51bchrg8RGTfrzcYbzCUHlaNF1KbdOQiR04wcZHAOLsnK+X5Yhar4Sl/5/F73Fi\nuAfznmORUlM/RILfe1lY6yNOGwcN3PIu6HPvVBb6zsrp/QVBujxHG8uWPRroYXFK\n2c2Et7J7zy9UwMD+dIMZ\n=WMi3\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-27T15:42:55Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/natsu0529/mac-alpha-zero/commit/8d6342a2a874a1522b945523e149c87d5f51b302",
+      "node_id": "C_kwDOVyIeJNoAKDhkNjM0MmEyYTg3NGExNTIyYjk0NTUyM2UxNDljODdkNWY1MWIzMDI",
+      "parents": [
+        {
+          "html_url": "https://github.com/natsu0529/mac-alpha-zero/commit/fc320f08ba8361d7ed858927373ab963ff9707f4",
+          "sha": "fc320f08ba8361d7ed858927373ab963ff9707f4",
+          "url": "https://api.github.com/repos/natsu0529/mac-alpha-zero/commits/fc320f08ba8361d7ed858927373ab963ff9707f4"
+        }
+      ],
+      "sha": "8d6342a2a874a1522b945523e149c87d5f51b302",
+      "url": "https://api.github.com/repos/natsu0529/mac-alpha-zero/commits/8d6342a2a874a1522b945523e149c87d5f51b302"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/145430110?v=4",
+        "events_url": "https://api.github.com/users/natsu0529/events{/privacy}",
+        "followers_url": "https://api.github.com/users/natsu0529/followers",
+        "following_url": "https://api.github.com/users/natsu0529/following{/other_user}",
+        "gists_url": "https://api.github.com/users/natsu0529/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/natsu0529",
+        "id": 145430110,
+        "login": "natsu0529",
+        "node_id": "U_kgDOCKsWXg",
+        "organizations_url": "https://api.github.com/users/natsu0529/orgs",
+        "received_events_url": "https://api.github.com/users/natsu0529/received_events",
+        "repos_url": "https://api.github.com/users/natsu0529/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/natsu0529/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/natsu0529/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/natsu0529",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/natsu0529/mac-alpha-zero/commits/fc320f08ba8361d7ed858927373ab963ff9707f4/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T10:55:03Z",
+          "email": "145430110+natsu0529@users.noreply.github.com",
+          "name": "Natsuhiro Suzuki"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T10:55:03Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Record mctx on jax-metal and the awake Othello reruns (#32)\n\nIssue #31 part 1: mctx on the Mac GPU through jax-metal 0.1.1 (JAX 0.4.34)\nruns 3.6-4.4x slower than the Metal kernels at batches 64-1,024 and stops\nresponding at batch 4,096. The lead over mctx on the CPU is now 2.3-3.2x,\nso the README separates GPU-vs-CPU, GPU-vs-GPU and kernels-vs-pure-MLX.\n\nOthello: an awake rerun without augmentation (seed 0) still plateaus far\nbelow the symmetric runs, and a second symmetric seed reproduces the\nlevel-1 scores. Both evaluation logs are archived.\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "4d2264c1bb3b84849ab84c1c06ee739b8e1316e7",
+          "url": "https://api.github.com/repos/natsu0529/mac-alpha-zero/git/trees/4d2264c1bb3b84849ab84c1c06ee739b8e1316e7"
+        },
+        "url": "https://api.github.com/repos/natsu0529/mac-alpha-zero/git/commits/fc320f08ba8361d7ed858927373ab963ff9707f4",
+        "verification": {
+          "payload": "tree 4d2264c1bb3b84849ab84c1c06ee739b8e1316e7\nparent 8c4f9bf1343dfd69f27bbdb6d517b00eeedefbb6\nauthor Natsuhiro Suzuki <145430110+natsu0529@users.noreply.github.com> 1795776903 +0900\ncommitter GitHub <noreply@github.com> 1795776903 +0900\n\nRecord mctx on jax-metal and the awake Othello reruns (#32)\n\nIssue #31 part 1: mctx on the Mac GPU through jax-metal 0.1.1 (JAX 0.4.34)\nruns 3.6-4.4x slower than the Metal kernels at batches 64-1,024 and stops\nresponding at batch 4,096. The lead over mctx on the CPU is now 2.3-3.2x,\nso the README separates GPU-vs-CPU, GPU-vs-GPU and kernels-vs-pure-MLX.\n\nOthello: an awake rerun without augmentation (seed 0) still plateaus far\nbelow the symmetric runs, and a second symmetric seed reproduces the\nlevel-1 scores. Both evaluation logs are archived.\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCWGHCRC1aQ7uu5UhlAAApJcQAKWXC19f+5e55vcxg2/T8YS5\n42yywngbqHXIpzbKhTuIhmkJf/j+rRnNMFgGPwttMwx6j7Eted8eHC3NdnjY8Ksm\nxHCxTYkd2sT73cGCAwunWilfl+Gf4lLNDZD0SWs3TneR3Q8ej0P9+xMdkkBDEE8e\ni70KzGCU8C4o7aELhaV3OxwYWfEaiUXCBm9EWBglNTRZJZATCIATRHnTcm2pkHu1\nQWljBjdQHyF/wm59QixqMc5QjCbzTtwOUL2vYItbIDvTVn4eeBoUENq47/ypwqlB\n8zKI/sHRbdCRgEWWIMVPGwZJiwaCDsSq3qv91A6wmXXf9PxzzDAgTaqBkT3FWlNv\n7KlC6Vny27aSicZGHyhV2CANJR4wuWhEvkQ6BYGtUJtJC2jkHTZHsxAPXprkkvFk\nLCSPf80d16jW3aF/IDrEUbyfFuqaIUOKPCwxbfmc3rnXXylU8KClr50lPlMIqAnh\nSHQ3jcqaxhtpmO0QSoDHQyHo004+g9bX5jK0bjbpywsni+2KXpCdRRrnqVsIjAxR\nUd0n7Ha7EHdc7AkIGrN54+T+zgRclU/9So3GQjDOKsXEYQ98j246SqQSmRG1REZ3\nxQlptGpcWjDoMkX07zAuSP+h0PgA8dL3+bRiERGbP2dS5jWihdZgYZIT6pmTXmSO\nUmS5BvFcStOFXjhTvfoQ\n=Gg+Q\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-27T10:55:03Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/natsu0529/mac-alpha-zero/commit/fc320f08ba8361d7ed858927373ab963ff9707f4",
+      "node_id": "C_kwDOVyIeJNoAKGZjMzIwZjA4YmE4MzYxZDdlZDg1ODkyNzM3M2FiOTYzZmY5NzA3ZjQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/natsu0529/mac-alpha-zero/commit/8c4f9bf1343dfd69f27bbdb6d517b00eeedefbb6",
+          "sha": "8c4f9bf1343dfd69f27bbdb6d517b00eeedefbb6",
+          "url": "https://api.github.com/repos/natsu0529/mac-alpha-zero/commits/8c4f9bf1343dfd69f27bbdb6d517b00eeedefbb6"
+        }
+      ],
+      "sha": "fc320f08ba8361d7ed858927373ab963ff9707f4",
+      "url": "https://api.github.com/repos/natsu0529/mac-alpha-zero/commits/fc320f08ba8361d7ed858927373ab963ff9707f4"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

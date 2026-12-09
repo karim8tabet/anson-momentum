@@ -1,0 +1,15 @@
+{
+  "attempts": [
+    "HTTP 429",
+    "{\"description\":\"Museum of U is a Godot game that turns a folder of photographs into a walkable virtual museum.\",\"verdict\":\"inflated\",\"rationale\":\"Star decay is only 0.29, indicating the daily star rate dropped sharply after launch, and there are zero external issues, pull requests, contributors, or commits. The only activity is a single fork and the author’s README, showing no community adoption.\",\"confidence\":\"high\"}"
+  ],
+  "model": "openai/gpt-oss-120b",
+  "prompt": "horizon_days: None\ncohort: new\nrepo_age_days: 2\nstars_before: 3\nhn_points: 4\nhn_comments: 0\nstars_early: 1\nstars_late: 1\nstar_decay: 0.29\noutside_people: 0\noutside_issues: 0\noutside_prs: 0\noutside_prs_merged: 0\noutside_contributors: 0\nforks_new: 1\ncommits: 0\nactive_days: 0\nreleases_new: 0\ntopics: []\nlanguage: GDScript\nOutside issue/PR titles:\nREADME:\n<picture>\n  <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/ui/museum-logo.png\">\n  <img src=\"assets/ui/museum-icon.png\" height=\"72\" alt=\"Museum of U logo\">\n</picture>\n\n# Museum of U\n\nTurn a folder of photographs into a museum you can walk through. Bring a family album, a collection of travel photos, or start with the 21 photographs included with the game. Pause on a bench across from a favorite picture, explore the sculpture hall, or step outside to the reflecting pool and follow the path into the woods. Two music tracks accompany your visit, fading as you head outdoors.\n\n![The arrival gallery as seen on the title screen, with framed photographs, sculptures on plinths, and an arched doorway](assets/ui/museum_backdrop.png)\n\n## Quick Start\n\nNo need to install Godot or build anything yourself. Just download the game and start exploring.\n\n1. Visit the **[Museum of U V1.0 Releases page](https://github.com/fellowgeek/museum-of-u/releases/tag/V1.0)**.\n2. Download the appropriate binary for your operating system from the **Assets** section.\n3. Extract the downloaded archive if necessary, then launch **Museum of U**.\n4. Select **New visit → Start** to explore the museum with the included sample photographs.\n\nWant to make the museum your own? Select **Open photos folder** from the title screen and add your favorite pictures.\n\n## Run from Source\n\nPrefer to run the project directly or make modifications? You'll need the standard **Godot 4.7.x** editor.\n\n1. Open `project.godot\nHN comments:",
+  "prompt_sha256": "7c480f47b672a5763d78403824861ac1527e7b47303641f742ecc14f45e727fd",
+  "result": {
+    "confidence": "high",
+    "description": "Museum of U is a Godot game that turns a folder of photographs into a walkable virtual museum.",
+    "rationale": "Star decay is only 0.29, indicating the daily star rate dropped sharply after launch, and there are zero external issues, pull requests, contributors, or commits. The only activity is a single fork and the author’s README, showing no community adoption.",
+    "verdict": "inflated"
+  }
+}

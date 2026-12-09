@@ -1,0 +1,88 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/59066988?v=4",
+        "events_url": "https://api.github.com/users/YasserShkeir/events{/privacy}",
+        "followers_url": "https://api.github.com/users/YasserShkeir/followers",
+        "following_url": "https://api.github.com/users/YasserShkeir/following{/other_user}",
+        "gists_url": "https://api.github.com/users/YasserShkeir/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/YasserShkeir",
+        "id": 59066988,
+        "login": "YasserShkeir",
+        "node_id": "MDQ6VXNlcjU5MDY2OTg4",
+        "organizations_url": "https://api.github.com/users/YasserShkeir/orgs",
+        "received_events_url": "https://api.github.com/users/YasserShkeir/received_events",
+        "repos_url": "https://api.github.com/users/YasserShkeir/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/YasserShkeir/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/YasserShkeir/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/YasserShkeir",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/YasserShkeir/glossbeam-open/commits/2a6d924c36aeed0036079117bc31a5f87c63fcd2/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-01T12:42:04Z",
+          "email": "59066988+YasserShkeir@users.noreply.github.com",
+          "name": "Yasser Shkeir"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-01T12:42:04Z",
+          "email": "59066988+YasserShkeir@users.noreply.github.com",
+          "name": "Yasser Shkeir"
+        },
+        "message": "Open edition: the review's should-fix list\n\n- The companion code is no longer part of this edition (Wire.swift is gone; the answer\n  types it shared moved into Models.swift), and nothing writes a pairing code anymore.\n- Setup help leads to this repository's README instead of the official app's support page.\n- A NOTICE file with the copyright line; SECURITY.md and CONTRIBUTING.md updated.\n- The ChatGPT plans that can sign in, as OpenAI lists them: Go, Plus, Pro or Business.\n- Translation fixes; dead code, stale comments and iOS-only branches removed.\n- The README names the toolchain it was built with: Xcode 27.2.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "0de96e6cc9969d9a7113ff74c322a031cda74559",
+          "url": "https://api.github.com/repos/YasserShkeir/glossbeam-open/git/trees/0de96e6cc9969d9a7113ff74c322a031cda74559"
+        },
+        "url": "https://api.github.com/repos/YasserShkeir/glossbeam-open/git/commits/2a6d924c36aeed0036079117bc31a5f87c63fcd2",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/59066988?v=4",
+        "events_url": "https://api.github.com/users/YasserShkeir/events{/privacy}",
+        "followers_url": "https://api.github.com/users/YasserShkeir/followers",
+        "following_url": "https://api.github.com/users/YasserShkeir/following{/other_user}",
+        "gists_url": "https://api.github.com/users/YasserShkeir/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/YasserShkeir",
+        "id": 59066988,
+        "login": "YasserShkeir",
+        "node_id": "MDQ6VXNlcjU5MDY2OTg4",
+        "organizations_url": "https://api.github.com/users/YasserShkeir/orgs",
+        "received_events_url": "https://api.github.com/users/YasserShkeir/received_events",
+        "repos_url": "https://api.github.com/users/YasserShkeir/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/YasserShkeir/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/YasserShkeir/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/YasserShkeir",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/YasserShkeir/glossbeam-open/commit/2a6d924c36aeed0036079117bc31a5f87c63fcd2",
+      "node_id": "C_kwDOV-O2ndoAKDJhNmQ5MjRjMzZhZWVkMDAzNjA3OTExN2JjMzFhNWY4N2M2M2ZjZDI",
+      "parents": [
+        {
+          "html_url": "https://github.com/YasserShkeir/glossbeam-open/commit/71b9bb11a0d8b9c639a5b518f8cd5224a776218d",
+          "sha": "71b9bb11a0d8b9c639a5b518f8cd5224a776218d",
+          "url": "https://api.github.com/repos/YasserShkeir/glossbeam-open/commits/71b9bb11a0d8b9c639a5b518f8cd5224a776218d"
+        }
+      ],
+      "sha": "2a6d924c36aeed0036079117bc31a5f87c63fcd2",
+      "url": "https://api.github.com/repos/YasserShkeir/glossbeam-open/commits/2a6d924c36aeed0036079117bc31a5f87c63fcd2"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

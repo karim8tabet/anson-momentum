@@ -1,0 +1,48 @@
+{
+  "body": [
+    {
+      "assets": [],
+      "assets_url": "https://api.github.com/repos/grfdsasdvef/awesome-hft-cpp23-internals/releases/428478509/assets",
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/239826130?v=4",
+        "events_url": "https://api.github.com/users/grfdsasdvef/events{/privacy}",
+        "followers_url": "https://api.github.com/users/grfdsasdvef/followers",
+        "following_url": "https://api.github.com/users/grfdsasdvef/following{/other_user}",
+        "gists_url": "https://api.github.com/users/grfdsasdvef/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/grfdsasdvef",
+        "id": 239826130,
+        "login": "grfdsasdvef",
+        "node_id": "U_kgDODkt00g",
+        "organizations_url": "https://api.github.com/users/grfdsasdvef/orgs",
+        "received_events_url": "https://api.github.com/users/grfdsasdvef/received_events",
+        "repos_url": "https://api.github.com/users/grfdsasdvef/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/grfdsasdvef/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/grfdsasdvef/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/grfdsasdvef",
+        "user_view_type": "public"
+      },
+      "body": "## ⚡ Ultra-Low Latency C++23 High Frequency Trading Architecture v1.0.0\n\nProduction blueprint for sub-microsecond electronic trading execution.\n\n### 📦 Key Architecture Specifications\n- **Lock-Free Ring Buffers**: Cache-line aligned SPSC and MPSC lock-free queues\n- **Solarflare OpenOnload & Kernel Bypass**: Zero-copy UDP/TCP network packet acquisition\n- **C++23 std::expected & Monadic Error Handling**: Zero heap allocations on the hot execution path\n- **L2/L3 Cache Optimization**: Preventing false sharing via `hardware_destructive_interference_size`\n\n### 📚 Deep Systems Community & Monograph\n- 🔗 **Engineering Channel:** [t.me/snowdensay](https://t.me/snowdensay)\n- 📖 **Complete Monograph & Orderbook Implementations:** Available in [@Snowden_book_bot](https://t.me/Snowden_book_bot).\n",
+      "created_at": "2026-10-29T20:29:16Z",
+      "draft": false,
+      "html_url": "https://github.com/grfdsasdvef/awesome-hft-cpp23-internals/releases/tag/v1.0.0",
+      "id": 428478509,
+      "immutable": false,
+      "name": "v1.0.0: Ultra-Low Latency C++23 HFT Engine",
+      "node_id": "RE_kwDOVcRBzs4ZihAt",
+      "prerelease": false,
+      "published_at": "2026-10-29T22:59:10Z",
+      "tag_name": "v1.0.0",
+      "tarball_url": "https://api.github.com/repos/grfdsasdvef/awesome-hft-cpp23-internals/tarball/v1.0.0",
+      "target_commitish": "main",
+      "updated_at": "2026-10-29T22:59:10Z",
+      "upload_url": "https://uploads.github.com/repos/grfdsasdvef/awesome-hft-cpp23-internals/releases/428478509/assets{?name,label}",
+      "url": "https://api.github.com/repos/grfdsasdvef/awesome-hft-cpp23-internals/releases/428478509",
+      "zipball_url": "https://api.github.com/repos/grfdsasdvef/awesome-hft-cpp23-internals/zipball/v1.0.0"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

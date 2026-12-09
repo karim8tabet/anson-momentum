@@ -1,0 +1,3039 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/vim4all/VimCommander/commits/68fc3cc27b2f9c33af9dc6b6582656d30ddd0928/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-29T01:18:56Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-29T01:18:56Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "message": "Music player: cava-like spectrum bars under the playlist\n\n- spectrum.py (Qt-free, numpy): the last 2048 samples before the time being\n  heard, Hann window + FFT, summed into log-spaced bands (bass on the left),\n  scaled by a slowly falling peak and dropped with gravity, like cava.\n- The player sends decoded samples (QAudioBufferOutput, mono float, 22 kHz)\n  only while the bars are on screen; now_us() adds the time since the last\n  position step (~90 ms) so the bars follow what you hear.\n- v in the playlist turns them on / off; saved as player.visualizer.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "5e2326e28c0af6232056c3747b19cdec723914e8",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/git/trees/5e2326e28c0af6232056c3747b19cdec723914e8"
+        },
+        "url": "https://api.github.com/repos/vim4all/VimCommander/git/commits/68fc3cc27b2f9c33af9dc6b6582656d30ddd0928",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/vim4all/VimCommander/commit/68fc3cc27b2f9c33af9dc6b6582656d30ddd0928",
+      "node_id": "C_kwDOVHI0s9oAKDY4ZmMzY2MyN2IyZjljMzNhZjlkYzZiNjU4MjY1NmQzMGRkZDA5Mjg",
+      "parents": [
+        {
+          "html_url": "https://github.com/vim4all/VimCommander/commit/0acd10a0561420ca4cdea9d2be45ae418f5d0cf3",
+          "sha": "0acd10a0561420ca4cdea9d2be45ae418f5d0cf3",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/commits/0acd10a0561420ca4cdea9d2be45ae418f5d0cf3"
+        }
+      ],
+      "sha": "68fc3cc27b2f9c33af9dc6b6582656d30ddd0928",
+      "url": "https://api.github.com/repos/vim4all/VimCommander/commits/68fc3cc27b2f9c33af9dc6b6582656d30ddd0928"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/vim4all/VimCommander/commits/0acd10a0561420ca4cdea9d2be45ae418f5d0cf3/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-29T00:29:10Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-29T00:29:10Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "message": "Merge the Ubuntu work (v0.4.0) into the Windows work\n\nBoth sides added Catppuccin Latte, Frappé and Macchiato. Kept the Windows\nside's theme.py (it also has \"auto\", resolve() and :colorscheme) with the\nUbuntu side's Latte cursor text (base, not crust); one copy of the palettes.\nREADME: the status line and path link paragraphs, then the Ubuntu cheat\nsheet and contents; the theme tip uses :colorscheme.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "22fd8fac47f1fc79d2fe3445c223c7a75dae00e4",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/git/trees/22fd8fac47f1fc79d2fe3445c223c7a75dae00e4"
+        },
+        "url": "https://api.github.com/repos/vim4all/VimCommander/git/commits/0acd10a0561420ca4cdea9d2be45ae418f5d0cf3",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/vim4all/VimCommander/commit/0acd10a0561420ca4cdea9d2be45ae418f5d0cf3",
+      "node_id": "C_kwDOVHI0s9oAKDBhY2QxMGEwNTYxNDIwY2E0Y2RlYTlkMmJlNDVhZTQxOGY1ZDBjZjM",
+      "parents": [
+        {
+          "html_url": "https://github.com/vim4all/VimCommander/commit/40ace402b09203c538530e2828219699f52c8d25",
+          "sha": "40ace402b09203c538530e2828219699f52c8d25",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/commits/40ace402b09203c538530e2828219699f52c8d25"
+        },
+        {
+          "html_url": "https://github.com/vim4all/VimCommander/commit/c8e80528f9b61983ee9e2bc5527c29dfa29df9ff",
+          "sha": "c8e80528f9b61983ee9e2bc5527c29dfa29df9ff",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/commits/c8e80528f9b61983ee9e2bc5527c29dfa29df9ff"
+        }
+      ],
+      "sha": "0acd10a0561420ca4cdea9d2be45ae418f5d0cf3",
+      "url": "https://api.github.com/repos/vim4all/VimCommander/commits/0acd10a0561420ca4cdea9d2be45ae418f5d0cf3"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/vim4all/VimCommander/commits/c8e80528f9b61983ee9e2bc5527c29dfa29df9ff/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T00:51:17Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "BohdanPakhaliuk"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T00:51:17Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "BohdanPakhaliuk"
+        },
+        "message": "Add CITATION.cff\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "9f58b8dcd31fb4e18023351730ceaba97cb84cd0",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/git/trees/9f58b8dcd31fb4e18023351730ceaba97cb84cd0"
+        },
+        "url": "https://api.github.com/repos/vim4all/VimCommander/git/commits/c8e80528f9b61983ee9e2bc5527c29dfa29df9ff",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/vim4all/VimCommander/commit/c8e80528f9b61983ee9e2bc5527c29dfa29df9ff",
+      "node_id": "C_kwDOVHI0s9oAKGM4ZTgwNTI4ZjliNjE5ODNlZTllMmJjNTUyN2MyOWRmYTI5ZGY5ZmY",
+      "parents": [
+        {
+          "html_url": "https://github.com/vim4all/VimCommander/commit/36ff199e0daae8eced225c97cfa04c49c2ad8ec4",
+          "sha": "36ff199e0daae8eced225c97cfa04c49c2ad8ec4",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/commits/36ff199e0daae8eced225c97cfa04c49c2ad8ec4"
+        }
+      ],
+      "sha": "c8e80528f9b61983ee9e2bc5527c29dfa29df9ff",
+      "url": "https://api.github.com/repos/vim4all/VimCommander/commits/c8e80528f9b61983ee9e2bc5527c29dfa29df9ff"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/vim4all/VimCommander/commits/36ff199e0daae8eced225c97cfa04c49c2ad8ec4/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T00:42:28Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "BohdanPakhaliuk"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T00:42:28Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "BohdanPakhaliuk"
+        },
+        "message": "CI: build the package with pyproject-build, not python -m build (build.py)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "8ed62813d8962220d20ca65d3d545ed880428bea",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/git/trees/8ed62813d8962220d20ca65d3d545ed880428bea"
+        },
+        "url": "https://api.github.com/repos/vim4all/VimCommander/git/commits/36ff199e0daae8eced225c97cfa04c49c2ad8ec4",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/vim4all/VimCommander/commit/36ff199e0daae8eced225c97cfa04c49c2ad8ec4",
+      "node_id": "C_kwDOVHI0s9oAKDM2ZmYxOTllMGRhYWU4ZWNlZDIyNWM5N2NmYTA0YzQ5YzJhZDhlYzQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/vim4all/VimCommander/commit/2d149105d823dc378cbbb82d77868f4c77dbbdea",
+          "sha": "2d149105d823dc378cbbb82d77868f4c77dbbdea",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/commits/2d149105d823dc378cbbb82d77868f4c77dbbdea"
+        }
+      ],
+      "sha": "36ff199e0daae8eced225c97cfa04c49c2ad8ec4",
+      "url": "https://api.github.com/repos/vim4all/VimCommander/commits/36ff199e0daae8eced225c97cfa04c49c2ad8ec4"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/vim4all/VimCommander/commits/2d149105d823dc378cbbb82d77868f4c77dbbdea/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T00:39:34Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "BohdanPakhaliuk"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T00:39:34Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "BohdanPakhaliuk"
+        },
+        "message": "Package for pipx and PyPI; run the tests on Linux in CI\n\n- pyproject.toml: the vimcommander package with a vimcommander command\n  (pipx install git+https://github.com/vim4all/VimCommander.git), its\n  dependencies the same as requirements.txt (a test checks it), and\n  __version__ in vimcommander/__init__.py.\n- tests.yml: the tests on Ubuntu with Python 3.10 to 3.13 on every push\n  and pull request, and the package built, installed with pipx and started.\n- release.yml: a version tag also publishes to PyPI through trusted\n  publishing, once the tag matches __version__.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "001e5bf06451fc4e606185eda3057d85aaa5ce53",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/git/trees/001e5bf06451fc4e606185eda3057d85aaa5ce53"
+        },
+        "url": "https://api.github.com/repos/vim4all/VimCommander/git/commits/2d149105d823dc378cbbb82d77868f4c77dbbdea",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/vim4all/VimCommander/commit/2d149105d823dc378cbbb82d77868f4c77dbbdea",
+      "node_id": "C_kwDOVHI0s9oAKDJkMTQ5MTA1ZDgyM2RjMzc4Y2JiYjgyZDc3ODY4ZjRjNzdkYmJkZWE",
+      "parents": [
+        {
+          "html_url": "https://github.com/vim4all/VimCommander/commit/033c558f8e4bb7ccc9a6701ce05939a5a4fd1baf",
+          "sha": "033c558f8e4bb7ccc9a6701ce05939a5a4fd1baf",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/commits/033c558f8e4bb7ccc9a6701ce05939a5a4fd1baf"
+        }
+      ],
+      "sha": "2d149105d823dc378cbbb82d77868f4c77dbbdea",
+      "url": "https://api.github.com/repos/vim4all/VimCommander/commits/2d149105d823dc378cbbb82d77868f4c77dbbdea"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/vim4all/VimCommander/commits/033c558f8e4bb7ccc9a6701ce05939a5a4fd1baf/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T00:34:28Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "BohdanPakhaliuk"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T00:34:28Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "BohdanPakhaliuk"
+        },
+        "message": "README: an animated demo at the top\n\ntools/screenshots.py also renders docs/demo.gif (with Pillow): j, l, h and\nG through the demo firmware project while quick view follows, with each\nkey shown in a corner.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "061cc581a54a974c12beae5e46b3cbb725e946b3",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/git/trees/061cc581a54a974c12beae5e46b3cbb725e946b3"
+        },
+        "url": "https://api.github.com/repos/vim4all/VimCommander/git/commits/033c558f8e4bb7ccc9a6701ce05939a5a4fd1baf",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/vim4all/VimCommander/commit/033c558f8e4bb7ccc9a6701ce05939a5a4fd1baf",
+      "node_id": "C_kwDOVHI0s9oAKDAzM2M1NThmOGU0YmI3Y2NjOWE2NzAxY2UwNTkzOWE1YTRmZDFiYWY",
+      "parents": [
+        {
+          "html_url": "https://github.com/vim4all/VimCommander/commit/295df21d0ae2fd8d1c6c2da50dfc2ffb57c1cf62",
+          "sha": "295df21d0ae2fd8d1c6c2da50dfc2ffb57c1cf62",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/commits/295df21d0ae2fd8d1c6c2da50dfc2ffb57c1cf62"
+        }
+      ],
+      "sha": "033c558f8e4bb7ccc9a6701ce05939a5a4fd1baf",
+      "url": "https://api.github.com/repos/vim4all/VimCommander/commits/033c558f8e4bb7ccc9a6701ce05939a5a4fd1baf"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/vim4all/VimCommander/commits/295df21d0ae2fd8d1c6c2da50dfc2ffb57c1cf62/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T00:34:28Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "BohdanPakhaliuk"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T00:34:28Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "BohdanPakhaliuk"
+        },
+        "message": "Add a contributing guide, issue templates and a pull request template\n\nIssue forms for bugs, previews that show a file wrong (asking for a\nsample file) and feature requests; questions go to Discussions.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "ee56b6eb1c16fc269aa05d0c2c788dba719fe078",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/git/trees/ee56b6eb1c16fc269aa05d0c2c788dba719fe078"
+        },
+        "url": "https://api.github.com/repos/vim4all/VimCommander/git/commits/295df21d0ae2fd8d1c6c2da50dfc2ffb57c1cf62",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/vim4all/VimCommander/commit/295df21d0ae2fd8d1c6c2da50dfc2ffb57c1cf62",
+      "node_id": "C_kwDOVHI0s9oAKDI5NWRmMjFkMGFlMmZkOGQxYzZjMmRhNTBkZmMyZmZiNTdjMWNmNjI",
+      "parents": [
+        {
+          "html_url": "https://github.com/vim4all/VimCommander/commit/4e7c1d3677d9b344512b744d6c6a065856cc4a49",
+          "sha": "4e7c1d3677d9b344512b744d6c6a065856cc4a49",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/commits/4e7c1d3677d9b344512b744d6c6a065856cc4a49"
+        }
+      ],
+      "sha": "295df21d0ae2fd8d1c6c2da50dfc2ffb57c1cf62",
+      "url": "https://api.github.com/repos/vim4all/VimCommander/commits/295df21d0ae2fd8d1c6c2da50dfc2ffb57c1cf62"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/vim4all/VimCommander/commits/4e7c1d3677d9b344512b744d6c6a065856cc4a49/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T00:09:46Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "BohdanPakhaliuk"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T00:09:46Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "BohdanPakhaliuk"
+        },
+        "message": "Release notes for v0.4.0\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "523b991ba6c22dbd7072f43021900587dee1a5bf",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/git/trees/523b991ba6c22dbd7072f43021900587dee1a5bf"
+        },
+        "url": "https://api.github.com/repos/vim4all/VimCommander/git/commits/4e7c1d3677d9b344512b744d6c6a065856cc4a49",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/vim4all/VimCommander/commit/4e7c1d3677d9b344512b744d6c6a065856cc4a49",
+      "node_id": "C_kwDOVHI0s9oAKDRlN2MxZDM2NzdkOWIzNDQ1MTJiNzQ0ZDZjNmEwNjU4NTZjYzRhNDk",
+      "parents": [
+        {
+          "html_url": "https://github.com/vim4all/VimCommander/commit/0547473cf49c97e17e78e1a97775bd270f7386a9",
+          "sha": "0547473cf49c97e17e78e1a97775bd270f7386a9",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/commits/0547473cf49c97e17e78e1a97775bd270f7386a9"
+        }
+      ],
+      "sha": "4e7c1d3677d9b344512b744d6c6a065856cc4a49",
+      "url": "https://api.github.com/repos/vim4all/VimCommander/commits/4e7c1d3677d9b344512b744d6c6a065856cc4a49"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/vim4all/VimCommander/commits/0547473cf49c97e17e78e1a97775bd270f7386a9/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T00:03:50Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "BohdanPakhaliuk"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T00:03:50Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "BohdanPakhaliuk"
+        },
+        "message": "Avoid PySide6 6.12 on Python < 3.12: it crashes with none_dealloc\n\nPySide6 6.12.0 drops a reference to None on every Qt call that returns\nnothing (QPainterPath.lineTo, closeSubpath...). On Python 3.12+ None is\nimmortal so nothing happens, but on 3.10 and 3.11 the count runs out and\nPython aborts with \"Fatal Python error: none_dealloc\" - first in the code\ngraph, which makes thousands of such calls per frame. 6.8-6.11 are fine.\n\nrequirements.txt keeps PySide6 below 6.12 on Python < 3.12, and the app\nwarns at start if that combination is installed anyway.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "c362fcdfd29f7602906f9d4f759c663764d65a78",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/git/trees/c362fcdfd29f7602906f9d4f759c663764d65a78"
+        },
+        "url": "https://api.github.com/repos/vim4all/VimCommander/git/commits/0547473cf49c97e17e78e1a97775bd270f7386a9",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/vim4all/VimCommander/commit/0547473cf49c97e17e78e1a97775bd270f7386a9",
+      "node_id": "C_kwDOVHI0s9oAKDA1NDc0NzNjZjQ5Yzk3ZTE3ZTc4ZTFhOTc3NzViZDI3MGY3Mzg2YTk",
+      "parents": [
+        {
+          "html_url": "https://github.com/vim4all/VimCommander/commit/1ba79be482443e2131cbdddce1c61c4d33c4a7b2",
+          "sha": "1ba79be482443e2131cbdddce1c61c4d33c4a7b2",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/commits/1ba79be482443e2131cbdddce1c61c4d33c4a7b2"
+        }
+      ],
+      "sha": "0547473cf49c97e17e78e1a97775bd270f7386a9",
+      "url": "https://api.github.com/repos/vim4all/VimCommander/commits/0547473cf49c97e17e78e1a97775bd270f7386a9"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/vim4all/VimCommander/commits/1ba79be482443e2131cbdddce1c61c4d33c4a7b2/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T23:57:23Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "BohdanPakhaliuk"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T23:57:23Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "BohdanPakhaliuk"
+        },
+        "message": "README: new intro, feature overview, cheat sheet; Catppuccin Mocha screenshots\n\nScreenshots are rendered in Catppuccin Mocha and add the newer previews:\ncode in colour, firmware memory map, CSV plot, 3D model, Markdown,\nwhich-key and the command palette. The demo home is now built in the\ntemp folder, so the checkout's own git repo no longer shows around it.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "04930c9a796f41fd5c4125da9883c5817fb0960a",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/git/trees/04930c9a796f41fd5c4125da9883c5817fb0960a"
+        },
+        "url": "https://api.github.com/repos/vim4all/VimCommander/git/commits/1ba79be482443e2131cbdddce1c61c4d33c4a7b2",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/vim4all/VimCommander/commit/1ba79be482443e2131cbdddce1c61c4d33c4a7b2",
+      "node_id": "C_kwDOVHI0s9oAKDFiYTc5YmU0ODI0NDNlMjEzMWNiZGRkY2UxYzYxYzRkMzNjNGE3YjI",
+      "parents": [
+        {
+          "html_url": "https://github.com/vim4all/VimCommander/commit/d5b04b86861c14e0e0eb083d41c729aee7a51b55",
+          "sha": "d5b04b86861c14e0e0eb083d41c729aee7a51b55",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/commits/d5b04b86861c14e0e0eb083d41c729aee7a51b55"
+        }
+      ],
+      "sha": "1ba79be482443e2131cbdddce1c61c4d33c4a7b2",
+      "url": "https://api.github.com/repos/vim4all/VimCommander/commits/1ba79be482443e2131cbdddce1c61c4d33c4a7b2"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/vim4all/VimCommander/commits/d5b04b86861c14e0e0eb083d41c729aee7a51b55/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T23:49:16Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "BohdanPakhaliuk"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T23:49:16Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "BohdanPakhaliuk"
+        },
+        "message": "Add Catppuccin Latte, Frappé and Macchiato themes\n\nAll four Catppuccin flavours now share one theme builder. Latte uses\nCatppuccin's terminal gray mapping and a light cursor text for contrast.\nTheme names accept aliases (latte, frappe, frappé, macchiato) in any case.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "43f5deab6842ada6fff59d470f8fc20e09325325",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/git/trees/43f5deab6842ada6fff59d470f8fc20e09325325"
+        },
+        "url": "https://api.github.com/repos/vim4all/VimCommander/git/commits/d5b04b86861c14e0e0eb083d41c729aee7a51b55",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/vim4all/VimCommander/commit/d5b04b86861c14e0e0eb083d41c729aee7a51b55",
+      "node_id": "C_kwDOVHI0s9oAKGQ1YjA0Yjg2ODYxYzE0ZTBlMGViMDgzZDQxYzcyOWFlZTdhNTFiNTU",
+      "parents": [
+        {
+          "html_url": "https://github.com/vim4all/VimCommander/commit/3a5fb91d6f2d97ca49039efbdc60a481f54bd50c",
+          "sha": "3a5fb91d6f2d97ca49039efbdc60a481f54bd50c",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/commits/3a5fb91d6f2d97ca49039efbdc60a481f54bd50c"
+        }
+      ],
+      "sha": "d5b04b86861c14e0e0eb083d41c729aee7a51b55",
+      "url": "https://api.github.com/repos/vim4all/VimCommander/commits/d5b04b86861c14e0e0eb083d41c729aee7a51b55"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/vim4all/VimCommander/commits/3a5fb91d6f2d97ca49039efbdc60a481f54bd50c/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-22T22:37:00Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "BohdanPakhaliuk"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-22T22:37:00Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "BohdanPakhaliuk"
+        },
+        "message": ":z works with zoxide 0.4 (Ubuntu 22.04)\n\nzoxide < 0.5 rejects 'query --exclude', and the error looked like\n'no match', so :z never jumped. Take the first 'query --list' result\nthat isn't the current folder instead: same result on every version.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "b6aa1e9d35c0d605a5af486b8f762e7b0a40d951",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/git/trees/b6aa1e9d35c0d605a5af486b8f762e7b0a40d951"
+        },
+        "url": "https://api.github.com/repos/vim4all/VimCommander/git/commits/3a5fb91d6f2d97ca49039efbdc60a481f54bd50c",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/vim4all/VimCommander/commit/3a5fb91d6f2d97ca49039efbdc60a481f54bd50c",
+      "node_id": "C_kwDOVHI0s9oAKDNhNWZiOTFkNmYyZDk3Y2E0OTAzOWVmYmRjNjBhNDgxZjU0YmQ1MGM",
+      "parents": [
+        {
+          "html_url": "https://github.com/vim4all/VimCommander/commit/c8e25b0853b67e85b8e263509890ac29f31c3e21",
+          "sha": "c8e25b0853b67e85b8e263509890ac29f31c3e21",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/commits/c8e25b0853b67e85b8e263509890ac29f31c3e21"
+        }
+      ],
+      "sha": "3a5fb91d6f2d97ca49039efbdc60a481f54bd50c",
+      "url": "https://api.github.com/repos/vim4all/VimCommander/commits/3a5fb91d6f2d97ca49039efbdc60a481f54bd50c"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/vim4all/VimCommander/commits/40ace402b09203c538530e2828219699f52c8d25/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-09T00:19:37Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-09T00:19:37Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "message": "Status line pills, Catppuccin flavours, path links, s jump; playlist lines up\n\n- Status line like vim's lualine: a mode pill (NORMAL / VISUAL / COMMAND /\n  SEARCH / JUMP), keys, register, tags with their size, free space and a\n  position pill, in the theme's colours.\n- Themes: Catppuccin Latte, Frappe and Macchiato besides Mocha, and \"auto\"\n  (Mocha in dark mode, Latte in light mode, following the system); :colorscheme\n  switches and saves it.\n- The path header is links (click a folder to go there) with home / drive /\n  git branch glyphs; tabs and the drive button get icons.\n- s: type part of a name on screen, then the label next to it (flash.nvim).\n- The playlist uses the file list's font, row height and top offset, so its\n  rows line up with the other pane's.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "4732ac285f19682a5a91b6f1bc006eac9b2f185b",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/git/trees/4732ac285f19682a5a91b6f1bc006eac9b2f185b"
+        },
+        "url": "https://api.github.com/repos/vim4all/VimCommander/git/commits/40ace402b09203c538530e2828219699f52c8d25",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/vim4all/VimCommander/commit/40ace402b09203c538530e2828219699f52c8d25",
+      "node_id": "C_kwDOVHI0s9oAKDQwYWNlNDAyYjA5MjAzYzUzODUzMGUyODI4MjE5Njk5ZjUyYzhkMjU",
+      "parents": [
+        {
+          "html_url": "https://github.com/vim4all/VimCommander/commit/c8e25b0853b67e85b8e263509890ac29f31c3e21",
+          "sha": "c8e25b0853b67e85b8e263509890ac29f31c3e21",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/commits/c8e25b0853b67e85b8e263509890ac29f31c3e21"
+        }
+      ],
+      "sha": "40ace402b09203c538530e2828219699f52c8d25",
+      "url": "https://api.github.com/repos/vim4all/VimCommander/commits/40ace402b09203c538530e2828219699f52c8d25"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/vim4all/VimCommander/commits/c8e25b0853b67e85b8e263509890ac29f31c3e21/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-08T09:26:10Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-08T09:26:10Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "message": "Music player: Nerd Font icons; the playlist no longer moves the pane split\n\nThe player bar's buttons (previous, play/pause, next, shuffle, repeat\nall/one/off, playlist, close) and the playlist's rows (a note, a green play\nmark on the current track) use the icons.py glyphs. The playlist's header,\na long line of keys, set the pane's minimum width, so opening the playlist\npushed the splitter over (498/498 -> 305/691) and it stayed there; the header\nno longer counts toward the width.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "2c8945f362252c8996efc85de87c10d187f445a3",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/git/trees/2c8945f362252c8996efc85de87c10d187f445a3"
+        },
+        "url": "https://api.github.com/repos/vim4all/VimCommander/git/commits/c8e25b0853b67e85b8e263509890ac29f31c3e21",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/vim4all/VimCommander/commit/c8e25b0853b67e85b8e263509890ac29f31c3e21",
+      "node_id": "C_kwDOVHI0s9oAKGM4ZTI1YjA4NTNiNjdlODViOGUyNjM1MDk4OTBhYzI5ZjMxYzNlMjE",
+      "parents": [
+        {
+          "html_url": "https://github.com/vim4all/VimCommander/commit/61ad602715124c9c6bb0795678c72d15e404c780",
+          "sha": "61ad602715124c9c6bb0795678c72d15e404c780",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/commits/61ad602715124c9c6bb0795678c72d15e404c780"
+        }
+      ],
+      "sha": "c8e25b0853b67e85b8e263509890ac29f31c3e21",
+      "url": "https://api.github.com/repos/vim4all/VimCommander/commits/c8e25b0853b67e85b8e263509890ac29f31c3e21"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/vim4all/VimCommander/commits/61ad602715124c9c6bb0795678c72d15e404c780/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-08T08:53:33Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-08T08:53:33Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "message": "Nerd Font file and bar icons in Catppuccin colours\n\nFolders, files and launch-bar buttons get glyphs from an installed Nerd Font\n(icon_font, else the first one found), coloured from the Catppuccin palette:\nMocha with the theme or on a dark background, Latte on a light one. Without a\nNerd Font, plain folder and page shapes in the same colours. \"icons\": \"system\"\nkeeps the OS icons. The cursor row draws its icon in the cursor text colour,\nand a bar button's icon can be a glyph spec (U+F120 mauve).\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "387df89d65634906afe41b8cad66c14f403c064a",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/git/trees/387df89d65634906afe41b8cad66c14f403c064a"
+        },
+        "url": "https://api.github.com/repos/vim4all/VimCommander/git/commits/61ad602715124c9c6bb0795678c72d15e404c780",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/vim4all/VimCommander/commit/61ad602715124c9c6bb0795678c72d15e404c780",
+      "node_id": "C_kwDOVHI0s9oAKDYxYWQ2MDI3MTUxMjRjOWM2YmIwNzk1Njc4YzcyZDE1ZTQwNGM3ODA",
+      "parents": [
+        {
+          "html_url": "https://github.com/vim4all/VimCommander/commit/4cde79095abfad04b36bb3e888073965d840431f",
+          "sha": "4cde79095abfad04b36bb3e888073965d840431f",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/commits/4cde79095abfad04b36bb3e888073965d840431f"
+        }
+      ],
+      "sha": "61ad602715124c9c6bb0795678c72d15e404c780",
+      "url": "https://api.github.com/repos/vim4all/VimCommander/commits/61ad602715124c9c6bb0795678c72d15e404c780"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/vim4all/VimCommander/commits/4cde79095abfad04b36bb3e888073965d840431f/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-08T00:42:30Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-08T00:42:30Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "message": "Zoom keys: Ctrl-+ / Ctrl-- / Ctrl-0 change every font size\n\nA \"zoom\" option (points added to the window and list fonts, saved) is\nchanged by Ctrl-+ (or Ctrl-=) and Ctrl-- (with a count: that many) and\nset back to 0 by Ctrl-0, so the configured sizes return. Fonts now\napply live when the config changes (ui_font in apply_config), not only\nat start.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "f068ec07b28ca4b4270293a3894fe4c64e73db01",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/git/trees/f068ec07b28ca4b4270293a3894fe4c64e73db01"
+        },
+        "url": "https://api.github.com/repos/vim4all/VimCommander/git/commits/4cde79095abfad04b36bb3e888073965d840431f",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/vim4all/VimCommander/commit/4cde79095abfad04b36bb3e888073965d840431f",
+      "node_id": "C_kwDOVHI0s9oAKDRjZGU3OTA5NWFiZmFkMDRiMzZiYjNlODg4MDczOTY1ZDg0MDQzMWY",
+      "parents": [
+        {
+          "html_url": "https://github.com/vim4all/VimCommander/commit/95090c6f2bd89c34dc70f0a299201f79490c8d1f",
+          "sha": "95090c6f2bd89c34dc70f0a299201f79490c8d1f",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/commits/95090c6f2bd89c34dc70f0a299201f79490c8d1f"
+        }
+      ],
+      "sha": "4cde79095abfad04b36bb3e888073965d840431f",
+      "url": "https://api.github.com/repos/vim4all/VimCommander/commits/4cde79095abfad04b36bb3e888073965d840431f"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/vim4all/VimCommander/commits/95090c6f2bd89c34dc70f0a299201f79490c8d1f/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-08T00:39:17Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-08T00:39:17Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "message": "Quick view: source code in colour, with Pygments\n\nsyntax.py (Qt-free) picks a lexer by file name or shebang and turns its\ntokens into per-line runs of a few categories (keyword, type, string,\ncomment…), coloured from the theme's palette (Catppuccin has its own)\nor a light / dark default. A thread lexes the first 300 lines, then the\nrest; the window applies them 300 lines per event-loop turn and the\nthread waits meanwhile, so the GUI never stalls on the GIL (app.py:\ncolours after ~80 ms, no pause over 50 ms). Pygments is imported on\nfirst use only, not at startup. :set nosyntax turns it off; without\nPygments, text stays plain.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "4e28545e4b7a1c1d441cf111caedeee4c75d1c60",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/git/trees/4e28545e4b7a1c1d441cf111caedeee4c75d1c60"
+        },
+        "url": "https://api.github.com/repos/vim4all/VimCommander/git/commits/95090c6f2bd89c34dc70f0a299201f79490c8d1f",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/vim4all/VimCommander/commit/95090c6f2bd89c34dc70f0a299201f79490c8d1f",
+      "node_id": "C_kwDOVHI0s9oAKDk1MDkwYzZmMmJkODljMzRkYzcwZjBhMjk5MjAxZjc5NDkwYzhkMWY",
+      "parents": [
+        {
+          "html_url": "https://github.com/vim4all/VimCommander/commit/291eb5a5af407753a82fdaa733b5f3095ae1fdb7",
+          "sha": "291eb5a5af407753a82fdaa733b5f3095ae1fdb7",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/commits/291eb5a5af407753a82fdaa733b5f3095ae1fdb7"
+        }
+      ],
+      "sha": "95090c6f2bd89c34dc70f0a299201f79490c8d1f",
+      "url": "https://api.github.com/repos/vim4all/VimCommander/commits/95090c6f2bd89c34dc70f0a299201f79490c8d1f"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/vim4all/VimCommander/commits/291eb5a5af407753a82fdaa733b5f3095ae1fdb7/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-08T00:27:31Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-08T00:27:31Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "message": "Keep copies of the config; never fall back to defaults when it is deleted\n\n- config.save() keeps the old file in config-backups/ next to it: at most\n  one copy an hour, only when it changed, the newest 10.\n- :config backups lists them (quick view shows each as a tree); :config\n  restore puts back the one under the cursor or the newest, keeping the\n  current file first.\n- A config.json deleted while the app runs is written again from the\n  settings in use: reload_config used to switch to the defaults, and the\n  next save wrote them.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "8bd145c77ac9f86fedf4028149b6d1112fa65f4a",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/git/trees/8bd145c77ac9f86fedf4028149b6d1112fa65f4a"
+        },
+        "url": "https://api.github.com/repos/vim4all/VimCommander/git/commits/291eb5a5af407753a82fdaa733b5f3095ae1fdb7",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/vim4all/VimCommander/commit/291eb5a5af407753a82fdaa733b5f3095ae1fdb7",
+      "node_id": "C_kwDOVHI0s9oAKDI5MWViNWE1YWY0MDc3NTNhODJmZGFhNzMzYjVmMzA5NWFlMWZkYjc",
+      "parents": [
+        {
+          "html_url": "https://github.com/vim4all/VimCommander/commit/4fd1cd304c13bdbdd779bb68218e44a5cf9b2b8f",
+          "sha": "4fd1cd304c13bdbdd779bb68218e44a5cf9b2b8f",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/commits/4fd1cd304c13bdbdd779bb68218e44a5cf9b2b8f"
+        }
+      ],
+      "sha": "291eb5a5af407753a82fdaa733b5f3095ae1fdb7",
+      "url": "https://api.github.com/repos/vim4all/VimCommander/commits/291eb5a5af407753a82fdaa733b5f3095ae1fdb7"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/vim4all/VimCommander/commits/4fd1cd304c13bdbdd779bb68218e44a5cf9b2b8f/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-08T00:17:10Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-08T00:17:10Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "message": "build.py: keep every user file in the release folder, not just config.json\n\nPyInstaller wipes release/VimCommander/, and only config.json was put\nback, so each rebuild deleted undo.json (persistent undo) and the\nvimcommanderrc. Now everything the build doesn't make is copied to\nbuild/kept/ and restored, even if the build fails. If config.json is\nmissing but build/kept/ has one, the build stops instead of writing\ndefaults (--fresh-config overrides).\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "279ffecf4cbf80d78b28fcf43f39992d7c169088",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/git/trees/279ffecf4cbf80d78b28fcf43f39992d7c169088"
+        },
+        "url": "https://api.github.com/repos/vim4all/VimCommander/git/commits/4fd1cd304c13bdbdd779bb68218e44a5cf9b2b8f",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/vim4all/VimCommander/commit/4fd1cd304c13bdbdd779bb68218e44a5cf9b2b8f",
+      "node_id": "C_kwDOVHI0s9oAKDRmZDFjZDMwNGMxM2JkYmRkNzc5YmI2ODIxOGU0NGE1Y2Y5YjJiOGY",
+      "parents": [
+        {
+          "html_url": "https://github.com/vim4all/VimCommander/commit/232ae8075a38ee8d3aa7ab1b8a6de619e192faaf",
+          "sha": "232ae8075a38ee8d3aa7ab1b8a6de619e192faaf",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/commits/232ae8075a38ee8d3aa7ab1b8a6de619e192faaf"
+        }
+      ],
+      "sha": "4fd1cd304c13bdbdd779bb68218e44a5cf9b2b8f",
+      "url": "https://api.github.com/repos/vim4all/VimCommander/commits/4fd1cd304c13bdbdd779bb68218e44a5cf9b2b8f"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/vim4all/VimCommander/commits/232ae8075a38ee8d3aa7ab1b8a6de619e192faaf/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-07T23:49:10Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-07T23:49:10Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "message": "cie / cae: rename with only the extension selected\n\ncie selects the extension without its dot (type png: photo.jpg ->\nphoto.png), cae with it (Backspace drops it); a folder or a name\nwithout one gets the cursor at the end.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "7de7e57013b12556589520ed63b39a51814afc37",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/git/trees/7de7e57013b12556589520ed63b39a51814afc37"
+        },
+        "url": "https://api.github.com/repos/vim4all/VimCommander/git/commits/232ae8075a38ee8d3aa7ab1b8a6de619e192faaf",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/vim4all/VimCommander/commit/232ae8075a38ee8d3aa7ab1b8a6de619e192faaf",
+      "node_id": "C_kwDOVHI0s9oAKDIzMmFlODA3NWEzOGVlOGQzYWE3YWIxYjhhNmRlNjE5ZTE5MmZhYWY",
+      "parents": [
+        {
+          "html_url": "https://github.com/vim4all/VimCommander/commit/7eee2b38854eeffd94f4b28411cb469676d9c506",
+          "sha": "7eee2b38854eeffd94f4b28411cb469676d9c506",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/commits/7eee2b38854eeffd94f4b28411cb469676d9c506"
+        }
+      ],
+      "sha": "232ae8075a38ee8d3aa7ab1b8a6de619e192faaf",
+      "url": "https://api.github.com/repos/vim4all/VimCommander/commits/232ae8075a38ee8d3aa7ab1b8a6de619e192faaf"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/vim4all/VimCommander/commits/7eee2b38854eeffd94f4b28411cb469676d9c506/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-07T23:47:13Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-07T23:47:13Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "message": "Quick view: JSON, JSON Lines and YAML as a tree\n\njsontree.py (Qt-free) parses the file and gives row labels, capped child\nlists and jq paths; jsonview.JsonView makes rows as levels open, so a\n16 MB file shows in about a third of a second. zv gives it vim keys\n(j k h l, o / O / M, g G, y copies the jq path, Y the value as JSON).\nA file that doesn't parse, or is over 32 MB, shows as text with the\nreason in the title. PyYAML is an optional new dependency.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "f49b63805a1142f35c6cb71e29f2a23e9cbdc4f1",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/git/trees/f49b63805a1142f35c6cb71e29f2a23e9cbdc4f1"
+        },
+        "url": "https://api.github.com/repos/vim4all/VimCommander/git/commits/7eee2b38854eeffd94f4b28411cb469676d9c506",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/vim4all/VimCommander/commit/7eee2b38854eeffd94f4b28411cb469676d9c506",
+      "node_id": "C_kwDOVHI0s9oAKDdlZWUyYjM4ODU0ZWVmZmQ5NGY0YjI4NDExY2I0Njk2NzZkOWM1MDY",
+      "parents": [
+        {
+          "html_url": "https://github.com/vim4all/VimCommander/commit/5a97be2a08dc7050773f9800b2141149e4809d5b",
+          "sha": "5a97be2a08dc7050773f9800b2141149e4809d5b",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/commits/5a97be2a08dc7050773f9800b2141149e4809d5b"
+        }
+      ],
+      "sha": "7eee2b38854eeffd94f4b28411cb469676d9c506",
+      "url": "https://api.github.com/repos/vim4all/VimCommander/commits/7eee2b38854eeffd94f4b28411cb469676d9c506"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/vim4all/VimCommander/commits/5a97be2a08dc7050773f9800b2141149e4809d5b/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-07T23:41:36Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-07T23:41:36Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "message": "3D models: numpy wireframe, faster STEP reading, cached flat drawings\n\n- wireframe.py (numpy, optional): every edge projected, pixel-snapped and\n  culled per frame at once, drawn as one QPainterPath per colour. Used for\n  w, and for moving frames of a model too big to shade in a frame.\n- step.py: simple entities are parsed ahead in bulk as JSON; an unrolled\n  entity regex; oriented shells; a /* comment */ before the header (an\n  SPDX line) no longer makes a file \"not STEP\".\n- stepview.py: flat faces and outlines are drawn through a QTransform from\n  polygons made once in their plane (shapes_at, thinned per zoom level),\n  made a time slice per frame; gc.freeze() after loading.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "00cbcebe141c4626f72e0242d0bda0231155ec6e",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/git/trees/00cbcebe141c4626f72e0242d0bda0231155ec6e"
+        },
+        "url": "https://api.github.com/repos/vim4all/VimCommander/git/commits/5a97be2a08dc7050773f9800b2141149e4809d5b",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/vim4all/VimCommander/commit/5a97be2a08dc7050773f9800b2141149e4809d5b",
+      "node_id": "C_kwDOVHI0s9oAKDVhOTdiZTJhMDhkYzcwNTA3NzNmOTgwMGIyMTQxMTQ5ZTQ4MDlkNWI",
+      "parents": [
+        {
+          "html_url": "https://github.com/vim4all/VimCommander/commit/0f3673e39d8a2e2f7bb7db2a74adf1c8580b7aad",
+          "sha": "0f3673e39d8a2e2f7bb7db2a74adf1c8580b7aad",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/commits/0f3673e39d8a2e2f7bb7db2a74adf1c8580b7aad"
+        }
+      ],
+      "sha": "5a97be2a08dc7050773f9800b2141149e4809d5b",
+      "url": "https://api.github.com/repos/vim4all/VimCommander/commits/5a97be2a08dc7050773f9800b2141149e4809d5b"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/vim4all/VimCommander/commits/0f3673e39d8a2e2f7bb7db2a74adf1c8580b7aad/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-07T23:32:50Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-07T23:32:50Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "message": "Faster tags, cursor moves and quick view; open dialogs on demand\n\n- Read tags from the selection's ranges (tagged_rows) and set many in one\n  QItemSelection (select_rows): selectedRows() took ~1 s with thousands.\n- DirModel.flags() returns precomputed flags; a cursor move repaints only\n  the two rows it left and reached.\n- Quick view shows the first move at once, then waits for key repeat to\n  pause, so holding j doesn't load every file it passes.\n- Quick view makes its memory map, plot and 3D views on first use; big\n  photos decode at screen size; the image format list is asked once.\n- Dialogs and tools used only on demand are imported where they open.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "a15f9e6890ebdc83d89a0be03fce5115f32a7afa",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/git/trees/a15f9e6890ebdc83d89a0be03fce5115f32a7afa"
+        },
+        "url": "https://api.github.com/repos/vim4all/VimCommander/git/commits/0f3673e39d8a2e2f7bb7db2a74adf1c8580b7aad",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/vim4all/VimCommander/commit/0f3673e39d8a2e2f7bb7db2a74adf1c8580b7aad",
+      "node_id": "C_kwDOVHI0s9oAKDBmMzY3M2UzOWQ4YTJlMmY3YmI3ZGIyYTc0YWRmMWM4NTgwYjdhYWQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/vim4all/VimCommander/commit/f4c98cfc19c739eaec807f0e503635b2bc3211cf",
+          "sha": "f4c98cfc19c739eaec807f0e503635b2bc3211cf",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/commits/f4c98cfc19c739eaec807f0e503635b2bc3211cf"
+        }
+      ],
+      "sha": "0f3673e39d8a2e2f7bb7db2a74adf1c8580b7aad",
+      "url": "https://api.github.com/repos/vim4all/VimCommander/commits/0f3673e39d8a2e2f7bb7db2a74adf1c8580b7aad"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/vim4all/VimCommander/commits/f4c98cfc19c739eaec807f0e503635b2bc3211cf/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-01T07:41:17Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "bp"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-01T07:41:17Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "bp"
+        },
+        "message": "Share over Tailscale, honour $TERMINAL, ignore all venvs\n\n- :share also offers the computer's Tailscale address (100.x, listed last),\n  found from the route to Tailscale's DNS address, so a phone in the tailnet\n  can open the page from any network\n- Linux terminal detection tries $TERMINAL before x-terminal-emulator & co.\n- .gitignore: .venv*/ covers .venv, .venv-win and .venv-py310\n- Tests for both; README updated (programs.terminal, Share, Limitations)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "b1822235f5c50501eef6a5958efddc797f7716e7",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/git/trees/b1822235f5c50501eef6a5958efddc797f7716e7"
+        },
+        "url": "https://api.github.com/repos/vim4all/VimCommander/git/commits/f4c98cfc19c739eaec807f0e503635b2bc3211cf",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/vim4all/VimCommander/commit/f4c98cfc19c739eaec807f0e503635b2bc3211cf",
+      "node_id": "C_kwDOVHI0s9oAKGY0Yzk4Y2ZjMTljNzM5ZWFlYzgwN2YwZTUwMzYzNWIyYmMzMjExY2Y",
+      "parents": [
+        {
+          "html_url": "https://github.com/vim4all/VimCommander/commit/01b5e266aaa52f0875e8a75a2106f6257c352fd7",
+          "sha": "01b5e266aaa52f0875e8a75a2106f6257c352fd7",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/commits/01b5e266aaa52f0875e8a75a2106f6257c352fd7"
+        }
+      ],
+      "sha": "f4c98cfc19c739eaec807f0e503635b2bc3211cf",
+      "url": "https://api.github.com/repos/vim4all/VimCommander/commits/f4c98cfc19c739eaec807f0e503635b2bc3211cf"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/vim4all/VimCommander/commits/01b5e266aaa52f0875e8a75a2106f6257c352fd7/comments",
+      "commit": {
+        "author": {
+          "date": "2026-10-30T12:16:32Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-10-30T12:16:32Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "message": "STEP and STL 3D model preview\n\n- Quick view shows .step/.stp and .stl models (step.py, stl.py, stepview.py):\n  rotate, zoom, part names, measuring with snapping to corners and circle\n  centres; zv gives the view its own keys\n- Non-STEP .stp files and non-model files fall back to text / hex\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "0613eb28854422370330cd5495defe0a1cac80ee",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/git/trees/0613eb28854422370330cd5495defe0a1cac80ee"
+        },
+        "url": "https://api.github.com/repos/vim4all/VimCommander/git/commits/01b5e266aaa52f0875e8a75a2106f6257c352fd7",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/vim4all/VimCommander/commit/01b5e266aaa52f0875e8a75a2106f6257c352fd7",
+      "node_id": "C_kwDOVHI0s9oAKDAxYjVlMjY2YWFhNTJmMDg3NWU4YTc1YTIxMDZmNjI1N2MzNTJmZDc",
+      "parents": [
+        {
+          "html_url": "https://github.com/vim4all/VimCommander/commit/0bb4a659031890726d3d62ad8617ffe6f05e41b0",
+          "sha": "0bb4a659031890726d3d62ad8617ffe6f05e41b0",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/commits/0bb4a659031890726d3d62ad8617ffe6f05e41b0"
+        }
+      ],
+      "sha": "01b5e266aaa52f0875e8a75a2106f6257c352fd7",
+      "url": "https://api.github.com/repos/vim4all/VimCommander/commits/01b5e266aaa52f0875e8a75a2106f6257c352fd7"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/vim4all/VimCommander/commits/0bb4a659031890726d3d62ad8617ffe6f05e41b0/comments",
+      "commit": {
+        "author": {
+          "date": "2026-10-25T14:45:45Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-10-25T14:45:45Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "message": "Fix the trash test on Windows (normpath) and an invalid escape in the langmap test\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "e188c87ebfcce059491cd515e4182cccf02e4583",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/git/trees/e188c87ebfcce059491cd515e4182cccf02e4583"
+        },
+        "url": "https://api.github.com/repos/vim4all/VimCommander/git/commits/0bb4a659031890726d3d62ad8617ffe6f05e41b0",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/vim4all/VimCommander/commit/0bb4a659031890726d3d62ad8617ffe6f05e41b0",
+      "node_id": "C_kwDOVHI0s9oAKDBiYjRhNjU5MDMxODkwNzI2ZDNkNjJhZDg2MTdmZmU2ZjA1ZTQxYjA",
+      "parents": [
+        {
+          "html_url": "https://github.com/vim4all/VimCommander/commit/e213f00510ea2f1a0402a51a01acd2c2d361c666",
+          "sha": "e213f00510ea2f1a0402a51a01acd2c2d361c666",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/commits/e213f00510ea2f1a0402a51a01acd2c2d361c666"
+        }
+      ],
+      "sha": "0bb4a659031890726d3d62ad8617ffe6f05e41b0",
+      "url": "https://api.github.com/repos/vim4all/VimCommander/commits/0bb4a659031890726d3d62ad8617ffe6f05e41b0"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/vim4all/VimCommander/commits/e213f00510ea2f1a0402a51a01acd2c2d361c666/comments",
+      "commit": {
+        "author": {
+          "date": "2026-10-25T14:40:57Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-10-25T14:40:57Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "message": "Music player, :trash restore, persistent undo, Markdown rendering, more vim keys\n\n- Music player (gm, :play, Ctrl-w m): QtMultimedia bottom bar and a playlist\n  pane, shuffle / repeat, volume and playback speed (pitch kept), .m3u\n  playlists, media keys; options saved as \"player\"\n- :trash lists the system trash (freedesktop.org, Windows Recycle Bin, macOS):\n  restore where it was or into the pane's folder, or delete for good; u undoes\n  a restore\n- Persistent undo: u / Ctrl-r history kept in undo.json next to the config\n  (\"persistent_undo\"); :undolist shows when each change was made\n- Markdown quick view through mdrender (callouts, shaded tables, figures)\n- Vim keys: Ctrl-a / Ctrl-x on numbers in names, gU / gu / g~, Ctrl-w pane\n  layout keys, maps that wait for longer bindings, :help TOPIC\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "5f2c0e731af61f11c36c8c4ff14b2777edaaa79a",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/git/trees/5f2c0e731af61f11c36c8c4ff14b2777edaaa79a"
+        },
+        "url": "https://api.github.com/repos/vim4all/VimCommander/git/commits/e213f00510ea2f1a0402a51a01acd2c2d361c666",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/vim4all/VimCommander/commit/e213f00510ea2f1a0402a51a01acd2c2d361c666",
+      "node_id": "C_kwDOVHI0s9oAKGUyMTNmMDA1MTBlYTJmMWEwNDAyYTUxYTAxYWNkMmMyZDM2MWM2NjY",
+      "parents": [
+        {
+          "html_url": "https://github.com/vim4all/VimCommander/commit/7380c3a9e788cda57e9ef4154409e6a974e349a7",
+          "sha": "7380c3a9e788cda57e9ef4154409e6a974e349a7",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/commits/7380c3a9e788cda57e9ef4154409e6a974e349a7"
+        }
+      ],
+      "sha": "e213f00510ea2f1a0402a51a01acd2c2d361c666",
+      "url": "https://api.github.com/repos/vim4all/VimCommander/commits/e213f00510ea2f1a0402a51a01acd2c2d361c666"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/vim4all/VimCommander/commits/7380c3a9e788cda57e9ef4154409e6a974e349a7/comments",
+      "commit": {
+        "author": {
+          "date": "2026-10-17T19:55:39Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-10-17T19:55:39Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "message": "LTspice .raw plots, plotting against any column (scatter), :find conditions, TC-style drive menu\n\n- Quick view plots LTspice .raw results (binary or text, float or double, fastaccess,\n  AC as dB; operating points as a table; other programs' .raw files show in hex).\n- On a plot, clicking a column's name plots the others against it: lines if it rises,\n  else a scatter (up to 40,000 points drawn, statistics over every row in view).\n- :find takes conditions: size>1M, size<500k, newer:7d, older:2w, type:f / type:d.\n- Picking the other pane's drive in the drive menu opens the other pane's folder,\n  as in Total Commander.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "052e323a8c49bc1ccb51b777225d2838e4d1dc56",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/git/trees/052e323a8c49bc1ccb51b777225d2838e4d1dc56"
+        },
+        "url": "https://api.github.com/repos/vim4all/VimCommander/git/commits/7380c3a9e788cda57e9ef4154409e6a974e349a7",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/vim4all/VimCommander/commit/7380c3a9e788cda57e9ef4154409e6a974e349a7",
+      "node_id": "C_kwDOVHI0s9oAKDczODBjM2E5ZTc4OGNkYTU3ZTllZjQxNTQ0MDllNmE5NzRlMzQ5YTc",
+      "parents": [
+        {
+          "html_url": "https://github.com/vim4all/VimCommander/commit/12566447d09bb82d71a0e954b55802688260351f",
+          "sha": "12566447d09bb82d71a0e954b55802688260351f",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/commits/12566447d09bb82d71a0e954b55802688260351f"
+        }
+      ],
+      "sha": "7380c3a9e788cda57e9ef4154409e6a974e349a7",
+      "url": "https://api.github.com/repos/vim4all/VimCommander/commits/7380c3a9e788cda57e9ef4154409e6a974e349a7"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/vim4all/VimCommander/commits/12566447d09bb82d71a0e954b55802688260351f/comments",
+      "commit": {
+        "author": {
+          "date": "2026-10-17T01:53:29Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-10-17T01:53:29Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "message": "Terminal pane with WSL, memory map, CSV plot, notebook and .ioc previews, vim-style commands\n\n- Terminal pane (Ctrl-w t, :vterm [wsl|pwsh|cmd|bash]) on a pty / ConPTY with pyte; follows\n  the file pane both ways (WSL paths too), :mount / :umount with sshfs, WSL distros in the\n  drive menu; a shell that ends at once keeps its output on screen. The build bundles\n  pywinpty's OpenConsole.exe, without which every shell ended immediately.\n- Quick view: firmware memory maps (GNU ld / Keil .map, ELF), CSV plot (zp) with zoom and\n  min/max/mean/RMS, Jupyter notebooks, STM32CubeMX .ioc projects.\n- :pdfmerge, :pdfextract; :cdo, ]q / [q, :cn / :cp, :copen, :cclose, :clist, :colder, :cnewer.\n- Vim-style command line: shortened commands (:se, :tabn, unique prefixes), ! forces\n  (:delete!, :rename!, :pdfextract!, :sort!), view toggles as :set options (hex, plot, grid,\n  qv, lp, bar), :delete, :yank, :put, :normal, :pwd, :messages, tab commands, & repeats :s.\n- Natural sort (:set nonatural), langmap for Cyrillic layouts, :reclaim for embedded and\n  Ansys projects, flat Catppuccin theme, fixed-width smaller line numbers, deleting in zips.\n- README regrouped by topic with grouped command tables; developer notes in DEVELOPMENT.md.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "8dc7b616eb10c3f5f14ac438d6f0ec0a1d75ac0e",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/git/trees/8dc7b616eb10c3f5f14ac438d6f0ec0a1d75ac0e"
+        },
+        "url": "https://api.github.com/repos/vim4all/VimCommander/git/commits/12566447d09bb82d71a0e954b55802688260351f",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/vim4all/VimCommander/commit/12566447d09bb82d71a0e954b55802688260351f",
+      "node_id": "C_kwDOVHI0s9oAKDEyNTY2NDQ3ZDA5YmI4MmQ3MWEwZTk1NGI1NTgwMjY4ODI2MDM1MWY",
+      "parents": [
+        {
+          "html_url": "https://github.com/vim4all/VimCommander/commit/7edb10eb884a113cf5e3495b1adf769e90170594",
+          "sha": "7edb10eb884a113cf5e3495b1adf769e90170594",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/commits/7edb10eb884a113cf5e3495b1adf769e90170594"
+        }
+      ],
+      "sha": "12566447d09bb82d71a0e954b55802688260351f",
+      "url": "https://api.github.com/repos/vim4all/VimCommander/commits/12566447d09bb82d71a0e954b55802688260351f"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/vim4all/VimCommander/commits/7edb10eb884a113cf5e3495b1adf769e90170594/comments",
+      "commit": {
+        "author": {
+          "date": "2026-10-15T09:17:05Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-10-15T09:17:05Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "message": "v0.3.0: :g/:v, copy queue, FTP, pack/unpack, branch view, :hash, :recent, CSV preview, help window, new icon\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "d131207e914ccafd445fcff526e3471b0e88109a",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/git/trees/d131207e914ccafd445fcff526e3471b0e88109a"
+        },
+        "url": "https://api.github.com/repos/vim4all/VimCommander/git/commits/7edb10eb884a113cf5e3495b1adf769e90170594",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/vim4all/VimCommander/commit/7edb10eb884a113cf5e3495b1adf769e90170594",
+      "node_id": "C_kwDOVHI0s9oAKDdlZGIxMGViODg0YTExM2NmNWUzNDk1YjFhZGY3NjllOTAxNzA1OTQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/vim4all/VimCommander/commit/315475e332106f53f750add47491618759d2add5",
+          "sha": "315475e332106f53f750add47491618759d2add5",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/commits/315475e332106f53f750add47491618759d2add5"
+        }
+      ],
+      "sha": "7edb10eb884a113cf5e3495b1adf769e90170594",
+      "url": "https://api.github.com/repos/vim4all/VimCommander/commits/7edb10eb884a113cf5e3495b1adf769e90170594"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/vim4all/VimCommander/commits/315475e332106f53f750add47491618759d2add5/comments",
+      "commit": {
+        "author": {
+          "date": "2026-10-14T09:30:15Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-10-14T09:30:15Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "message": "Add :g/:v global commands, copy queue with jobs panel, hex view, FTP folders\n\nAlso: narrow-pane status messages no longer widen the window, and the graph\ntoolbar keeps the same buttons (disabled when unused) in every mode.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "db35ed5f7b2ab61d18c6e0bfeb5da23bf450d574",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/git/trees/db35ed5f7b2ab61d18c6e0bfeb5da23bf450d574"
+        },
+        "url": "https://api.github.com/repos/vim4all/VimCommander/git/commits/315475e332106f53f750add47491618759d2add5",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/vim4all/VimCommander/commit/315475e332106f53f750add47491618759d2add5",
+      "node_id": "C_kwDOVHI0s9oAKDMxNTQ3NWUzMzIxMDZmNTNmNzUwYWRkNDc0OTE2MTg3NTlkMmFkZDU",
+      "parents": [
+        {
+          "html_url": "https://github.com/vim4all/VimCommander/commit/c8e2226caa53bcf4e5e9e5f3ca2c2b3af43c3b20",
+          "sha": "c8e2226caa53bcf4e5e9e5f3ca2c2b3af43c3b20",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/commits/c8e2226caa53bcf4e5e9e5f3ca2c2b3af43c3b20"
+        }
+      ],
+      "sha": "315475e332106f53f750add47491618759d2add5",
+      "url": "https://api.github.com/repos/vim4all/VimCommander/commits/315475e332106f53f750add47491618759d2add5"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/vim4all/VimCommander/commits/c8e2226caa53bcf4e5e9e5f3ca2c2b3af43c3b20/comments",
+      "commit": {
+        "author": {
+          "date": "2026-10-14T00:13:34Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-10-14T00:13:34Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "message": "v0.2.0: Markdown notes, treemap/timeline/types graphs, themes, app icon, narrow panes\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "13f3fedc7ca38117baa739efc824f15c465c6a28",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/git/trees/13f3fedc7ca38117baa739efc824f15c465c6a28"
+        },
+        "url": "https://api.github.com/repos/vim4all/VimCommander/git/commits/c8e2226caa53bcf4e5e9e5f3ca2c2b3af43c3b20",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/vim4all/VimCommander/commit/c8e2226caa53bcf4e5e9e5f3ca2c2b3af43c3b20",
+      "node_id": "C_kwDOVHI0s9oAKGM4ZTIyMjZjYWE1M2JjZjRlNWU5ZTVmM2NhMmMyYjNhZjQzYzNiMjA",
+      "parents": [
+        {
+          "html_url": "https://github.com/vim4all/VimCommander/commit/65cd83bf0a357298a4aa30ab3b832e752fc44018",
+          "sha": "65cd83bf0a357298a4aa30ab3b832e752fc44018",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/commits/65cd83bf0a357298a4aa30ab3b832e752fc44018"
+        }
+      ],
+      "sha": "c8e2226caa53bcf4e5e9e5f3ca2c2b3af43c3b20",
+      "url": "https://api.github.com/repos/vim4all/VimCommander/commits/c8e2226caa53bcf4e5e9e5f3ca2c2b3af43c3b20"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/vim4all/VimCommander/commits/65cd83bf0a357298a4aa30ab3b832e752fc44018/comments",
+      "commit": {
+        "author": {
+          "date": "2026-10-13T09:47:33Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-10-13T09:47:33Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "message": "SSH: ask for the password when there are no keys or agent\n\nparamiko reports \"No authentication methods available\" instead of an\nauthentication failure when there is nothing to try; that ended the\nconnection without asking for the password. Found by the Windows CI run.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "b2029c98f7d83822df7581b8b2520de722bfe217",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/git/trees/b2029c98f7d83822df7581b8b2520de722bfe217"
+        },
+        "url": "https://api.github.com/repos/vim4all/VimCommander/git/commits/65cd83bf0a357298a4aa30ab3b832e752fc44018",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/vim4all/VimCommander/commit/65cd83bf0a357298a4aa30ab3b832e752fc44018",
+      "node_id": "C_kwDOVHI0s9oAKDY1Y2Q4M2JmMGEzNTcyOThhNGFhMzBhYjNiODMyZTc1MmZjNDQwMTg",
+      "parents": [
+        {
+          "html_url": "https://github.com/vim4all/VimCommander/commit/2173776b02283f8b7d05a1b4e067693a0310ab6d",
+          "sha": "2173776b02283f8b7d05a1b4e067693a0310ab6d",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/commits/2173776b02283f8b7d05a1b4e067693a0310ab6d"
+        }
+      ],
+      "sha": "65cd83bf0a357298a4aa30ab3b832e752fc44018",
+      "url": "https://api.github.com/repos/vim4all/VimCommander/commits/65cd83bf0a357298a4aa30ab3b832e752fc44018"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/vim4all/VimCommander/commits/2173776b02283f8b7d05a1b4e067693a0310ab6d/comments",
+      "commit": {
+        "author": {
+          "date": "2026-10-13T09:45:44Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-10-13T09:45:44Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "message": "Release workflow: show failing tests as an annotation, build on workflow changes\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "c78e5991abec8b9e6424eefe7e8b5a58e9bae263",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/git/trees/c78e5991abec8b9e6424eefe7e8b5a58e9bae263"
+        },
+        "url": "https://api.github.com/repos/vim4all/VimCommander/git/commits/2173776b02283f8b7d05a1b4e067693a0310ab6d",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/vim4all/VimCommander/commit/2173776b02283f8b7d05a1b4e067693a0310ab6d",
+      "node_id": "C_kwDOVHI0s9oAKDIxNzM3NzZiMDIyODNmOGI3ZDA1YTFiNGUwNjc2OTNhMDMxMGFiNmQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/vim4all/VimCommander/commit/81f6bea37b392f39e4d3f56457e0479b94568ff3",
+          "sha": "81f6bea37b392f39e4d3f56457e0479b94568ff3",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/commits/81f6bea37b392f39e4d3f56457e0479b94568ff3"
+        }
+      ],
+      "sha": "2173776b02283f8b7d05a1b4e067693a0310ab6d",
+      "url": "https://api.github.com/repos/vim4all/VimCommander/commits/2173776b02283f8b7d05a1b4e067693a0310ab6d"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/vim4all/VimCommander/commits/81f6bea37b392f39e4d3f56457e0479b94568ff3/comments",
+      "commit": {
+        "author": {
+          "date": "2026-10-13T09:43:18Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-10-13T09:43:18Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "message": "Build and publish releases with GitHub Actions\n\nPushing a v* tag runs the tests on Windows, builds the exe and publishes\nthe zip as a release with .github/release-notes.md.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "8b32dc42be582e9ec133bb083d5847841afeecb9",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/git/trees/8b32dc42be582e9ec133bb083d5847841afeecb9"
+        },
+        "url": "https://api.github.com/repos/vim4all/VimCommander/git/commits/81f6bea37b392f39e4d3f56457e0479b94568ff3",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/vim4all/VimCommander/commit/81f6bea37b392f39e4d3f56457e0479b94568ff3",
+      "node_id": "C_kwDOVHI0s9oAKDgxZjZiZWEzN2IzOTJmMzllNGQzZjU2NDU3ZTA0NzliOTQ1NjhmZjM",
+      "parents": [
+        {
+          "html_url": "https://github.com/vim4all/VimCommander/commit/c3c64f7db8084bfcca8a534cd733b2eb92546562",
+          "sha": "c3c64f7db8084bfcca8a534cd733b2eb92546562",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/commits/c3c64f7db8084bfcca8a534cd733b2eb92546562"
+        }
+      ],
+      "sha": "81f6bea37b392f39e4d3f56457e0479b94568ff3",
+      "url": "https://api.github.com/repos/vim4all/VimCommander/commits/81f6bea37b392f39e4d3f56457e0479b94568ff3"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/vim4all/VimCommander/commits/c3c64f7db8084bfcca8a534cd733b2eb92546562/comments",
+      "commit": {
+        "author": {
+          "date": "2026-10-13T09:40:59Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-10-13T09:40:59Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "message": "Add MIT license, Windows download instructions\n\nThe build ships LICENSE.txt next to the exe; the README points to the\nrelease zip and lists all dependencies.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "6fa014606d07e474daa2d65ab6a56fec414e6ada",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/git/trees/6fa014606d07e474daa2d65ab6a56fec414e6ada"
+        },
+        "url": "https://api.github.com/repos/vim4all/VimCommander/git/commits/c3c64f7db8084bfcca8a534cd733b2eb92546562",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/vim4all/VimCommander/commit/c3c64f7db8084bfcca8a534cd733b2eb92546562",
+      "node_id": "C_kwDOVHI0s9oAKGMzYzY0ZjdkYjgwODRiZmNjYThhNTM0Y2Q3MzNiMmViOTI1NDY1NjI",
+      "parents": [
+        {
+          "html_url": "https://github.com/vim4all/VimCommander/commit/f0a4a946562775688d5fdcbeca552025d517d6e1",
+          "sha": "f0a4a946562775688d5fdcbeca552025d517d6e1",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/commits/f0a4a946562775688d5fdcbeca552025d517d6e1"
+        }
+      ],
+      "sha": "c3c64f7db8084bfcca8a534cd733b2eb92546562",
+      "url": "https://api.github.com/repos/vim4all/VimCommander/commits/c3c64f7db8084bfcca8a534cd733b2eb92546562"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/vim4all/VimCommander/commits/f0a4a946562775688d5fdcbeca552025d517d6e1/comments",
+      "commit": {
+        "author": {
+          "date": "2026-10-13T09:29:45Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-10-13T09:29:45Z",
+          "email": "bohdan.pakhaliuk@gmail.com",
+          "name": "Bohdan Pakhaliuk"
+        },
+        "message": "VimCommander: a two-pane file manager with vim keys\n\nTotal Commander's layout with vim and vifm keys, in PySide6 (Windows,\nmacOS, Linux): modal keys with counts, operators and registers, macros,\nundo/redo, tabs, marks, zoxide, the Explorer context menu on Windows,\nfolder / code / notes graphs and a sunburst, result lists, search in\nfiles, side-by-side diff, synchronize and mirror, the shelf, thumbnail\ngrid, Miller columns, a terminal panel, git status, sharing with a phone\nby QR code, and SSH (SFTP) folders.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "c5c67655c495046fa6e91cb370eee4a31dc7ef27",
+          "url": "https://api.github.com/repos/vim4all/VimCommander/git/trees/c5c67655c495046fa6e91cb370eee4a31dc7ef27"
+        },
+        "url": "https://api.github.com/repos/vim4all/VimCommander/git/commits/f0a4a946562775688d5fdcbeca552025d517d6e1",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/51294471?v=4",
+        "events_url": "https://api.github.com/users/vim4all/events{/privacy}",
+        "followers_url": "https://api.github.com/users/vim4all/followers",
+        "following_url": "https://api.github.com/users/vim4all/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vim4all/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/vim4all",
+        "id": 51294471,
+        "login": "vim4all",
+        "node_id": "MDQ6VXNlcjUxMjk0NDcx",
+        "organizations_url": "https://api.github.com/users/vim4all/orgs",
+        "received_events_url": "https://api.github.com/users/vim4all/received_events",
+        "repos_url": "https://api.github.com/users/vim4all/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/vim4all/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vim4all/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/vim4all",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/vim4all/VimCommander/commit/f0a4a946562775688d5fdcbeca552025d517d6e1",
+      "node_id": "C_kwDOVHI0s9oAKGYwYTRhOTQ2NTYyNzc1Njg4ZDVmZGNiZWNhNTUyMDI1ZDUxN2Q2ZTE",
+      "parents": [],
+      "sha": "f0a4a946562775688d5fdcbeca552025d517d6e1",
+      "url": "https://api.github.com/repos/vim4all/VimCommander/commits/f0a4a946562775688d5fdcbeca552025d517d6e1"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

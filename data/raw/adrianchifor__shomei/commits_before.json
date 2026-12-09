@@ -1,0 +1,1640 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6370064?v=4",
+        "events_url": "https://api.github.com/users/adrianchifor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/adrianchifor/followers",
+        "following_url": "https://api.github.com/users/adrianchifor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/adrianchifor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/adrianchifor",
+        "id": 6370064,
+        "login": "adrianchifor",
+        "node_id": "MDQ6VXNlcjYzNzAwNjQ=",
+        "organizations_url": "https://api.github.com/users/adrianchifor/orgs",
+        "received_events_url": "https://api.github.com/users/adrianchifor/received_events",
+        "repos_url": "https://api.github.com/users/adrianchifor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/adrianchifor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/adrianchifor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/adrianchifor",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/adrianchifor/shomei/commits/da86aa7ae8f0be3688b301764a2fe8aa8e36d323/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T02:17:10Z",
+          "email": "me@adrianchifor.com",
+          "name": "Adrian Chifor"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T02:17:10Z",
+          "email": "me@adrianchifor.com",
+          "name": "Adrian Chifor"
+        },
+        "message": "Document browser approval and open GitHub in a new tab",
+        "tree": {
+          "sha": "5f35ac1502ce60915e19edbad23d3f149409827f",
+          "url": "https://api.github.com/repos/adrianchifor/shomei/git/trees/5f35ac1502ce60915e19edbad23d3f149409827f"
+        },
+        "url": "https://api.github.com/repos/adrianchifor/shomei/git/commits/da86aa7ae8f0be3688b301764a2fe8aa8e36d323",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6370064?v=4",
+        "events_url": "https://api.github.com/users/adrianchifor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/adrianchifor/followers",
+        "following_url": "https://api.github.com/users/adrianchifor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/adrianchifor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/adrianchifor",
+        "id": 6370064,
+        "login": "adrianchifor",
+        "node_id": "MDQ6VXNlcjYzNzAwNjQ=",
+        "organizations_url": "https://api.github.com/users/adrianchifor/orgs",
+        "received_events_url": "https://api.github.com/users/adrianchifor/received_events",
+        "repos_url": "https://api.github.com/users/adrianchifor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/adrianchifor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/adrianchifor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/adrianchifor",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/adrianchifor/shomei/commit/da86aa7ae8f0be3688b301764a2fe8aa8e36d323",
+      "node_id": "C_kwDOV8S4cdoAKGRhODZhYTdhZThmMGJlMzY4OGIzMDE3NjRhMmZlOGFhOGUzNmQzMjM",
+      "parents": [
+        {
+          "html_url": "https://github.com/adrianchifor/shomei/commit/70cbfa6cd1d62c82a7af5cb5885f8b7de7f558bf",
+          "sha": "70cbfa6cd1d62c82a7af5cb5885f8b7de7f558bf",
+          "url": "https://api.github.com/repos/adrianchifor/shomei/commits/70cbfa6cd1d62c82a7af5cb5885f8b7de7f558bf"
+        }
+      ],
+      "sha": "da86aa7ae8f0be3688b301764a2fe8aa8e36d323",
+      "url": "https://api.github.com/repos/adrianchifor/shomei/commits/da86aa7ae8f0be3688b301764a2fe8aa8e36d323"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6370064?v=4",
+        "events_url": "https://api.github.com/users/adrianchifor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/adrianchifor/followers",
+        "following_url": "https://api.github.com/users/adrianchifor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/adrianchifor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/adrianchifor",
+        "id": 6370064,
+        "login": "adrianchifor",
+        "node_id": "MDQ6VXNlcjYzNzAwNjQ=",
+        "organizations_url": "https://api.github.com/users/adrianchifor/orgs",
+        "received_events_url": "https://api.github.com/users/adrianchifor/received_events",
+        "repos_url": "https://api.github.com/users/adrianchifor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/adrianchifor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/adrianchifor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/adrianchifor",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/adrianchifor/shomei/commits/70cbfa6cd1d62c82a7af5cb5885f8b7de7f558bf/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T02:06:20Z",
+          "email": "me@adrianchifor.com",
+          "name": "Adrian Chifor"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T02:06:20Z",
+          "email": "me@adrianchifor.com",
+          "name": "Adrian Chifor"
+        },
+        "message": "Publish only runnable image manifests",
+        "tree": {
+          "sha": "c54c9a72000237f16cda6d0bbb3857f44e24dfcb",
+          "url": "https://api.github.com/repos/adrianchifor/shomei/git/trees/c54c9a72000237f16cda6d0bbb3857f44e24dfcb"
+        },
+        "url": "https://api.github.com/repos/adrianchifor/shomei/git/commits/70cbfa6cd1d62c82a7af5cb5885f8b7de7f558bf",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6370064?v=4",
+        "events_url": "https://api.github.com/users/adrianchifor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/adrianchifor/followers",
+        "following_url": "https://api.github.com/users/adrianchifor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/adrianchifor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/adrianchifor",
+        "id": 6370064,
+        "login": "adrianchifor",
+        "node_id": "MDQ6VXNlcjYzNzAwNjQ=",
+        "organizations_url": "https://api.github.com/users/adrianchifor/orgs",
+        "received_events_url": "https://api.github.com/users/adrianchifor/received_events",
+        "repos_url": "https://api.github.com/users/adrianchifor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/adrianchifor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/adrianchifor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/adrianchifor",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/adrianchifor/shomei/commit/70cbfa6cd1d62c82a7af5cb5885f8b7de7f558bf",
+      "node_id": "C_kwDOV8S4cdoAKDcwY2JmYTZjZDFkNjJjODJhN2FmNWNiNTg4NWY4YjdkZTdmNTU4YmY",
+      "parents": [
+        {
+          "html_url": "https://github.com/adrianchifor/shomei/commit/e68e6021fdb19673af7cfcf258484a0c81d898fc",
+          "sha": "e68e6021fdb19673af7cfcf258484a0c81d898fc",
+          "url": "https://api.github.com/repos/adrianchifor/shomei/commits/e68e6021fdb19673af7cfcf258484a0c81d898fc"
+        }
+      ],
+      "sha": "70cbfa6cd1d62c82a7af5cb5885f8b7de7f558bf",
+      "url": "https://api.github.com/repos/adrianchifor/shomei/commits/70cbfa6cd1d62c82a7af5cb5885f8b7de7f558bf"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6370064?v=4",
+        "events_url": "https://api.github.com/users/adrianchifor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/adrianchifor/followers",
+        "following_url": "https://api.github.com/users/adrianchifor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/adrianchifor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/adrianchifor",
+        "id": 6370064,
+        "login": "adrianchifor",
+        "node_id": "MDQ6VXNlcjYzNzAwNjQ=",
+        "organizations_url": "https://api.github.com/users/adrianchifor/orgs",
+        "received_events_url": "https://api.github.com/users/adrianchifor/received_events",
+        "repos_url": "https://api.github.com/users/adrianchifor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/adrianchifor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/adrianchifor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/adrianchifor",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/adrianchifor/shomei/commits/e68e6021fdb19673af7cfcf258484a0c81d898fc/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T02:04:00Z",
+          "email": "me@adrianchifor.com",
+          "name": "Adrian Chifor"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T02:04:00Z",
+          "email": "me@adrianchifor.com",
+          "name": "Adrian Chifor"
+        },
+        "message": "Use the published image in upstream setup docs",
+        "tree": {
+          "sha": "58d4770709bcdc1e2e038c633213258df11edde2",
+          "url": "https://api.github.com/repos/adrianchifor/shomei/git/trees/58d4770709bcdc1e2e038c633213258df11edde2"
+        },
+        "url": "https://api.github.com/repos/adrianchifor/shomei/git/commits/e68e6021fdb19673af7cfcf258484a0c81d898fc",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6370064?v=4",
+        "events_url": "https://api.github.com/users/adrianchifor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/adrianchifor/followers",
+        "following_url": "https://api.github.com/users/adrianchifor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/adrianchifor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/adrianchifor",
+        "id": 6370064,
+        "login": "adrianchifor",
+        "node_id": "MDQ6VXNlcjYzNzAwNjQ=",
+        "organizations_url": "https://api.github.com/users/adrianchifor/orgs",
+        "received_events_url": "https://api.github.com/users/adrianchifor/received_events",
+        "repos_url": "https://api.github.com/users/adrianchifor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/adrianchifor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/adrianchifor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/adrianchifor",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/adrianchifor/shomei/commit/e68e6021fdb19673af7cfcf258484a0c81d898fc",
+      "node_id": "C_kwDOV8S4cdoAKGU2OGU2MDIxZmRiMTk2NzNhZjdjZmNmMjU4NDg0YTBjODFkODk4ZmM",
+      "parents": [
+        {
+          "html_url": "https://github.com/adrianchifor/shomei/commit/1201f4849887d950ef7a49b735667a4f153082f6",
+          "sha": "1201f4849887d950ef7a49b735667a4f153082f6",
+          "url": "https://api.github.com/repos/adrianchifor/shomei/commits/1201f4849887d950ef7a49b735667a4f153082f6"
+        }
+      ],
+      "sha": "e68e6021fdb19673af7cfcf258484a0c81d898fc",
+      "url": "https://api.github.com/repos/adrianchifor/shomei/commits/e68e6021fdb19673af7cfcf258484a0c81d898fc"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6370064?v=4",
+        "events_url": "https://api.github.com/users/adrianchifor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/adrianchifor/followers",
+        "following_url": "https://api.github.com/users/adrianchifor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/adrianchifor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/adrianchifor",
+        "id": 6370064,
+        "login": "adrianchifor",
+        "node_id": "MDQ6VXNlcjYzNzAwNjQ=",
+        "organizations_url": "https://api.github.com/users/adrianchifor/orgs",
+        "received_events_url": "https://api.github.com/users/adrianchifor/received_events",
+        "repos_url": "https://api.github.com/users/adrianchifor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/adrianchifor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/adrianchifor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/adrianchifor",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/adrianchifor/shomei/commits/1201f4849887d950ef7a49b735667a4f153082f6/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T01:28:28Z",
+          "email": "me@adrianchifor.com",
+          "name": "Adrian Chifor"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T01:59:15Z",
+          "email": "me@adrianchifor.com",
+          "name": "Adrian Chifor"
+        },
+        "message": "Publish release images to GitHub Container Registry",
+        "tree": {
+          "sha": "1ed95438cdcf94cc153f53cc343b1fb0acc09e89",
+          "url": "https://api.github.com/repos/adrianchifor/shomei/git/trees/1ed95438cdcf94cc153f53cc343b1fb0acc09e89"
+        },
+        "url": "https://api.github.com/repos/adrianchifor/shomei/git/commits/1201f4849887d950ef7a49b735667a4f153082f6",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6370064?v=4",
+        "events_url": "https://api.github.com/users/adrianchifor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/adrianchifor/followers",
+        "following_url": "https://api.github.com/users/adrianchifor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/adrianchifor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/adrianchifor",
+        "id": 6370064,
+        "login": "adrianchifor",
+        "node_id": "MDQ6VXNlcjYzNzAwNjQ=",
+        "organizations_url": "https://api.github.com/users/adrianchifor/orgs",
+        "received_events_url": "https://api.github.com/users/adrianchifor/received_events",
+        "repos_url": "https://api.github.com/users/adrianchifor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/adrianchifor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/adrianchifor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/adrianchifor",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/adrianchifor/shomei/commit/1201f4849887d950ef7a49b735667a4f153082f6",
+      "node_id": "C_kwDOV8S4cdoAKDEyMDFmNDg0OTg4N2Q5NTBlZjdhNDliNzM1NjY3YTRmMTUzMDgyZjY",
+      "parents": [
+        {
+          "html_url": "https://github.com/adrianchifor/shomei/commit/1e23afdaebcc5905048111614603513b8c0ceeeb",
+          "sha": "1e23afdaebcc5905048111614603513b8c0ceeeb",
+          "url": "https://api.github.com/repos/adrianchifor/shomei/commits/1e23afdaebcc5905048111614603513b8c0ceeeb"
+        }
+      ],
+      "sha": "1201f4849887d950ef7a49b735667a4f153082f6",
+      "url": "https://api.github.com/repos/adrianchifor/shomei/commits/1201f4849887d950ef7a49b735667a4f153082f6"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6370064?v=4",
+        "events_url": "https://api.github.com/users/adrianchifor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/adrianchifor/followers",
+        "following_url": "https://api.github.com/users/adrianchifor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/adrianchifor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/adrianchifor",
+        "id": 6370064,
+        "login": "adrianchifor",
+        "node_id": "MDQ6VXNlcjYzNzAwNjQ=",
+        "organizations_url": "https://api.github.com/users/adrianchifor/orgs",
+        "received_events_url": "https://api.github.com/users/adrianchifor/received_events",
+        "repos_url": "https://api.github.com/users/adrianchifor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/adrianchifor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/adrianchifor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/adrianchifor",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/adrianchifor/shomei/commits/1e23afdaebcc5905048111614603513b8c0ceeeb/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T01:06:56Z",
+          "email": "me@adrianchifor.com",
+          "name": "Adrian Chifor"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T01:06:56Z",
+          "email": "me@adrianchifor.com",
+          "name": "Adrian Chifor"
+        },
+        "message": "Add Shomei name and logo to README",
+        "tree": {
+          "sha": "3f55be6fb2a10f5cd460c7ca7b7b5efb080690f3",
+          "url": "https://api.github.com/repos/adrianchifor/shomei/git/trees/3f55be6fb2a10f5cd460c7ca7b7b5efb080690f3"
+        },
+        "url": "https://api.github.com/repos/adrianchifor/shomei/git/commits/1e23afdaebcc5905048111614603513b8c0ceeeb",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6370064?v=4",
+        "events_url": "https://api.github.com/users/adrianchifor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/adrianchifor/followers",
+        "following_url": "https://api.github.com/users/adrianchifor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/adrianchifor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/adrianchifor",
+        "id": 6370064,
+        "login": "adrianchifor",
+        "node_id": "MDQ6VXNlcjYzNzAwNjQ=",
+        "organizations_url": "https://api.github.com/users/adrianchifor/orgs",
+        "received_events_url": "https://api.github.com/users/adrianchifor/received_events",
+        "repos_url": "https://api.github.com/users/adrianchifor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/adrianchifor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/adrianchifor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/adrianchifor",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/adrianchifor/shomei/commit/1e23afdaebcc5905048111614603513b8c0ceeeb",
+      "node_id": "C_kwDOV8S4cdoAKDFlMjNhZmRhZWJjYzU5MDUwNDgxMTE2MTQ2MDM1MTNiOGMwY2VlZWI",
+      "parents": [
+        {
+          "html_url": "https://github.com/adrianchifor/shomei/commit/7246683c6ba40d3219affb771ed8f6d25189035a",
+          "sha": "7246683c6ba40d3219affb771ed8f6d25189035a",
+          "url": "https://api.github.com/repos/adrianchifor/shomei/commits/7246683c6ba40d3219affb771ed8f6d25189035a"
+        }
+      ],
+      "sha": "1e23afdaebcc5905048111614603513b8c0ceeeb",
+      "url": "https://api.github.com/repos/adrianchifor/shomei/commits/1e23afdaebcc5905048111614603513b8c0ceeeb"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6370064?v=4",
+        "events_url": "https://api.github.com/users/adrianchifor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/adrianchifor/followers",
+        "following_url": "https://api.github.com/users/adrianchifor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/adrianchifor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/adrianchifor",
+        "id": 6370064,
+        "login": "adrianchifor",
+        "node_id": "MDQ6VXNlcjYzNzAwNjQ=",
+        "organizations_url": "https://api.github.com/users/adrianchifor/orgs",
+        "received_events_url": "https://api.github.com/users/adrianchifor/received_events",
+        "repos_url": "https://api.github.com/users/adrianchifor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/adrianchifor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/adrianchifor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/adrianchifor",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/adrianchifor/shomei/commits/7246683c6ba40d3219affb771ed8f6d25189035a/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T00:50:03Z",
+          "email": "me@adrianchifor.com",
+          "name": "Adrian Chifor"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T00:50:03Z",
+          "email": "me@adrianchifor.com",
+          "name": "Adrian Chifor"
+        },
+        "message": "Add identity clearing and trust the configured localhost CA",
+        "tree": {
+          "sha": "c5dffffec543de85f2055bef2a1fedf382f9fa9b",
+          "url": "https://api.github.com/repos/adrianchifor/shomei/git/trees/c5dffffec543de85f2055bef2a1fedf382f9fa9b"
+        },
+        "url": "https://api.github.com/repos/adrianchifor/shomei/git/commits/7246683c6ba40d3219affb771ed8f6d25189035a",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6370064?v=4",
+        "events_url": "https://api.github.com/users/adrianchifor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/adrianchifor/followers",
+        "following_url": "https://api.github.com/users/adrianchifor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/adrianchifor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/adrianchifor",
+        "id": 6370064,
+        "login": "adrianchifor",
+        "node_id": "MDQ6VXNlcjYzNzAwNjQ=",
+        "organizations_url": "https://api.github.com/users/adrianchifor/orgs",
+        "received_events_url": "https://api.github.com/users/adrianchifor/received_events",
+        "repos_url": "https://api.github.com/users/adrianchifor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/adrianchifor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/adrianchifor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/adrianchifor",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/adrianchifor/shomei/commit/7246683c6ba40d3219affb771ed8f6d25189035a",
+      "node_id": "C_kwDOV8S4cdoAKDcyNDY2ODNjNmJhNDBkMzIxOWFmZmI3NzFlZDhmNmQyNTE4OTAzNWE",
+      "parents": [
+        {
+          "html_url": "https://github.com/adrianchifor/shomei/commit/35d908ce1c65c5f23e4a096fc4b631f9bb55df2c",
+          "sha": "35d908ce1c65c5f23e4a096fc4b631f9bb55df2c",
+          "url": "https://api.github.com/repos/adrianchifor/shomei/commits/35d908ce1c65c5f23e4a096fc4b631f9bb55df2c"
+        }
+      ],
+      "sha": "7246683c6ba40d3219affb771ed8f6d25189035a",
+      "url": "https://api.github.com/repos/adrianchifor/shomei/commits/7246683c6ba40d3219affb771ed8f6d25189035a"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6370064?v=4",
+        "events_url": "https://api.github.com/users/adrianchifor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/adrianchifor/followers",
+        "following_url": "https://api.github.com/users/adrianchifor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/adrianchifor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/adrianchifor",
+        "id": 6370064,
+        "login": "adrianchifor",
+        "node_id": "MDQ6VXNlcjYzNzAwNjQ=",
+        "organizations_url": "https://api.github.com/users/adrianchifor/orgs",
+        "received_events_url": "https://api.github.com/users/adrianchifor/received_events",
+        "repos_url": "https://api.github.com/users/adrianchifor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/adrianchifor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/adrianchifor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/adrianchifor",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/adrianchifor/shomei/commits/35d908ce1c65c5f23e4a096fc4b631f9bb55df2c/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T00:46:25Z",
+          "email": "me@adrianchifor.com",
+          "name": "Adrian Chifor"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T00:46:25Z",
+          "email": "me@adrianchifor.com",
+          "name": "Adrian Chifor"
+        },
+        "message": "Support compact one-line identity tokens",
+        "tree": {
+          "sha": "8e742616282b61fa010bed272f16e53466cb307d",
+          "url": "https://api.github.com/repos/adrianchifor/shomei/git/trees/8e742616282b61fa010bed272f16e53466cb307d"
+        },
+        "url": "https://api.github.com/repos/adrianchifor/shomei/git/commits/35d908ce1c65c5f23e4a096fc4b631f9bb55df2c",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6370064?v=4",
+        "events_url": "https://api.github.com/users/adrianchifor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/adrianchifor/followers",
+        "following_url": "https://api.github.com/users/adrianchifor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/adrianchifor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/adrianchifor",
+        "id": 6370064,
+        "login": "adrianchifor",
+        "node_id": "MDQ6VXNlcjYzNzAwNjQ=",
+        "organizations_url": "https://api.github.com/users/adrianchifor/orgs",
+        "received_events_url": "https://api.github.com/users/adrianchifor/received_events",
+        "repos_url": "https://api.github.com/users/adrianchifor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/adrianchifor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/adrianchifor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/adrianchifor",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/adrianchifor/shomei/commit/35d908ce1c65c5f23e4a096fc4b631f9bb55df2c",
+      "node_id": "C_kwDOV8S4cdoAKDM1ZDkwOGNlMWM2NWM1ZjIzZTRhMDk2ZmM0YjYzMWY5YmI1NWRmMmM",
+      "parents": [
+        {
+          "html_url": "https://github.com/adrianchifor/shomei/commit/39e7986f211d733594fa9e6f95344f6667905982",
+          "sha": "39e7986f211d733594fa9e6f95344f6667905982",
+          "url": "https://api.github.com/repos/adrianchifor/shomei/commits/39e7986f211d733594fa9e6f95344f6667905982"
+        }
+      ],
+      "sha": "35d908ce1c65c5f23e4a096fc4b631f9bb55df2c",
+      "url": "https://api.github.com/repos/adrianchifor/shomei/commits/35d908ce1c65c5f23e4a096fc4b631f9bb55df2c"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6370064?v=4",
+        "events_url": "https://api.github.com/users/adrianchifor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/adrianchifor/followers",
+        "following_url": "https://api.github.com/users/adrianchifor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/adrianchifor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/adrianchifor",
+        "id": 6370064,
+        "login": "adrianchifor",
+        "node_id": "MDQ6VXNlcjYzNzAwNjQ=",
+        "organizations_url": "https://api.github.com/users/adrianchifor/orgs",
+        "received_events_url": "https://api.github.com/users/adrianchifor/received_events",
+        "repos_url": "https://api.github.com/users/adrianchifor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/adrianchifor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/adrianchifor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/adrianchifor",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/adrianchifor/shomei/commits/39e7986f211d733594fa9e6f95344f6667905982/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T00:37:37Z",
+          "email": "me@adrianchifor.com",
+          "name": "Adrian Chifor"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T00:37:37Z",
+          "email": "me@adrianchifor.com",
+          "name": "Adrian Chifor"
+        },
+        "message": "Explain shared gateways in the agent guide",
+        "tree": {
+          "sha": "286e49931d910ba5e4433158780262c66c230851",
+          "url": "https://api.github.com/repos/adrianchifor/shomei/git/trees/286e49931d910ba5e4433158780262c66c230851"
+        },
+        "url": "https://api.github.com/repos/adrianchifor/shomei/git/commits/39e7986f211d733594fa9e6f95344f6667905982",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6370064?v=4",
+        "events_url": "https://api.github.com/users/adrianchifor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/adrianchifor/followers",
+        "following_url": "https://api.github.com/users/adrianchifor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/adrianchifor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/adrianchifor",
+        "id": 6370064,
+        "login": "adrianchifor",
+        "node_id": "MDQ6VXNlcjYzNzAwNjQ=",
+        "organizations_url": "https://api.github.com/users/adrianchifor/orgs",
+        "received_events_url": "https://api.github.com/users/adrianchifor/received_events",
+        "repos_url": "https://api.github.com/users/adrianchifor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/adrianchifor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/adrianchifor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/adrianchifor",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/adrianchifor/shomei/commit/39e7986f211d733594fa9e6f95344f6667905982",
+      "node_id": "C_kwDOV8S4cdoAKDM5ZTc5ODZmMjExZDczMzU5NGZhOWU2Zjk1MzQ0ZjY2Njc5MDU5ODI",
+      "parents": [
+        {
+          "html_url": "https://github.com/adrianchifor/shomei/commit/025fbc1ed441fafad2c45fc4c2bd5975505417ba",
+          "sha": "025fbc1ed441fafad2c45fc4c2bd5975505417ba",
+          "url": "https://api.github.com/repos/adrianchifor/shomei/commits/025fbc1ed441fafad2c45fc4c2bd5975505417ba"
+        }
+      ],
+      "sha": "39e7986f211d733594fa9e6f95344f6667905982",
+      "url": "https://api.github.com/repos/adrianchifor/shomei/commits/39e7986f211d733594fa9e6f95344f6667905982"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6370064?v=4",
+        "events_url": "https://api.github.com/users/adrianchifor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/adrianchifor/followers",
+        "following_url": "https://api.github.com/users/adrianchifor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/adrianchifor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/adrianchifor",
+        "id": 6370064,
+        "login": "adrianchifor",
+        "node_id": "MDQ6VXNlcjYzNzAwNjQ=",
+        "organizations_url": "https://api.github.com/users/adrianchifor/orgs",
+        "received_events_url": "https://api.github.com/users/adrianchifor/received_events",
+        "repos_url": "https://api.github.com/users/adrianchifor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/adrianchifor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/adrianchifor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/adrianchifor",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/adrianchifor/shomei/commits/025fbc1ed441fafad2c45fc4c2bd5975505417ba/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T00:37:21Z",
+          "email": "me@adrianchifor.com",
+          "name": "Adrian Chifor"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T00:37:21Z",
+          "email": "me@adrianchifor.com",
+          "name": "Adrian Chifor"
+        },
+        "message": "Document sharing a gateway across services",
+        "tree": {
+          "sha": "3fa07ea6604f588368886cbb9da1021d95c415d9",
+          "url": "https://api.github.com/repos/adrianchifor/shomei/git/trees/3fa07ea6604f588368886cbb9da1021d95c415d9"
+        },
+        "url": "https://api.github.com/repos/adrianchifor/shomei/git/commits/025fbc1ed441fafad2c45fc4c2bd5975505417ba",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6370064?v=4",
+        "events_url": "https://api.github.com/users/adrianchifor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/adrianchifor/followers",
+        "following_url": "https://api.github.com/users/adrianchifor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/adrianchifor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/adrianchifor",
+        "id": 6370064,
+        "login": "adrianchifor",
+        "node_id": "MDQ6VXNlcjYzNzAwNjQ=",
+        "organizations_url": "https://api.github.com/users/adrianchifor/orgs",
+        "received_events_url": "https://api.github.com/users/adrianchifor/received_events",
+        "repos_url": "https://api.github.com/users/adrianchifor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/adrianchifor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/adrianchifor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/adrianchifor",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/adrianchifor/shomei/commit/025fbc1ed441fafad2c45fc4c2bd5975505417ba",
+      "node_id": "C_kwDOV8S4cdoAKDAyNWZiYzFlZDQ0MWZhZmFkMmM0NWZjNGMyYmQ1OTc1NTA1NDE3YmE",
+      "parents": [
+        {
+          "html_url": "https://github.com/adrianchifor/shomei/commit/9c9507dfb4111650829b81884acd8bbc68ee3a95",
+          "sha": "9c9507dfb4111650829b81884acd8bbc68ee3a95",
+          "url": "https://api.github.com/repos/adrianchifor/shomei/commits/9c9507dfb4111650829b81884acd8bbc68ee3a95"
+        }
+      ],
+      "sha": "025fbc1ed441fafad2c45fc4c2bd5975505417ba",
+      "url": "https://api.github.com/repos/adrianchifor/shomei/commits/025fbc1ed441fafad2c45fc4c2bd5975505417ba"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6370064?v=4",
+        "events_url": "https://api.github.com/users/adrianchifor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/adrianchifor/followers",
+        "following_url": "https://api.github.com/users/adrianchifor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/adrianchifor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/adrianchifor",
+        "id": 6370064,
+        "login": "adrianchifor",
+        "node_id": "MDQ6VXNlcjYzNzAwNjQ=",
+        "organizations_url": "https://api.github.com/users/adrianchifor/orgs",
+        "received_events_url": "https://api.github.com/users/adrianchifor/received_events",
+        "repos_url": "https://api.github.com/users/adrianchifor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/adrianchifor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/adrianchifor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/adrianchifor",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/adrianchifor/shomei/commits/9c9507dfb4111650829b81884acd8bbc68ee3a95/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T00:35:15Z",
+          "email": "me@adrianchifor.com",
+          "name": "Adrian Chifor"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T00:35:15Z",
+          "email": "me@adrianchifor.com",
+          "name": "Adrian Chifor"
+        },
+        "message": "Explain how to enroll a YubiKey 4 on localhost",
+        "tree": {
+          "sha": "e080eacc510909d81565455038b7f29bee41fb34",
+          "url": "https://api.github.com/repos/adrianchifor/shomei/git/trees/e080eacc510909d81565455038b7f29bee41fb34"
+        },
+        "url": "https://api.github.com/repos/adrianchifor/shomei/git/commits/9c9507dfb4111650829b81884acd8bbc68ee3a95",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6370064?v=4",
+        "events_url": "https://api.github.com/users/adrianchifor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/adrianchifor/followers",
+        "following_url": "https://api.github.com/users/adrianchifor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/adrianchifor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/adrianchifor",
+        "id": 6370064,
+        "login": "adrianchifor",
+        "node_id": "MDQ6VXNlcjYzNzAwNjQ=",
+        "organizations_url": "https://api.github.com/users/adrianchifor/orgs",
+        "received_events_url": "https://api.github.com/users/adrianchifor/received_events",
+        "repos_url": "https://api.github.com/users/adrianchifor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/adrianchifor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/adrianchifor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/adrianchifor",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/adrianchifor/shomei/commit/9c9507dfb4111650829b81884acd8bbc68ee3a95",
+      "node_id": "C_kwDOV8S4cdoAKDljOTUwN2RmYjQxMTE2NTA4MjliODE4ODRhY2Q4YmJjNjhlZTNhOTU",
+      "parents": [
+        {
+          "html_url": "https://github.com/adrianchifor/shomei/commit/7d63c7de0c612e11172760b2695395f8bfa42246",
+          "sha": "7d63c7de0c612e11172760b2695395f8bfa42246",
+          "url": "https://api.github.com/repos/adrianchifor/shomei/commits/7d63c7de0c612e11172760b2695395f8bfa42246"
+        }
+      ],
+      "sha": "9c9507dfb4111650829b81884acd8bbc68ee3a95",
+      "url": "https://api.github.com/repos/adrianchifor/shomei/commits/9c9507dfb4111650829b81884acd8bbc68ee3a95"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6370064?v=4",
+        "events_url": "https://api.github.com/users/adrianchifor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/adrianchifor/followers",
+        "following_url": "https://api.github.com/users/adrianchifor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/adrianchifor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/adrianchifor",
+        "id": 6370064,
+        "login": "adrianchifor",
+        "node_id": "MDQ6VXNlcjYzNzAwNjQ=",
+        "organizations_url": "https://api.github.com/users/adrianchifor/orgs",
+        "received_events_url": "https://api.github.com/users/adrianchifor/received_events",
+        "repos_url": "https://api.github.com/users/adrianchifor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/adrianchifor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/adrianchifor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/adrianchifor",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/adrianchifor/shomei/commits/7d63c7de0c612e11172760b2695395f8bfa42246/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T00:31:42Z",
+          "email": "me@adrianchifor.com",
+          "name": "Adrian Chifor"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T00:31:42Z",
+          "email": "me@adrianchifor.com",
+          "name": "Adrian Chifor"
+        },
+        "message": "Default CLI identities to the Shomei home directory",
+        "tree": {
+          "sha": "6515f5184e5d9bfc7c73332208b7528775afd63b",
+          "url": "https://api.github.com/repos/adrianchifor/shomei/git/trees/6515f5184e5d9bfc7c73332208b7528775afd63b"
+        },
+        "url": "https://api.github.com/repos/adrianchifor/shomei/git/commits/7d63c7de0c612e11172760b2695395f8bfa42246",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6370064?v=4",
+        "events_url": "https://api.github.com/users/adrianchifor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/adrianchifor/followers",
+        "following_url": "https://api.github.com/users/adrianchifor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/adrianchifor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/adrianchifor",
+        "id": 6370064,
+        "login": "adrianchifor",
+        "node_id": "MDQ6VXNlcjYzNzAwNjQ=",
+        "organizations_url": "https://api.github.com/users/adrianchifor/orgs",
+        "received_events_url": "https://api.github.com/users/adrianchifor/received_events",
+        "repos_url": "https://api.github.com/users/adrianchifor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/adrianchifor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/adrianchifor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/adrianchifor",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/adrianchifor/shomei/commit/7d63c7de0c612e11172760b2695395f8bfa42246",
+      "node_id": "C_kwDOV8S4cdoAKDdkNjNjN2RlMGM2MTJlMTExNzI3NjBiMjY5NTM5NWY4YmZhNDIyNDY",
+      "parents": [
+        {
+          "html_url": "https://github.com/adrianchifor/shomei/commit/2567d40bcae1fd5fce2f629fb512ec2613c2fb83",
+          "sha": "2567d40bcae1fd5fce2f629fb512ec2613c2fb83",
+          "url": "https://api.github.com/repos/adrianchifor/shomei/commits/2567d40bcae1fd5fce2f629fb512ec2613c2fb83"
+        }
+      ],
+      "sha": "7d63c7de0c612e11172760b2695395f8bfa42246",
+      "url": "https://api.github.com/repos/adrianchifor/shomei/commits/7d63c7de0c612e11172760b2695395f8bfa42246"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6370064?v=4",
+        "events_url": "https://api.github.com/users/adrianchifor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/adrianchifor/followers",
+        "following_url": "https://api.github.com/users/adrianchifor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/adrianchifor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/adrianchifor",
+        "id": 6370064,
+        "login": "adrianchifor",
+        "node_id": "MDQ6VXNlcjYzNzAwNjQ=",
+        "organizations_url": "https://api.github.com/users/adrianchifor/orgs",
+        "received_events_url": "https://api.github.com/users/adrianchifor/received_events",
+        "repos_url": "https://api.github.com/users/adrianchifor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/adrianchifor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/adrianchifor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/adrianchifor",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/adrianchifor/shomei/commits/2567d40bcae1fd5fce2f629fb512ec2613c2fb83/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T00:25:45Z",
+          "email": "me@adrianchifor.com",
+          "name": "Adrian Chifor"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T00:25:45Z",
+          "email": "me@adrianchifor.com",
+          "name": "Adrian Chifor"
+        },
+        "message": "Document Shomei integration for agents",
+        "tree": {
+          "sha": "e3a028e8f223fbb7da8d43d0ce907ce94ae4324d",
+          "url": "https://api.github.com/repos/adrianchifor/shomei/git/trees/e3a028e8f223fbb7da8d43d0ce907ce94ae4324d"
+        },
+        "url": "https://api.github.com/repos/adrianchifor/shomei/git/commits/2567d40bcae1fd5fce2f629fb512ec2613c2fb83",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6370064?v=4",
+        "events_url": "https://api.github.com/users/adrianchifor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/adrianchifor/followers",
+        "following_url": "https://api.github.com/users/adrianchifor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/adrianchifor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/adrianchifor",
+        "id": 6370064,
+        "login": "adrianchifor",
+        "node_id": "MDQ6VXNlcjYzNzAwNjQ=",
+        "organizations_url": "https://api.github.com/users/adrianchifor/orgs",
+        "received_events_url": "https://api.github.com/users/adrianchifor/received_events",
+        "repos_url": "https://api.github.com/users/adrianchifor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/adrianchifor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/adrianchifor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/adrianchifor",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/adrianchifor/shomei/commit/2567d40bcae1fd5fce2f629fb512ec2613c2fb83",
+      "node_id": "C_kwDOV8S4cdoAKDI1NjdkNDBiY2FlMWZkNWZjZTJmNjI5ZmI1MTJlYzI2MTNjMmZiODM",
+      "parents": [
+        {
+          "html_url": "https://github.com/adrianchifor/shomei/commit/7bf721194a81b5cbdeddccb7d788d218db1a12f1",
+          "sha": "7bf721194a81b5cbdeddccb7d788d218db1a12f1",
+          "url": "https://api.github.com/repos/adrianchifor/shomei/commits/7bf721194a81b5cbdeddccb7d788d218db1a12f1"
+        }
+      ],
+      "sha": "2567d40bcae1fd5fce2f629fb512ec2613c2fb83",
+      "url": "https://api.github.com/repos/adrianchifor/shomei/commits/2567d40bcae1fd5fce2f629fb512ec2613c2fb83"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6370064?v=4",
+        "events_url": "https://api.github.com/users/adrianchifor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/adrianchifor/followers",
+        "following_url": "https://api.github.com/users/adrianchifor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/adrianchifor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/adrianchifor",
+        "id": 6370064,
+        "login": "adrianchifor",
+        "node_id": "MDQ6VXNlcjYzNzAwNjQ=",
+        "organizations_url": "https://api.github.com/users/adrianchifor/orgs",
+        "received_events_url": "https://api.github.com/users/adrianchifor/received_events",
+        "repos_url": "https://api.github.com/users/adrianchifor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/adrianchifor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/adrianchifor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/adrianchifor",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/adrianchifor/shomei/commits/7bf721194a81b5cbdeddccb7d788d218db1a12f1/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T00:23:15Z",
+          "email": "me@adrianchifor.com",
+          "name": "Adrian Chifor"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T00:23:15Z",
+          "email": "me@adrianchifor.com",
+          "name": "Adrian Chifor"
+        },
+        "message": "Simplify Shomei setup and demo documentation",
+        "tree": {
+          "sha": "baccd3031e51364c351e7d1f5efd5fa089d10733",
+          "url": "https://api.github.com/repos/adrianchifor/shomei/git/trees/baccd3031e51364c351e7d1f5efd5fa089d10733"
+        },
+        "url": "https://api.github.com/repos/adrianchifor/shomei/git/commits/7bf721194a81b5cbdeddccb7d788d218db1a12f1",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6370064?v=4",
+        "events_url": "https://api.github.com/users/adrianchifor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/adrianchifor/followers",
+        "following_url": "https://api.github.com/users/adrianchifor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/adrianchifor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/adrianchifor",
+        "id": 6370064,
+        "login": "adrianchifor",
+        "node_id": "MDQ6VXNlcjYzNzAwNjQ=",
+        "organizations_url": "https://api.github.com/users/adrianchifor/orgs",
+        "received_events_url": "https://api.github.com/users/adrianchifor/received_events",
+        "repos_url": "https://api.github.com/users/adrianchifor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/adrianchifor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/adrianchifor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/adrianchifor",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/adrianchifor/shomei/commit/7bf721194a81b5cbdeddccb7d788d218db1a12f1",
+      "node_id": "C_kwDOV8S4cdoAKDdiZjcyMTE5NGE4MWI1Y2JkZWRkY2NiN2Q3ODhkMjE4ZGIxYTEyZjE",
+      "parents": [
+        {
+          "html_url": "https://github.com/adrianchifor/shomei/commit/28ec5b2e0c5a022eae0f6b1c88e72e85f6ba1a8a",
+          "sha": "28ec5b2e0c5a022eae0f6b1c88e72e85f6ba1a8a",
+          "url": "https://api.github.com/repos/adrianchifor/shomei/commits/28ec5b2e0c5a022eae0f6b1c88e72e85f6ba1a8a"
+        }
+      ],
+      "sha": "7bf721194a81b5cbdeddccb7d788d218db1a12f1",
+      "url": "https://api.github.com/repos/adrianchifor/shomei/commits/7bf721194a81b5cbdeddccb7d788d218db1a12f1"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6370064?v=4",
+        "events_url": "https://api.github.com/users/adrianchifor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/adrianchifor/followers",
+        "following_url": "https://api.github.com/users/adrianchifor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/adrianchifor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/adrianchifor",
+        "id": 6370064,
+        "login": "adrianchifor",
+        "node_id": "MDQ6VXNlcjYzNzAwNjQ=",
+        "organizations_url": "https://api.github.com/users/adrianchifor/orgs",
+        "received_events_url": "https://api.github.com/users/adrianchifor/received_events",
+        "repos_url": "https://api.github.com/users/adrianchifor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/adrianchifor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/adrianchifor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/adrianchifor",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/adrianchifor/shomei/commits/28ec5b2e0c5a022eae0f6b1c88e72e85f6ba1a8a/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T00:13:45Z",
+          "email": "me@adrianchifor.com",
+          "name": "Adrian Chifor"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T00:13:45Z",
+          "email": "me@adrianchifor.com",
+          "name": "Adrian Chifor"
+        },
+        "message": "Use one Shomei account and open the YubiKey prompt on login",
+        "tree": {
+          "sha": "b8ff335e74f3015f663651d806ef8aa85302e9c4",
+          "url": "https://api.github.com/repos/adrianchifor/shomei/git/trees/b8ff335e74f3015f663651d806ef8aa85302e9c4"
+        },
+        "url": "https://api.github.com/repos/adrianchifor/shomei/git/commits/28ec5b2e0c5a022eae0f6b1c88e72e85f6ba1a8a",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6370064?v=4",
+        "events_url": "https://api.github.com/users/adrianchifor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/adrianchifor/followers",
+        "following_url": "https://api.github.com/users/adrianchifor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/adrianchifor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/adrianchifor",
+        "id": 6370064,
+        "login": "adrianchifor",
+        "node_id": "MDQ6VXNlcjYzNzAwNjQ=",
+        "organizations_url": "https://api.github.com/users/adrianchifor/orgs",
+        "received_events_url": "https://api.github.com/users/adrianchifor/received_events",
+        "repos_url": "https://api.github.com/users/adrianchifor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/adrianchifor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/adrianchifor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/adrianchifor",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/adrianchifor/shomei/commit/28ec5b2e0c5a022eae0f6b1c88e72e85f6ba1a8a",
+      "node_id": "C_kwDOV8S4cdoAKDI4ZWM1YjJlMGM1YTAyMmVhZTBmNmIxYzg4ZTcyZTg1ZjZiYTFhOGE",
+      "parents": [
+        {
+          "html_url": "https://github.com/adrianchifor/shomei/commit/a6fd3c08e3296baf2444c771852ff477c55a8779",
+          "sha": "a6fd3c08e3296baf2444c771852ff477c55a8779",
+          "url": "https://api.github.com/repos/adrianchifor/shomei/commits/a6fd3c08e3296baf2444c771852ff477c55a8779"
+        }
+      ],
+      "sha": "28ec5b2e0c5a022eae0f6b1c88e72e85f6ba1a8a",
+      "url": "https://api.github.com/repos/adrianchifor/shomei/commits/28ec5b2e0c5a022eae0f6b1c88e72e85f6ba1a8a"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6370064?v=4",
+        "events_url": "https://api.github.com/users/adrianchifor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/adrianchifor/followers",
+        "following_url": "https://api.github.com/users/adrianchifor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/adrianchifor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/adrianchifor",
+        "id": 6370064,
+        "login": "adrianchifor",
+        "node_id": "MDQ6VXNlcjYzNzAwNjQ=",
+        "organizations_url": "https://api.github.com/users/adrianchifor/orgs",
+        "received_events_url": "https://api.github.com/users/adrianchifor/received_events",
+        "repos_url": "https://api.github.com/users/adrianchifor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/adrianchifor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/adrianchifor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/adrianchifor",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/adrianchifor/shomei/commits/a6fd3c08e3296baf2444c771852ff477c55a8779/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T00:03:22Z",
+          "email": "me@adrianchifor.com",
+          "name": "Adrian Chifor"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T00:03:22Z",
+          "email": "me@adrianchifor.com",
+          "name": "Adrian Chifor"
+        },
+        "message": "Support attested YubiKey 4 credentials on localhost",
+        "tree": {
+          "sha": "20439785b1dcbaceff769e1d856703bf16339971",
+          "url": "https://api.github.com/repos/adrianchifor/shomei/git/trees/20439785b1dcbaceff769e1d856703bf16339971"
+        },
+        "url": "https://api.github.com/repos/adrianchifor/shomei/git/commits/a6fd3c08e3296baf2444c771852ff477c55a8779",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6370064?v=4",
+        "events_url": "https://api.github.com/users/adrianchifor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/adrianchifor/followers",
+        "following_url": "https://api.github.com/users/adrianchifor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/adrianchifor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/adrianchifor",
+        "id": 6370064,
+        "login": "adrianchifor",
+        "node_id": "MDQ6VXNlcjYzNzAwNjQ=",
+        "organizations_url": "https://api.github.com/users/adrianchifor/orgs",
+        "received_events_url": "https://api.github.com/users/adrianchifor/received_events",
+        "repos_url": "https://api.github.com/users/adrianchifor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/adrianchifor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/adrianchifor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/adrianchifor",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/adrianchifor/shomei/commit/a6fd3c08e3296baf2444c771852ff477c55a8779",
+      "node_id": "C_kwDOV8S4cdoAKGE2ZmQzYzA4ZTMyOTZiYWYyNDQ0Yzc3MTg1MmZmNDc3YzU1YTg3Nzk",
+      "parents": [
+        {
+          "html_url": "https://github.com/adrianchifor/shomei/commit/e5c0f212902bdf45d305e38a0f0493c2d3b69831",
+          "sha": "e5c0f212902bdf45d305e38a0f0493c2d3b69831",
+          "url": "https://api.github.com/repos/adrianchifor/shomei/commits/e5c0f212902bdf45d305e38a0f0493c2d3b69831"
+        }
+      ],
+      "sha": "a6fd3c08e3296baf2444c771852ff477c55a8779",
+      "url": "https://api.github.com/repos/adrianchifor/shomei/commits/a6fd3c08e3296baf2444c771852ff477c55a8779"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6370064?v=4",
+        "events_url": "https://api.github.com/users/adrianchifor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/adrianchifor/followers",
+        "following_url": "https://api.github.com/users/adrianchifor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/adrianchifor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/adrianchifor",
+        "id": 6370064,
+        "login": "adrianchifor",
+        "node_id": "MDQ6VXNlcjYzNzAwNjQ=",
+        "organizations_url": "https://api.github.com/users/adrianchifor/orgs",
+        "received_events_url": "https://api.github.com/users/adrianchifor/received_events",
+        "repos_url": "https://api.github.com/users/adrianchifor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/adrianchifor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/adrianchifor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/adrianchifor",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/adrianchifor/shomei/commits/e5c0f212902bdf45d305e38a0f0493c2d3b69831/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-25T23:48:45Z",
+          "email": "me@adrianchifor.com",
+          "name": "Adrian Chifor"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-25T23:48:45Z",
+          "email": "me@adrianchifor.com",
+          "name": "Adrian Chifor"
+        },
+        "message": "Wait for Shomei before starting Compose backends",
+        "tree": {
+          "sha": "c3d3b5d15f1e309d4f6a826fa799ec957189988e",
+          "url": "https://api.github.com/repos/adrianchifor/shomei/git/trees/c3d3b5d15f1e309d4f6a826fa799ec957189988e"
+        },
+        "url": "https://api.github.com/repos/adrianchifor/shomei/git/commits/e5c0f212902bdf45d305e38a0f0493c2d3b69831",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6370064?v=4",
+        "events_url": "https://api.github.com/users/adrianchifor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/adrianchifor/followers",
+        "following_url": "https://api.github.com/users/adrianchifor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/adrianchifor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/adrianchifor",
+        "id": 6370064,
+        "login": "adrianchifor",
+        "node_id": "MDQ6VXNlcjYzNzAwNjQ=",
+        "organizations_url": "https://api.github.com/users/adrianchifor/orgs",
+        "received_events_url": "https://api.github.com/users/adrianchifor/received_events",
+        "repos_url": "https://api.github.com/users/adrianchifor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/adrianchifor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/adrianchifor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/adrianchifor",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/adrianchifor/shomei/commit/e5c0f212902bdf45d305e38a0f0493c2d3b69831",
+      "node_id": "C_kwDOV8S4cdoAKGU1YzBmMjEyOTAyYmRmNDVkMzA1ZTM4YTBmMDQ5M2MyZDNiNjk4MzE",
+      "parents": [
+        {
+          "html_url": "https://github.com/adrianchifor/shomei/commit/a92de7fc64d820632885bab5b62211bcb299252f",
+          "sha": "a92de7fc64d820632885bab5b62211bcb299252f",
+          "url": "https://api.github.com/repos/adrianchifor/shomei/commits/a92de7fc64d820632885bab5b62211bcb299252f"
+        }
+      ],
+      "sha": "e5c0f212902bdf45d305e38a0f0493c2d3b69831",
+      "url": "https://api.github.com/repos/adrianchifor/shomei/commits/e5c0f212902bdf45d305e38a0f0493c2d3b69831"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6370064?v=4",
+        "events_url": "https://api.github.com/users/adrianchifor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/adrianchifor/followers",
+        "following_url": "https://api.github.com/users/adrianchifor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/adrianchifor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/adrianchifor",
+        "id": 6370064,
+        "login": "adrianchifor",
+        "node_id": "MDQ6VXNlcjYzNzAwNjQ=",
+        "organizations_url": "https://api.github.com/users/adrianchifor/orgs",
+        "received_events_url": "https://api.github.com/users/adrianchifor/received_events",
+        "repos_url": "https://api.github.com/users/adrianchifor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/adrianchifor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/adrianchifor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/adrianchifor",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/adrianchifor/shomei/commits/a92de7fc64d820632885bab5b62211bcb299252f/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-25T23:43:48Z",
+          "email": "me@adrianchifor.com",
+          "name": "Adrian Chifor"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-25T23:43:48Z",
+          "email": "me@adrianchifor.com",
+          "name": "Adrian Chifor"
+        },
+        "message": "Add deploy approval and Ubuntu SSH Compose examples",
+        "tree": {
+          "sha": "4d69ae4ec05a52f98c1c498cd138c946fb37742d",
+          "url": "https://api.github.com/repos/adrianchifor/shomei/git/trees/4d69ae4ec05a52f98c1c498cd138c946fb37742d"
+        },
+        "url": "https://api.github.com/repos/adrianchifor/shomei/git/commits/a92de7fc64d820632885bab5b62211bcb299252f",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6370064?v=4",
+        "events_url": "https://api.github.com/users/adrianchifor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/adrianchifor/followers",
+        "following_url": "https://api.github.com/users/adrianchifor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/adrianchifor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/adrianchifor",
+        "id": 6370064,
+        "login": "adrianchifor",
+        "node_id": "MDQ6VXNlcjYzNzAwNjQ=",
+        "organizations_url": "https://api.github.com/users/adrianchifor/orgs",
+        "received_events_url": "https://api.github.com/users/adrianchifor/received_events",
+        "repos_url": "https://api.github.com/users/adrianchifor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/adrianchifor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/adrianchifor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/adrianchifor",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/adrianchifor/shomei/commit/a92de7fc64d820632885bab5b62211bcb299252f",
+      "node_id": "C_kwDOV8S4cdoAKGE5MmRlN2ZjNjRkODIwNjMyODg1YmFiNWI2MjIxMWJjYjI5OTI1MmY",
+      "parents": [
+        {
+          "html_url": "https://github.com/adrianchifor/shomei/commit/c051b402196781470d4fb1975437c9d34b7869ad",
+          "sha": "c051b402196781470d4fb1975437c9d34b7869ad",
+          "url": "https://api.github.com/repos/adrianchifor/shomei/commits/c051b402196781470d4fb1975437c9d34b7869ad"
+        }
+      ],
+      "sha": "a92de7fc64d820632885bab5b62211bcb299252f",
+      "url": "https://api.github.com/repos/adrianchifor/shomei/commits/a92de7fc64d820632885bab5b62211bcb299252f"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6370064?v=4",
+        "events_url": "https://api.github.com/users/adrianchifor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/adrianchifor/followers",
+        "following_url": "https://api.github.com/users/adrianchifor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/adrianchifor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/adrianchifor",
+        "id": 6370064,
+        "login": "adrianchifor",
+        "node_id": "MDQ6VXNlcjYzNzAwNjQ=",
+        "organizations_url": "https://api.github.com/users/adrianchifor/orgs",
+        "received_events_url": "https://api.github.com/users/adrianchifor/received_events",
+        "repos_url": "https://api.github.com/users/adrianchifor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/adrianchifor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/adrianchifor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/adrianchifor",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/adrianchifor/shomei/commits/c051b402196781470d4fb1975437c9d34b7869ad/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-25T23:34:41Z",
+          "email": "me@adrianchifor.com",
+          "name": "Adrian Chifor"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-25T23:34:41Z",
+          "email": "me@adrianchifor.com",
+          "name": "Adrian Chifor"
+        },
+        "message": "Add static YubiKey identities and native SSH access",
+        "tree": {
+          "sha": "effdbd7327b6bdd0717ed4d9e2fb88f914d028b0",
+          "url": "https://api.github.com/repos/adrianchifor/shomei/git/trees/effdbd7327b6bdd0717ed4d9e2fb88f914d028b0"
+        },
+        "url": "https://api.github.com/repos/adrianchifor/shomei/git/commits/c051b402196781470d4fb1975437c9d34b7869ad",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6370064?v=4",
+        "events_url": "https://api.github.com/users/adrianchifor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/adrianchifor/followers",
+        "following_url": "https://api.github.com/users/adrianchifor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/adrianchifor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/adrianchifor",
+        "id": 6370064,
+        "login": "adrianchifor",
+        "node_id": "MDQ6VXNlcjYzNzAwNjQ=",
+        "organizations_url": "https://api.github.com/users/adrianchifor/orgs",
+        "received_events_url": "https://api.github.com/users/adrianchifor/received_events",
+        "repos_url": "https://api.github.com/users/adrianchifor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/adrianchifor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/adrianchifor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/adrianchifor",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/adrianchifor/shomei/commit/c051b402196781470d4fb1975437c9d34b7869ad",
+      "node_id": "C_kwDOV8S4cdoAKGMwNTFiNDAyMTk2NzgxNDcwZDRmYjE5NzU0MzdjOWQzNGI3ODY5YWQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/adrianchifor/shomei/commit/768b767cdd82f12613dd242b15a2db6232550383",
+          "sha": "768b767cdd82f12613dd242b15a2db6232550383",
+          "url": "https://api.github.com/repos/adrianchifor/shomei/commits/768b767cdd82f12613dd242b15a2db6232550383"
+        }
+      ],
+      "sha": "c051b402196781470d4fb1975437c9d34b7869ad",
+      "url": "https://api.github.com/repos/adrianchifor/shomei/commits/c051b402196781470d4fb1975437c9d34b7869ad"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6370064?v=4",
+        "events_url": "https://api.github.com/users/adrianchifor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/adrianchifor/followers",
+        "following_url": "https://api.github.com/users/adrianchifor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/adrianchifor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/adrianchifor",
+        "id": 6370064,
+        "login": "adrianchifor",
+        "node_id": "MDQ6VXNlcjYzNzAwNjQ=",
+        "organizations_url": "https://api.github.com/users/adrianchifor/orgs",
+        "received_events_url": "https://api.github.com/users/adrianchifor/received_events",
+        "repos_url": "https://api.github.com/users/adrianchifor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/adrianchifor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/adrianchifor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/adrianchifor",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/adrianchifor/shomei/commits/768b767cdd82f12613dd242b15a2db6232550383/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-25T23:21:26Z",
+          "email": "me@adrianchifor.com",
+          "name": "Adrian Chifor"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-25T23:21:26Z",
+          "email": "me@adrianchifor.com",
+          "name": "Adrian Chifor"
+        },
+        "message": "Harden authentication and scale proxy relays",
+        "tree": {
+          "sha": "a59dd61adb9630e318b90e3d75a61081d77a8280",
+          "url": "https://api.github.com/repos/adrianchifor/shomei/git/trees/a59dd61adb9630e318b90e3d75a61081d77a8280"
+        },
+        "url": "https://api.github.com/repos/adrianchifor/shomei/git/commits/768b767cdd82f12613dd242b15a2db6232550383",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6370064?v=4",
+        "events_url": "https://api.github.com/users/adrianchifor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/adrianchifor/followers",
+        "following_url": "https://api.github.com/users/adrianchifor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/adrianchifor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/adrianchifor",
+        "id": 6370064,
+        "login": "adrianchifor",
+        "node_id": "MDQ6VXNlcjYzNzAwNjQ=",
+        "organizations_url": "https://api.github.com/users/adrianchifor/orgs",
+        "received_events_url": "https://api.github.com/users/adrianchifor/received_events",
+        "repos_url": "https://api.github.com/users/adrianchifor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/adrianchifor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/adrianchifor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/adrianchifor",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/adrianchifor/shomei/commit/768b767cdd82f12613dd242b15a2db6232550383",
+      "node_id": "C_kwDOV8S4cdoAKDc2OGI3NjdjZGQ4MmYxMjYxM2RkMjQyYjE1YTJkYjYyMzI1NTAzODM",
+      "parents": [
+        {
+          "html_url": "https://github.com/adrianchifor/shomei/commit/626e70160acb628e0ec0cfe2eab488d511aa53d1",
+          "sha": "626e70160acb628e0ec0cfe2eab488d511aa53d1",
+          "url": "https://api.github.com/repos/adrianchifor/shomei/commits/626e70160acb628e0ec0cfe2eab488d511aa53d1"
+        }
+      ],
+      "sha": "768b767cdd82f12613dd242b15a2db6232550383",
+      "url": "https://api.github.com/repos/adrianchifor/shomei/commits/768b767cdd82f12613dd242b15a2db6232550383"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6370064?v=4",
+        "events_url": "https://api.github.com/users/adrianchifor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/adrianchifor/followers",
+        "following_url": "https://api.github.com/users/adrianchifor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/adrianchifor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/adrianchifor",
+        "id": 6370064,
+        "login": "adrianchifor",
+        "node_id": "MDQ6VXNlcjYzNzAwNjQ=",
+        "organizations_url": "https://api.github.com/users/adrianchifor/orgs",
+        "received_events_url": "https://api.github.com/users/adrianchifor/received_events",
+        "repos_url": "https://api.github.com/users/adrianchifor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/adrianchifor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/adrianchifor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/adrianchifor",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/adrianchifor/shomei/commits/626e70160acb628e0ec0cfe2eab488d511aa53d1/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-25T22:56:50Z",
+          "email": "me@adrianchifor.com",
+          "name": "Adrian Chifor"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-25T22:56:50Z",
+          "email": "me@adrianchifor.com",
+          "name": "Adrian Chifor"
+        },
+        "message": "Build YubiKey authentication proxy PoC",
+        "tree": {
+          "sha": "1a5b300903878b0c7700917ab2a57d029d05fafd",
+          "url": "https://api.github.com/repos/adrianchifor/shomei/git/trees/1a5b300903878b0c7700917ab2a57d029d05fafd"
+        },
+        "url": "https://api.github.com/repos/adrianchifor/shomei/git/commits/626e70160acb628e0ec0cfe2eab488d511aa53d1",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/6370064?v=4",
+        "events_url": "https://api.github.com/users/adrianchifor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/adrianchifor/followers",
+        "following_url": "https://api.github.com/users/adrianchifor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/adrianchifor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/adrianchifor",
+        "id": 6370064,
+        "login": "adrianchifor",
+        "node_id": "MDQ6VXNlcjYzNzAwNjQ=",
+        "organizations_url": "https://api.github.com/users/adrianchifor/orgs",
+        "received_events_url": "https://api.github.com/users/adrianchifor/received_events",
+        "repos_url": "https://api.github.com/users/adrianchifor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/adrianchifor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/adrianchifor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/adrianchifor",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/adrianchifor/shomei/commit/626e70160acb628e0ec0cfe2eab488d511aa53d1",
+      "node_id": "C_kwDOV8S4cdoAKDYyNmU3MDE2MGFjYjYyOGUwZWMwY2ZlMmVhYjQ4OGQ1MTFhYTUzZDE",
+      "parents": [],
+      "sha": "626e70160acb628e0ec0cfe2eab488d511aa53d1",
+      "url": "https://api.github.com/repos/adrianchifor/shomei/commits/626e70160acb628e0ec0cfe2eab488d511aa53d1"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

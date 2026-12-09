@@ -1,0 +1,170 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4",
+        "events_url": "https://api.github.com/users/dependabot%5Bbot%5D/events{/privacy}",
+        "followers_url": "https://api.github.com/users/dependabot%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/dependabot%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/dependabot%5Bbot%5D/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/apps/dependabot",
+        "id": 49699333,
+        "login": "dependabot[bot]",
+        "node_id": "MDM6Qm90NDk2OTkzMzM=",
+        "organizations_url": "https://api.github.com/users/dependabot%5Bbot%5D/orgs",
+        "received_events_url": "https://api.github.com/users/dependabot%5Bbot%5D/received_events",
+        "repos_url": "https://api.github.com/users/dependabot%5Bbot%5D/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/dependabot%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/dependabot%5Bbot%5D/subscriptions",
+        "type": "Bot",
+        "url": "https://api.github.com/users/dependabot%5Bbot%5D",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/sao-coding/sightline/commits/ea28c7dc319ed46a49f8ab4080a0178724af2387/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-07T17:07:36Z",
+          "email": "49699333+dependabot[bot]@users.noreply.github.com",
+          "name": "dependabot[bot]"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-07T17:07:36Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "chore(deps): bump clap (#7)\n\nBumps the cargo-minor-patch group with 1 update: [clap](https://github.com/clap-rs/clap).\n\n\nUpdates `clap` from 4.6.9 to 4.6.10\n- [Release notes](https://github.com/clap-rs/clap/releases)\n- [Changelog](https://github.com/clap-rs/clap/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/clap-rs/clap/compare/clap_complete-v4.6.9...clap_complete-v4.6.10)\n\n---\nupdated-dependencies:\n- dependency-name: clap\n  dependency-version: 4.6.10\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: cargo-minor-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+        "tree": {
+          "sha": "a7f1bd75cf1f350f550b86e8351073c3d098d6af",
+          "url": "https://api.github.com/repos/sao-coding/sightline/git/trees/a7f1bd75cf1f350f550b86e8351073c3d098d6af"
+        },
+        "url": "https://api.github.com/repos/sao-coding/sightline/git/commits/ea28c7dc319ed46a49f8ab4080a0178724af2387",
+        "verification": {
+          "payload": "tree a7f1bd75cf1f350f550b86e8351073c3d098d6af\nparent 3fc05e6bc535419cfdfdf3780d19f148c5a4cb24\nauthor dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com> 1796663256 +0800\ncommitter GitHub <noreply@github.com> 1796663256 +0800\n\nchore(deps): bump clap (#7)\n\nBumps the cargo-minor-patch group with 1 update: [clap](https://github.com/clap-rs/clap).\n\n\nUpdates `clap` from 4.6.9 to 4.6.10\n- [Release notes](https://github.com/clap-rs/clap/releases)\n- [Changelog](https://github.com/clap-rs/clap/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/clap-rs/clap/compare/clap_complete-v4.6.9...clap_complete-v4.6.10)\n\n---\nupdated-dependencies:\n- dependency-name: clap\n  dependency-version: 4.6.10\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: cargo-minor-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrFufYCRC1aQ7uu5UhlAAAY+EQAC+9u+jJXGGeG6oKBFqlTuRK\nZNjMAI7gbAmNIGGmLTvbqwaa/+vl5RS9OxaBwhwvWRkiK67Ldgx2x8zPfFDijJEx\nw6PBwGAXzDs13U/dpH1r4iCkhzzPhTSwMYIt3R27ldjCOWoJyMRMhUjyugR9V2rk\nOn5+KNlR1JxvW6JeJ62YbRIbKsw+fUr2iTaaiLT5JeSTczKjrZly1xx/sPOksNv3\nJ4vFb/RG5N7+Q6eMnt01nRcBKkxaZ0R+D76xfWW4WX7jLyPJEfS9/Zbgai9zCcya\nYrSfGdKaT1KvjH+X/zGFZtSV0cgz7W97YoUcchcgy6c1sIZ7SFs+rJAEKq8hsd4x\nOp25Tj7gIubiVXIZM1wr84ZIv1TtLZbfHh/cogs1dXf6qKI/dYsa5bcUYLZmBC1s\ngeWqfZ11TsLcA6/A/hYKNqB2BEROWOO5VOw61dixajxDh8VjwFCPcvJI06HTOMZP\nYlu1ITuJA3wWRy2vfWzUKwswepNHguA05X5YHXkKG6d3hiFZsKC1L+cp6yOdCRjy\n0q+wQ43pUijiXJ7PBG3HGaRrUXM8lEQxWHdp7hU11HtEM8QhlZsd50Z91WPyI9X6\nG9dPBQrGEH/z0i/C7plOMriziBM3giWKVVaq8/uj8MwH5vPOu0QNfNqIOnPJ31z/\nWb5TmnF3VsNXBA+MBwxT\n=8JxK\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-12-07T17:07:36Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/sao-coding/sightline/commit/ea28c7dc319ed46a49f8ab4080a0178724af2387",
+      "node_id": "C_kwDOV5EllNoAKGVhMjhjN2RjMzE5ZWQ0NmE0OWY4YWI0MDgwYTAxNzg3MjRhZjIzODc",
+      "parents": [
+        {
+          "html_url": "https://github.com/sao-coding/sightline/commit/3fc05e6bc535419cfdfdf3780d19f148c5a4cb24",
+          "sha": "3fc05e6bc535419cfdfdf3780d19f148c5a4cb24",
+          "url": "https://api.github.com/repos/sao-coding/sightline/commits/3fc05e6bc535419cfdfdf3780d19f148c5a4cb24"
+        }
+      ],
+      "sha": "ea28c7dc319ed46a49f8ab4080a0178724af2387",
+      "url": "https://api.github.com/repos/sao-coding/sightline/commits/ea28c7dc319ed46a49f8ab4080a0178724af2387"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/58339015?v=4",
+        "events_url": "https://api.github.com/users/sao-coding/events{/privacy}",
+        "followers_url": "https://api.github.com/users/sao-coding/followers",
+        "following_url": "https://api.github.com/users/sao-coding/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sao-coding/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/sao-coding",
+        "id": 58339015,
+        "login": "sao-coding",
+        "node_id": "MDQ6VXNlcjU4MzM5MDE1",
+        "organizations_url": "https://api.github.com/users/sao-coding/orgs",
+        "received_events_url": "https://api.github.com/users/sao-coding/received_events",
+        "repos_url": "https://api.github.com/users/sao-coding/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/sao-coding/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sao-coding/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/sao-coding",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/sao-coding/sightline/commits/3fc05e6bc535419cfdfdf3780d19f148c5a4cb24/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-04T09:50:42Z",
+          "email": "58339015+sao-coding@users.noreply.github.com",
+          "name": "sao-coding"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-04T09:50:42Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "feat: cut image tokens and trim the sightline skill (#8)\n\n* feat(shot): default --max-edge 1024 and report est_tokens\n\nBREAKING CHANGE: the default shot long edge is 1024 instead of 1568.\n\n* docs(skill): trim SKILL.md and move details to references\n\n* docs: use real shot output in the worked example and restore skill notes",
+        "tree": {
+          "sha": "d6291710efab2884c48c1e5a4236099315b89771",
+          "url": "https://api.github.com/repos/sao-coding/sightline/git/trees/d6291710efab2884c48c1e5a4236099315b89771"
+        },
+        "url": "https://api.github.com/repos/sao-coding/sightline/git/commits/3fc05e6bc535419cfdfdf3780d19f148c5a4cb24",
+        "verification": {
+          "payload": "tree d6291710efab2884c48c1e5a4236099315b89771\nparent 6ad83f101074f70a89cb330e3051b42abfcfa46d\nauthor sao-coding <58339015+sao-coding@users.noreply.github.com> 1796377842 +0800\ncommitter GitHub <noreply@github.com> 1796377842 +0800\n\nfeat: cut image tokens and trim the sightline skill (#8)\n\n* feat(shot): default --max-edge 1024 and report est_tokens\n\nBREAKING CHANGE: the default shot long edge is 1024 instead of 1568.\n\n* docs(skill): trim SKILL.md and move details to references\n\n* docs: use real shot output in the worked example and restore skill notes",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrEozyCRC1aQ7uu5UhlAAA0QEQAEkSdTtNe7lYdwunrWph//bQ\nYqhgKbLzKOhucfx4bbGSw8wIVbIQfvOJ03457ur3qlMkqbPrT7RCz2ktqDJPVBzl\nJUiXmE8xyn3/3kvSdXGt3avNJnyTgvqiqZSzb2g4qcTu2HkN+HNIX7kIp26QHaO1\n3rW4grMTgdkgaMcZ7oKC11fYUDAmhFUBTHw3Ef0EJbXB7UNkt1GSKtozdIcbvRlQ\nmwKam73T18Bxsgs3q0RqtKAGFRxhFR5ucE62F6yOtWwE6SjkTtDSQd1yalAZgyH4\n+6p6qPKWpqOxWgwG9laFE4qoQZy6hsV+GpiDfK2NmI6h10mkq6nj42OnKX7ulPPc\npIRyd85gKrF/RfqxLr9UAlKa7+iWla7Laro89xamG3umwFa0Q5El+ViaUvZS4eKl\nwq3KRgLDJvp9RCN0E/zn7FXgAqUjYo03qgf9n9NhHr5n3DXOOnfjCnAfWPnbhf+6\n0fJx/pjsfV0SOIA+BBk2zSyxAHfqjmUcNPp/CqZI9gBEtqyz6KQWkt2UoB0Xxk2l\nMyMxtYcfP00RmJcphSGxk3yL7LQQWBAD4ZPANEqeOapO7AkI7+Vp+NWEE+aMk0mu\nbg/mOfuR1afEJslq8Kf0b3UEPIr9VHyuBKlzDVNLWP0ex9O5ENHjesVTv5BzOGL4\nDsFYUioHpXs+3gMpM2M3\n=GRNR\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-12-04T09:50:42Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/sao-coding/sightline/commit/3fc05e6bc535419cfdfdf3780d19f148c5a4cb24",
+      "node_id": "C_kwDOV5EllNoAKDNmYzA1ZTZiYzUzNTQxOWNmZGZkZjM3ODBkMTlmMTQ4YzVhNGNiMjQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/sao-coding/sightline/commit/6ad83f101074f70a89cb330e3051b42abfcfa46d",
+          "sha": "6ad83f101074f70a89cb330e3051b42abfcfa46d",
+          "url": "https://api.github.com/repos/sao-coding/sightline/commits/6ad83f101074f70a89cb330e3051b42abfcfa46d"
+        }
+      ],
+      "sha": "3fc05e6bc535419cfdfdf3780d19f148c5a4cb24",
+      "url": "https://api.github.com/repos/sao-coding/sightline/commits/3fc05e6bc535419cfdfdf3780d19f148c5a4cb24"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

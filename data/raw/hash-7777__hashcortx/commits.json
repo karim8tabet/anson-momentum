@@ -1,0 +1,252 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/275855548?v=4",
+        "events_url": "https://api.github.com/users/Hash-7777/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Hash-7777/followers",
+        "following_url": "https://api.github.com/users/Hash-7777/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Hash-7777/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Hash-7777",
+        "id": 275855548,
+        "login": "Hash-7777",
+        "node_id": "U_kgDOEHE4vA",
+        "organizations_url": "https://api.github.com/users/Hash-7777/orgs",
+        "received_events_url": "https://api.github.com/users/Hash-7777/received_events",
+        "repos_url": "https://api.github.com/users/Hash-7777/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Hash-7777/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Hash-7777/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Hash-7777",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Hash-7777/HashCortX/commits/cda491a2f9f9e6ee99806dac4acde7d644f9dd56/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T15:58:25Z",
+          "email": "Hash-7777@users.noreply.github.com",
+          "name": "Seif Hashish"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T15:58:25Z",
+          "email": "Hash-7777@users.noreply.github.com",
+          "name": "Seif Hashish"
+        },
+        "message": "Narrow the README's film section to the 4.5 film and its companion app's film\n\nDeveloper: Seif Hashish\nProject: HashCortX\n\nSummary:\nThe \"See it run\" section now holds two films side by side: the 4.5 film and the HashNotch film, the companion app's. The badge row matches, with a 4.5 film badge and a HashNotch film badge in place of the 3.0 and HashCoder badges. The earlier films are no longer linked from the README. Their thumbnails stay in the assets folder.\n\nVerification:\nnode scripts/checks/links.mjs: 33 passed, 0 failed.\nnode scripts/checks/no-emoji.mjs: 8 passed, 0 failed.\nNot verified: the page was not viewed rendered on GitHub.",
+        "tree": {
+          "sha": "7fd0c845a1192b806a6d011ee646edd04876233e",
+          "url": "https://api.github.com/repos/Hash-7777/HashCortX/git/trees/7fd0c845a1192b806a6d011ee646edd04876233e"
+        },
+        "url": "https://api.github.com/repos/Hash-7777/HashCortX/git/commits/cda491a2f9f9e6ee99806dac4acde7d644f9dd56",
+        "verification": {
+          "payload": "tree 7fd0c845a1192b806a6d011ee646edd04876233e\nparent b17bb6cc8970ac108a7bc99a03051224d847fe61\nauthor Seif Hashish <Hash-7777@users.noreply.github.com> 1796054305 +0200\ncommitter Seif Hashish <Hash-7777@users.noreply.github.com> 1796054305 +0200\n\nNarrow the README's film section to the 4.5 film and its companion app's film\n\nDeveloper: Seif Hashish\nProject: HashCortX\n\nSummary:\nThe \"See it run\" section now holds two films side by side: the 4.5 film and the HashNotch film, the companion app's. The badge row matches, with a 4.5 film badge and a HashNotch film badge in place of the 3.0 and HashCoder badges. The earlier films are no longer linked from the README. Their thumbnails stay in the assets folder.\n\nVerification:\nnode scripts/checks/links.mjs: 33 passed, 0 failed.\nnode scripts/checks/no-emoji.mjs: 8 passed, 0 failed.\nNot verified: the page was not viewed rendered on GitHub.\n",
+          "reason": "valid",
+          "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgNBVjLzOMyO3Cn9DOzhDH86JRiX\nV5vU3OsDzUB6XodskAAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\nAAAAQDpojboTM6MsqUhM7MteoHXo8+u8mrkAeKPX3qGRYCMhdudd0IlYbckXVJznYYq6TA\nkIPw6MT/zNIAz8xD51rws=\n-----END SSH SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-30T15:58:28Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/275855548?v=4",
+        "events_url": "https://api.github.com/users/Hash-7777/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Hash-7777/followers",
+        "following_url": "https://api.github.com/users/Hash-7777/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Hash-7777/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Hash-7777",
+        "id": 275855548,
+        "login": "Hash-7777",
+        "node_id": "U_kgDOEHE4vA",
+        "organizations_url": "https://api.github.com/users/Hash-7777/orgs",
+        "received_events_url": "https://api.github.com/users/Hash-7777/received_events",
+        "repos_url": "https://api.github.com/users/Hash-7777/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Hash-7777/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Hash-7777/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Hash-7777",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Hash-7777/HashCortX/commit/cda491a2f9f9e6ee99806dac4acde7d644f9dd56",
+      "node_id": "C_kwDOSe103NoAKGNkYTQ5MWEyZjlmOWU2ZWU5OTgwNmRhYzRhY2RlN2Q2NDRmOWRkNTY",
+      "parents": [
+        {
+          "html_url": "https://github.com/Hash-7777/HashCortX/commit/b17bb6cc8970ac108a7bc99a03051224d847fe61",
+          "sha": "b17bb6cc8970ac108a7bc99a03051224d847fe61",
+          "url": "https://api.github.com/repos/Hash-7777/HashCortX/commits/b17bb6cc8970ac108a7bc99a03051224d847fe61"
+        }
+      ],
+      "sha": "cda491a2f9f9e6ee99806dac4acde7d644f9dd56",
+      "url": "https://api.github.com/repos/Hash-7777/HashCortX/commits/cda491a2f9f9e6ee99806dac4acde7d644f9dd56"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/275855548?v=4",
+        "events_url": "https://api.github.com/users/Hash-7777/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Hash-7777/followers",
+        "following_url": "https://api.github.com/users/Hash-7777/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Hash-7777/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Hash-7777",
+        "id": 275855548,
+        "login": "Hash-7777",
+        "node_id": "U_kgDOEHE4vA",
+        "organizations_url": "https://api.github.com/users/Hash-7777/orgs",
+        "received_events_url": "https://api.github.com/users/Hash-7777/received_events",
+        "repos_url": "https://api.github.com/users/Hash-7777/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Hash-7777/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Hash-7777/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Hash-7777",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Hash-7777/HashCortX/commits/b17bb6cc8970ac108a7bc99a03051224d847fe61/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T15:52:29Z",
+          "email": "Hash-7777@users.noreply.github.com",
+          "name": "Seif Hashish"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T15:52:29Z",
+          "email": "Hash-7777@users.noreply.github.com",
+          "name": "Seif Hashish"
+        },
+        "message": "Feature the 4.5 film in the README and point its Hacker News badge at the 4.5 discussion\n\nDeveloper: Seif Hashish\nProject: HashCortX\n\nSummary:\nThe README's badge row and its \"See it run\" section now lead with the 4.5 film, the newest of the project's videos, in place of the 3.0 release film badge. The film has a full-width tile with its own thumbnail, ahead of the four earlier films. The Hacker News badge now links to the discussion of the 4.5 release instead of the discussion of an earlier release. The other claims on the page were read against the source and left as they were: the provider count, the nine built-in agents, the connection presets, the version and the source-check total.\n\nVerification:\nnpm run check: 13,166 passed, 0 failed.\nnode scripts/checks/no-emoji.mjs: 8 passed, 0 failed.\nnode scripts/checks/links.mjs: 33 passed, 0 failed.\nNot verified: the page was not viewed rendered on GitHub; the Rust test count in the install section was not re-measured because no Rust changed.",
+        "tree": {
+          "sha": "29e3a4974eec696708c0c22cfe0ee30218bad5d2",
+          "url": "https://api.github.com/repos/Hash-7777/HashCortX/git/trees/29e3a4974eec696708c0c22cfe0ee30218bad5d2"
+        },
+        "url": "https://api.github.com/repos/Hash-7777/HashCortX/git/commits/b17bb6cc8970ac108a7bc99a03051224d847fe61",
+        "verification": {
+          "payload": "tree 29e3a4974eec696708c0c22cfe0ee30218bad5d2\nparent 981bb42b219cb45acb71e15ca362f52df2cc9765\nauthor Seif Hashish <Hash-7777@users.noreply.github.com> 1796053949 +0200\ncommitter Seif Hashish <Hash-7777@users.noreply.github.com> 1796053949 +0200\n\nFeature the 4.5 film in the README and point its Hacker News badge at the 4.5 discussion\n\nDeveloper: Seif Hashish\nProject: HashCortX\n\nSummary:\nThe README's badge row and its \"See it run\" section now lead with the 4.5 film, the newest of the project's videos, in place of the 3.0 release film badge. The film has a full-width tile with its own thumbnail, ahead of the four earlier films. The Hacker News badge now links to the discussion of the 4.5 release instead of the discussion of an earlier release. The other claims on the page were read against the source and left as they were: the provider count, the nine built-in agents, the connection presets, the version and the source-check total.\n\nVerification:\nnpm run check: 13,166 passed, 0 failed.\nnode scripts/checks/no-emoji.mjs: 8 passed, 0 failed.\nnode scripts/checks/links.mjs: 33 passed, 0 failed.\nNot verified: the page was not viewed rendered on GitHub; the Rust test count in the install section was not re-measured because no Rust changed.\n",
+          "reason": "valid",
+          "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgNBVjLzOMyO3Cn9DOzhDH86JRiX\nV5vU3OsDzUB6XodskAAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\nAAAAQANz7DeFdV7d7xNvaEXxHeM2mee2/r4ZIvi2HPeLUe/Qa1QU79yHXnn0gB1pL+weNu\n3nyCO9Y5jJ/BA6Ak3eogA=\n-----END SSH SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-30T15:52:38Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/275855548?v=4",
+        "events_url": "https://api.github.com/users/Hash-7777/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Hash-7777/followers",
+        "following_url": "https://api.github.com/users/Hash-7777/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Hash-7777/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Hash-7777",
+        "id": 275855548,
+        "login": "Hash-7777",
+        "node_id": "U_kgDOEHE4vA",
+        "organizations_url": "https://api.github.com/users/Hash-7777/orgs",
+        "received_events_url": "https://api.github.com/users/Hash-7777/received_events",
+        "repos_url": "https://api.github.com/users/Hash-7777/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Hash-7777/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Hash-7777/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Hash-7777",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Hash-7777/HashCortX/commit/b17bb6cc8970ac108a7bc99a03051224d847fe61",
+      "node_id": "C_kwDOSe103NoAKGIxN2JiNmNjODk3MGFjMTA4YTdiYzk5YTAzMDUxMjI0ZDg0N2ZlNjE",
+      "parents": [
+        {
+          "html_url": "https://github.com/Hash-7777/HashCortX/commit/981bb42b219cb45acb71e15ca362f52df2cc9765",
+          "sha": "981bb42b219cb45acb71e15ca362f52df2cc9765",
+          "url": "https://api.github.com/repos/Hash-7777/HashCortX/commits/981bb42b219cb45acb71e15ca362f52df2cc9765"
+        }
+      ],
+      "sha": "b17bb6cc8970ac108a7bc99a03051224d847fe61",
+      "url": "https://api.github.com/repos/Hash-7777/HashCortX/commits/b17bb6cc8970ac108a7bc99a03051224d847fe61"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/275855548?v=4",
+        "events_url": "https://api.github.com/users/Hash-7777/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Hash-7777/followers",
+        "following_url": "https://api.github.com/users/Hash-7777/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Hash-7777/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Hash-7777",
+        "id": 275855548,
+        "login": "Hash-7777",
+        "node_id": "U_kgDOEHE4vA",
+        "organizations_url": "https://api.github.com/users/Hash-7777/orgs",
+        "received_events_url": "https://api.github.com/users/Hash-7777/received_events",
+        "repos_url": "https://api.github.com/users/Hash-7777/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Hash-7777/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Hash-7777/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Hash-7777",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Hash-7777/HashCortX/commits/981bb42b219cb45acb71e15ca362f52df2cc9765/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-29T13:27:48Z",
+          "email": "Hash-7777@users.noreply.github.com",
+          "name": "Seif Hashish"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-29T13:27:48Z",
+          "email": "Hash-7777@users.noreply.github.com",
+          "name": "Seif Hashish"
+        },
+        "message": "Show a live total-downloads count beside the version badge in the README\n\nDeveloper: Seif Hashish\nProject: HashCortX\n\nSummary:\n- A downloads badge now sits in the badge row after the version. It reads the total of every release file straight from GitHub each time the page is loaded, so the number keeps itself current with no edit to the README.\n- It links to the releases page and uses the same flat-square style and colours as the badges around it.\n\nVerification:\n- npm run check: exit 0, 0 failed.\n- Requested the badge and read back a numeric count from it.\n- Not verified: the badge on the repository page itself.",
+        "tree": {
+          "sha": "c8167cc36627f1aa0cb133831329dac133e5da49",
+          "url": "https://api.github.com/repos/Hash-7777/HashCortX/git/trees/c8167cc36627f1aa0cb133831329dac133e5da49"
+        },
+        "url": "https://api.github.com/repos/Hash-7777/HashCortX/git/commits/981bb42b219cb45acb71e15ca362f52df2cc9765",
+        "verification": {
+          "payload": "tree c8167cc36627f1aa0cb133831329dac133e5da49\nparent af3dd31f3eacc633fb7e25a5b0b12382bfbec3f9\nauthor Seif Hashish <Hash-7777@users.noreply.github.com> 1795958868 +0200\ncommitter Seif Hashish <Hash-7777@users.noreply.github.com> 1795958868 +0200\n\nShow a live total-downloads count beside the version badge in the README\n\nDeveloper: Seif Hashish\nProject: HashCortX\n\nSummary:\n- A downloads badge now sits in the badge row after the version. It reads the total of every release file straight from GitHub each time the page is loaded, so the number keeps itself current with no edit to the README.\n- It links to the releases page and uses the same flat-square style and colours as the badges around it.\n\nVerification:\n- npm run check: exit 0, 0 failed.\n- Requested the badge and read back a numeric count from it.\n- Not verified: the badge on the repository page itself.\n",
+          "reason": "valid",
+          "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgNBVjLzOMyO3Cn9DOzhDH86JRiX\nV5vU3OsDzUB6XodskAAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\nAAAAQHhW9J+HrFeNr7TAY8+UsyXJS+DgN4PV091qvmghX7vPTIYAye3iwyRgQ3oBy8pctk\nXPauJ0gXVxjmoruxy+8wo=\n-----END SSH SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-29T13:27:51Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/275855548?v=4",
+        "events_url": "https://api.github.com/users/Hash-7777/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Hash-7777/followers",
+        "following_url": "https://api.github.com/users/Hash-7777/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Hash-7777/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Hash-7777",
+        "id": 275855548,
+        "login": "Hash-7777",
+        "node_id": "U_kgDOEHE4vA",
+        "organizations_url": "https://api.github.com/users/Hash-7777/orgs",
+        "received_events_url": "https://api.github.com/users/Hash-7777/received_events",
+        "repos_url": "https://api.github.com/users/Hash-7777/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Hash-7777/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Hash-7777/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Hash-7777",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Hash-7777/HashCortX/commit/981bb42b219cb45acb71e15ca362f52df2cc9765",
+      "node_id": "C_kwDOSe103NoAKDk4MWJiNDJiMjE5Y2I0NWFjYjcxZTE1Y2EzNjJmNTJkZjJjYzk3NjU",
+      "parents": [
+        {
+          "html_url": "https://github.com/Hash-7777/HashCortX/commit/af3dd31f3eacc633fb7e25a5b0b12382bfbec3f9",
+          "sha": "af3dd31f3eacc633fb7e25a5b0b12382bfbec3f9",
+          "url": "https://api.github.com/repos/Hash-7777/HashCortX/commits/af3dd31f3eacc633fb7e25a5b0b12382bfbec3f9"
+        }
+      ],
+      "sha": "981bb42b219cb45acb71e15ca362f52df2cc9765",
+      "url": "https://api.github.com/repos/Hash-7777/HashCortX/commits/981bb42b219cb45acb71e15ca362f52df2cc9765"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

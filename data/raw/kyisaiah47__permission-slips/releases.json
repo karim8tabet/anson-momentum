@@ -1,0 +1,48 @@
+{
+  "body": [
+    {
+      "assets": [],
+      "assets_url": "https://api.github.com/repos/kyisaiah47/permission-slips/releases/460055291/assets",
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/186222016?v=4",
+        "events_url": "https://api.github.com/users/kyisaiah47/events{/privacy}",
+        "followers_url": "https://api.github.com/users/kyisaiah47/followers",
+        "following_url": "https://api.github.com/users/kyisaiah47/following{/other_user}",
+        "gists_url": "https://api.github.com/users/kyisaiah47/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/kyisaiah47",
+        "id": 186222016,
+        "login": "kyisaiah47",
+        "node_id": "U_kgDOCxmFwA",
+        "organizations_url": "https://api.github.com/users/kyisaiah47/orgs",
+        "received_events_url": "https://api.github.com/users/kyisaiah47/received_events",
+        "repos_url": "https://api.github.com/users/kyisaiah47/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/kyisaiah47/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/kyisaiah47/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/kyisaiah47",
+        "user_view_type": "public"
+      },
+      "body": "Permission Slips is in its first release. It issues scoped, expiring grants for risky coding-agent actions. Only a prompt you type issues a slip, and a hook outside the model checks it before the tool call runs. Permission Slips works with Claude Code and Codex.\n\n- `slips/slip.py` is one Python 3.8+ script that uses only the standard library. The `issue` command runs as the UserPromptSubmit hook and records each slip you type. The `check` command runs as the PreToolUse hook and denies a guarded call that holds no valid slip. The `spend` command ends an until-spent slip from your own script. The `list` command prints the slips a session holds.\n- Slips have four lifetimes: `once`, `prompt`, `session` and `until-spent`. A slip can require a named target. The ledger is per session and file-locked.\n- `slips/config.example.json` contains an example policy with slip kinds and rules.\n- The Claude Code plugin includes `.claude-plugin/plugin.json`, `hooks/hooks.json` and the `slip` skill. Install it with `/plugin marketplace add kyisaiah47/permission-slips`.\n- Codex has a plugin manifest in `plugin.json`, example hooks in `examples/codex/hooks.json`, and a setup guide in `docs/codex.md`.\n- The test suite has 15 unit tests in `tests/test_slip.py`. Run it with `python3 -m unittest discover -s tests`.\n- The docs under `docs/` cover the four rules, the slips I run, slips you could write, and a threat model.\n",
+      "created_at": "2026-11-27T01:09:17Z",
+      "draft": false,
+      "html_url": "https://github.com/kyisaiah47/permission-slips/releases/tag/v0.1.0",
+      "id": 460055291,
+      "immutable": false,
+      "name": "v0.1.0",
+      "node_id": "RE_kwDOV9jQ5s4ba-L7",
+      "prerelease": false,
+      "published_at": "2026-11-27T01:16:50Z",
+      "tag_name": "v0.1.0",
+      "tarball_url": "https://api.github.com/repos/kyisaiah47/permission-slips/tarball/v0.1.0",
+      "target_commitish": "main",
+      "updated_at": "2026-11-27T01:16:50Z",
+      "upload_url": "https://uploads.github.com/repos/kyisaiah47/permission-slips/releases/460055291/assets{?name,label}",
+      "url": "https://api.github.com/repos/kyisaiah47/permission-slips/releases/460055291",
+      "zipball_url": "https://api.github.com/repos/kyisaiah47/permission-slips/zipball/v0.1.0"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

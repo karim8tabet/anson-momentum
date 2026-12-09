@@ -1,0 +1,574 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/43406446?v=4",
+        "events_url": "https://api.github.com/users/crocone/events{/privacy}",
+        "followers_url": "https://api.github.com/users/crocone/followers",
+        "following_url": "https://api.github.com/users/crocone/following{/other_user}",
+        "gists_url": "https://api.github.com/users/crocone/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/crocone",
+        "id": 43406446,
+        "login": "crocone",
+        "node_id": "MDQ6VXNlcjQzNDA2NDQ2",
+        "organizations_url": "https://api.github.com/users/crocone/orgs",
+        "received_events_url": "https://api.github.com/users/crocone/received_events",
+        "repos_url": "https://api.github.com/users/crocone/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/crocone/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/crocone/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/crocone",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/crocone/flying-test/commits/0e3cce811d71e24cf56dd73bb5c84b4cc54345a1/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T11:30:59Z",
+          "email": "shevtsov@croc.one",
+          "name": "shevt"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T11:30:59Z",
+          "email": "shevtsov@croc.one",
+          "name": "shevt"
+        },
+        "message": "Stress tests on the stand: camera keeps up, cockpit view works, current test shown\n\n- Follow and cockpit cameras use the pose shown on screen (the replayed frame\n  during fast-forward), not the sim running ahead; the follow camera jumps\n  with the vehicle instead of lagging hundreds of metres behind.\n- Cockpit view hides the outline hulls of parts the eye sits inside, so the\n  cabin no longer turns white.\n- After each manoeuvre the first 4 s of recovery play without fast-forward,\n  so the manoeuvre is seen to the end.\n- The verdict badge names the running test: number of total, name, goal,\n  stage (set-up / test / recovery) and the result of the finished or\n  previous test; \"Take-off\" before the series starts.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "6a73538f1785afbec3c1a4f3809027c7fad592df",
+          "url": "https://api.github.com/repos/crocone/flying-test/git/trees/6a73538f1785afbec3c1a4f3809027c7fad592df"
+        },
+        "url": "https://api.github.com/repos/crocone/flying-test/git/commits/0e3cce811d71e24cf56dd73bb5c84b4cc54345a1",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/43406446?v=4",
+        "events_url": "https://api.github.com/users/crocone/events{/privacy}",
+        "followers_url": "https://api.github.com/users/crocone/followers",
+        "following_url": "https://api.github.com/users/crocone/following{/other_user}",
+        "gists_url": "https://api.github.com/users/crocone/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/crocone",
+        "id": 43406446,
+        "login": "crocone",
+        "node_id": "MDQ6VXNlcjQzNDA2NDQ2",
+        "organizations_url": "https://api.github.com/users/crocone/orgs",
+        "received_events_url": "https://api.github.com/users/crocone/received_events",
+        "repos_url": "https://api.github.com/users/crocone/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/crocone/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/crocone/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/crocone",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/crocone/flying-test/commit/0e3cce811d71e24cf56dd73bb5c84b4cc54345a1",
+      "node_id": "C_kwDOV5MeFtoAKDBlM2NjZTgxMWQ3MWUyNGNmNTZkZDczYmI1Yzg0YjRjYzU0MzQ1YTE",
+      "parents": [
+        {
+          "html_url": "https://github.com/crocone/flying-test/commit/4ae26677527bb1328284376c885c30a464f41808",
+          "sha": "4ae26677527bb1328284376c885c30a464f41808",
+          "url": "https://api.github.com/repos/crocone/flying-test/commits/4ae26677527bb1328284376c885c30a464f41808"
+        }
+      ],
+      "sha": "0e3cce811d71e24cf56dd73bb5c84b4cc54345a1",
+      "url": "https://api.github.com/repos/crocone/flying-test/commits/0e3cce811d71e24cf56dd73bb5c84b4cc54345a1"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/43406446?v=4",
+        "events_url": "https://api.github.com/users/crocone/events{/privacy}",
+        "followers_url": "https://api.github.com/users/crocone/followers",
+        "following_url": "https://api.github.com/users/crocone/following{/other_user}",
+        "gists_url": "https://api.github.com/users/crocone/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/crocone",
+        "id": 43406446,
+        "login": "crocone",
+        "node_id": "MDQ6VXNlcjQzNDA2NDQ2",
+        "organizations_url": "https://api.github.com/users/crocone/orgs",
+        "received_events_url": "https://api.github.com/users/crocone/received_events",
+        "repos_url": "https://api.github.com/users/crocone/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/crocone/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/crocone/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/crocone",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/crocone/flying-test/commits/4ae26677527bb1328284376c885c30a464f41808/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T04:39:13Z",
+          "email": "shevtsov@croc.one",
+          "name": "shevt"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T04:39:13Z",
+          "email": "shevtsov@croc.one",
+          "name": "shevt"
+        },
+        "message": "Stress tests to FAR 23 / 27 for the Cessna 172S and the R22; physics fixes they exposed\n\nNew programme \"Stress tests\": the vehicle takes off and flies a series of\nairworthiness manoeuvres, each with a target from the rules, a measurement and\npass/fail.\n\nAeroplane (FAR 23): V-n corners, 50 ft/s gusts, checked pitch, rolling\npull-out, full rudder, dive to VD, wings-level/turning/accelerated stalls,\none-turn spin. Cessna: stall 52 kt (POH 53 KCAS), 30-degree stall 54.5 kt\n(POH 57), gusts 3.82/-1.90 g vs. the rule's 3.83/-1.83.\n\nHelicopter (FAR 27): hover OGE, cyclic pull-ups, low-G pushover, 30 ft/s\ngusts, full pedal, engine failure into autorotation, 1.1 VNE. R22: rpm in\nautorotation 96-104 %, 1340 ft/min (SN-38: below 1500), right roll in low G.\n\nPhysics fixed along the way:\n- wing bending air damping follows the current airspeed (was zero in free flight)\n- in-plane wing bending through the whole torsion box\n- lifting line (horseshoe per strip, Newton step) instead of one induced angle\n  per wing half; checked against Glauert's solution (2.2 %)\n- DATCOM plain-flap corrections (viscous, K'(delta)) for control surfaces\n- gusts frozen in the air (penetration), crew vibration outside manoeuvres\n- helicopter free flight: tail rotor as a force, flapping equation with body\n  rates (element-wise), no false rotor gyroscope through the joint, engine\n  torque with a governor and a power limit, R22 tail surfaces from the MM\n  drawing, CG moved into the R22 envelope\n- validation sections \"stress\" and \"helistress\"\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "6c7ec31d1ba6091ce3836621f9b0e9b88965f797",
+          "url": "https://api.github.com/repos/crocone/flying-test/git/trees/6c7ec31d1ba6091ce3836621f9b0e9b88965f797"
+        },
+        "url": "https://api.github.com/repos/crocone/flying-test/git/commits/4ae26677527bb1328284376c885c30a464f41808",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/43406446?v=4",
+        "events_url": "https://api.github.com/users/crocone/events{/privacy}",
+        "followers_url": "https://api.github.com/users/crocone/followers",
+        "following_url": "https://api.github.com/users/crocone/following{/other_user}",
+        "gists_url": "https://api.github.com/users/crocone/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/crocone",
+        "id": 43406446,
+        "login": "crocone",
+        "node_id": "MDQ6VXNlcjQzNDA2NDQ2",
+        "organizations_url": "https://api.github.com/users/crocone/orgs",
+        "received_events_url": "https://api.github.com/users/crocone/received_events",
+        "repos_url": "https://api.github.com/users/crocone/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/crocone/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/crocone/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/crocone",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/crocone/flying-test/commit/4ae26677527bb1328284376c885c30a464f41808",
+      "node_id": "C_kwDOV5MeFtoAKDRhZTI2Njc3NTI3YmIxMzI4Mjg0Mzc2Yzg4NWMzMGE0NjRmNDE4MDg",
+      "parents": [
+        {
+          "html_url": "https://github.com/crocone/flying-test/commit/c23d4c918f9bcea3195332013c8cfb6a344ae0ec",
+          "sha": "c23d4c918f9bcea3195332013c8cfb6a344ae0ec",
+          "url": "https://api.github.com/repos/crocone/flying-test/commits/c23d4c918f9bcea3195332013c8cfb6a344ae0ec"
+        }
+      ],
+      "sha": "4ae26677527bb1328284376c885c30a464f41808",
+      "url": "https://api.github.com/repos/crocone/flying-test/commits/4ae26677527bb1328284376c885c30a464f41808"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/43406446?v=4",
+        "events_url": "https://api.github.com/users/crocone/events{/privacy}",
+        "followers_url": "https://api.github.com/users/crocone/followers",
+        "following_url": "https://api.github.com/users/crocone/following{/other_user}",
+        "gists_url": "https://api.github.com/users/crocone/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/crocone",
+        "id": 43406446,
+        "login": "crocone",
+        "node_id": "MDQ6VXNlcjQzNDA2NDQ2",
+        "organizations_url": "https://api.github.com/users/crocone/orgs",
+        "received_events_url": "https://api.github.com/users/crocone/received_events",
+        "repos_url": "https://api.github.com/users/crocone/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/crocone/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/crocone/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/crocone",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/crocone/flying-test/commits/c23d4c918f9bcea3195332013c8cfb6a344ae0ec/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T21:39:14Z",
+          "email": "shevtsov@croc.one",
+          "name": "shevt"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T21:39:14Z",
+          "email": "shevtsov@croc.one",
+          "name": "shevt"
+        },
+        "message": "Ornithopter: loop the last flap cycle during the accelerated trim phase\n\nIn tunnel and free-flight programmes the autopilot first finds the trim in a\nfast-forwarded computation. The 3D view showed those frames as they came, so\nthe wings flapped tens of times too fast until free flight began. While the\nfast-forward runs, the view now replays the last full actuator cycle at the\nselected playback speed.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "05e8268f0befb50e380e2d340919c46f5c7846dc",
+          "url": "https://api.github.com/repos/crocone/flying-test/git/trees/05e8268f0befb50e380e2d340919c46f5c7846dc"
+        },
+        "url": "https://api.github.com/repos/crocone/flying-test/git/commits/c23d4c918f9bcea3195332013c8cfb6a344ae0ec",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/43406446?v=4",
+        "events_url": "https://api.github.com/users/crocone/events{/privacy}",
+        "followers_url": "https://api.github.com/users/crocone/followers",
+        "following_url": "https://api.github.com/users/crocone/following{/other_user}",
+        "gists_url": "https://api.github.com/users/crocone/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/crocone",
+        "id": 43406446,
+        "login": "crocone",
+        "node_id": "MDQ6VXNlcjQzNDA2NDQ2",
+        "organizations_url": "https://api.github.com/users/crocone/orgs",
+        "received_events_url": "https://api.github.com/users/crocone/received_events",
+        "repos_url": "https://api.github.com/users/crocone/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/crocone/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/crocone/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/crocone",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/crocone/flying-test/commit/c23d4c918f9bcea3195332013c8cfb6a344ae0ec",
+      "node_id": "C_kwDOV5MeFtoAKGMyM2Q0YzkxOGY5YmNlYTMxOTUzMzIwMTNjOGNmYjZhMzQ0YWUwZWM",
+      "parents": [
+        {
+          "html_url": "https://github.com/crocone/flying-test/commit/9bdd3046edac66c060056e2866f3a685582afd5a",
+          "sha": "9bdd3046edac66c060056e2866f3a685582afd5a",
+          "url": "https://api.github.com/repos/crocone/flying-test/commits/9bdd3046edac66c060056e2866f3a685582afd5a"
+        }
+      ],
+      "sha": "c23d4c918f9bcea3195332013c8cfb6a344ae0ec",
+      "url": "https://api.github.com/repos/crocone/flying-test/commits/c23d4c918f9bcea3195332013c8cfb6a344ae0ec"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/43406446?v=4",
+        "events_url": "https://api.github.com/users/crocone/events{/privacy}",
+        "followers_url": "https://api.github.com/users/crocone/followers",
+        "following_url": "https://api.github.com/users/crocone/following{/other_user}",
+        "gists_url": "https://api.github.com/users/crocone/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/crocone",
+        "id": 43406446,
+        "login": "crocone",
+        "node_id": "MDQ6VXNlcjQzNDA2NDQ2",
+        "organizations_url": "https://api.github.com/users/crocone/orgs",
+        "received_events_url": "https://api.github.com/users/crocone/received_events",
+        "repos_url": "https://api.github.com/users/crocone/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/crocone/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/crocone/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/crocone",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/crocone/flying-test/commits/9bdd3046edac66c060056e2866f3a685582afd5a/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T21:27:07Z",
+          "email": "shevtsov@croc.one",
+          "name": "shevt"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T21:27:07Z",
+          "email": "shevtsov@croc.one",
+          "name": "shevt"
+        },
+        "message": "README: link to the live demo\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "cb6a38a88787e0906423e977a9479f7e2a9b67d4",
+          "url": "https://api.github.com/repos/crocone/flying-test/git/trees/cb6a38a88787e0906423e977a9479f7e2a9b67d4"
+        },
+        "url": "https://api.github.com/repos/crocone/flying-test/git/commits/9bdd3046edac66c060056e2866f3a685582afd5a",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/43406446?v=4",
+        "events_url": "https://api.github.com/users/crocone/events{/privacy}",
+        "followers_url": "https://api.github.com/users/crocone/followers",
+        "following_url": "https://api.github.com/users/crocone/following{/other_user}",
+        "gists_url": "https://api.github.com/users/crocone/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/crocone",
+        "id": 43406446,
+        "login": "crocone",
+        "node_id": "MDQ6VXNlcjQzNDA2NDQ2",
+        "organizations_url": "https://api.github.com/users/crocone/orgs",
+        "received_events_url": "https://api.github.com/users/crocone/received_events",
+        "repos_url": "https://api.github.com/users/crocone/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/crocone/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/crocone/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/crocone",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/crocone/flying-test/commit/9bdd3046edac66c060056e2866f3a685582afd5a",
+      "node_id": "C_kwDOV5MeFtoAKDliZGQzMDQ2ZWRhYzY2YzA2MDA1NmUyODY2ZjNhNjg1NTgyYWZkNWE",
+      "parents": [
+        {
+          "html_url": "https://github.com/crocone/flying-test/commit/e4378af4cfe7f952ff6d94087733bbafcd46ca77",
+          "sha": "e4378af4cfe7f952ff6d94087733bbafcd46ca77",
+          "url": "https://api.github.com/repos/crocone/flying-test/commits/e4378af4cfe7f952ff6d94087733bbafcd46ca77"
+        }
+      ],
+      "sha": "9bdd3046edac66c060056e2866f3a685582afd5a",
+      "url": "https://api.github.com/repos/crocone/flying-test/commits/9bdd3046edac66c060056e2866f3a685582afd5a"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/43406446?v=4",
+        "events_url": "https://api.github.com/users/crocone/events{/privacy}",
+        "followers_url": "https://api.github.com/users/crocone/followers",
+        "following_url": "https://api.github.com/users/crocone/following{/other_user}",
+        "gists_url": "https://api.github.com/users/crocone/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/crocone",
+        "id": 43406446,
+        "login": "crocone",
+        "node_id": "MDQ6VXNlcjQzNDA2NDQ2",
+        "organizations_url": "https://api.github.com/users/crocone/orgs",
+        "received_events_url": "https://api.github.com/users/crocone/received_events",
+        "repos_url": "https://api.github.com/users/crocone/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/crocone/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/crocone/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/crocone",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/crocone/flying-test/commits/e4378af4cfe7f952ff6d94087733bbafcd46ca77/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T21:24:48Z",
+          "email": "shevtsov@croc.one",
+          "name": "shevt"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T21:24:48Z",
+          "email": "shevtsov@croc.one",
+          "name": "shevt"
+        },
+        "message": "Add GitHub Pages demo build\n\nThe stand runs entirely in the browser, so it can be served as a static\nsite. STAND_BASE sets the site path; STAND_DEMO=1 switches off what needs\nthe server: building from a description or image (AI key) and saving\nreports (share links encode the test in the URL instead). A workflow\nbuilds and deploys the demo on every push to main.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "b6f2863cf6de81e7a7f1d79d8a05eb92cee56325",
+          "url": "https://api.github.com/repos/crocone/flying-test/git/trees/b6f2863cf6de81e7a7f1d79d8a05eb92cee56325"
+        },
+        "url": "https://api.github.com/repos/crocone/flying-test/git/commits/e4378af4cfe7f952ff6d94087733bbafcd46ca77",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/43406446?v=4",
+        "events_url": "https://api.github.com/users/crocone/events{/privacy}",
+        "followers_url": "https://api.github.com/users/crocone/followers",
+        "following_url": "https://api.github.com/users/crocone/following{/other_user}",
+        "gists_url": "https://api.github.com/users/crocone/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/crocone",
+        "id": 43406446,
+        "login": "crocone",
+        "node_id": "MDQ6VXNlcjQzNDA2NDQ2",
+        "organizations_url": "https://api.github.com/users/crocone/orgs",
+        "received_events_url": "https://api.github.com/users/crocone/received_events",
+        "repos_url": "https://api.github.com/users/crocone/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/crocone/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/crocone/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/crocone",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/crocone/flying-test/commit/e4378af4cfe7f952ff6d94087733bbafcd46ca77",
+      "node_id": "C_kwDOV5MeFtoAKGU0Mzc4YWY0Y2ZlN2Y5NTJmZjZkOTQwODc3MzNiYmFmY2Q0NmNhNzc",
+      "parents": [
+        {
+          "html_url": "https://github.com/crocone/flying-test/commit/241e0b279663c0957fc4a4b50ce3e59819f51140",
+          "sha": "241e0b279663c0957fc4a4b50ce3e59819f51140",
+          "url": "https://api.github.com/repos/crocone/flying-test/commits/241e0b279663c0957fc4a4b50ce3e59819f51140"
+        }
+      ],
+      "sha": "e4378af4cfe7f952ff6d94087733bbafcd46ca77",
+      "url": "https://api.github.com/repos/crocone/flying-test/commits/e4378af4cfe7f952ff6d94087733bbafcd46ca77"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/43406446?v=4",
+        "events_url": "https://api.github.com/users/crocone/events{/privacy}",
+        "followers_url": "https://api.github.com/users/crocone/followers",
+        "following_url": "https://api.github.com/users/crocone/following{/other_user}",
+        "gists_url": "https://api.github.com/users/crocone/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/crocone",
+        "id": 43406446,
+        "login": "crocone",
+        "node_id": "MDQ6VXNlcjQzNDA2NDQ2",
+        "organizations_url": "https://api.github.com/users/crocone/orgs",
+        "received_events_url": "https://api.github.com/users/crocone/received_events",
+        "repos_url": "https://api.github.com/users/crocone/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/crocone/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/crocone/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/crocone",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/crocone/flying-test/commits/241e0b279663c0957fc4a4b50ce3e59819f51140/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T21:03:18Z",
+          "email": "shevtsov@croc.one",
+          "name": "shevt"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T21:03:18Z",
+          "email": "shevtsov@croc.one",
+          "name": "shevt"
+        },
+        "message": "Translate README to English\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "e9f51c121fdb1b25dac6e07ec2faf4a5b79d2a30",
+          "url": "https://api.github.com/repos/crocone/flying-test/git/trees/e9f51c121fdb1b25dac6e07ec2faf4a5b79d2a30"
+        },
+        "url": "https://api.github.com/repos/crocone/flying-test/git/commits/241e0b279663c0957fc4a4b50ce3e59819f51140",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/43406446?v=4",
+        "events_url": "https://api.github.com/users/crocone/events{/privacy}",
+        "followers_url": "https://api.github.com/users/crocone/followers",
+        "following_url": "https://api.github.com/users/crocone/following{/other_user}",
+        "gists_url": "https://api.github.com/users/crocone/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/crocone",
+        "id": 43406446,
+        "login": "crocone",
+        "node_id": "MDQ6VXNlcjQzNDA2NDQ2",
+        "organizations_url": "https://api.github.com/users/crocone/orgs",
+        "received_events_url": "https://api.github.com/users/crocone/received_events",
+        "repos_url": "https://api.github.com/users/crocone/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/crocone/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/crocone/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/crocone",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/crocone/flying-test/commit/241e0b279663c0957fc4a4b50ce3e59819f51140",
+      "node_id": "C_kwDOV5MeFtoAKDI0MWUwYjI3OTY2M2MwOTU3ZmM0YTRiNTBjZTNlNTk4MTlmNTExNDA",
+      "parents": [
+        {
+          "html_url": "https://github.com/crocone/flying-test/commit/943e4e3d89c6e9f69c0021e32b3f0e21313b093d",
+          "sha": "943e4e3d89c6e9f69c0021e32b3f0e21313b093d",
+          "url": "https://api.github.com/repos/crocone/flying-test/commits/943e4e3d89c6e9f69c0021e32b3f0e21313b093d"
+        }
+      ],
+      "sha": "241e0b279663c0957fc4a4b50ce3e59819f51140",
+      "url": "https://api.github.com/repos/crocone/flying-test/commits/241e0b279663c0957fc4a4b50ce3e59819f51140"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/43406446?v=4",
+        "events_url": "https://api.github.com/users/crocone/events{/privacy}",
+        "followers_url": "https://api.github.com/users/crocone/followers",
+        "following_url": "https://api.github.com/users/crocone/following{/other_user}",
+        "gists_url": "https://api.github.com/users/crocone/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/crocone",
+        "id": 43406446,
+        "login": "crocone",
+        "node_id": "MDQ6VXNlcjQzNDA2NDQ2",
+        "organizations_url": "https://api.github.com/users/crocone/orgs",
+        "received_events_url": "https://api.github.com/users/crocone/received_events",
+        "repos_url": "https://api.github.com/users/crocone/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/crocone/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/crocone/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/crocone",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/crocone/flying-test/commits/943e4e3d89c6e9f69c0021e32b3f0e21313b093d/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T20:13:29Z",
+          "email": "shevtsov@croc.one",
+          "name": "shevt"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T20:13:29Z",
+          "email": "shevtsov@croc.one",
+          "name": "shevt"
+        },
+        "message": "Flight test stand: physics validated against measured data\n\nOnline test stand for flying vehicles: a vehicle is described by text or\nimage, an AI builds the model, a Rapier-based physics simulation runs test\nprogrammes and produces a verdict with a report.\n\nPhysics added and checked against measurements (no tuning to the answer):\n- Ground effect, BEMT rotor inflow, Reynolds-number airfoil polars,\n  piston/turboshaft engines, batteries, ISA temperature deviation.\n- Cessna 172S built from real geometry and POH masses, flying in 6 DoF:\n  wing downwash (horseshoe vortex with lag), fuselage crossflow, Munk\n  moment, span-limited controls, engine torque; phugoid and spiral vs\n  the AAIB flight test.\n- R22 flapping (teetering + coning) blades, cyclic pitch, freewheel\n  autorotation; forward-flight power and autorotation vs Robinson data.\n- Wing flutter/divergence (FE beam modes, Theodorsen strip theory, p-k),\n  strut-braced wings; composite laminates (CLT, ply discount) vs NASA\n  TN 1594 and NCAMP IM7/8552.\n- Human power by effort duration (NASA SP-3006); crew loads by axis and\n  duration (NASA-STD-3001, Chambers), G-LOC, Brinkley impact model.\n\nnpm run check: 493 checks, 382 pass, 111 documented divergences.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "c008ae597d0e82e87d63a70b5e2befdac0d96069",
+          "url": "https://api.github.com/repos/crocone/flying-test/git/trees/c008ae597d0e82e87d63a70b5e2befdac0d96069"
+        },
+        "url": "https://api.github.com/repos/crocone/flying-test/git/commits/943e4e3d89c6e9f69c0021e32b3f0e21313b093d",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/43406446?v=4",
+        "events_url": "https://api.github.com/users/crocone/events{/privacy}",
+        "followers_url": "https://api.github.com/users/crocone/followers",
+        "following_url": "https://api.github.com/users/crocone/following{/other_user}",
+        "gists_url": "https://api.github.com/users/crocone/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/crocone",
+        "id": 43406446,
+        "login": "crocone",
+        "node_id": "MDQ6VXNlcjQzNDA2NDQ2",
+        "organizations_url": "https://api.github.com/users/crocone/orgs",
+        "received_events_url": "https://api.github.com/users/crocone/received_events",
+        "repos_url": "https://api.github.com/users/crocone/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/crocone/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/crocone/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/crocone",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/crocone/flying-test/commit/943e4e3d89c6e9f69c0021e32b3f0e21313b093d",
+      "node_id": "C_kwDOV5MeFtoAKDk0M2U0ZTNkODljNmU5ZjY5YzAwMjFlMzJiM2YwZTIxMzEzYjA5M2Q",
+      "parents": [],
+      "sha": "943e4e3d89c6e9f69c0021e32b3f0e21313b093d",
+      "url": "https://api.github.com/repos/crocone/flying-test/commits/943e4e3d89c6e9f69c0021e32b3f0e21313b093d"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

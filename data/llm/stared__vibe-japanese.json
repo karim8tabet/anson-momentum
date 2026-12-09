@@ -1,0 +1,14 @@
+{
+  "attempts": [
+    "{\"description\":\"A TypeScript project announced on Hacker News that aims to help beginners learn a topic, as suggested by user comments\",\"verdict\":\"inflated\",\"rationale\":\"Despite strong Hacker News engagement (216 points, 82 comments), there are zero external contributors, issues, PRs, commits, or active days, and only one fork and eight late stars, indicating no real usage beyond the initial hype. The lack of any outside activity suggests the launch attention is not translating into durable adoption.\",\"confidence\":\"high\"}"
+  ],
+  "model": "openai/gpt-oss-120b",
+  "prompt": "horizon_days: None\ncohort: existing\nrepo_age_days: 39\nstars_before: 0\nhn_points: 216\nhn_comments: 82\nstars_early: 0\nstars_late: 8\nstar_decay: None\noutside_people: 0\noutside_issues: 0\noutside_prs: 0\noutside_prs_merged: 0\noutside_contributors: 0\nforks_new: 1\ncommits: 0\nactive_days: 0\nreleases_new: 0\ntopics: []\nlanguage: TypeScript\nOutside issue/PR titles:\nREADME:\n\nHN comments:\nhi\nPleasant to use, at least for a beginner like me\nThis looks good, I will give it a try for my studies.\nOne thing about the voice, it sounds very basic, maybe it could use a different voice model?\nedit: very nicely done, I like especially the connections you can see in the graph. Thank you for building and sharing this!\ni was surprised how close Japanese is to Chinese in terms of the Kanji, which is also known as Hanzi in Chinese. I could guess correctly most of the Kanji.\nI have zero knowledge of kanji, apparently less than 0 because I was tripped up by seeing two different (to me) symbols for \"person\". First I was shown a \"T\" shaped symbol, tilted on its side and it was called \"person\". Then later I was shown a \"^\" shaped symbol and I said I didn't know what it was.",
+  "prompt_sha256": "fded84bbe9c544237040e14eb7c3a1edf9c0024177989825ff7b4a87b60e949b",
+  "result": {
+    "confidence": "high",
+    "description": "A TypeScript project announced on Hacker News that aims to help beginners learn a topic, as suggested by user comments",
+    "rationale": "Despite strong Hacker News engagement (216 points, 82 comments), there are zero external contributors, issues, PRs, commits, or active days, and only one fork and eight late stars, indicating no real usage beyond the initial hype. The lack of any outside activity suggests the launch attention is not translating into durable adoption.",
+    "verdict": "inflated"
+  }
+}

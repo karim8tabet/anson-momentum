@@ -1,0 +1,1015 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/22442060?v=4",
+        "events_url": "https://api.github.com/users/DeanOuY/events{/privacy}",
+        "followers_url": "https://api.github.com/users/DeanOuY/followers",
+        "following_url": "https://api.github.com/users/DeanOuY/following{/other_user}",
+        "gists_url": "https://api.github.com/users/DeanOuY/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/DeanOuY",
+        "id": 22442060,
+        "login": "DeanOuY",
+        "node_id": "MDQ6VXNlcjIyNDQyMDYw",
+        "organizations_url": "https://api.github.com/users/DeanOuY/orgs",
+        "received_events_url": "https://api.github.com/users/DeanOuY/received_events",
+        "repos_url": "https://api.github.com/users/DeanOuY/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/DeanOuY/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/DeanOuY/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/DeanOuY",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/GenesisAgentInfra/genesis/commits/f298bd596f9e9474a573ca25c04fe565476dd59b/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T06:28:51Z",
+          "email": "ouyangding@yeah.net",
+          "name": "Dean"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T06:28:51Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Merge pull request #54 from GenesisAgentInfra/fix/agent-change-edge-cases\n\nFix map reviews for whitespace edits, renames, and empty heads",
+        "tree": {
+          "sha": "23ea7a0529e825cb8c47fd2bf7e5ef4e7209e3ab",
+          "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/git/trees/23ea7a0529e825cb8c47fd2bf7e5ef4e7209e3ab"
+        },
+        "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/git/commits/f298bd596f9e9474a573ca25c04fe565476dd59b",
+        "verification": {
+          "payload": "tree 23ea7a0529e825cb8c47fd2bf7e5ef4e7209e3ab\nparent 0668094fb35e04ee90da79320a6575a96520de29\nparent b070efb8045726a113329de78ed1845a7fa0a1a9\nauthor Dean <ouyangding@yeah.net> 1796020131 -0800\ncommitter GitHub <noreply@github.com> 1796020131 -0800\n\nMerge pull request #54 from GenesisAgentInfra/fix/agent-change-edge-cases\n\nFix map reviews for whitespace edits, renames, and empty heads",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDRejCRC1aQ7uu5UhlAAAg0IQACPAqzPGuKusOcwIV1Fayszs\nPzqit/TMvF9POusEzfw23U+KiuQ32iY+cl26OArCvJ3igrGuTCmsz1X2I3ME4k5/\n9sclhAPmmDBrJHGFDQ29+r4TLAdHyxtTFoBTZnu6lIF5Sf0HeBV4JWzN2XpYsYuq\nO2PSC+/RHXBY9FMwLnEZW0ehhTSobLTnjLKRd9cmsLaABF2RlwKsLCLEgSjjVKHt\nka1FygjErOF861VrOVF0s7KH/PpMw1i2aNavfJOBmhJ+U24/NY/us5lC24Hghg1N\n1pOVqL6x1RLwwwdRgHgU+xW4xxXKcz8z16Yao5+9LTrzFneya+HGIsW8pv75g8CT\nEGfLAA/BjYWXgKJeHtaGChuHFHWAtci4VRezOmxsdv1SEDS0eKrQeJuscSHZcVN1\nceWEk5tuSPBP2zL2HEIQ3vM24ED1bMhOSpB3X9SlFEc37awjKyHwnPPgKg32Nmd/\nvm7LHybcoDCHNjhiBJN5h7+aoI8OGq4UW4nZAUyQmb7XXG8YooLl2o+ON/GLcHiO\nk7kpDAVOyJ7IIEANgnn2o8Kwc0eH6Z8RV9N2OmteCjZ7VKRRnAsPZhh/W5m1hlnh\nSvaZpQfLPO726tc4HqAYfvJs+KOG1rsDyx0nPbzvBheysOBQnsD0QeQyasBdqmMn\nRH4ZT+e0bhEqIgWdoQNI\n=24I5\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-30T06:28:51Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/GenesisAgentInfra/genesis/commit/f298bd596f9e9474a573ca25c04fe565476dd59b",
+      "node_id": "C_kwDOVk1WWNoAKGYyOThiZDU5NmY5ZTk0NzRhNTczY2EyNWMwNGZlNTY1NDc2ZGQ1OWI",
+      "parents": [
+        {
+          "html_url": "https://github.com/GenesisAgentInfra/genesis/commit/0668094fb35e04ee90da79320a6575a96520de29",
+          "sha": "0668094fb35e04ee90da79320a6575a96520de29",
+          "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/commits/0668094fb35e04ee90da79320a6575a96520de29"
+        },
+        {
+          "html_url": "https://github.com/GenesisAgentInfra/genesis/commit/b070efb8045726a113329de78ed1845a7fa0a1a9",
+          "sha": "b070efb8045726a113329de78ed1845a7fa0a1a9",
+          "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/commits/b070efb8045726a113329de78ed1845a7fa0a1a9"
+        }
+      ],
+      "sha": "f298bd596f9e9474a573ca25c04fe565476dd59b",
+      "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/commits/f298bd596f9e9474a573ca25c04fe565476dd59b"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/22442060?v=4",
+        "events_url": "https://api.github.com/users/DeanOuY/events{/privacy}",
+        "followers_url": "https://api.github.com/users/DeanOuY/followers",
+        "following_url": "https://api.github.com/users/DeanOuY/following{/other_user}",
+        "gists_url": "https://api.github.com/users/DeanOuY/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/DeanOuY",
+        "id": 22442060,
+        "login": "DeanOuY",
+        "node_id": "MDQ6VXNlcjIyNDQyMDYw",
+        "organizations_url": "https://api.github.com/users/DeanOuY/orgs",
+        "received_events_url": "https://api.github.com/users/DeanOuY/received_events",
+        "repos_url": "https://api.github.com/users/DeanOuY/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/DeanOuY/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/DeanOuY/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/DeanOuY",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/GenesisAgentInfra/genesis/commits/b070efb8045726a113329de78ed1845a7fa0a1a9/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T05:50:09Z",
+          "email": "ouyangding@yeah.net",
+          "name": "Ding Ouyang"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T05:50:09Z",
+          "email": "ouyangding@yeah.net",
+          "name": "Ding Ouyang"
+        },
+        "message": "Fix map reviews for whitespace edits, renames, and empty heads",
+        "tree": {
+          "sha": "23ea7a0529e825cb8c47fd2bf7e5ef4e7209e3ab",
+          "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/git/trees/23ea7a0529e825cb8c47fd2bf7e5ef4e7209e3ab"
+        },
+        "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/git/commits/b070efb8045726a113329de78ed1845a7fa0a1a9",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/22442060?v=4",
+        "events_url": "https://api.github.com/users/DeanOuY/events{/privacy}",
+        "followers_url": "https://api.github.com/users/DeanOuY/followers",
+        "following_url": "https://api.github.com/users/DeanOuY/following{/other_user}",
+        "gists_url": "https://api.github.com/users/DeanOuY/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/DeanOuY",
+        "id": 22442060,
+        "login": "DeanOuY",
+        "node_id": "MDQ6VXNlcjIyNDQyMDYw",
+        "organizations_url": "https://api.github.com/users/DeanOuY/orgs",
+        "received_events_url": "https://api.github.com/users/DeanOuY/received_events",
+        "repos_url": "https://api.github.com/users/DeanOuY/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/DeanOuY/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/DeanOuY/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/DeanOuY",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/GenesisAgentInfra/genesis/commit/b070efb8045726a113329de78ed1845a7fa0a1a9",
+      "node_id": "C_kwDOVk1WWNoAKGIwNzBlZmI4MDQ1NzI2YTExMzMyOWRlNzhlZDE4NDVhN2ZhMGExYTk",
+      "parents": [
+        {
+          "html_url": "https://github.com/GenesisAgentInfra/genesis/commit/0668094fb35e04ee90da79320a6575a96520de29",
+          "sha": "0668094fb35e04ee90da79320a6575a96520de29",
+          "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/commits/0668094fb35e04ee90da79320a6575a96520de29"
+        }
+      ],
+      "sha": "b070efb8045726a113329de78ed1845a7fa0a1a9",
+      "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/commits/b070efb8045726a113329de78ed1845a7fa0a1a9"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/22442060?v=4",
+        "events_url": "https://api.github.com/users/DeanOuY/events{/privacy}",
+        "followers_url": "https://api.github.com/users/DeanOuY/followers",
+        "following_url": "https://api.github.com/users/DeanOuY/following{/other_user}",
+        "gists_url": "https://api.github.com/users/DeanOuY/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/DeanOuY",
+        "id": 22442060,
+        "login": "DeanOuY",
+        "node_id": "MDQ6VXNlcjIyNDQyMDYw",
+        "organizations_url": "https://api.github.com/users/DeanOuY/orgs",
+        "received_events_url": "https://api.github.com/users/DeanOuY/received_events",
+        "repos_url": "https://api.github.com/users/DeanOuY/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/DeanOuY/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/DeanOuY/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/DeanOuY",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/GenesisAgentInfra/genesis/commits/0668094fb35e04ee90da79320a6575a96520de29/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T12:22:41Z",
+          "email": "ouyangding@yeah.net",
+          "name": "Dean"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T12:22:41Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Merge pull request #53 from GenesisAgentInfra/fix/static-coverage-contradictions\n\nReject statically contradicted Python coverage checks",
+        "tree": {
+          "sha": "1bb3b7181689ceae08a13249d70ab9a3710ba1a9",
+          "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/git/trees/1bb3b7181689ceae08a13249d70ab9a3710ba1a9"
+        },
+        "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/git/commits/0668094fb35e04ee90da79320a6575a96520de29",
+        "verification": {
+          "payload": "tree 1bb3b7181689ceae08a13249d70ab9a3710ba1a9\nparent 2900d32ed9e6343e3c9579e6c7b949a94fc782be\nparent 75e19f489e56071018b06dd24bde622e209babbd\nauthor Dean <ouyangding@yeah.net> 1795868561 -0800\ncommitter GitHub <noreply@github.com> 1795868561 -0800\n\nMerge pull request #53 from GenesisAgentInfra/fix/static-coverage-contradictions\n\nReject statically contradicted Python coverage checks",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCseRCRC1aQ7uu5UhlAAAj8gQAKA3787mPWvRyFgMNaiLjnTS\nfgQNiNSUJ8zZYP8rimiJPvFuynIN6nKHNhXORJ1JthW5p0jpHgXHk/w5M542y7ET\nTHZBXBK8D211PJacaUQ0DC1f5/3RzD/IuPEJa7rrGTDz59sQh75CwleS3xDHRB5w\n/sziRHm8qDSLPZyMrbIsN2p9dY4jIw93KiUjhZZ3+ax86mIcYRjmz6FnGJQCIzr7\nhW280BkgcD47C6H9Al5cLK/GsBY7i9wpgME6tfJvpqc9gVZxiLzbAyc5XQhj4Lj7\nSls1SFH199eEY3TdVygGzACodNFIL5HRgVqR2We7fExYKtHeOsCNsbGRtu7Vpjkn\np1VAdpAO72WpBOlS0szCPjBXwp8+e50GHhwxP6/wu8/ckoigRetmD6oelwg84D8L\ngQl0MdIYt66ZRwWqOWuaGHAT9O85/zU7zut9/zWBgf8xLK/or2Y0ZlcYdXj7sTL2\nNmCdMl7Ad7Lw7TPnmCqemABXF7CsXRIQz1WfQB3B46PCFaV1L3kjiWHoB6THJ5SU\n1/LxFC5i/6MYUBWuigwZDdgBe6DgMzA79WUHkNcGgMsvFhWjNHq4CKhWzRSRCkML\nswlD00TNeTSKSsoKmgcz99H4IqqBuKQnu5ZQI7QlbjG17X9I9A6ytaENXMVhE06i\n/dvdtHFKxKDlz8CD/cT1\n=+Szi\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-28T12:22:42Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/GenesisAgentInfra/genesis/commit/0668094fb35e04ee90da79320a6575a96520de29",
+      "node_id": "C_kwDOVk1WWNoAKDA2NjgwOTRmYjM1ZTA0ZWU5MGRhNzkzMjBhNjU3NWE5NjUyMGRlMjk",
+      "parents": [
+        {
+          "html_url": "https://github.com/GenesisAgentInfra/genesis/commit/2900d32ed9e6343e3c9579e6c7b949a94fc782be",
+          "sha": "2900d32ed9e6343e3c9579e6c7b949a94fc782be",
+          "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/commits/2900d32ed9e6343e3c9579e6c7b949a94fc782be"
+        },
+        {
+          "html_url": "https://github.com/GenesisAgentInfra/genesis/commit/75e19f489e56071018b06dd24bde622e209babbd",
+          "sha": "75e19f489e56071018b06dd24bde622e209babbd",
+          "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/commits/75e19f489e56071018b06dd24bde622e209babbd"
+        }
+      ],
+      "sha": "0668094fb35e04ee90da79320a6575a96520de29",
+      "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/commits/0668094fb35e04ee90da79320a6575a96520de29"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/22442060?v=4",
+        "events_url": "https://api.github.com/users/DeanOuY/events{/privacy}",
+        "followers_url": "https://api.github.com/users/DeanOuY/followers",
+        "following_url": "https://api.github.com/users/DeanOuY/following{/other_user}",
+        "gists_url": "https://api.github.com/users/DeanOuY/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/DeanOuY",
+        "id": 22442060,
+        "login": "DeanOuY",
+        "node_id": "MDQ6VXNlcjIyNDQyMDYw",
+        "organizations_url": "https://api.github.com/users/DeanOuY/orgs",
+        "received_events_url": "https://api.github.com/users/DeanOuY/received_events",
+        "repos_url": "https://api.github.com/users/DeanOuY/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/DeanOuY/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/DeanOuY/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/DeanOuY",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/GenesisAgentInfra/genesis/commits/75e19f489e56071018b06dd24bde622e209babbd/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T07:44:16Z",
+          "email": "ouyangding@yeah.net",
+          "name": "Ding Ouyang"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T07:44:16Z",
+          "email": "ouyangding@yeah.net",
+          "name": "Ding Ouyang"
+        },
+        "message": "Reject statically contradicted Python coverage checks",
+        "tree": {
+          "sha": "1bb3b7181689ceae08a13249d70ab9a3710ba1a9",
+          "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/git/trees/1bb3b7181689ceae08a13249d70ab9a3710ba1a9"
+        },
+        "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/git/commits/75e19f489e56071018b06dd24bde622e209babbd",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/22442060?v=4",
+        "events_url": "https://api.github.com/users/DeanOuY/events{/privacy}",
+        "followers_url": "https://api.github.com/users/DeanOuY/followers",
+        "following_url": "https://api.github.com/users/DeanOuY/following{/other_user}",
+        "gists_url": "https://api.github.com/users/DeanOuY/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/DeanOuY",
+        "id": 22442060,
+        "login": "DeanOuY",
+        "node_id": "MDQ6VXNlcjIyNDQyMDYw",
+        "organizations_url": "https://api.github.com/users/DeanOuY/orgs",
+        "received_events_url": "https://api.github.com/users/DeanOuY/received_events",
+        "repos_url": "https://api.github.com/users/DeanOuY/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/DeanOuY/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/DeanOuY/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/DeanOuY",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/GenesisAgentInfra/genesis/commit/75e19f489e56071018b06dd24bde622e209babbd",
+      "node_id": "C_kwDOVk1WWNoAKDc1ZTE5ZjQ4OWU1NjA3MTAxOGIwNmRkMjRiZGU2MjJlMjA5YmFiYmQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/GenesisAgentInfra/genesis/commit/2900d32ed9e6343e3c9579e6c7b949a94fc782be",
+          "sha": "2900d32ed9e6343e3c9579e6c7b949a94fc782be",
+          "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/commits/2900d32ed9e6343e3c9579e6c7b949a94fc782be"
+        }
+      ],
+      "sha": "75e19f489e56071018b06dd24bde622e209babbd",
+      "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/commits/75e19f489e56071018b06dd24bde622e209babbd"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/22442060?v=4",
+        "events_url": "https://api.github.com/users/DeanOuY/events{/privacy}",
+        "followers_url": "https://api.github.com/users/DeanOuY/followers",
+        "following_url": "https://api.github.com/users/DeanOuY/following{/other_user}",
+        "gists_url": "https://api.github.com/users/DeanOuY/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/DeanOuY",
+        "id": 22442060,
+        "login": "DeanOuY",
+        "node_id": "MDQ6VXNlcjIyNDQyMDYw",
+        "organizations_url": "https://api.github.com/users/DeanOuY/orgs",
+        "received_events_url": "https://api.github.com/users/DeanOuY/received_events",
+        "repos_url": "https://api.github.com/users/DeanOuY/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/DeanOuY/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/DeanOuY/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/DeanOuY",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/GenesisAgentInfra/genesis/commits/2900d32ed9e6343e3c9579e6c7b949a94fc782be/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T12:56:27Z",
+          "email": "ouyangding@yeah.net",
+          "name": "Dean"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T12:56:27Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Merge pull request #51 from GenesisAgentInfra/fix/coverage-assessment-evidence\n\nRequire source-backed evidence for covered assessments",
+        "tree": {
+          "sha": "2c91baace3aa5c3892ae55c00f790f7ed75478eb",
+          "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/git/trees/2c91baace3aa5c3892ae55c00f790f7ed75478eb"
+        },
+        "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/git/commits/2900d32ed9e6343e3c9579e6c7b949a94fc782be",
+        "verification": {
+          "payload": "tree 2c91baace3aa5c3892ae55c00f790f7ed75478eb\nparent e55e8e79a6b9732d0b7109ff89a40cbf68e385d3\nparent f13cb810640aa44d56a64974cff3b23cc1e50ce9\nauthor Dean <ouyangding@yeah.net> 1795697787 -0800\ncommitter GitHub <noreply@github.com> 1795697787 -0800\n\nMerge pull request #51 from GenesisAgentInfra/fix/coverage-assessment-evidence\n\nRequire source-backed evidence for covered assessments",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCCx7CRC1aQ7uu5UhlAAAYFoQAKzkqVPgpn61eJs9EOzGz1Od\nHAvOAfxsCQxiHcuHkQ+/ZhlYBOuCg5t3rtoXDbjnl8NG94vpjxBOYkePA4mBHp9c\nrsNk4QshoV3Hb/76oNuEsH/RtxSNuQZA8F4woN1+MR43bRnrJOtkM1jdab253IRB\nrQPhSLdaWfDmSZdnbn/GQs3PV2V89mQu4xZm8kAUnLA1IzjW6WVZhypEWI7lnB0l\ntldpbrRBnFTNGCas0gNsJXwIuY0qum6LaUN7l3bqpHPrUNZlPIp9v9HlhjQrf/YN\nwfjOOfnClANirvcyBwMrVmXXS7uFOp7+sDyFN1voYUr3t22T3fPKEnAYY37LBO+T\nKtw1waAzlrk0ZBh8Jtf4RBLUob1/m2D8qcPVoIDFM7V9Wa1sip7fuY8yLyVhylOV\nKspEt68IStHG5WbHj2iOGGyyiZ85J+2t3im1kkyqpaGeU8vUMkNrxN69ZzRbswtn\ndZzsfEAK7Nkf6N5AExjQmNHoUfENxXQYodWmwrEO3Did5pIROPFf27/ZUfmcI6mh\nwR5igOnWDgYxiHBwDqDzFIuaWuCEgERr6HXZ8F5JP8u5Dq4ouB1DtOQ4PIyTj09l\nY5Va6RxLXXRve10Xc2czDXLGvdnz9MMXBp/sCYttbQPPL9KwqvNY7GqMCrnmZSpq\nPfCCnpiCpUo7ASFvd/R7\n=JC33\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-26T12:56:28Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/GenesisAgentInfra/genesis/commit/2900d32ed9e6343e3c9579e6c7b949a94fc782be",
+      "node_id": "C_kwDOVk1WWNoAKDI5MDBkMzJlZDllNjM0M2UzYzk1NzllNmM3Yjk0OWE5NGZjNzgyYmU",
+      "parents": [
+        {
+          "html_url": "https://github.com/GenesisAgentInfra/genesis/commit/e55e8e79a6b9732d0b7109ff89a40cbf68e385d3",
+          "sha": "e55e8e79a6b9732d0b7109ff89a40cbf68e385d3",
+          "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/commits/e55e8e79a6b9732d0b7109ff89a40cbf68e385d3"
+        },
+        {
+          "html_url": "https://github.com/GenesisAgentInfra/genesis/commit/f13cb810640aa44d56a64974cff3b23cc1e50ce9",
+          "sha": "f13cb810640aa44d56a64974cff3b23cc1e50ce9",
+          "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/commits/f13cb810640aa44d56a64974cff3b23cc1e50ce9"
+        }
+      ],
+      "sha": "2900d32ed9e6343e3c9579e6c7b949a94fc782be",
+      "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/commits/2900d32ed9e6343e3c9579e6c7b949a94fc782be"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/22442060?v=4",
+        "events_url": "https://api.github.com/users/DeanOuY/events{/privacy}",
+        "followers_url": "https://api.github.com/users/DeanOuY/followers",
+        "following_url": "https://api.github.com/users/DeanOuY/following{/other_user}",
+        "gists_url": "https://api.github.com/users/DeanOuY/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/DeanOuY",
+        "id": 22442060,
+        "login": "DeanOuY",
+        "node_id": "MDQ6VXNlcjIyNDQyMDYw",
+        "organizations_url": "https://api.github.com/users/DeanOuY/orgs",
+        "received_events_url": "https://api.github.com/users/DeanOuY/received_events",
+        "repos_url": "https://api.github.com/users/DeanOuY/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/DeanOuY/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/DeanOuY/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/DeanOuY",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/GenesisAgentInfra/genesis/commits/f13cb810640aa44d56a64974cff3b23cc1e50ce9/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T10:28:25Z",
+          "email": "ouyangding@yeah.net",
+          "name": "Ding Ouyang"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T10:29:42Z",
+          "email": "ouyangding@yeah.net",
+          "name": "Ding Ouyang"
+        },
+        "message": "Require source-backed evidence for covered assessments",
+        "tree": {
+          "sha": "2c91baace3aa5c3892ae55c00f790f7ed75478eb",
+          "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/git/trees/2c91baace3aa5c3892ae55c00f790f7ed75478eb"
+        },
+        "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/git/commits/f13cb810640aa44d56a64974cff3b23cc1e50ce9",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/22442060?v=4",
+        "events_url": "https://api.github.com/users/DeanOuY/events{/privacy}",
+        "followers_url": "https://api.github.com/users/DeanOuY/followers",
+        "following_url": "https://api.github.com/users/DeanOuY/following{/other_user}",
+        "gists_url": "https://api.github.com/users/DeanOuY/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/DeanOuY",
+        "id": 22442060,
+        "login": "DeanOuY",
+        "node_id": "MDQ6VXNlcjIyNDQyMDYw",
+        "organizations_url": "https://api.github.com/users/DeanOuY/orgs",
+        "received_events_url": "https://api.github.com/users/DeanOuY/received_events",
+        "repos_url": "https://api.github.com/users/DeanOuY/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/DeanOuY/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/DeanOuY/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/DeanOuY",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/GenesisAgentInfra/genesis/commit/f13cb810640aa44d56a64974cff3b23cc1e50ce9",
+      "node_id": "C_kwDOVk1WWNoAKGYxM2NiODEwNjQwYWE0NGQ1NmE2NDk3NGNmZjNiMjNjYzFlNTBjZTk",
+      "parents": [
+        {
+          "html_url": "https://github.com/GenesisAgentInfra/genesis/commit/e55e8e79a6b9732d0b7109ff89a40cbf68e385d3",
+          "sha": "e55e8e79a6b9732d0b7109ff89a40cbf68e385d3",
+          "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/commits/e55e8e79a6b9732d0b7109ff89a40cbf68e385d3"
+        }
+      ],
+      "sha": "f13cb810640aa44d56a64974cff3b23cc1e50ce9",
+      "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/commits/f13cb810640aa44d56a64974cff3b23cc1e50ce9"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/139650087?v=4",
+        "events_url": "https://api.github.com/users/willlzl/events{/privacy}",
+        "followers_url": "https://api.github.com/users/willlzl/followers",
+        "following_url": "https://api.github.com/users/willlzl/following{/other_user}",
+        "gists_url": "https://api.github.com/users/willlzl/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/willlzl",
+        "id": 139650087,
+        "login": "willlzl",
+        "node_id": "U_kgDOCFLkJw",
+        "organizations_url": "https://api.github.com/users/willlzl/orgs",
+        "received_events_url": "https://api.github.com/users/willlzl/received_events",
+        "repos_url": "https://api.github.com/users/willlzl/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/willlzl/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/willlzl/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/willlzl",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/GenesisAgentInfra/genesis/commits/e55e8e79a6b9732d0b7109ff89a40cbf68e385d3/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T08:02:39Z",
+          "email": "139650087+willlzl@users.noreply.github.com",
+          "name": "Will Li"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T08:02:39Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Merge pull request #50 from GenesisAgentInfra/fix/viewer-readable-steps\n\nKeep full step labels readable in the map viewer",
+        "tree": {
+          "sha": "70448b58ff2946ee40f116a3160bb2dc80022647",
+          "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/git/trees/70448b58ff2946ee40f116a3160bb2dc80022647"
+        },
+        "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/git/commits/e55e8e79a6b9732d0b7109ff89a40cbf68e385d3",
+        "verification": {
+          "payload": "tree 70448b58ff2946ee40f116a3160bb2dc80022647\nparent 150a582c9da101066712fd3ca384403c4a7f668d\nparent fe44205a477415406ebf4b56c0aa5a275693b4f1\nauthor Will Li <139650087+willlzl@users.noreply.github.com> 1795680159 -0800\ncommitter GitHub <noreply@github.com> 1795680159 -0800\n\nMerge pull request #50 from GenesisAgentInfra/fix/viewer-readable-steps\n\nKeep full step labels readable in the map viewer",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrB+efCRC1aQ7uu5UhlAAAawYQAIBwizAIwAASDB/htv1itc3s\nGLvAIgIBxqBXkHHOyE1NqAjueuFS5rJfAL0WrpgR789ckorLVAtdc4mVXSebKR8f\nW/aXFn/Rcld0DDNuCI7tXhj74jlPvy1Hkj7QvwuY2oq3NYscprhEzaol0sdmcOsa\nqE4yMU+bMDtFvrrqcDpzNSOHm5CijFWiUHYhD3g0/G1rS2g+jFHuE2BTDPvIpthg\nrgzZENo8xs1aUEv6I2mBL3YIp4gsMQup91NwsHJgrPwSgvDLyHUvAfJBbH9qnj5J\nti7OqooTV4V7FKOpsDewzVfAz+Z3wnKhj5azh5JLKpK91ajf3PI8UujZ3hzeIjCM\nSA0Dbn7fpPaIjdk/gJk2jBghRnmdwH8JarbkH9lAwZz0vTmxAcJ3KHuZNFIN6n9p\nGA/TT5pna/X8dhUiCp/VZpBt4M4emQ3n5uXBnOBFfGoiqlezmU2b3HJltPPwvwF2\nqr+aZSVel23Gs/1QQOY7Lp+qF2RZlIBLiwm3RifbUrp58PbCXgCxnlaxBaoi3QY5\nWO2dPeoQWd1l+UWf7Cihn8vtIDB4rnGqvOuhY2jH1H/9pabAGSF3dXdlR1fiYGwq\njOvWbvUiPNwgOzGf/m1edqUufSDY0S9yr35O04w3iEqKhhNyMaPI3sUr+/wrzVdS\nVgKGHfbRcL1wvbfXJAC8\n=SI4D\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-26T08:02:40Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/GenesisAgentInfra/genesis/commit/e55e8e79a6b9732d0b7109ff89a40cbf68e385d3",
+      "node_id": "C_kwDOVk1WWNoAKGU1NWU4ZTc5YTZiOTczMmQwYjcxMDlmZjg5YTQwY2JmNjhlMzg1ZDM",
+      "parents": [
+        {
+          "html_url": "https://github.com/GenesisAgentInfra/genesis/commit/150a582c9da101066712fd3ca384403c4a7f668d",
+          "sha": "150a582c9da101066712fd3ca384403c4a7f668d",
+          "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/commits/150a582c9da101066712fd3ca384403c4a7f668d"
+        },
+        {
+          "html_url": "https://github.com/GenesisAgentInfra/genesis/commit/fe44205a477415406ebf4b56c0aa5a275693b4f1",
+          "sha": "fe44205a477415406ebf4b56c0aa5a275693b4f1",
+          "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/commits/fe44205a477415406ebf4b56c0aa5a275693b4f1"
+        }
+      ],
+      "sha": "e55e8e79a6b9732d0b7109ff89a40cbf68e385d3",
+      "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/commits/e55e8e79a6b9732d0b7109ff89a40cbf68e385d3"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/139650087?v=4",
+        "events_url": "https://api.github.com/users/willlzl/events{/privacy}",
+        "followers_url": "https://api.github.com/users/willlzl/followers",
+        "following_url": "https://api.github.com/users/willlzl/following{/other_user}",
+        "gists_url": "https://api.github.com/users/willlzl/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/willlzl",
+        "id": 139650087,
+        "login": "willlzl",
+        "node_id": "U_kgDOCFLkJw",
+        "organizations_url": "https://api.github.com/users/willlzl/orgs",
+        "received_events_url": "https://api.github.com/users/willlzl/received_events",
+        "repos_url": "https://api.github.com/users/willlzl/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/willlzl/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/willlzl/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/willlzl",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/GenesisAgentInfra/genesis/commits/fe44205a477415406ebf4b56c0aa5a275693b4f1/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T05:24:28Z",
+          "email": "139650087+willlzl@users.noreply.github.com",
+          "name": "willlzl"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T05:24:28Z",
+          "email": "139650087+willlzl@users.noreply.github.com",
+          "name": "willlzl"
+        },
+        "message": "Check rendered map readability in Chromium",
+        "tree": {
+          "sha": "70448b58ff2946ee40f116a3160bb2dc80022647",
+          "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/git/trees/70448b58ff2946ee40f116a3160bb2dc80022647"
+        },
+        "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/git/commits/fe44205a477415406ebf4b56c0aa5a275693b4f1",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/139650087?v=4",
+        "events_url": "https://api.github.com/users/willlzl/events{/privacy}",
+        "followers_url": "https://api.github.com/users/willlzl/followers",
+        "following_url": "https://api.github.com/users/willlzl/following{/other_user}",
+        "gists_url": "https://api.github.com/users/willlzl/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/willlzl",
+        "id": 139650087,
+        "login": "willlzl",
+        "node_id": "U_kgDOCFLkJw",
+        "organizations_url": "https://api.github.com/users/willlzl/orgs",
+        "received_events_url": "https://api.github.com/users/willlzl/received_events",
+        "repos_url": "https://api.github.com/users/willlzl/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/willlzl/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/willlzl/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/willlzl",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/GenesisAgentInfra/genesis/commit/fe44205a477415406ebf4b56c0aa5a275693b4f1",
+      "node_id": "C_kwDOVk1WWNoAKGZlNDQyMDVhNDc3NDE1NDA2ZWJmNGI1NmMwYWE1YTI3NTY5M2I0ZjE",
+      "parents": [
+        {
+          "html_url": "https://github.com/GenesisAgentInfra/genesis/commit/2ef6461ebe096dc23140fd793f783b87d7a8fab5",
+          "sha": "2ef6461ebe096dc23140fd793f783b87d7a8fab5",
+          "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/commits/2ef6461ebe096dc23140fd793f783b87d7a8fab5"
+        }
+      ],
+      "sha": "fe44205a477415406ebf4b56c0aa5a275693b4f1",
+      "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/commits/fe44205a477415406ebf4b56c0aa5a275693b4f1"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/139650087?v=4",
+        "events_url": "https://api.github.com/users/willlzl/events{/privacy}",
+        "followers_url": "https://api.github.com/users/willlzl/followers",
+        "following_url": "https://api.github.com/users/willlzl/following{/other_user}",
+        "gists_url": "https://api.github.com/users/willlzl/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/willlzl",
+        "id": 139650087,
+        "login": "willlzl",
+        "node_id": "U_kgDOCFLkJw",
+        "organizations_url": "https://api.github.com/users/willlzl/orgs",
+        "received_events_url": "https://api.github.com/users/willlzl/received_events",
+        "repos_url": "https://api.github.com/users/willlzl/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/willlzl/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/willlzl/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/willlzl",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/GenesisAgentInfra/genesis/commits/2ef6461ebe096dc23140fd793f783b87d7a8fab5/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T05:09:36Z",
+          "email": "139650087+willlzl@users.noreply.github.com",
+          "name": "willlzl"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T05:09:36Z",
+          "email": "139650087+willlzl@users.noreply.github.com",
+          "name": "willlzl"
+        },
+        "message": "Fit map cards to their text and frame small diagrams at reading size",
+        "tree": {
+          "sha": "dcacc7a6525d9b1c24aa50496e8e54fd93ad8005",
+          "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/git/trees/dcacc7a6525d9b1c24aa50496e8e54fd93ad8005"
+        },
+        "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/git/commits/2ef6461ebe096dc23140fd793f783b87d7a8fab5",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/139650087?v=4",
+        "events_url": "https://api.github.com/users/willlzl/events{/privacy}",
+        "followers_url": "https://api.github.com/users/willlzl/followers",
+        "following_url": "https://api.github.com/users/willlzl/following{/other_user}",
+        "gists_url": "https://api.github.com/users/willlzl/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/willlzl",
+        "id": 139650087,
+        "login": "willlzl",
+        "node_id": "U_kgDOCFLkJw",
+        "organizations_url": "https://api.github.com/users/willlzl/orgs",
+        "received_events_url": "https://api.github.com/users/willlzl/received_events",
+        "repos_url": "https://api.github.com/users/willlzl/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/willlzl/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/willlzl/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/willlzl",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/GenesisAgentInfra/genesis/commit/2ef6461ebe096dc23140fd793f783b87d7a8fab5",
+      "node_id": "C_kwDOVk1WWNoAKDJlZjY0NjFlYmUwOTZkYzIzMTQwZmQ3OTNmNzgzYjg3ZDdhOGZhYjU",
+      "parents": [
+        {
+          "html_url": "https://github.com/GenesisAgentInfra/genesis/commit/150a582c9da101066712fd3ca384403c4a7f668d",
+          "sha": "150a582c9da101066712fd3ca384403c4a7f668d",
+          "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/commits/150a582c9da101066712fd3ca384403c4a7f668d"
+        }
+      ],
+      "sha": "2ef6461ebe096dc23140fd793f783b87d7a8fab5",
+      "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/commits/2ef6461ebe096dc23140fd793f783b87d7a8fab5"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/22442060?v=4",
+        "events_url": "https://api.github.com/users/DeanOuY/events{/privacy}",
+        "followers_url": "https://api.github.com/users/DeanOuY/followers",
+        "following_url": "https://api.github.com/users/DeanOuY/following{/other_user}",
+        "gists_url": "https://api.github.com/users/DeanOuY/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/DeanOuY",
+        "id": 22442060,
+        "login": "DeanOuY",
+        "node_id": "MDQ6VXNlcjIyNDQyMDYw",
+        "organizations_url": "https://api.github.com/users/DeanOuY/orgs",
+        "received_events_url": "https://api.github.com/users/DeanOuY/received_events",
+        "repos_url": "https://api.github.com/users/DeanOuY/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/DeanOuY/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/DeanOuY/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/DeanOuY",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/GenesisAgentInfra/genesis/commits/150a582c9da101066712fd3ca384403c4a7f668d/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-25T02:42:14Z",
+          "email": "ouyangding@yeah.net",
+          "name": "Dean"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-25T02:42:14Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Merge pull request #49 from GenesisAgentInfra/docs/linuxdo-community\n\ndocs: link the LINUX DO community from both READMEs",
+        "tree": {
+          "sha": "6b7d7f7ce515be7c420cce14d95a410b92e4ba2b",
+          "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/git/trees/6b7d7f7ce515be7c420cce14d95a410b92e4ba2b"
+        },
+        "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/git/commits/150a582c9da101066712fd3ca384403c4a7f668d",
+        "verification": {
+          "payload": "tree 6b7d7f7ce515be7c420cce14d95a410b92e4ba2b\nparent 2fca950fb5c787da9c2c9561683f368ca01a615c\nparent 2569920a0d9214cfa9ae21b914b1f9d8aefba754\nauthor Dean <ouyangding@yeah.net> 1795574534 -0800\ncommitter GitHub <noreply@github.com> 1795574534 -0800\n\nMerge pull request #49 from GenesisAgentInfra/docs/linuxdo-community\n\ndocs: link the LINUX DO community from both READMEs",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBksHCRC1aQ7uu5UhlAAAJDAQAGz2bS1nX62GFtlrU/OcBleT\nZHUvrYb3ixToNlsqBLKpzHYfiPjhnxYAta/XKhMJO3miaJh+iQsOualZtvZQbbVs\nyLm13g+B+aWph9lYF8Lxuce5LNycmTsSxBRBT0sI45rGLuFqdjmp2s0mDs9W0ZIu\n2tdeeLMK5y0qu3+arSjBmIKmvwn/U5bxzuywxsCk0qkg6kGtUXjg4xpv02lOC0jl\n6XFYP67q0SaKQwo3m4+77LDyDszTQFb0HjPXe3AQlidMl+vmqgxIHEiwh+rwa0Av\nWVCraKnja/Z2DWpOds+X+YOPa+J/5bNL9eL6cyzgCSYgGV9wrPAynTN7+9MYfCck\n1Tl5h2BF0wvv28hPMlT15vpc9No3RcGKNO4HoKl39L/HFmFQMgGCe0QInj/tNLx5\n2GehBFxOVt/ioNz5yHF2f1a0s01KMTqIGiIztLJPEXz2db0DOr2X9UR6t61Am3UO\nN1Legjr2av+e8HA5dqunNH6rBu0U2pWQT+29yl0lM0nsNrwEJYLAI2HnwtrpsCZV\nn/NDplneid29vg2K/2BMHTefHaHcxewVIu3ZBZqWqHxTawXiN3xmWWl/CRYbjx1U\nO6BTvVJ6nzfxUr76si0TdGQWyUH5yB4LFyg5eaJ1kMIMAhxddkTdNiHUVzj8CEm/\njMYRSxS+wRaNWImRNfxS\n=apFG\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-25T02:42:15Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/GenesisAgentInfra/genesis/commit/150a582c9da101066712fd3ca384403c4a7f668d",
+      "node_id": "C_kwDOVk1WWNoAKDE1MGE1ODJjOWRhMTAxMDY2NzEyZmQzY2EzODQ0MDNjNGE3ZjY2OGQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/GenesisAgentInfra/genesis/commit/2fca950fb5c787da9c2c9561683f368ca01a615c",
+          "sha": "2fca950fb5c787da9c2c9561683f368ca01a615c",
+          "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/commits/2fca950fb5c787da9c2c9561683f368ca01a615c"
+        },
+        {
+          "html_url": "https://github.com/GenesisAgentInfra/genesis/commit/2569920a0d9214cfa9ae21b914b1f9d8aefba754",
+          "sha": "2569920a0d9214cfa9ae21b914b1f9d8aefba754",
+          "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/commits/2569920a0d9214cfa9ae21b914b1f9d8aefba754"
+        }
+      ],
+      "sha": "150a582c9da101066712fd3ca384403c4a7f668d",
+      "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/commits/150a582c9da101066712fd3ca384403c4a7f668d"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/22442060?v=4",
+        "events_url": "https://api.github.com/users/DeanOuY/events{/privacy}",
+        "followers_url": "https://api.github.com/users/DeanOuY/followers",
+        "following_url": "https://api.github.com/users/DeanOuY/following{/other_user}",
+        "gists_url": "https://api.github.com/users/DeanOuY/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/DeanOuY",
+        "id": 22442060,
+        "login": "DeanOuY",
+        "node_id": "MDQ6VXNlcjIyNDQyMDYw",
+        "organizations_url": "https://api.github.com/users/DeanOuY/orgs",
+        "received_events_url": "https://api.github.com/users/DeanOuY/received_events",
+        "repos_url": "https://api.github.com/users/DeanOuY/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/DeanOuY/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/DeanOuY/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/DeanOuY",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/GenesisAgentInfra/genesis/commits/2569920a0d9214cfa9ae21b914b1f9d8aefba754/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-25T02:32:27Z",
+          "email": "ouyangding@yeah.net",
+          "name": "Ding Ouyang"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-25T02:32:27Z",
+          "email": "ouyangding@yeah.net",
+          "name": "Ding Ouyang"
+        },
+        "message": "docs: link the LINUX DO community from both READMEs",
+        "tree": {
+          "sha": "6b7d7f7ce515be7c420cce14d95a410b92e4ba2b",
+          "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/git/trees/6b7d7f7ce515be7c420cce14d95a410b92e4ba2b"
+        },
+        "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/git/commits/2569920a0d9214cfa9ae21b914b1f9d8aefba754",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/22442060?v=4",
+        "events_url": "https://api.github.com/users/DeanOuY/events{/privacy}",
+        "followers_url": "https://api.github.com/users/DeanOuY/followers",
+        "following_url": "https://api.github.com/users/DeanOuY/following{/other_user}",
+        "gists_url": "https://api.github.com/users/DeanOuY/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/DeanOuY",
+        "id": 22442060,
+        "login": "DeanOuY",
+        "node_id": "MDQ6VXNlcjIyNDQyMDYw",
+        "organizations_url": "https://api.github.com/users/DeanOuY/orgs",
+        "received_events_url": "https://api.github.com/users/DeanOuY/received_events",
+        "repos_url": "https://api.github.com/users/DeanOuY/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/DeanOuY/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/DeanOuY/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/DeanOuY",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/GenesisAgentInfra/genesis/commit/2569920a0d9214cfa9ae21b914b1f9d8aefba754",
+      "node_id": "C_kwDOVk1WWNoAKDI1Njk5MjBhMGQ5MjE0Y2ZhOWFlMjFiOTE0YjFmOWQ4YWVmYmE3NTQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/GenesisAgentInfra/genesis/commit/2fca950fb5c787da9c2c9561683f368ca01a615c",
+          "sha": "2fca950fb5c787da9c2c9561683f368ca01a615c",
+          "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/commits/2fca950fb5c787da9c2c9561683f368ca01a615c"
+        }
+      ],
+      "sha": "2569920a0d9214cfa9ae21b914b1f9d8aefba754",
+      "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/commits/2569920a0d9214cfa9ae21b914b1f9d8aefba754"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/139650087?v=4",
+        "events_url": "https://api.github.com/users/willlzl/events{/privacy}",
+        "followers_url": "https://api.github.com/users/willlzl/followers",
+        "following_url": "https://api.github.com/users/willlzl/following{/other_user}",
+        "gists_url": "https://api.github.com/users/willlzl/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/willlzl",
+        "id": 139650087,
+        "login": "willlzl",
+        "node_id": "U_kgDOCFLkJw",
+        "organizations_url": "https://api.github.com/users/willlzl/orgs",
+        "received_events_url": "https://api.github.com/users/willlzl/received_events",
+        "repos_url": "https://api.github.com/users/willlzl/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/willlzl/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/willlzl/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/willlzl",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/GenesisAgentInfra/genesis/commits/2fca950fb5c787da9c2c9561683f368ca01a615c/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T23:36:14Z",
+          "email": "glennli616@gmail.com",
+          "name": "willlzl"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T23:36:14Z",
+          "email": "glennli616@gmail.com",
+          "name": "willlzl"
+        },
+        "message": "Link the Genesis Discord feedback channel from both READMEs",
+        "tree": {
+          "sha": "8a24ef833ed7629cffc914163fda0c3dc199edfc",
+          "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/git/trees/8a24ef833ed7629cffc914163fda0c3dc199edfc"
+        },
+        "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/git/commits/2fca950fb5c787da9c2c9561683f368ca01a615c",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/139650087?v=4",
+        "events_url": "https://api.github.com/users/willlzl/events{/privacy}",
+        "followers_url": "https://api.github.com/users/willlzl/followers",
+        "following_url": "https://api.github.com/users/willlzl/following{/other_user}",
+        "gists_url": "https://api.github.com/users/willlzl/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/willlzl",
+        "id": 139650087,
+        "login": "willlzl",
+        "node_id": "U_kgDOCFLkJw",
+        "organizations_url": "https://api.github.com/users/willlzl/orgs",
+        "received_events_url": "https://api.github.com/users/willlzl/received_events",
+        "repos_url": "https://api.github.com/users/willlzl/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/willlzl/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/willlzl/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/willlzl",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/GenesisAgentInfra/genesis/commit/2fca950fb5c787da9c2c9561683f368ca01a615c",
+      "node_id": "C_kwDOVk1WWNoAKDJmY2E5NTBmYjVjNzg3ZGE5YzJjOTU2MTY4M2YzNjhjYTAxYTYxNWM",
+      "parents": [
+        {
+          "html_url": "https://github.com/GenesisAgentInfra/genesis/commit/9c0c9144432283e9ca94b83d269c86903b5d14ce",
+          "sha": "9c0c9144432283e9ca94b83d269c86903b5d14ce",
+          "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/commits/9c0c9144432283e9ca94b83d269c86903b5d14ce"
+        }
+      ],
+      "sha": "2fca950fb5c787da9c2c9561683f368ca01a615c",
+      "url": "https://api.github.com/repos/GenesisAgentInfra/genesis/commits/2fca950fb5c787da9c2c9561683f368ca01a615c"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

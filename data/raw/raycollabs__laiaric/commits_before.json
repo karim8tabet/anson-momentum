@@ -1,0 +1,1509 @@
+{
+  "body": [
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/raycollabs/laiaric/commits/38bfad14e769d40cdbe93f35010ec98c300379e0/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-29T06:32:15Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-29T06:32:15Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "message": "Add examples, GTM launch kit, BENCHMARKS doc, and HF demo Space deployment",
+        "tree": {
+          "sha": "d587c3f30854a6e82ea216c4e0e74bd4974eed96",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/git/trees/d587c3f30854a6e82ea216c4e0e74bd4974eed96"
+        },
+        "url": "https://api.github.com/repos/raycollabs/laiaric/git/commits/38bfad14e769d40cdbe93f35010ec98c300379e0",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/raycollabs/laiaric/commit/38bfad14e769d40cdbe93f35010ec98c300379e0",
+      "node_id": "C_kwDOV_7nNdoAKDM4YmZhZDE0ZTc2OWQ0MGNkYmU5M2YzNTAxMGVjOThjMzAwMzc5ZTA",
+      "parents": [
+        {
+          "html_url": "https://github.com/raycollabs/laiaric/commit/ef785e36d70cefb3415d5def08169b75c8ecad69",
+          "sha": "ef785e36d70cefb3415d5def08169b75c8ecad69",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/commits/ef785e36d70cefb3415d5def08169b75c8ecad69"
+        }
+      ],
+      "sha": "38bfad14e769d40cdbe93f35010ec98c300379e0",
+      "url": "https://api.github.com/repos/raycollabs/laiaric/commits/38bfad14e769d40cdbe93f35010ec98c300379e0"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/raycollabs/laiaric/commits/ef785e36d70cefb3415d5def08169b75c8ecad69/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-29T06:23:26Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-29T06:23:26Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "message": "Update HF readme script to update both repos with GitHub links",
+        "tree": {
+          "sha": "b34798e4bc249e3c187b9a8a7c615a68a762fbca",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/git/trees/b34798e4bc249e3c187b9a8a7c615a68a762fbca"
+        },
+        "url": "https://api.github.com/repos/raycollabs/laiaric/git/commits/ef785e36d70cefb3415d5def08169b75c8ecad69",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/raycollabs/laiaric/commit/ef785e36d70cefb3415d5def08169b75c8ecad69",
+      "node_id": "C_kwDOV_7nNdoAKGVmNzg1ZTM2ZDcwY2VmYjM0MTVkNWRlZjA4MTY5Yjc1YzhlY2FkNjk",
+      "parents": [
+        {
+          "html_url": "https://github.com/raycollabs/laiaric/commit/2b44c808f07b52bedff4e5afbfaa3974adfa9690",
+          "sha": "2b44c808f07b52bedff4e5afbfaa3974adfa9690",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/commits/2b44c808f07b52bedff4e5afbfaa3974adfa9690"
+        }
+      ],
+      "sha": "ef785e36d70cefb3415d5def08169b75c8ecad69",
+      "url": "https://api.github.com/repos/raycollabs/laiaric/commits/ef785e36d70cefb3415d5def08169b75c8ecad69"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/raycollabs/laiaric/commits/2b44c808f07b52bedff4e5afbfaa3974adfa9690/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-29T06:22:46Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-29T06:22:46Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "message": "Merge origin/main initial LICENSE",
+        "tree": {
+          "sha": "7f67f15b99629b6e6b7804a628cec25dfe8c6582",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/git/trees/7f67f15b99629b6e6b7804a628cec25dfe8c6582"
+        },
+        "url": "https://api.github.com/repos/raycollabs/laiaric/git/commits/2b44c808f07b52bedff4e5afbfaa3974adfa9690",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/raycollabs/laiaric/commit/2b44c808f07b52bedff4e5afbfaa3974adfa9690",
+      "node_id": "C_kwDOV_7nNdoAKDJiNDRjODA4ZjA3YjUyYmVkZmY0ZTVhZmJmYWEzOTc0YWRmYTk2OTA",
+      "parents": [
+        {
+          "html_url": "https://github.com/raycollabs/laiaric/commit/71cdf7f4544444f60148bfbf42e9c5e313d81230",
+          "sha": "71cdf7f4544444f60148bfbf42e9c5e313d81230",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/commits/71cdf7f4544444f60148bfbf42e9c5e313d81230"
+        },
+        {
+          "html_url": "https://github.com/raycollabs/laiaric/commit/5d183a53f396e040865ecfd1bfcdfa11f87bf4c1",
+          "sha": "5d183a53f396e040865ecfd1bfcdfa11f87bf4c1",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/commits/5d183a53f396e040865ecfd1bfcdfa11f87bf4c1"
+        }
+      ],
+      "sha": "2b44c808f07b52bedff4e5afbfaa3974adfa9690",
+      "url": "https://api.github.com/repos/raycollabs/laiaric/commits/2b44c808f07b52bedff4e5afbfaa3974adfa9690"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/raycollabs/laiaric/commits/71cdf7f4544444f60148bfbf42e9c5e313d81230/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-29T06:21:58Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-29T06:21:58Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "message": "Link GitHub repo raycollabs/laiaric and Hugging Face model badges",
+        "tree": {
+          "sha": "4bc1d8a497331eee8d5b9f0da79e42e71e66a664",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/git/trees/4bc1d8a497331eee8d5b9f0da79e42e71e66a664"
+        },
+        "url": "https://api.github.com/repos/raycollabs/laiaric/git/commits/71cdf7f4544444f60148bfbf42e9c5e313d81230",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/raycollabs/laiaric/commit/71cdf7f4544444f60148bfbf42e9c5e313d81230",
+      "node_id": "C_kwDOV_7nNdoAKDcxY2RmN2Y0NTQ0NDQ0ZjYwMTQ4YmZiZjQyZTljNWUzMTNkODEyMzA",
+      "parents": [
+        {
+          "html_url": "https://github.com/raycollabs/laiaric/commit/0d82bb2a2a5529252a468c555ab85aea7d56c5ab",
+          "sha": "0d82bb2a2a5529252a468c555ab85aea7d56c5ab",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/commits/0d82bb2a2a5529252a468c555ab85aea7d56c5ab"
+        }
+      ],
+      "sha": "71cdf7f4544444f60148bfbf42e9c5e313d81230",
+      "url": "https://api.github.com/repos/raycollabs/laiaric/commits/71cdf7f4544444f60148bfbf42e9c5e313d81230"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/213793624?v=4",
+        "events_url": "https://api.github.com/users/raycollabs/events{/privacy}",
+        "followers_url": "https://api.github.com/users/raycollabs/followers",
+        "following_url": "https://api.github.com/users/raycollabs/following{/other_user}",
+        "gists_url": "https://api.github.com/users/raycollabs/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/raycollabs",
+        "id": 213793624,
+        "login": "raycollabs",
+        "node_id": "U_kgDODL47WA",
+        "organizations_url": "https://api.github.com/users/raycollabs/orgs",
+        "received_events_url": "https://api.github.com/users/raycollabs/received_events",
+        "repos_url": "https://api.github.com/users/raycollabs/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/raycollabs/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/raycollabs/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/raycollabs",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/raycollabs/laiaric/commits/5d183a53f396e040865ecfd1bfcdfa11f87bf4c1/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-29T06:20:56Z",
+          "email": "aicollabme@gmail.com",
+          "name": "Roger Sentam"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-29T06:20:56Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Initial commit",
+        "tree": {
+          "sha": "8f57a99980891ccc68701b94b94342f7ae0e02d6",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/git/trees/8f57a99980891ccc68701b94b94342f7ae0e02d6"
+        },
+        "url": "https://api.github.com/repos/raycollabs/laiaric/git/commits/5d183a53f396e040865ecfd1bfcdfa11f87bf4c1",
+        "verification": {
+          "payload": "tree 8f57a99980891ccc68701b94b94342f7ae0e02d6\nauthor Roger Sentam <aicollabme@gmail.com> 1795933256 -0600\ncommitter GitHub <noreply@github.com> 1795933256 -0600\n\nInitial commit",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrC8RICRC1aQ7uu5UhlAAAZukQAA8wax5sGDXru6K2Uu58yOxY\nsEMYxbXbuNMubk48jOazhwLB1g3qjO/oh5ciVTbFlQh4MfCY7gx9IOIP/OBNV/Rx\nc06Os2SY85G3UWdNZuW3LzzaKZpkgbv+sKapFP1bw3AE3tx9wFcl+o6jhLMJTv9a\nw68auMG2H1WcH1OCVKmffISmTQCealvj+j2orYL2ilmUSrhvfCSUy1Zuw8MBRm34\nrtZOcDmX7wKzis3IrbxVpQgD5uGG38Fvs+WSO1Pvsdz9xlB8rCIhiMv69yJcpr04\nF3JQo7G0KDy0IwPBlRm0H4v2o62l+syMnLX7RI21odanKyIG7IkDC4HFMaJmnlic\n5o89ocgU4EqegmbLaxh6iytIyw/v8tpO5oThc0e0U6rU2Pbu9J7vfuXsFWE52DVo\ncEm9QurHkM9AsVRZyn78EAmPjH/hbs9LOeJBsAQqeYDP62m/Mi9ID8eXdZOawYOG\nl2CWgtix4Tv3O3VrHD+3J0aquOQeTezGneLzs+Kut5xttv/SMF1hekqiYRGWyeoZ\nqSTdMP1bwV+BW8PUXvsbxdI7jTfAGGzUkvFwckrJKJIWGcmvzFAjHAD9CKbWCfSz\nuVzpE8+Zi6MqMzVcdUgtowy/zptGwluzHQShmY4eq3/rUhC+PLj+Ugmnct4TvcZ/\nmnRaazeKkRZBo0/1QPBr\n=gb+L\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-29T06:20:56Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/raycollabs/laiaric/commit/5d183a53f396e040865ecfd1bfcdfa11f87bf4c1",
+      "node_id": "C_kwDOV_7nNdoAKDVkMTgzYTUzZjM5NmUwNDA4NjVlY2ZkMWJmY2RmYTExZjg3YmY0YzE",
+      "parents": [],
+      "sha": "5d183a53f396e040865ecfd1bfcdfa11f87bf4c1",
+      "url": "https://api.github.com/repos/raycollabs/laiaric/commits/5d183a53f396e040865ecfd1bfcdfa11f87bf4c1"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/raycollabs/laiaric/commits/0d82bb2a2a5529252a468c555ab85aea7d56c5ab/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-29T06:06:35Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-29T06:06:35Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "message": "Add update_hf_readme script and fix get_token import in upload script",
+        "tree": {
+          "sha": "4bc34210b2af5627c09d4335870b16d163f06e34",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/git/trees/4bc34210b2af5627c09d4335870b16d163f06e34"
+        },
+        "url": "https://api.github.com/repos/raycollabs/laiaric/git/commits/0d82bb2a2a5529252a468c555ab85aea7d56c5ab",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/raycollabs/laiaric/commit/0d82bb2a2a5529252a468c555ab85aea7d56c5ab",
+      "node_id": "C_kwDOV_7nNdoAKDBkODJiYjJhMmE1NTI5MjUyYTQ2OGM1NTVhYjg1YWVhN2Q1NmM1YWI",
+      "parents": [
+        {
+          "html_url": "https://github.com/raycollabs/laiaric/commit/c08b2f8792a6fcb336cea6bdac9bd48f1191ad2b",
+          "sha": "c08b2f8792a6fcb336cea6bdac9bd48f1191ad2b",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/commits/c08b2f8792a6fcb336cea6bdac9bd48f1191ad2b"
+        }
+      ],
+      "sha": "0d82bb2a2a5529252a468c555ab85aea7d56c5ab",
+      "url": "https://api.github.com/repos/raycollabs/laiaric/commits/0d82bb2a2a5529252a468c555ab85aea7d56c5ab"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/raycollabs/laiaric/commits/c08b2f8792a6fcb336cea6bdac9bd48f1191ad2b/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-29T06:04:15Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-29T06:04:15Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "message": "Update MODEL_CARD: position as text-only System 1 model for coding and agentic purposes (similar to Clairic)",
+        "tree": {
+          "sha": "00f46f2942734f43edebdeb6a053bdb20dc069eb",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/git/trees/00f46f2942734f43edebdeb6a053bdb20dc069eb"
+        },
+        "url": "https://api.github.com/repos/raycollabs/laiaric/git/commits/c08b2f8792a6fcb336cea6bdac9bd48f1191ad2b",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/raycollabs/laiaric/commit/c08b2f8792a6fcb336cea6bdac9bd48f1191ad2b",
+      "node_id": "C_kwDOV_7nNdoAKGMwOGIyZjg3OTJhNmZjYjMzNmNlYTZiZGFjOWJkNDhmMTE5MWFkMmI",
+      "parents": [
+        {
+          "html_url": "https://github.com/raycollabs/laiaric/commit/db52f1c7f6be7763b2d69f3c6b9148043dee0f49",
+          "sha": "db52f1c7f6be7763b2d69f3c6b9148043dee0f49",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/commits/db52f1c7f6be7763b2d69f3c6b9148043dee0f49"
+        }
+      ],
+      "sha": "c08b2f8792a6fcb336cea6bdac9bd48f1191ad2b",
+      "url": "https://api.github.com/repos/raycollabs/laiaric/commits/c08b2f8792a6fcb336cea6bdac9bd48f1191ad2b"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/raycollabs/laiaric/commits/db52f1c7f6be7763b2d69f3c6b9148043dee0f49/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-29T06:02:00Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-29T06:02:00Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "message": "Format MODEL_CARD in ASD-STE100 with colorful badges, Mermaid charts, and xeditai HF publish target",
+        "tree": {
+          "sha": "78111628ceb872787743423107a0e6b33eb8264f",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/git/trees/78111628ceb872787743423107a0e6b33eb8264f"
+        },
+        "url": "https://api.github.com/repos/raycollabs/laiaric/git/commits/db52f1c7f6be7763b2d69f3c6b9148043dee0f49",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/raycollabs/laiaric/commit/db52f1c7f6be7763b2d69f3c6b9148043dee0f49",
+      "node_id": "C_kwDOV_7nNdoAKGRiNTJmMWM3ZjZiZTc3NjNiMmQ2OWYzYzZiOTE0ODA0M2RlZTBmNDk",
+      "parents": [
+        {
+          "html_url": "https://github.com/raycollabs/laiaric/commit/6eeb93b9c8df698a3d2a9ad0854bb9fc76fd878c",
+          "sha": "6eeb93b9c8df698a3d2a9ad0854bb9fc76fd878c",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/commits/6eeb93b9c8df698a3d2a9ad0854bb9fc76fd878c"
+        }
+      ],
+      "sha": "db52f1c7f6be7763b2d69f3c6b9148043dee0f49",
+      "url": "https://api.github.com/repos/raycollabs/laiaric/commits/db52f1c7f6be7763b2d69f3c6b9148043dee0f49"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/raycollabs/laiaric/commits/6eeb93b9c8df698a3d2a9ad0854bb9fc76fd878c/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-29T05:57:24Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-29T05:57:24Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "message": "Add Hugging Face publishing script for BF16 and GGUF repositories",
+        "tree": {
+          "sha": "b37fff240123b17801258d9c04993e71fe96a5fd",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/git/trees/b37fff240123b17801258d9c04993e71fe96a5fd"
+        },
+        "url": "https://api.github.com/repos/raycollabs/laiaric/git/commits/6eeb93b9c8df698a3d2a9ad0854bb9fc76fd878c",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/raycollabs/laiaric/commit/6eeb93b9c8df698a3d2a9ad0854bb9fc76fd878c",
+      "node_id": "C_kwDOV_7nNdoAKDZlZWI5M2I5YzhkZjY5OGEzZDJhOWFkMDg1NGJiOWZjNzZmZDg3OGM",
+      "parents": [
+        {
+          "html_url": "https://github.com/raycollabs/laiaric/commit/fadd236724102a404ccc88ee1f5297c9b35a60e4",
+          "sha": "fadd236724102a404ccc88ee1f5297c9b35a60e4",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/commits/fadd236724102a404ccc88ee1f5297c9b35a60e4"
+        }
+      ],
+      "sha": "6eeb93b9c8df698a3d2a9ad0854bb9fc76fd878c",
+      "url": "https://api.github.com/repos/raycollabs/laiaric/commits/6eeb93b9c8df698a3d2a9ad0854bb9fc76fd878c"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/raycollabs/laiaric/commits/fadd236724102a404ccc88ee1f5297c9b35a60e4/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-29T05:27:14Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-29T05:27:14Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "message": "Complete S10-S12: release laiaric-open Q8_0 and Q4_K_M with S2 benchmark verification",
+        "tree": {
+          "sha": "2c27769e40c19d4d1404553986f9b03531e0a91f",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/git/trees/2c27769e40c19d4d1404553986f9b03531e0a91f"
+        },
+        "url": "https://api.github.com/repos/raycollabs/laiaric/git/commits/fadd236724102a404ccc88ee1f5297c9b35a60e4",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/raycollabs/laiaric/commit/fadd236724102a404ccc88ee1f5297c9b35a60e4",
+      "node_id": "C_kwDOV_7nNdoAKGZhZGQyMzY3MjQxMDJhNDA0Y2NjODhlZTFmNTI5N2M5YjM1YTYwZTQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/raycollabs/laiaric/commit/11669ee53609c0d55afe09e58e418dcb6e2f2b5c",
+          "sha": "11669ee53609c0d55afe09e58e418dcb6e2f2b5c",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/commits/11669ee53609c0d55afe09e58e418dcb6e2f2b5c"
+        }
+      ],
+      "sha": "fadd236724102a404ccc88ee1f5297c9b35a60e4",
+      "url": "https://api.github.com/repos/raycollabs/laiaric/commits/fadd236724102a404ccc88ee1f5297c9b35a60e4"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/raycollabs/laiaric/commits/11669ee53609c0d55afe09e58e418dcb6e2f2b5c/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T23:36:30Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T23:36:30Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "message": "Configure laiaric-open model name, GGUF quants (Q8_0 and Q4_K_M), and WSL2 Windows-path translation",
+        "tree": {
+          "sha": "32e071058e3c7bc60ac6eac1b3b8def4ded40a37",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/git/trees/32e071058e3c7bc60ac6eac1b3b8def4ded40a37"
+        },
+        "url": "https://api.github.com/repos/raycollabs/laiaric/git/commits/11669ee53609c0d55afe09e58e418dcb6e2f2b5c",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/raycollabs/laiaric/commit/11669ee53609c0d55afe09e58e418dcb6e2f2b5c",
+      "node_id": "C_kwDOV_7nNdoAKDExNjY5ZWU1MzYwOWMwZDU1YWZlMDllNThlNDE4ZGNiNmUyZjJiNWM",
+      "parents": [
+        {
+          "html_url": "https://github.com/raycollabs/laiaric/commit/abcb853a47012841e612b9ed6a7ea89a7661ad52",
+          "sha": "abcb853a47012841e612b9ed6a7ea89a7661ad52",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/commits/abcb853a47012841e612b9ed6a7ea89a7661ad52"
+        }
+      ],
+      "sha": "11669ee53609c0d55afe09e58e418dcb6e2f2b5c",
+      "url": "https://api.github.com/repos/raycollabs/laiaric/commits/11669ee53609c0d55afe09e58e418dcb6e2f2b5c"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/raycollabs/laiaric/commits/abcb853a47012841e612b9ed6a7ea89a7661ad52/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T18:49:28Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T18:49:28Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "message": "Use warmup_steps and dtype in trl 1.19 SFTConfig",
+        "tree": {
+          "sha": "3769ababe72baae4ffed56adf09ec016bcb02fec",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/git/trees/3769ababe72baae4ffed56adf09ec016bcb02fec"
+        },
+        "url": "https://api.github.com/repos/raycollabs/laiaric/git/commits/abcb853a47012841e612b9ed6a7ea89a7661ad52",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/raycollabs/laiaric/commit/abcb853a47012841e612b9ed6a7ea89a7661ad52",
+      "node_id": "C_kwDOV_7nNdoAKGFiY2I4NTNhNDcwMTI4NDFlNjEyYjllZDZhN2VhODlhNzY2MWFkNTI",
+      "parents": [
+        {
+          "html_url": "https://github.com/raycollabs/laiaric/commit/94193125e3a9250d492c3e087f846979165ad7f2",
+          "sha": "94193125e3a9250d492c3e087f846979165ad7f2",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/commits/94193125e3a9250d492c3e087f846979165ad7f2"
+        }
+      ],
+      "sha": "abcb853a47012841e612b9ed6a7ea89a7661ad52",
+      "url": "https://api.github.com/repos/raycollabs/laiaric/commits/abcb853a47012841e612b9ed6a7ea89a7661ad52"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/raycollabs/laiaric/commits/94193125e3a9250d492c3e087f846979165ad7f2/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T18:44:21Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T18:44:21Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "message": "Route Qwen3_5ForConditionalGeneration through AutoModelForImageTextToText in S7/S9",
+        "tree": {
+          "sha": "7f7d89c60e8092691c76585d090a0b53e2d3e768",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/git/trees/7f7d89c60e8092691c76585d090a0b53e2d3e768"
+        },
+        "url": "https://api.github.com/repos/raycollabs/laiaric/git/commits/94193125e3a9250d492c3e087f846979165ad7f2",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/raycollabs/laiaric/commit/94193125e3a9250d492c3e087f846979165ad7f2",
+      "node_id": "C_kwDOV_7nNdoAKDk0MTkzMTI1ZTNhOTI1MGQ0OTJjM2UwODdmODQ2OTc5MTY1YWQ3ZjI",
+      "parents": [
+        {
+          "html_url": "https://github.com/raycollabs/laiaric/commit/ef11013c5c99c5f5f468feabd857255d568ceded",
+          "sha": "ef11013c5c99c5f5f468feabd857255d568ceded",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/commits/ef11013c5c99c5f5f468feabd857255d568ceded"
+        }
+      ],
+      "sha": "94193125e3a9250d492c3e087f846979165ad7f2",
+      "url": "https://api.github.com/repos/raycollabs/laiaric/commits/94193125e3a9250d492c3e087f846979165ad7f2"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/raycollabs/laiaric/commits/ef11013c5c99c5f5f468feabd857255d568ceded/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T18:40:02Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T18:40:02Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "message": "Resolve WSL2 converter and quantizer paths automatically in export_gguf",
+        "tree": {
+          "sha": "5b9481c97835d1b44825808863d1cf67c55feb10",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/git/trees/5b9481c97835d1b44825808863d1cf67c55feb10"
+        },
+        "url": "https://api.github.com/repos/raycollabs/laiaric/git/commits/ef11013c5c99c5f5f468feabd857255d568ceded",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/raycollabs/laiaric/commit/ef11013c5c99c5f5f468feabd857255d568ceded",
+      "node_id": "C_kwDOV_7nNdoAKGVmMTEwMTNjNWM5OWM1ZjVmNDY4ZmVhYmQ4NTcyNTVkNTY4Y2VkZWQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/raycollabs/laiaric/commit/cd3bd838b7c6d415c39cf59d4909def5d4813415",
+          "sha": "cd3bd838b7c6d415c39cf59d4909def5d4813415",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/commits/cd3bd838b7c6d415c39cf59d4909def5d4813415"
+        }
+      ],
+      "sha": "ef11013c5c99c5f5f468feabd857255d568ceded",
+      "url": "https://api.github.com/repos/raycollabs/laiaric/commits/ef11013c5c99c5f5f468feabd857255d568ceded"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/raycollabs/laiaric/commits/cd3bd838b7c6d415c39cf59d4909def5d4813415/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T18:29:59Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T18:29:59Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "message": "Add release gate check and S9/S12 merge/export script",
+        "tree": {
+          "sha": "4181b942464f80e2db444aeb818d07154750bcdc",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/git/trees/4181b942464f80e2db444aeb818d07154750bcdc"
+        },
+        "url": "https://api.github.com/repos/raycollabs/laiaric/git/commits/cd3bd838b7c6d415c39cf59d4909def5d4813415",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/raycollabs/laiaric/commit/cd3bd838b7c6d415c39cf59d4909def5d4813415",
+      "node_id": "C_kwDOV_7nNdoAKGNkM2JkODM4YjdjNmQ0MTVjMzljZjU5ZDQ5MDlkZWY1ZDQ4MTM0MTU",
+      "parents": [
+        {
+          "html_url": "https://github.com/raycollabs/laiaric/commit/8de6ed19a3f73d48aac19102f79f0cc41becdaf2",
+          "sha": "8de6ed19a3f73d48aac19102f79f0cc41becdaf2",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/commits/8de6ed19a3f73d48aac19102f79f0cc41becdaf2"
+        }
+      ],
+      "sha": "cd3bd838b7c6d415c39cf59d4909def5d4813415",
+      "url": "https://api.github.com/repos/raycollabs/laiaric/commits/cd3bd838b7c6d415c39cf59d4909def5d4813415"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/raycollabs/laiaric/commits/8de6ed19a3f73d48aac19102f79f0cc41becdaf2/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T18:29:33Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T18:29:33Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "message": "Add MCP tool wrappers and A2A agent card with unit tests",
+        "tree": {
+          "sha": "f5b049455350cc6eb6e36f2bd41da30a03166a8f",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/git/trees/f5b049455350cc6eb6e36f2bd41da30a03166a8f"
+        },
+        "url": "https://api.github.com/repos/raycollabs/laiaric/git/commits/8de6ed19a3f73d48aac19102f79f0cc41becdaf2",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/raycollabs/laiaric/commit/8de6ed19a3f73d48aac19102f79f0cc41becdaf2",
+      "node_id": "C_kwDOV_7nNdoAKDhkZTZlZDE5YTNmNzNkNDhhYWMxOTEwMmY3OWYwY2M0MWJlY2RhZjI",
+      "parents": [
+        {
+          "html_url": "https://github.com/raycollabs/laiaric/commit/e16611c4aa722641fb0cc04d6534f2115b9e39c9",
+          "sha": "e16611c4aa722641fb0cc04d6534f2115b9e39c9",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/commits/e16611c4aa722641fb0cc04d6534f2115b9e39c9"
+        }
+      ],
+      "sha": "8de6ed19a3f73d48aac19102f79f0cc41becdaf2",
+      "url": "https://api.github.com/repos/raycollabs/laiaric/commits/8de6ed19a3f73d48aac19102f79f0cc41becdaf2"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/raycollabs/laiaric/commits/e16611c4aa722641fb0cc04d6534f2115b9e39c9/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T18:29:04Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T18:29:04Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "message": "Extract per-field value token confidences and p_null in serve_local",
+        "tree": {
+          "sha": "0ce1f37585487db65d6e7b9728f8c8436071d102",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/git/trees/0ce1f37585487db65d6e7b9728f8c8436071d102"
+        },
+        "url": "https://api.github.com/repos/raycollabs/laiaric/git/commits/e16611c4aa722641fb0cc04d6534f2115b9e39c9",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/raycollabs/laiaric/commit/e16611c4aa722641fb0cc04d6534f2115b9e39c9",
+      "node_id": "C_kwDOV_7nNdoAKGUxNjYxMWM0YWE3MjI2NDFmYjBjYzA0ZDY1MzRmMjExNWI5ZTM5Yzk",
+      "parents": [
+        {
+          "html_url": "https://github.com/raycollabs/laiaric/commit/36c426abbe740e1aa02df01c05f3ab0bf8bc6353",
+          "sha": "36c426abbe740e1aa02df01c05f3ab0bf8bc6353",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/commits/36c426abbe740e1aa02df01c05f3ab0bf8bc6353"
+        }
+      ],
+      "sha": "e16611c4aa722641fb0cc04d6534f2115b9e39c9",
+      "url": "https://api.github.com/repos/raycollabs/laiaric/commits/e16611c4aa722641fb0cc04d6534f2115b9e39c9"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/raycollabs/laiaric/commits/36c426abbe740e1aa02df01c05f3ab0bf8bc6353/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T18:18:04Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T18:18:04Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "message": "Log llama-server startup output and default S1 shootout ctx to 8192",
+        "tree": {
+          "sha": "98d26731ba39949cbcad0dc4ff3908763b39c55b",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/git/trees/98d26731ba39949cbcad0dc4ff3908763b39c55b"
+        },
+        "url": "https://api.github.com/repos/raycollabs/laiaric/git/commits/36c426abbe740e1aa02df01c05f3ab0bf8bc6353",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/raycollabs/laiaric/commit/36c426abbe740e1aa02df01c05f3ab0bf8bc6353",
+      "node_id": "C_kwDOV_7nNdoAKDM2YzQyNmFiYmU3NDBlMWFhMDJkZjAxYzA1ZjNhYjBiZjhiYzYzNTM",
+      "parents": [
+        {
+          "html_url": "https://github.com/raycollabs/laiaric/commit/c7c0a0b47bf507485ef1ca9430b040f46efd94a8",
+          "sha": "c7c0a0b47bf507485ef1ca9430b040f46efd94a8",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/commits/c7c0a0b47bf507485ef1ca9430b040f46efd94a8"
+        }
+      ],
+      "sha": "36c426abbe740e1aa02df01c05f3ab0bf8bc6353",
+      "url": "https://api.github.com/repos/raycollabs/laiaric/commits/36c426abbe740e1aa02df01c05f3ab0bf8bc6353"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/raycollabs/laiaric/commits/c7c0a0b47bf507485ef1ca9430b040f46efd94a8/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T18:08:40Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T18:08:40Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "message": "Add stratified per-domain evaluation sampling to S1 shootout",
+        "tree": {
+          "sha": "b1540eac6e0060aa280cc502b9102e39a960d211",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/git/trees/b1540eac6e0060aa280cc502b9102e39a960d211"
+        },
+        "url": "https://api.github.com/repos/raycollabs/laiaric/git/commits/c7c0a0b47bf507485ef1ca9430b040f46efd94a8",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/raycollabs/laiaric/commit/c7c0a0b47bf507485ef1ca9430b040f46efd94a8",
+      "node_id": "C_kwDOV_7nNdoAKGM3YzBhMGI0N2JmNTA3NDg1ZWYxY2E5NDMwYjA0MGY0NmVmZDk0YTg",
+      "parents": [
+        {
+          "html_url": "https://github.com/raycollabs/laiaric/commit/92f53bc2e6e0b546a88ee0a777921c88a1aeaee5",
+          "sha": "92f53bc2e6e0b546a88ee0a777921c88a1aeaee5",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/commits/92f53bc2e6e0b546a88ee0a777921c88a1aeaee5"
+        }
+      ],
+      "sha": "c7c0a0b47bf507485ef1ca9430b040f46efd94a8",
+      "url": "https://api.github.com/repos/raycollabs/laiaric/commits/c7c0a0b47bf507485ef1ca9430b040f46efd94a8"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/raycollabs/laiaric/commits/92f53bc2e6e0b546a88ee0a777921c88a1aeaee5/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T18:08:13Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T18:08:13Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "message": "Add per-domain F1 and validity breakdown to eval_runner",
+        "tree": {
+          "sha": "61e5fdf5e3b1598b8a3986af52b0e633af40db60",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/git/trees/61e5fdf5e3b1598b8a3986af52b0e633af40db60"
+        },
+        "url": "https://api.github.com/repos/raycollabs/laiaric/git/commits/92f53bc2e6e0b546a88ee0a777921c88a1aeaee5",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/raycollabs/laiaric/commit/92f53bc2e6e0b546a88ee0a777921c88a1aeaee5",
+      "node_id": "C_kwDOV_7nNdoAKDkyZjUzYmMyZTZlMGI1NDZhODhlZTBhNzc3OTIxYzg4YTFhZWFlZTU",
+      "parents": [
+        {
+          "html_url": "https://github.com/raycollabs/laiaric/commit/720ad743312f52846f350e0904d4b4945fabca02",
+          "sha": "720ad743312f52846f350e0904d4b4945fabca02",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/commits/720ad743312f52846f350e0904d4b4945fabca02"
+        }
+      ],
+      "sha": "92f53bc2e6e0b546a88ee0a777921c88a1aeaee5",
+      "url": "https://api.github.com/repos/raycollabs/laiaric/commits/92f53bc2e6e0b546a88ee0a777921c88a1aeaee5"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/raycollabs/laiaric/commits/720ad743312f52846f350e0904d4b4945fabca02/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T18:06:54Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T18:06:54Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "message": "Ground abr-6024 synthetic null-extraction dataset and merge into S6",
+        "tree": {
+          "sha": "b1c217fc50307505303221afcc7fa08c35b8cc10",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/git/trees/b1c217fc50307505303221afcc7fa08c35b8cc10"
+        },
+        "url": "https://api.github.com/repos/raycollabs/laiaric/git/commits/720ad743312f52846f350e0904d4b4945fabca02",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/raycollabs/laiaric/commit/720ad743312f52846f350e0904d4b4945fabca02",
+      "node_id": "C_kwDOV_7nNdoAKDcyMGFkNzQzMzEyZjUyODQ2ZjM1MGUwOTA0ZDRiNDk0NWZhYmNhMDI",
+      "parents": [
+        {
+          "html_url": "https://github.com/raycollabs/laiaric/commit/a31210a51a6aba6f435f93bfea0d5818fa885e42",
+          "sha": "a31210a51a6aba6f435f93bfea0d5818fa885e42",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/commits/a31210a51a6aba6f435f93bfea0d5818fa885e42"
+        }
+      ],
+      "sha": "720ad743312f52846f350e0904d4b4945fabca02",
+      "url": "https://api.github.com/repos/raycollabs/laiaric/commits/720ad743312f52846f350e0904d4b4945fabca02"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/raycollabs/laiaric/commits/a31210a51a6aba6f435f93bfea0d5818fa885e42/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T18:04:46Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T18:04:46Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "message": "Add idempotent Option B local teacher labeling runner and tests",
+        "tree": {
+          "sha": "c81137158a8cf4a4e12f567d26974524a8512b53",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/git/trees/c81137158a8cf4a4e12f567d26974524a8512b53"
+        },
+        "url": "https://api.github.com/repos/raycollabs/laiaric/git/commits/a31210a51a6aba6f435f93bfea0d5818fa885e42",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/raycollabs/laiaric/commit/a31210a51a6aba6f435f93bfea0d5818fa885e42",
+      "node_id": "C_kwDOV_7nNdoAKGEzMTIxMGE1MWE2YWJhNmY0MzVmOTNiZmVhMGQ1ODE4ZmE4ODVlNDI",
+      "parents": [
+        {
+          "html_url": "https://github.com/raycollabs/laiaric/commit/98d2c8a540f902d0f713944c019ebd76ce3e2e9a",
+          "sha": "98d2c8a540f902d0f713944c019ebd76ce3e2e9a",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/commits/98d2c8a540f902d0f713944c019ebd76ce3e2e9a"
+        }
+      ],
+      "sha": "a31210a51a6aba6f435f93bfea0d5818fa885e42",
+      "url": "https://api.github.com/repos/raycollabs/laiaric/commits/a31210a51a6aba6f435f93bfea0d5818fa885e42"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/raycollabs/laiaric/commits/98d2c8a540f902d0f713944c019ebd76ce3e2e9a/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T18:04:16Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T18:04:16Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "message": "Use trl completion_only_loss and add S7 training launcher script",
+        "tree": {
+          "sha": "7a21c53b8b6d967814c649b05364324431bd20ea",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/git/trees/7a21c53b8b6d967814c649b05364324431bd20ea"
+        },
+        "url": "https://api.github.com/repos/raycollabs/laiaric/git/commits/98d2c8a540f902d0f713944c019ebd76ce3e2e9a",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/raycollabs/laiaric/commit/98d2c8a540f902d0f713944c019ebd76ce3e2e9a",
+      "node_id": "C_kwDOV_7nNdoAKDk4ZDJjOGE1NDBmOTAyZDBmNzEzOTQ0YzAxOWViZDc2Y2UzZTJlOWE",
+      "parents": [
+        {
+          "html_url": "https://github.com/raycollabs/laiaric/commit/6bd8b0249a63692dd5968651e3b7675412ae37c3",
+          "sha": "6bd8b0249a63692dd5968651e3b7675412ae37c3",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/commits/6bd8b0249a63692dd5968651e3b7675412ae37c3"
+        }
+      ],
+      "sha": "98d2c8a540f902d0f713944c019ebd76ce3e2e9a",
+      "url": "https://api.github.com/repos/raycollabs/laiaric/commits/98d2c8a540f902d0f713944c019ebd76ce3e2e9a"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/raycollabs/laiaric/commits/6bd8b0249a63692dd5968651e3b7675412ae37c3/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T18:01:53Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T18:01:53Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "message": "Add S6 dataset merger combining Option B Durai pilot and verified HF pairs",
+        "tree": {
+          "sha": "8710f9981c6a88d42686edd1c301a97e309f3986",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/git/trees/8710f9981c6a88d42686edd1c301a97e309f3986"
+        },
+        "url": "https://api.github.com/repos/raycollabs/laiaric/git/commits/6bd8b0249a63692dd5968651e3b7675412ae37c3",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/raycollabs/laiaric/commit/6bd8b0249a63692dd5968651e3b7675412ae37c3",
+      "node_id": "C_kwDOV_7nNdoAKDZiZDhiMDI0OWE2MzY5MmRkNTk2ODY1MWUzYjc2NzU0MTJhZTM3YzM",
+      "parents": [
+        {
+          "html_url": "https://github.com/raycollabs/laiaric/commit/175f7462065a1a1ffdd5ad7c8097edf8b0328cec",
+          "sha": "175f7462065a1a1ffdd5ad7c8097edf8b0328cec",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/commits/175f7462065a1a1ffdd5ad7c8097edf8b0328cec"
+        }
+      ],
+      "sha": "6bd8b0249a63692dd5968651e3b7675412ae37c3",
+      "url": "https://api.github.com/repos/raycollabs/laiaric/commits/6bd8b0249a63692dd5968651e3b7675412ae37c3"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/raycollabs/laiaric/commits/175f7462065a1a1ffdd5ad7c8097edf8b0328cec/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T18:01:01Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T18:01:01Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "message": "Ground suneeldk/text-json fields with exact evidence substrings and null filtering",
+        "tree": {
+          "sha": "6548ec541c34f676f20df85e8baaac8d0a4a0f2d",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/git/trees/6548ec541c34f676f20df85e8baaac8d0a4a0f2d"
+        },
+        "url": "https://api.github.com/repos/raycollabs/laiaric/git/commits/175f7462065a1a1ffdd5ad7c8097edf8b0328cec",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/raycollabs/laiaric/commit/175f7462065a1a1ffdd5ad7c8097edf8b0328cec",
+      "node_id": "C_kwDOV_7nNdoAKDE3NWY3NDYyMDY1YTFhMWZmZGQ1YWQ3YzgwOTdlZGY4YjAzMjhjZWM",
+      "parents": [
+        {
+          "html_url": "https://github.com/raycollabs/laiaric/commit/222be793707ae8fb6f6d094617ba8ba1e96e933b",
+          "sha": "222be793707ae8fb6f6d094617ba8ba1e96e933b",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/commits/222be793707ae8fb6f6d094617ba8ba1e96e933b"
+        }
+      ],
+      "sha": "175f7462065a1a1ffdd5ad7c8097edf8b0328cec",
+      "url": "https://api.github.com/repos/raycollabs/laiaric/commits/175f7462065a1a1ffdd5ad7c8097edf8b0328cec"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/raycollabs/laiaric/commits/222be793707ae8fb6f6d094617ba8ba1e96e933b/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T17:59:35Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T17:59:35Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "message": "Use verified epfl-dlab/JSONSchemaBench MIT source and log data_sources.csv",
+        "tree": {
+          "sha": "2aa4b579cd1f90e169d08516f56db7fc2a39c511",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/git/trees/2aa4b579cd1f90e169d08516f56db7fc2a39c511"
+        },
+        "url": "https://api.github.com/repos/raycollabs/laiaric/git/commits/222be793707ae8fb6f6d094617ba8ba1e96e933b",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/raycollabs/laiaric/commit/222be793707ae8fb6f6d094617ba8ba1e96e933b",
+      "node_id": "C_kwDOV_7nNdoAKDIyMmJlNzkzNzA3YWU4ZmI2ZjZkMDk0NjE3YmE4YmExZTk2ZTkzM2I",
+      "parents": [
+        {
+          "html_url": "https://github.com/raycollabs/laiaric/commit/c38cff969bd9babb9421e47ec7bc6b9f316970c6",
+          "sha": "c38cff969bd9babb9421e47ec7bc6b9f316970c6",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/commits/c38cff969bd9babb9421e47ec7bc6b9f316970c6"
+        }
+      ],
+      "sha": "222be793707ae8fb6f6d094617ba8ba1e96e933b",
+      "url": "https://api.github.com/repos/raycollabs/laiaric/commits/222be793707ae8fb6f6d094617ba8ba1e96e933b"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/raycollabs/laiaric/commits/c38cff969bd9babb9421e47ec7bc6b9f316970c6/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T17:58:38Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T17:58:38Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "message": "Handle non-UTF8 Latin-1 bytes when reading suneeldk/text-json Arrow tables",
+        "tree": {
+          "sha": "987e3b28624f347154ab337cfcccb71154a84c17",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/git/trees/987e3b28624f347154ab337cfcccb71154a84c17"
+        },
+        "url": "https://api.github.com/repos/raycollabs/laiaric/git/commits/c38cff969bd9babb9421e47ec7bc6b9f316970c6",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/raycollabs/laiaric/commit/c38cff969bd9babb9421e47ec7bc6b9f316970c6",
+      "node_id": "C_kwDOV_7nNdoAKGMzOGNmZjk2OWJkOWJhYmI5NDIxZTQ3ZWM3YmM2YjlmMzE2OTcwYzY",
+      "parents": [
+        {
+          "html_url": "https://github.com/raycollabs/laiaric/commit/a99bf4cb5383b70601bf6d3b5fc3fed24a04dc19",
+          "sha": "a99bf4cb5383b70601bf6d3b5fc3fed24a04dc19",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/commits/a99bf4cb5383b70601bf6d3b5fc3fed24a04dc19"
+        }
+      ],
+      "sha": "c38cff969bd9babb9421e47ec7bc6b9f316970c6",
+      "url": "https://api.github.com/repos/raycollabs/laiaric/commits/c38cff969bd9babb9421e47ec7bc6b9f316970c6"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/raycollabs/laiaric/commits/a99bf4cb5383b70601bf6d3b5fc3fed24a04dc19/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T17:57:51Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T17:57:51Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "message": "Add S3 open HF dataset adapter for suneeldk/text-json and schema checks",
+        "tree": {
+          "sha": "1138c977d66cdf913d5f59820573ea39ad0c63ec",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/git/trees/1138c977d66cdf913d5f59820573ea39ad0c63ec"
+        },
+        "url": "https://api.github.com/repos/raycollabs/laiaric/git/commits/a99bf4cb5383b70601bf6d3b5fc3fed24a04dc19",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/raycollabs/laiaric/commit/a99bf4cb5383b70601bf6d3b5fc3fed24a04dc19",
+      "node_id": "C_kwDOV_7nNdoAKGE5OWJmNGNiNTM4M2I3MDYwMWJmNmQzYjVmYzNmZWQyNGEwNGRjMTk",
+      "parents": [
+        {
+          "html_url": "https://github.com/raycollabs/laiaric/commit/4b37ba0291212320e6970721ec962ecf3b72844a",
+          "sha": "4b37ba0291212320e6970721ec962ecf3b72844a",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/commits/4b37ba0291212320e6970721ec962ecf3b72844a"
+        }
+      ],
+      "sha": "a99bf4cb5383b70601bf6d3b5fc3fed24a04dc19",
+      "url": "https://api.github.com/repos/raycollabs/laiaric/commits/a99bf4cb5383b70601bf6d3b5fc3fed24a04dc19"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/raycollabs/laiaric/commits/4b37ba0291212320e6970721ec962ecf3b72844a/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T17:57:30Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T17:57:30Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "message": "Add DPO pair builder (S8) and release model card renderer (S12)",
+        "tree": {
+          "sha": "9b9e1d6c7db7a3a7a70c6c8d93b0f172af17967d",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/git/trees/9b9e1d6c7db7a3a7a70c6c8d93b0f172af17967d"
+        },
+        "url": "https://api.github.com/repos/raycollabs/laiaric/git/commits/4b37ba0291212320e6970721ec962ecf3b72844a",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/raycollabs/laiaric/commit/4b37ba0291212320e6970721ec962ecf3b72844a",
+      "node_id": "C_kwDOV_7nNdoAKDRiMzdiYTAyOTEyMTIzMjBlNjk3MDcyMWVjOTYyZWNmM2I3Mjg0NGE",
+      "parents": [
+        {
+          "html_url": "https://github.com/raycollabs/laiaric/commit/8c124b7e3eb2639e315dd147963ce8e9030fc5ab",
+          "sha": "8c124b7e3eb2639e315dd147963ce8e9030fc5ab",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/commits/8c124b7e3eb2639e315dd147963ce8e9030fc5ab"
+        }
+      ],
+      "sha": "4b37ba0291212320e6970721ec962ecf3b72844a",
+      "url": "https://api.github.com/repos/raycollabs/laiaric/commits/4b37ba0291212320e6970721ec962ecf3b72844a"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/raycollabs/laiaric/commits/8c124b7e3eb2639e315dd147963ce8e9030fc5ab/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T17:57:03Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T17:57:03Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "message": "Add Option B 200-pair pilot builder, S6 exporter, and single-server guard",
+        "tree": {
+          "sha": "7d33cebd6920b10ca5716e1b1bb871e8a54dab7c",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/git/trees/7d33cebd6920b10ca5716e1b1bb871e8a54dab7c"
+        },
+        "url": "https://api.github.com/repos/raycollabs/laiaric/git/commits/8c124b7e3eb2639e315dd147963ce8e9030fc5ab",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/raycollabs/laiaric/commit/8c124b7e3eb2639e315dd147963ce8e9030fc5ab",
+      "node_id": "C_kwDOV_7nNdoAKDhjMTI0YjdlM2ViMjYzOWUzMTVkZDE0Nzk2M2NlOGU5MDMwZmM1YWI",
+      "parents": [
+        {
+          "html_url": "https://github.com/raycollabs/laiaric/commit/8beb9b9d4641e3a5f8d93379a80d599caa305ccd",
+          "sha": "8beb9b9d4641e3a5f8d93379a80d599caa305ccd",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/commits/8beb9b9d4641e3a5f8d93379a80d599caa305ccd"
+        }
+      ],
+      "sha": "8c124b7e3eb2639e315dd147963ce8e9030fc5ab",
+      "url": "https://api.github.com/repos/raycollabs/laiaric/commits/8c124b7e3eb2639e315dd147963ce8e9030fc5ab"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/raycollabs/laiaric/commits/8beb9b9d4641e3a5f8d93379a80d599caa305ccd/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T17:55:36Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T17:55:36Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "message": "Add Laya 3-candidate pipeline module and tests",
+        "tree": {
+          "sha": "2151ee3b7d138047eb48b41d969000582d9812af",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/git/trees/2151ee3b7d138047eb48b41d969000582d9812af"
+        },
+        "url": "https://api.github.com/repos/raycollabs/laiaric/git/commits/8beb9b9d4641e3a5f8d93379a80d599caa305ccd",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/raycollabs/laiaric/commit/8beb9b9d4641e3a5f8d93379a80d599caa305ccd",
+      "node_id": "C_kwDOV_7nNdoAKDhiZWI5YjlkNDY0MWUzYTVmOGQ5MzM3OWE4MGQ1OTljYWEzMDVjY2Q",
+      "parents": [
+        {
+          "html_url": "https://github.com/raycollabs/laiaric/commit/65a4ed6cad62ee57d77ad96a6d0784ede8749262",
+          "sha": "65a4ed6cad62ee57d77ad96a6d0784ede8749262",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/commits/65a4ed6cad62ee57d77ad96a6d0784ede8749262"
+        }
+      ],
+      "sha": "8beb9b9d4641e3a5f8d93379a80d599caa305ccd",
+      "url": "https://api.github.com/repos/raycollabs/laiaric/commits/8beb9b9d4641e3a5f8d93379a80d599caa305ccd"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/raycollabs/laiaric/commits/65a4ed6cad62ee57d77ad96a6d0784ede8749262/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T17:54:58Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T17:54:58Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "message": "Expand S3 Durai corpus miner for prompt samples, kinds, and packs",
+        "tree": {
+          "sha": "9026a45dd5603d068fd91efe1cc1352100df1ef5",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/git/trees/9026a45dd5603d068fd91efe1cc1352100df1ef5"
+        },
+        "url": "https://api.github.com/repos/raycollabs/laiaric/git/commits/65a4ed6cad62ee57d77ad96a6d0784ede8749262",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/raycollabs/laiaric/commit/65a4ed6cad62ee57d77ad96a6d0784ede8749262",
+      "node_id": "C_kwDOV_7nNdoAKDY1YTRlZDZjYWQ2MmVlNTdkNzdhZDk2YTZkMDc4NGVkZTg3NDkyNjI",
+      "parents": [
+        {
+          "html_url": "https://github.com/raycollabs/laiaric/commit/82a2076315ab82070d9e283e8199601240f709b8",
+          "sha": "82a2076315ab82070d9e283e8199601240f709b8",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/commits/82a2076315ab82070d9e283e8199601240f709b8"
+        }
+      ],
+      "sha": "65a4ed6cad62ee57d77ad96a6d0784ede8749262",
+      "url": "https://api.github.com/repos/raycollabs/laiaric/commits/65a4ed6cad62ee57d77ad96a6d0784ede8749262"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/raycollabs/laiaric/commits/82a2076315ab82070d9e283e8199601240f709b8/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T17:53:45Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T17:53:45Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "message": "Pin HF_HOME and HF_DATASETS_CACHE defaults to D drive",
+        "tree": {
+          "sha": "69c473b0667d6b6aa36cdc9298361b303265f186",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/git/trees/69c473b0667d6b6aa36cdc9298361b303265f186"
+        },
+        "url": "https://api.github.com/repos/raycollabs/laiaric/git/commits/82a2076315ab82070d9e283e8199601240f709b8",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/raycollabs/laiaric/commit/82a2076315ab82070d9e283e8199601240f709b8",
+      "node_id": "C_kwDOV_7nNdoAKDgyYTIwNzYzMTVhYjgyMDcwZDllMjgzZTgxOTk2MDEyNDBmNzA5Yjg",
+      "parents": [
+        {
+          "html_url": "https://github.com/raycollabs/laiaric/commit/49224cd07bd0b3116fc118f100fcda01f6c6ce36",
+          "sha": "49224cd07bd0b3116fc118f100fcda01f6c6ce36",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/commits/49224cd07bd0b3116fc118f100fcda01f6c6ce36"
+        }
+      ],
+      "sha": "82a2076315ab82070d9e283e8199601240f709b8",
+      "url": "https://api.github.com/repos/raycollabs/laiaric/commits/82a2076315ab82070d9e283e8199601240f709b8"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/raycollabs/laiaric/commits/49224cd07bd0b3116fc118f100fcda01f6c6ce36/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T17:53:06Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T17:53:06Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "message": "Add S1 shootout runner with pure-Python schema fallback",
+        "tree": {
+          "sha": "a16002abd39419354c855045c99e8efa45e77fcc",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/git/trees/a16002abd39419354c855045c99e8efa45e77fcc"
+        },
+        "url": "https://api.github.com/repos/raycollabs/laiaric/git/commits/49224cd07bd0b3116fc118f100fcda01f6c6ce36",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/raycollabs/laiaric/commit/49224cd07bd0b3116fc118f100fcda01f6c6ce36",
+      "node_id": "C_kwDOV_7nNdoAKDQ5MjI0Y2QwN2JkMGIzMTE2ZmMxMThmMTAwZmNkYTAxZjZjNmNlMzY",
+      "parents": [
+        {
+          "html_url": "https://github.com/raycollabs/laiaric/commit/aa666703d9222beb795f8c308263b2f05a3db3a6",
+          "sha": "aa666703d9222beb795f8c308263b2f05a3db3a6",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/commits/aa666703d9222beb795f8c308263b2f05a3db3a6"
+        }
+      ],
+      "sha": "49224cd07bd0b3116fc118f100fcda01f6c6ce36",
+      "url": "https://api.github.com/repos/raycollabs/laiaric/commits/49224cd07bd0b3116fc118f100fcda01f6c6ce36"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/raycollabs/laiaric/commits/aa666703d9222beb795f8c308263b2f05a3db3a6/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T17:52:17Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T17:52:17Z",
+          "email": "clairic@localhost",
+          "name": "Clairic Agent"
+        },
+        "message": "Implement Clairic modules S3 to S11 and Durai S2 seed tests",
+        "tree": {
+          "sha": "aacbccb907a4ef8ad97c2eed333a8127ff4a73ce",
+          "url": "https://api.github.com/repos/raycollabs/laiaric/git/trees/aacbccb907a4ef8ad97c2eed333a8127ff4a73ce"
+        },
+        "url": "https://api.github.com/repos/raycollabs/laiaric/git/commits/aa666703d9222beb795f8c308263b2f05a3db3a6",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/raycollabs/laiaric/commit/aa666703d9222beb795f8c308263b2f05a3db3a6",
+      "node_id": "C_kwDOV_7nNdoAKGFhNjY2NzAzZDkyMjJiZWI3OTVmOGMzMDgyNjNiMmYwNWEzZGIzYTY",
+      "parents": [],
+      "sha": "aa666703d9222beb795f8c308263b2f05a3db3a6",
+      "url": "https://api.github.com/repos/raycollabs/laiaric/commits/aa666703d9222beb795f8c308263b2f05a3db3a6"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

@@ -1,0 +1,744 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/85024896?v=4",
+        "events_url": "https://api.github.com/users/derstruct/events{/privacy}",
+        "followers_url": "https://api.github.com/users/derstruct/followers",
+        "following_url": "https://api.github.com/users/derstruct/following{/other_user}",
+        "gists_url": "https://api.github.com/users/derstruct/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/derstruct",
+        "id": 85024896,
+        "login": "derstruct",
+        "node_id": "MDQ6VXNlcjg1MDI0ODk2",
+        "organizations_url": "https://api.github.com/users/derstruct/orgs",
+        "received_events_url": "https://api.github.com/users/derstruct/received_events",
+        "repos_url": "https://api.github.com/users/derstruct/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/derstruct/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/derstruct/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/derstruct",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/doors-dev/neui/commits/9029d2d01537a44f66de087191bcb528ef377f9e/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T12:03:22Z",
+          "email": "alex@doors.dev",
+          "name": "alex"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T12:03:22Z",
+          "email": "alex@doors.dev",
+          "name": "alex"
+        },
+        "message": "docs: asking during a tool call, ChatAskView\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "57e1834c8b80e1b8bad708ea2ec924fc529d4935",
+          "url": "https://api.github.com/repos/doors-dev/neui/git/trees/57e1834c8b80e1b8bad708ea2ec924fc529d4935"
+        },
+        "url": "https://api.github.com/repos/doors-dev/neui/git/commits/9029d2d01537a44f66de087191bcb528ef377f9e",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/85024896?v=4",
+        "events_url": "https://api.github.com/users/derstruct/events{/privacy}",
+        "followers_url": "https://api.github.com/users/derstruct/followers",
+        "following_url": "https://api.github.com/users/derstruct/following{/other_user}",
+        "gists_url": "https://api.github.com/users/derstruct/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/derstruct",
+        "id": 85024896,
+        "login": "derstruct",
+        "node_id": "MDQ6VXNlcjg1MDI0ODk2",
+        "organizations_url": "https://api.github.com/users/derstruct/orgs",
+        "received_events_url": "https://api.github.com/users/derstruct/received_events",
+        "repos_url": "https://api.github.com/users/derstruct/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/derstruct/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/derstruct/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/derstruct",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/doors-dev/neui/commit/9029d2d01537a44f66de087191bcb528ef377f9e",
+      "node_id": "C_kwDOVi0dWtoAKDkwMjlkMmQwMTUzN2E0NGY2NmRlMDg3MTkxYmNiNTI4ZWYzNzdmOWU",
+      "parents": [
+        {
+          "html_url": "https://github.com/doors-dev/neui/commit/0436c73e784cdb92daf5c262104f23da4e89c2f4",
+          "sha": "0436c73e784cdb92daf5c262104f23da4e89c2f4",
+          "url": "https://api.github.com/repos/doors-dev/neui/commits/0436c73e784cdb92daf5c262104f23da4e89c2f4"
+        }
+      ],
+      "sha": "9029d2d01537a44f66de087191bcb528ef377f9e",
+      "url": "https://api.github.com/repos/doors-dev/neui/commits/9029d2d01537a44f66de087191bcb528ef377f9e"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/85024896?v=4",
+        "events_url": "https://api.github.com/users/derstruct/events{/privacy}",
+        "followers_url": "https://api.github.com/users/derstruct/followers",
+        "following_url": "https://api.github.com/users/derstruct/following{/other_user}",
+        "gists_url": "https://api.github.com/users/derstruct/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/derstruct",
+        "id": 85024896,
+        "login": "derstruct",
+        "node_id": "MDQ6VXNlcjg1MDI0ODk2",
+        "organizations_url": "https://api.github.com/users/derstruct/orgs",
+        "received_events_url": "https://api.github.com/users/derstruct/received_events",
+        "repos_url": "https://api.github.com/users/derstruct/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/derstruct/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/derstruct/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/derstruct",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/doors-dev/neui/commits/0436c73e784cdb92daf5c262104f23da4e89c2f4/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T12:03:21Z",
+          "email": "alex@doors.dev",
+          "name": "alex"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T12:03:21Z",
+          "email": "alex@doors.dev",
+          "name": "alex"
+        },
+        "message": "asks: a queue in every thread state, neui.ToolAsk, ChatAskView\n\n- A tool can ask the user at any moment: asks are accepted in every thread\n  state and queue first in first out. The chat shows the queue's head;\n  dismissing ends only that ask, and a queued ask whose caller's context\n  ends leaves without showing. The queue empties when the thread is\n  relinked, unlinked or hits a critical error.\n- neui.ToolAsk(ctx, input, handler) asks from inside any tool call, with the\n  Module.Ask handler shape: direct calls, scripts, island app functions and\n  ToolTask background work. While it waits, an island turn's timer is\n  paused (common.IslandPause).\n- api.ChatAsk drops Cancel; the chat gets api.ChatAskView{ChatAsk, Dismiss}\n  in ChatEventAsk and ChatState.Ask.\n- The ask module description says questions show one at a time, in order.\n  Godocs of ToolAsk, ToolTask, Answer, ChatEventAsk and ErrAskInIsland\n  rewritten.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "d831feba6f3e88f036f3baea867b6e88d4908591",
+          "url": "https://api.github.com/repos/doors-dev/neui/git/trees/d831feba6f3e88f036f3baea867b6e88d4908591"
+        },
+        "url": "https://api.github.com/repos/doors-dev/neui/git/commits/0436c73e784cdb92daf5c262104f23da4e89c2f4",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/85024896?v=4",
+        "events_url": "https://api.github.com/users/derstruct/events{/privacy}",
+        "followers_url": "https://api.github.com/users/derstruct/followers",
+        "following_url": "https://api.github.com/users/derstruct/following{/other_user}",
+        "gists_url": "https://api.github.com/users/derstruct/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/derstruct",
+        "id": 85024896,
+        "login": "derstruct",
+        "node_id": "MDQ6VXNlcjg1MDI0ODk2",
+        "organizations_url": "https://api.github.com/users/derstruct/orgs",
+        "received_events_url": "https://api.github.com/users/derstruct/received_events",
+        "repos_url": "https://api.github.com/users/derstruct/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/derstruct/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/derstruct/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/derstruct",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/doors-dev/neui/commit/0436c73e784cdb92daf5c262104f23da4e89c2f4",
+      "node_id": "C_kwDOVi0dWtoAKDA0MzZjNzNlNzg0Y2RiOTJkYWY1YzI2MjEwNGYyM2RhNGU4OWMyZjQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/doors-dev/neui/commit/434fc51d0b5041f265054cf469ed9861960ea524",
+          "sha": "434fc51d0b5041f265054cf469ed9861960ea524",
+          "url": "https://api.github.com/repos/doors-dev/neui/commits/434fc51d0b5041f265054cf469ed9861960ea524"
+        }
+      ],
+      "sha": "0436c73e784cdb92daf5c262104f23da4e89c2f4",
+      "url": "https://api.github.com/repos/doors-dev/neui/commits/0436c73e784cdb92daf5c262104f23da4e89c2f4"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/85024896?v=4",
+        "events_url": "https://api.github.com/users/derstruct/events{/privacy}",
+        "followers_url": "https://api.github.com/users/derstruct/followers",
+        "following_url": "https://api.github.com/users/derstruct/following{/other_user}",
+        "gists_url": "https://api.github.com/users/derstruct/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/derstruct",
+        "id": 85024896,
+        "login": "derstruct",
+        "node_id": "MDQ6VXNlcjg1MDI0ODk2",
+        "organizations_url": "https://api.github.com/users/derstruct/orgs",
+        "received_events_url": "https://api.github.com/users/derstruct/received_events",
+        "repos_url": "https://api.github.com/users/derstruct/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/derstruct/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/derstruct/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/derstruct",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/doors-dev/neui/commits/434fc51d0b5041f265054cf469ed9861960ea524/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T09:54:38Z",
+          "email": "alex@doors.dev",
+          "name": "alex"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T09:54:38Z",
+          "email": "alex@doors.dev",
+          "name": "alex"
+        },
+        "message": "ci: run on ubuntu-24.04, which Playwright supports\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "e240cb9468a98bbbdf8fb7651b15b7d963435439",
+          "url": "https://api.github.com/repos/doors-dev/neui/git/trees/e240cb9468a98bbbdf8fb7651b15b7d963435439"
+        },
+        "url": "https://api.github.com/repos/doors-dev/neui/git/commits/434fc51d0b5041f265054cf469ed9861960ea524",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/85024896?v=4",
+        "events_url": "https://api.github.com/users/derstruct/events{/privacy}",
+        "followers_url": "https://api.github.com/users/derstruct/followers",
+        "following_url": "https://api.github.com/users/derstruct/following{/other_user}",
+        "gists_url": "https://api.github.com/users/derstruct/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/derstruct",
+        "id": 85024896,
+        "login": "derstruct",
+        "node_id": "MDQ6VXNlcjg1MDI0ODk2",
+        "organizations_url": "https://api.github.com/users/derstruct/orgs",
+        "received_events_url": "https://api.github.com/users/derstruct/received_events",
+        "repos_url": "https://api.github.com/users/derstruct/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/derstruct/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/derstruct/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/derstruct",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/doors-dev/neui/commit/434fc51d0b5041f265054cf469ed9861960ea524",
+      "node_id": "C_kwDOVi0dWtoAKDQzNGZjNTFkMGI1MDQxZjI2NTA1NGNmNDY5ZWQ5ODYxOTYwZWE1MjQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/doors-dev/neui/commit/2923f14251b6c85edabf62ec5b01a38f9076f8b7",
+          "sha": "2923f14251b6c85edabf62ec5b01a38f9076f8b7",
+          "url": "https://api.github.com/repos/doors-dev/neui/commits/2923f14251b6c85edabf62ec5b01a38f9076f8b7"
+        }
+      ],
+      "sha": "434fc51d0b5041f265054cf469ed9861960ea524",
+      "url": "https://api.github.com/repos/doors-dev/neui/commits/434fc51d0b5041f265054cf469ed9861960ea524"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/85024896?v=4",
+        "events_url": "https://api.github.com/users/derstruct/events{/privacy}",
+        "followers_url": "https://api.github.com/users/derstruct/followers",
+        "following_url": "https://api.github.com/users/derstruct/following{/other_user}",
+        "gists_url": "https://api.github.com/users/derstruct/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/derstruct",
+        "id": 85024896,
+        "login": "derstruct",
+        "node_id": "MDQ6VXNlcjg1MDI0ODk2",
+        "organizations_url": "https://api.github.com/users/derstruct/orgs",
+        "received_events_url": "https://api.github.com/users/derstruct/received_events",
+        "repos_url": "https://api.github.com/users/derstruct/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/derstruct/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/derstruct/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/derstruct",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/doors-dev/neui/commits/2923f14251b6c85edabf62ec5b01a38f9076f8b7/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T09:53:49Z",
+          "email": "alex@doors.dev",
+          "name": "alex"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T09:53:49Z",
+          "email": "alex@doors.dev",
+          "name": "alex"
+        },
+        "message": "ci: Chrome headless shell, as in local runs\n\nThe browser tests run on Playwright's chrome-headless-shell, the browser\nthey use locally, in place of full Chrome stable.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "4497f58845d795540c4c297bcff21d6f8711b6d2",
+          "url": "https://api.github.com/repos/doors-dev/neui/git/trees/4497f58845d795540c4c297bcff21d6f8711b6d2"
+        },
+        "url": "https://api.github.com/repos/doors-dev/neui/git/commits/2923f14251b6c85edabf62ec5b01a38f9076f8b7",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/85024896?v=4",
+        "events_url": "https://api.github.com/users/derstruct/events{/privacy}",
+        "followers_url": "https://api.github.com/users/derstruct/followers",
+        "following_url": "https://api.github.com/users/derstruct/following{/other_user}",
+        "gists_url": "https://api.github.com/users/derstruct/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/derstruct",
+        "id": 85024896,
+        "login": "derstruct",
+        "node_id": "MDQ6VXNlcjg1MDI0ODk2",
+        "organizations_url": "https://api.github.com/users/derstruct/orgs",
+        "received_events_url": "https://api.github.com/users/derstruct/received_events",
+        "repos_url": "https://api.github.com/users/derstruct/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/derstruct/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/derstruct/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/derstruct",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/doors-dev/neui/commit/2923f14251b6c85edabf62ec5b01a38f9076f8b7",
+      "node_id": "C_kwDOVi0dWtoAKDI5MjNmMTQyNTFiNmM4NWVkYWJmNjJlYzViMDFhMzhmOTA3NmY4Yjc",
+      "parents": [
+        {
+          "html_url": "https://github.com/doors-dev/neui/commit/db5cb17fe12bb1f55e2b3e3d55d07a1646de9e53",
+          "sha": "db5cb17fe12bb1f55e2b3e3d55d07a1646de9e53",
+          "url": "https://api.github.com/repos/doors-dev/neui/commits/db5cb17fe12bb1f55e2b3e3d55d07a1646de9e53"
+        }
+      ],
+      "sha": "2923f14251b6c85edabf62ec5b01a38f9076f8b7",
+      "url": "https://api.github.com/repos/doors-dev/neui/commits/2923f14251b6c85edabf62ec5b01a38f9076f8b7"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/85024896?v=4",
+        "events_url": "https://api.github.com/users/derstruct/events{/privacy}",
+        "followers_url": "https://api.github.com/users/derstruct/followers",
+        "following_url": "https://api.github.com/users/derstruct/following{/other_user}",
+        "gists_url": "https://api.github.com/users/derstruct/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/derstruct",
+        "id": 85024896,
+        "login": "derstruct",
+        "node_id": "MDQ6VXNlcjg1MDI0ODk2",
+        "organizations_url": "https://api.github.com/users/derstruct/orgs",
+        "received_events_url": "https://api.github.com/users/derstruct/received_events",
+        "repos_url": "https://api.github.com/users/derstruct/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/derstruct/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/derstruct/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/derstruct",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/doors-dev/neui/commits/db5cb17fe12bb1f55e2b3e3d55d07a1646de9e53/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T09:53:49Z",
+          "email": "alex@doors.dev",
+          "name": "alex"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T09:53:49Z",
+          "email": "alex@doors.dev",
+          "name": "alex"
+        },
+        "message": "readme: an AI agent kit and a web framework\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "fbb65136ae5b2f1c11101c1c55442e29cc2ee2dd",
+          "url": "https://api.github.com/repos/doors-dev/neui/git/trees/fbb65136ae5b2f1c11101c1c55442e29cc2ee2dd"
+        },
+        "url": "https://api.github.com/repos/doors-dev/neui/git/commits/db5cb17fe12bb1f55e2b3e3d55d07a1646de9e53",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/85024896?v=4",
+        "events_url": "https://api.github.com/users/derstruct/events{/privacy}",
+        "followers_url": "https://api.github.com/users/derstruct/followers",
+        "following_url": "https://api.github.com/users/derstruct/following{/other_user}",
+        "gists_url": "https://api.github.com/users/derstruct/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/derstruct",
+        "id": 85024896,
+        "login": "derstruct",
+        "node_id": "MDQ6VXNlcjg1MDI0ODk2",
+        "organizations_url": "https://api.github.com/users/derstruct/orgs",
+        "received_events_url": "https://api.github.com/users/derstruct/received_events",
+        "repos_url": "https://api.github.com/users/derstruct/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/derstruct/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/derstruct/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/derstruct",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/doors-dev/neui/commit/db5cb17fe12bb1f55e2b3e3d55d07a1646de9e53",
+      "node_id": "C_kwDOVi0dWtoAKGRiNWNiMTdmZTEyYmIxZjU1ZTJiM2UzZDU1ZDA3YTE2NDZkZTllNTM",
+      "parents": [
+        {
+          "html_url": "https://github.com/doors-dev/neui/commit/40915cfb30249f68148c2c69e939595cbb33d2b5",
+          "sha": "40915cfb30249f68148c2c69e939595cbb33d2b5",
+          "url": "https://api.github.com/repos/doors-dev/neui/commits/40915cfb30249f68148c2c69e939595cbb33d2b5"
+        }
+      ],
+      "sha": "db5cb17fe12bb1f55e2b3e3d55d07a1646de9e53",
+      "url": "https://api.github.com/repos/doors-dev/neui/commits/db5cb17fe12bb1f55e2b3e3d55d07a1646de9e53"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/85024896?v=4",
+        "events_url": "https://api.github.com/users/derstruct/events{/privacy}",
+        "followers_url": "https://api.github.com/users/derstruct/followers",
+        "following_url": "https://api.github.com/users/derstruct/following{/other_user}",
+        "gists_url": "https://api.github.com/users/derstruct/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/derstruct",
+        "id": 85024896,
+        "login": "derstruct",
+        "node_id": "MDQ6VXNlcjg1MDI0ODk2",
+        "organizations_url": "https://api.github.com/users/derstruct/orgs",
+        "received_events_url": "https://api.github.com/users/derstruct/received_events",
+        "repos_url": "https://api.github.com/users/derstruct/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/derstruct/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/derstruct/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/derstruct",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/doors-dev/neui/commits/40915cfb30249f68148c2c69e939595cbb33d2b5/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T09:53:49Z",
+          "email": "alex@doors.dev",
+          "name": "alex"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T09:53:49Z",
+          "email": "alex@doors.dev",
+          "name": "alex"
+        },
+        "message": "filesystem: list workspace directories by name\n\nos.File.ReadDir returns entries in the file system's order, sorted on\nmacOS but not on Linux, so file lists, globs and zips came out in a\ndifferent order on a Linux server.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "6a1bd5546bf62ff79e9354d9cafcd0bce01da006",
+          "url": "https://api.github.com/repos/doors-dev/neui/git/trees/6a1bd5546bf62ff79e9354d9cafcd0bce01da006"
+        },
+        "url": "https://api.github.com/repos/doors-dev/neui/git/commits/40915cfb30249f68148c2c69e939595cbb33d2b5",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/85024896?v=4",
+        "events_url": "https://api.github.com/users/derstruct/events{/privacy}",
+        "followers_url": "https://api.github.com/users/derstruct/followers",
+        "following_url": "https://api.github.com/users/derstruct/following{/other_user}",
+        "gists_url": "https://api.github.com/users/derstruct/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/derstruct",
+        "id": 85024896,
+        "login": "derstruct",
+        "node_id": "MDQ6VXNlcjg1MDI0ODk2",
+        "organizations_url": "https://api.github.com/users/derstruct/orgs",
+        "received_events_url": "https://api.github.com/users/derstruct/received_events",
+        "repos_url": "https://api.github.com/users/derstruct/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/derstruct/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/derstruct/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/derstruct",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/doors-dev/neui/commit/40915cfb30249f68148c2c69e939595cbb33d2b5",
+      "node_id": "C_kwDOVi0dWtoAKDQwOTE1Y2ZiMzAyNDlmNjgxNDhjMmM2OWU5Mzk1OTVjYmIzM2QyYjU",
+      "parents": [
+        {
+          "html_url": "https://github.com/doors-dev/neui/commit/9d1c001003e7089d39e3fd9e18a545a3d4ab52dd",
+          "sha": "9d1c001003e7089d39e3fd9e18a545a3d4ab52dd",
+          "url": "https://api.github.com/repos/doors-dev/neui/commits/9d1c001003e7089d39e3fd9e18a545a3d4ab52dd"
+        }
+      ],
+      "sha": "40915cfb30249f68148c2c69e939595cbb33d2b5",
+      "url": "https://api.github.com/repos/doors-dev/neui/commits/40915cfb30249f68148c2c69e939595cbb33d2b5"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/85024896?v=4",
+        "events_url": "https://api.github.com/users/derstruct/events{/privacy}",
+        "followers_url": "https://api.github.com/users/derstruct/followers",
+        "following_url": "https://api.github.com/users/derstruct/following{/other_user}",
+        "gists_url": "https://api.github.com/users/derstruct/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/derstruct",
+        "id": 85024896,
+        "login": "derstruct",
+        "node_id": "MDQ6VXNlcjg1MDI0ODk2",
+        "organizations_url": "https://api.github.com/users/derstruct/orgs",
+        "received_events_url": "https://api.github.com/users/derstruct/received_events",
+        "repos_url": "https://api.github.com/users/derstruct/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/derstruct/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/derstruct/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/derstruct",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/doors-dev/neui/commits/9d1c001003e7089d39e3fd9e18a545a3d4ab52dd/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T09:07:10Z",
+          "email": "alex@doors.dev",
+          "name": "alex"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T09:12:03Z",
+          "email": "alex@doors.dev",
+          "name": "alex"
+        },
+        "message": "readme: Codecov badge, CopilotKit comparison updated\n\nThe CopilotKit column: thread list needs Intelligence with a limited free\ntier, the prompt cache breaks because the system prompt and the tool list\nchange with app state, permissions drop the browser-tools clause, and\nReact, Vue and Angular are supported. The intro speaks of a JavaScript\nfrontend.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "b66b6907defa13431bb63717769c4fd29d6b91aa",
+          "url": "https://api.github.com/repos/doors-dev/neui/git/trees/b66b6907defa13431bb63717769c4fd29d6b91aa"
+        },
+        "url": "https://api.github.com/repos/doors-dev/neui/git/commits/9d1c001003e7089d39e3fd9e18a545a3d4ab52dd",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/85024896?v=4",
+        "events_url": "https://api.github.com/users/derstruct/events{/privacy}",
+        "followers_url": "https://api.github.com/users/derstruct/followers",
+        "following_url": "https://api.github.com/users/derstruct/following{/other_user}",
+        "gists_url": "https://api.github.com/users/derstruct/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/derstruct",
+        "id": 85024896,
+        "login": "derstruct",
+        "node_id": "MDQ6VXNlcjg1MDI0ODk2",
+        "organizations_url": "https://api.github.com/users/derstruct/orgs",
+        "received_events_url": "https://api.github.com/users/derstruct/received_events",
+        "repos_url": "https://api.github.com/users/derstruct/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/derstruct/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/derstruct/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/derstruct",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/doors-dev/neui/commit/9d1c001003e7089d39e3fd9e18a545a3d4ab52dd",
+      "node_id": "C_kwDOVi0dWtoAKDlkMWMwMDEwMDNlNzA4OWQzOWUzZmQ5ZTE4YTU0NWEzZDRhYjUyZGQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/doors-dev/neui/commit/76d88abfaf78a13713b5b30bccd89d8872a6fd7b",
+          "sha": "76d88abfaf78a13713b5b30bccd89d8872a6fd7b",
+          "url": "https://api.github.com/repos/doors-dev/neui/commits/76d88abfaf78a13713b5b30bccd89d8872a6fd7b"
+        }
+      ],
+      "sha": "9d1c001003e7089d39e3fd9e18a545a3d4ab52dd",
+      "url": "https://api.github.com/repos/doors-dev/neui/commits/9d1c001003e7089d39e3fd9e18a545a3d4ab52dd"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/85024896?v=4",
+        "events_url": "https://api.github.com/users/derstruct/events{/privacy}",
+        "followers_url": "https://api.github.com/users/derstruct/followers",
+        "following_url": "https://api.github.com/users/derstruct/following{/other_user}",
+        "gists_url": "https://api.github.com/users/derstruct/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/derstruct",
+        "id": 85024896,
+        "login": "derstruct",
+        "node_id": "MDQ6VXNlcjg1MDI0ODk2",
+        "organizations_url": "https://api.github.com/users/derstruct/orgs",
+        "received_events_url": "https://api.github.com/users/derstruct/received_events",
+        "repos_url": "https://api.github.com/users/derstruct/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/derstruct/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/derstruct/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/derstruct",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/doors-dev/neui/commits/76d88abfaf78a13713b5b30bccd89d8872a6fd7b/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T09:07:10Z",
+          "email": "alex@doors.dev",
+          "name": "alex"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T09:12:03Z",
+          "email": "alex@doors.dev",
+          "name": "alex"
+        },
+        "message": "ci: test suite with coverage, Codecov upload\n\nRuns the unit and browser tests (-tags browser, -p 1) without examples,\nmeasures every package but the examples and test kits, and uploads the\nprofile to Codecov, as the Doors CI does. Chrome comes from\nbrowser-actions/setup-chrome through NEUI_TEST_CHROME.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "eef612cc4c18573b7657ba48a64aee3e6c762e50",
+          "url": "https://api.github.com/repos/doors-dev/neui/git/trees/eef612cc4c18573b7657ba48a64aee3e6c762e50"
+        },
+        "url": "https://api.github.com/repos/doors-dev/neui/git/commits/76d88abfaf78a13713b5b30bccd89d8872a6fd7b",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/85024896?v=4",
+        "events_url": "https://api.github.com/users/derstruct/events{/privacy}",
+        "followers_url": "https://api.github.com/users/derstruct/followers",
+        "following_url": "https://api.github.com/users/derstruct/following{/other_user}",
+        "gists_url": "https://api.github.com/users/derstruct/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/derstruct",
+        "id": 85024896,
+        "login": "derstruct",
+        "node_id": "MDQ6VXNlcjg1MDI0ODk2",
+        "organizations_url": "https://api.github.com/users/derstruct/orgs",
+        "received_events_url": "https://api.github.com/users/derstruct/received_events",
+        "repos_url": "https://api.github.com/users/derstruct/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/derstruct/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/derstruct/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/derstruct",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/doors-dev/neui/commit/76d88abfaf78a13713b5b30bccd89d8872a6fd7b",
+      "node_id": "C_kwDOVi0dWtoAKDc2ZDg4YWJmYWY3OGExMzcxM2I1YjMwYmNjZDg5ZDg4NzJhNmZkN2I",
+      "parents": [
+        {
+          "html_url": "https://github.com/doors-dev/neui/commit/c30a627b56fdc2159b00bd8107f83f27b4d62fca",
+          "sha": "c30a627b56fdc2159b00bd8107f83f27b4d62fca",
+          "url": "https://api.github.com/repos/doors-dev/neui/commits/c30a627b56fdc2159b00bd8107f83f27b4d62fca"
+        }
+      ],
+      "sha": "76d88abfaf78a13713b5b30bccd89d8872a6fd7b",
+      "url": "https://api.github.com/repos/doors-dev/neui/commits/76d88abfaf78a13713b5b30bccd89d8872a6fd7b"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/85024896?v=4",
+        "events_url": "https://api.github.com/users/derstruct/events{/privacy}",
+        "followers_url": "https://api.github.com/users/derstruct/followers",
+        "following_url": "https://api.github.com/users/derstruct/following{/other_user}",
+        "gists_url": "https://api.github.com/users/derstruct/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/derstruct",
+        "id": 85024896,
+        "login": "derstruct",
+        "node_id": "MDQ6VXNlcjg1MDI0ODk2",
+        "organizations_url": "https://api.github.com/users/derstruct/orgs",
+        "received_events_url": "https://api.github.com/users/derstruct/received_events",
+        "repos_url": "https://api.github.com/users/derstruct/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/derstruct/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/derstruct/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/derstruct",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/doors-dev/neui/commits/c30a627b56fdc2159b00bd8107f83f27b4d62fca/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T16:34:56Z",
+          "email": "alex@doors.dev",
+          "name": "derstruct"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T16:34:56Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Update README.md",
+        "tree": {
+          "sha": "b98fc41af987f45463d8e2e70395b13e2bdf5bbf",
+          "url": "https://api.github.com/repos/doors-dev/neui/git/trees/b98fc41af987f45463d8e2e70395b13e2bdf5bbf"
+        },
+        "url": "https://api.github.com/repos/doors-dev/neui/git/commits/c30a627b56fdc2159b00bd8107f83f27b4d62fca",
+        "verification": {
+          "payload": "tree b98fc41af987f45463d8e2e70395b13e2bdf5bbf\nparent be3920040e09d367bc2da918f75206656ab0c175\nauthor derstruct <alex@doors.dev> 1795710896 +0300\ncommitter GitHub <noreply@github.com> 1795710896 +0300\n\nUpdate README.md",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCF+xCRC1aQ7uu5UhlAAA10sQABfA1YGvCbO1fSkFY2PPMKOR\n/cYvwfWownAXGP2F5BSUp0uJt91zEO5ewXbipFdXZXyQNBO8h3PnmhJlUB/jVZtK\n1ZThmKhRYS7mtk/Ou1RgcSnsBlBtOrFmKMf3R23wLcb6MMfWBD0W765LnHxvA9A3\nVffD4G5oMW3QZFNOkViZoeZthxos/Q+zxYKY++9bykXiR0g+qPur7HuS/6iChxbb\nGevvZllGe4Bl1wurFx8EFVNIUr3qjCS95MTLAIRhM9DFfo+CSsWTAlbaJxjPjGzv\nzUJtB1z4GbkcB1fWr2qLSQv0+8wzU/qFCEDdCX31y0qXlADpK+jlh9bZH2zrs7GG\nF9WymkUpsPLajWPwJLFKZcz4R9HdHnVI2evTxa3Zrt7nfxp1Z3FCI0wqETanSXft\nQcDjocQHu4zVs72iHewMyy8mWvtDhFTP0lHkhPDSBLKz0va48fZxrOm38pVeg1iq\ndVAnkoG8H1Y8lU0mvw8jQzN2y4rlG0sC0uGVzP6+lRaEZ9KRyJpjTkGyu1V0AA+B\nQnU575Gjeo5SjJrp3pmGSjxxtxRL1vW784uGNbq88ZddAbM6kr+lwaHfT54qNoJZ\n1gv9JsKYclKXcj9vPe+zM8DrSRDlksnjQqeGRLK6Au2jPmC5jz4F7uw1NiwUv77V\nMoFNnitd9Gcr0Qb0HOBl\n=kETs\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-26T16:34:57Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/doors-dev/neui/commit/c30a627b56fdc2159b00bd8107f83f27b4d62fca",
+      "node_id": "C_kwDOVi0dWtoAKGMzMGE2MjdiNTZmZGMyMTU5YjAwYmQ4MTA3ZjgzZjI3YjRkNjJmY2E",
+      "parents": [
+        {
+          "html_url": "https://github.com/doors-dev/neui/commit/be3920040e09d367bc2da918f75206656ab0c175",
+          "sha": "be3920040e09d367bc2da918f75206656ab0c175",
+          "url": "https://api.github.com/repos/doors-dev/neui/commits/be3920040e09d367bc2da918f75206656ab0c175"
+        }
+      ],
+      "sha": "c30a627b56fdc2159b00bd8107f83f27b4d62fca",
+      "url": "https://api.github.com/repos/doors-dev/neui/commits/c30a627b56fdc2159b00bd8107f83f27b4d62fca"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

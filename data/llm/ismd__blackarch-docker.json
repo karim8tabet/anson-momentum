@@ -1,0 +1,14 @@
+{
+  "attempts": [
+    "{\"description\":\"BlackArch Docker provides a Docker image of BlackArch Linux with a browser-accessible GUI, simplifying the setup of a penetration‑testing environment.\",\"verdict\":\"inflated\",\"rationale\":\"The project shows zero external issues, pull requests, contributors, forks, commits, or active days, and its star decay is 0.0, indicating no sustained interest after launch. All visible activity is limited to the author’s README marketing, offering no evidence of real usage or community adoption.\",\"confidence\":\"high\"}"
+  ],
+  "model": "openai/gpt-oss-120b",
+  "prompt": "horizon_days: None\ncohort: existing\nrepo_age_days: 316\nstars_before: 2\nhn_points: 2\nhn_comments: 0\nstars_early: 2\nstars_late: 0\nstar_decay: 0.0\noutside_people: 0\noutside_issues: 0\noutside_prs: 0\noutside_prs_merged: 0\noutside_contributors: 0\nforks_new: 0\ncommits: 0\nactive_days: 0\nreleases_new: 0\ntopics: []\nlanguage: Dockerfile\nOutside issue/PR titles:\nREADME:\n![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/ismd/blackarch-docker/docker-publish.yml)\n![Docker Pulls](https://img.shields.io/docker/pulls/ismd/blackarch)\n\n# BlackArch Docker\n\nDocker image based on [BlackArch Linux](https://github.com/BlackArch/blackarch-docker) with browser-accessible GUI.\n\n[Docker Hub link](https://hub.docker.com/r/ismd/blackarch)\n\n## Quick Start\n\n**Terminal mode (default):**\n```bash\ndocker run -it -v \"$PWD\":/app ismd/blackarch\n```\n\n**GUI mode (noVNC):**\n```bash\ndocker run -d --security-opt seccomp=unconfined -p 8080:8080 -v \"$PWD\":/app --name ismd-blackarch ismd/blackarch /usr/bin/supervisord -c /etc/supervisor/conf.d/supervisord.conf\n```\nOpen http://localhost:8080 — **Login:** `root` / `blackarch`\n\nHN comments:",
+  "prompt_sha256": "64813d70930edc1acd30cc244248b358464f3f630937cca2bd1d22a5cae6b9af",
+  "result": {
+    "confidence": "high",
+    "description": "BlackArch Docker provides a Docker image of BlackArch Linux with a browser-accessible GUI, simplifying the setup of a penetration‑testing environment.",
+    "rationale": "The project shows zero external issues, pull requests, contributors, forks, commits, or active days, and its star decay is 0.0, indicating no sustained interest after launch. All visible activity is limited to the author’s README marketing, offering no evidence of real usage or community adoption.",
+    "verdict": "inflated"
+  }
+}

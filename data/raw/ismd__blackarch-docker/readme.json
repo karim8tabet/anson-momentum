@@ -1,0 +1,5 @@
+{
+  "body": "![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/ismd/blackarch-docker/docker-publish.yml)\n![Docker Pulls](https://img.shields.io/docker/pulls/ismd/blackarch)\n\n# BlackArch Docker\n\nDocker image based on [BlackArch Linux](https://github.com/BlackArch/blackarch-docker) with browser-accessible GUI.\n\n[Docker Hub link](https://hub.docker.com/r/ismd/blackarch)\n\n## Quick Start\n\n**Terminal mode (default):**\n```bash\ndocker run -it -v \"$PWD\":/app ismd/blackarch\n```\n\n**GUI mode (noVNC):**\n```bash\ndocker run -d --security-opt seccomp=unconfined -p 8080:8080 -v \"$PWD\":/app --name ismd-blackarch ismd/blackarch /usr/bin/supervisord -c /etc/supervisor/conf.d/supervisord.conf\n```\nOpen http://localhost:8080 — **Login:** `root` / `blackarch`\n",
+  "status": 200,
+  "truncated": false
+}

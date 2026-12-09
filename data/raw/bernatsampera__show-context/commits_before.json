@@ -1,0 +1,574 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/28709882?v=4",
+        "events_url": "https://api.github.com/users/bernatsampera/events{/privacy}",
+        "followers_url": "https://api.github.com/users/bernatsampera/followers",
+        "following_url": "https://api.github.com/users/bernatsampera/following{/other_user}",
+        "gists_url": "https://api.github.com/users/bernatsampera/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/bernatsampera",
+        "id": 28709882,
+        "login": "bernatsampera",
+        "node_id": "MDQ6VXNlcjI4NzA5ODgy",
+        "organizations_url": "https://api.github.com/users/bernatsampera/orgs",
+        "received_events_url": "https://api.github.com/users/bernatsampera/received_events",
+        "repos_url": "https://api.github.com/users/bernatsampera/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/bernatsampera/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/bernatsampera/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/bernatsampera",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/bernatsampera/show-context/commits/0e3890e026ef907cc7a18cb92e94e223a8b5fc17/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-22T12:05:11Z",
+          "email": "28709882+bernatsampera@users.noreply.github.com",
+          "name": "bernatsampera"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-22T12:05:11Z",
+          "email": "28709882+bernatsampera@users.noreply.github.com",
+          "name": "bernatsampera"
+        },
+        "message": "Use an animated WebP for the README demo\n\nFull color and smaller than the GIF, so it loads faster and reads clearer.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "37dcf6f8d13723dcd849c180380cc45e2086c6dc",
+          "url": "https://api.github.com/repos/bernatsampera/show-context/git/trees/37dcf6f8d13723dcd849c180380cc45e2086c6dc"
+        },
+        "url": "https://api.github.com/repos/bernatsampera/show-context/git/commits/0e3890e026ef907cc7a18cb92e94e223a8b5fc17",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/28709882?v=4",
+        "events_url": "https://api.github.com/users/bernatsampera/events{/privacy}",
+        "followers_url": "https://api.github.com/users/bernatsampera/followers",
+        "following_url": "https://api.github.com/users/bernatsampera/following{/other_user}",
+        "gists_url": "https://api.github.com/users/bernatsampera/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/bernatsampera",
+        "id": 28709882,
+        "login": "bernatsampera",
+        "node_id": "MDQ6VXNlcjI4NzA5ODgy",
+        "organizations_url": "https://api.github.com/users/bernatsampera/orgs",
+        "received_events_url": "https://api.github.com/users/bernatsampera/received_events",
+        "repos_url": "https://api.github.com/users/bernatsampera/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/bernatsampera/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/bernatsampera/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/bernatsampera",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/bernatsampera/show-context/commit/0e3890e026ef907cc7a18cb92e94e223a8b5fc17",
+      "node_id": "C_kwDOVyRyXtoAKDBlMzg5MGUwMjZlZjkwN2NjN2ExOGNiOTJlOTRlMjIzYThiNWZjMTc",
+      "parents": [
+        {
+          "html_url": "https://github.com/bernatsampera/show-context/commit/dbf73287908010fe64b316eff363c3ff82df0e4c",
+          "sha": "dbf73287908010fe64b316eff363c3ff82df0e4c",
+          "url": "https://api.github.com/repos/bernatsampera/show-context/commits/dbf73287908010fe64b316eff363c3ff82df0e4c"
+        }
+      ],
+      "sha": "0e3890e026ef907cc7a18cb92e94e223a8b5fc17",
+      "url": "https://api.github.com/repos/bernatsampera/show-context/commits/0e3890e026ef907cc7a18cb92e94e223a8b5fc17"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/28709882?v=4",
+        "events_url": "https://api.github.com/users/bernatsampera/events{/privacy}",
+        "followers_url": "https://api.github.com/users/bernatsampera/followers",
+        "following_url": "https://api.github.com/users/bernatsampera/following{/other_user}",
+        "gists_url": "https://api.github.com/users/bernatsampera/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/bernatsampera",
+        "id": 28709882,
+        "login": "bernatsampera",
+        "node_id": "MDQ6VXNlcjI4NzA5ODgy",
+        "organizations_url": "https://api.github.com/users/bernatsampera/orgs",
+        "received_events_url": "https://api.github.com/users/bernatsampera/received_events",
+        "repos_url": "https://api.github.com/users/bernatsampera/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/bernatsampera/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/bernatsampera/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/bernatsampera",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/bernatsampera/show-context/commits/dbf73287908010fe64b316eff363c3ff82df0e4c/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-22T11:56:14Z",
+          "email": "28709882+bernatsampera@users.noreply.github.com",
+          "name": "bernatsampera"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-22T11:56:14Z",
+          "email": "28709882+bernatsampera@users.noreply.github.com",
+          "name": "bernatsampera"
+        },
+        "message": "Replace README demo GIF with the new video\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "8711e1f29fb98ce889cc8bf355653ff765a7220d",
+          "url": "https://api.github.com/repos/bernatsampera/show-context/git/trees/8711e1f29fb98ce889cc8bf355653ff765a7220d"
+        },
+        "url": "https://api.github.com/repos/bernatsampera/show-context/git/commits/dbf73287908010fe64b316eff363c3ff82df0e4c",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/28709882?v=4",
+        "events_url": "https://api.github.com/users/bernatsampera/events{/privacy}",
+        "followers_url": "https://api.github.com/users/bernatsampera/followers",
+        "following_url": "https://api.github.com/users/bernatsampera/following{/other_user}",
+        "gists_url": "https://api.github.com/users/bernatsampera/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/bernatsampera",
+        "id": 28709882,
+        "login": "bernatsampera",
+        "node_id": "MDQ6VXNlcjI4NzA5ODgy",
+        "organizations_url": "https://api.github.com/users/bernatsampera/orgs",
+        "received_events_url": "https://api.github.com/users/bernatsampera/received_events",
+        "repos_url": "https://api.github.com/users/bernatsampera/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/bernatsampera/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/bernatsampera/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/bernatsampera",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/bernatsampera/show-context/commit/dbf73287908010fe64b316eff363c3ff82df0e4c",
+      "node_id": "C_kwDOVyRyXtoAKGRiZjczMjg3OTA4MDEwZmU2NGIzMTZlZmYzNjNjM2ZmODJkZjBlNGM",
+      "parents": [
+        {
+          "html_url": "https://github.com/bernatsampera/show-context/commit/f3f8b8da5ec2e6136892e2449f37eabcbedf8793",
+          "sha": "f3f8b8da5ec2e6136892e2449f37eabcbedf8793",
+          "url": "https://api.github.com/repos/bernatsampera/show-context/commits/f3f8b8da5ec2e6136892e2449f37eabcbedf8793"
+        }
+      ],
+      "sha": "dbf73287908010fe64b316eff363c3ff82df0e4c",
+      "url": "https://api.github.com/repos/bernatsampera/show-context/commits/dbf73287908010fe64b316eff363c3ff82df0e4c"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/28709882?v=4",
+        "events_url": "https://api.github.com/users/bernatsampera/events{/privacy}",
+        "followers_url": "https://api.github.com/users/bernatsampera/followers",
+        "following_url": "https://api.github.com/users/bernatsampera/following{/other_user}",
+        "gists_url": "https://api.github.com/users/bernatsampera/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/bernatsampera",
+        "id": 28709882,
+        "login": "bernatsampera",
+        "node_id": "MDQ6VXNlcjI4NzA5ODgy",
+        "organizations_url": "https://api.github.com/users/bernatsampera/orgs",
+        "received_events_url": "https://api.github.com/users/bernatsampera/received_events",
+        "repos_url": "https://api.github.com/users/bernatsampera/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/bernatsampera/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/bernatsampera/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/bernatsampera",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/bernatsampera/show-context/commits/f3f8b8da5ec2e6136892e2449f37eabcbedf8793/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-22T11:01:15Z",
+          "email": "28709882+bernatsampera@users.noreply.github.com",
+          "name": "bernatsampera"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-22T11:01:15Z",
+          "email": "28709882+bernatsampera@users.noreply.github.com",
+          "name": "bernatsampera"
+        },
+        "message": "Show \"Where did this come from?\" as the main README image\n\n- E2E test makes a clean ask screenshot from the fictional demo session\n- Old fixture test no longer writes docs/screenshot-ask.png\n- README and social preview lead with source tracing\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "f276c9f87aa8f86851f40baf0b29b23515e5248f",
+          "url": "https://api.github.com/repos/bernatsampera/show-context/git/trees/f276c9f87aa8f86851f40baf0b29b23515e5248f"
+        },
+        "url": "https://api.github.com/repos/bernatsampera/show-context/git/commits/f3f8b8da5ec2e6136892e2449f37eabcbedf8793",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/28709882?v=4",
+        "events_url": "https://api.github.com/users/bernatsampera/events{/privacy}",
+        "followers_url": "https://api.github.com/users/bernatsampera/followers",
+        "following_url": "https://api.github.com/users/bernatsampera/following{/other_user}",
+        "gists_url": "https://api.github.com/users/bernatsampera/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/bernatsampera",
+        "id": 28709882,
+        "login": "bernatsampera",
+        "node_id": "MDQ6VXNlcjI4NzA5ODgy",
+        "organizations_url": "https://api.github.com/users/bernatsampera/orgs",
+        "received_events_url": "https://api.github.com/users/bernatsampera/received_events",
+        "repos_url": "https://api.github.com/users/bernatsampera/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/bernatsampera/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/bernatsampera/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/bernatsampera",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/bernatsampera/show-context/commit/f3f8b8da5ec2e6136892e2449f37eabcbedf8793",
+      "node_id": "C_kwDOVyRyXtoAKGYzZjhiOGRhNWVjMmU2MTM2ODkyZTI0NDlmMzdlYWJjYmVkZjg3OTM",
+      "parents": [
+        {
+          "html_url": "https://github.com/bernatsampera/show-context/commit/80134fee4ab59a099dea3204dec4c962447e4144",
+          "sha": "80134fee4ab59a099dea3204dec4c962447e4144",
+          "url": "https://api.github.com/repos/bernatsampera/show-context/commits/80134fee4ab59a099dea3204dec4c962447e4144"
+        }
+      ],
+      "sha": "f3f8b8da5ec2e6136892e2449f37eabcbedf8793",
+      "url": "https://api.github.com/repos/bernatsampera/show-context/commits/f3f8b8da5ec2e6136892e2449f37eabcbedf8793"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/28709882?v=4",
+        "events_url": "https://api.github.com/users/bernatsampera/events{/privacy}",
+        "followers_url": "https://api.github.com/users/bernatsampera/followers",
+        "following_url": "https://api.github.com/users/bernatsampera/following{/other_user}",
+        "gists_url": "https://api.github.com/users/bernatsampera/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/bernatsampera",
+        "id": 28709882,
+        "login": "bernatsampera",
+        "node_id": "MDQ6VXNlcjI4NzA5ODgy",
+        "organizations_url": "https://api.github.com/users/bernatsampera/orgs",
+        "received_events_url": "https://api.github.com/users/bernatsampera/received_events",
+        "repos_url": "https://api.github.com/users/bernatsampera/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/bernatsampera/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/bernatsampera/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/bernatsampera",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/bernatsampera/show-context/commits/80134fee4ab59a099dea3204dec4c962447e4144/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-21T15:30:11Z",
+          "email": "28709882+bernatsampera@users.noreply.github.com",
+          "name": "bernatsampera"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-21T15:30:11Z",
+          "email": "28709882+bernatsampera@users.noreply.github.com",
+          "name": "bernatsampera"
+        },
+        "message": "0.2.1: Node 22 support, --help and --version\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "ee94dededccf445242b25f49450d8befdfc35b27",
+          "url": "https://api.github.com/repos/bernatsampera/show-context/git/trees/ee94dededccf445242b25f49450d8befdfc35b27"
+        },
+        "url": "https://api.github.com/repos/bernatsampera/show-context/git/commits/80134fee4ab59a099dea3204dec4c962447e4144",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/28709882?v=4",
+        "events_url": "https://api.github.com/users/bernatsampera/events{/privacy}",
+        "followers_url": "https://api.github.com/users/bernatsampera/followers",
+        "following_url": "https://api.github.com/users/bernatsampera/following{/other_user}",
+        "gists_url": "https://api.github.com/users/bernatsampera/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/bernatsampera",
+        "id": 28709882,
+        "login": "bernatsampera",
+        "node_id": "MDQ6VXNlcjI4NzA5ODgy",
+        "organizations_url": "https://api.github.com/users/bernatsampera/orgs",
+        "received_events_url": "https://api.github.com/users/bernatsampera/received_events",
+        "repos_url": "https://api.github.com/users/bernatsampera/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/bernatsampera/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/bernatsampera/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/bernatsampera",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/bernatsampera/show-context/commit/80134fee4ab59a099dea3204dec4c962447e4144",
+      "node_id": "C_kwDOVyRyXtoAKDgwMTM0ZmVlNGFiNTlhMDk5ZGVhMzIwNGRlYzRjOTYyNDQ3ZTQxNDQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/bernatsampera/show-context/commit/a28f8f85031dadaa00f34ba01e89a49b5f2e18b9",
+          "sha": "a28f8f85031dadaa00f34ba01e89a49b5f2e18b9",
+          "url": "https://api.github.com/repos/bernatsampera/show-context/commits/a28f8f85031dadaa00f34ba01e89a49b5f2e18b9"
+        }
+      ],
+      "sha": "80134fee4ab59a099dea3204dec4c962447e4144",
+      "url": "https://api.github.com/repos/bernatsampera/show-context/commits/80134fee4ab59a099dea3204dec4c962447e4144"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/28709882?v=4",
+        "events_url": "https://api.github.com/users/bernatsampera/events{/privacy}",
+        "followers_url": "https://api.github.com/users/bernatsampera/followers",
+        "following_url": "https://api.github.com/users/bernatsampera/following{/other_user}",
+        "gists_url": "https://api.github.com/users/bernatsampera/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/bernatsampera",
+        "id": 28709882,
+        "login": "bernatsampera",
+        "node_id": "MDQ6VXNlcjI4NzA5ODgy",
+        "organizations_url": "https://api.github.com/users/bernatsampera/orgs",
+        "received_events_url": "https://api.github.com/users/bernatsampera/received_events",
+        "repos_url": "https://api.github.com/users/bernatsampera/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/bernatsampera/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/bernatsampera/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/bernatsampera",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/bernatsampera/show-context/commits/a28f8f85031dadaa00f34ba01e89a49b5f2e18b9/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-21T14:59:01Z",
+          "email": "28709882+bernatsampera@users.noreply.github.com",
+          "name": "bernatsampera"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-21T14:59:01Z",
+          "email": "28709882+bernatsampera@users.noreply.github.com",
+          "name": "bernatsampera"
+        },
+        "message": "Launch polish: README, demo GIF, --help, Node 22\n\n- README leads with the problem, a demo GIF, and a real token finding\n- --help, --version, and a clear error for unknown flags\n- Support Node.js 22 (all E2E tests pass on 22 and 24)\n- Tests write screenshots to e2e/.local unless UPDATE_SCREENSHOTS=1\n- Social preview image in docs/\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "9feb7b70bc213b2f75b661f43b914a1e1c729688",
+          "url": "https://api.github.com/repos/bernatsampera/show-context/git/trees/9feb7b70bc213b2f75b661f43b914a1e1c729688"
+        },
+        "url": "https://api.github.com/repos/bernatsampera/show-context/git/commits/a28f8f85031dadaa00f34ba01e89a49b5f2e18b9",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/28709882?v=4",
+        "events_url": "https://api.github.com/users/bernatsampera/events{/privacy}",
+        "followers_url": "https://api.github.com/users/bernatsampera/followers",
+        "following_url": "https://api.github.com/users/bernatsampera/following{/other_user}",
+        "gists_url": "https://api.github.com/users/bernatsampera/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/bernatsampera",
+        "id": 28709882,
+        "login": "bernatsampera",
+        "node_id": "MDQ6VXNlcjI4NzA5ODgy",
+        "organizations_url": "https://api.github.com/users/bernatsampera/orgs",
+        "received_events_url": "https://api.github.com/users/bernatsampera/received_events",
+        "repos_url": "https://api.github.com/users/bernatsampera/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/bernatsampera/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/bernatsampera/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/bernatsampera",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/bernatsampera/show-context/commit/a28f8f85031dadaa00f34ba01e89a49b5f2e18b9",
+      "node_id": "C_kwDOVyRyXtoAKGEyOGY4Zjg1MDMxZGFkYWEwMGYzNGJhMDFlODlhNDliNWYyZTE4Yjk",
+      "parents": [
+        {
+          "html_url": "https://github.com/bernatsampera/show-context/commit/1abeb39a2dedd313e6c941d40cb7d3382e4488dc",
+          "sha": "1abeb39a2dedd313e6c941d40cb7d3382e4488dc",
+          "url": "https://api.github.com/repos/bernatsampera/show-context/commits/1abeb39a2dedd313e6c941d40cb7d3382e4488dc"
+        }
+      ],
+      "sha": "a28f8f85031dadaa00f34ba01e89a49b5f2e18b9",
+      "url": "https://api.github.com/repos/bernatsampera/show-context/commits/a28f8f85031dadaa00f34ba01e89a49b5f2e18b9"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/28709882?v=4",
+        "events_url": "https://api.github.com/users/bernatsampera/events{/privacy}",
+        "followers_url": "https://api.github.com/users/bernatsampera/followers",
+        "following_url": "https://api.github.com/users/bernatsampera/following{/other_user}",
+        "gists_url": "https://api.github.com/users/bernatsampera/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/bernatsampera",
+        "id": 28709882,
+        "login": "bernatsampera",
+        "node_id": "MDQ6VXNlcjI4NzA5ODgy",
+        "organizations_url": "https://api.github.com/users/bernatsampera/orgs",
+        "received_events_url": "https://api.github.com/users/bernatsampera/received_events",
+        "repos_url": "https://api.github.com/users/bernatsampera/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/bernatsampera/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/bernatsampera/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/bernatsampera",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/bernatsampera/show-context/commits/1abeb39a2dedd313e6c941d40cb7d3382e4488dc/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-18T12:12:31Z",
+          "email": "28709882+bernatsampera@users.noreply.github.com",
+          "name": "bernatsampera"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-18T12:12:31Z",
+          "email": "28709882+bernatsampera@users.noreply.github.com",
+          "name": "bernatsampera"
+        },
+        "message": "0.2.0: Conversation mode and \"Where did this come from?\"\n\n- Conversation mode next to Show context, with a header switch.\n- Select text in a Claude message, or a tool call, and ask why. A fork of the\n  session answers (claude --resume --fork-session, no tools, not saved).\n- Split view: numbered citations with excerpts, wires, and previous/next.\n- Grouped reads and multi-file shell reads keep one tab per file, with real\n  line numbers. Markdown files render, with a Source switch.\n- A detached local server on 127.0.0.1 with a token; --static keeps the old page.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "7fcf377faa2f4fe26cdbd79eb7dc0b3c5fd4c523",
+          "url": "https://api.github.com/repos/bernatsampera/show-context/git/trees/7fcf377faa2f4fe26cdbd79eb7dc0b3c5fd4c523"
+        },
+        "url": "https://api.github.com/repos/bernatsampera/show-context/git/commits/1abeb39a2dedd313e6c941d40cb7d3382e4488dc",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/28709882?v=4",
+        "events_url": "https://api.github.com/users/bernatsampera/events{/privacy}",
+        "followers_url": "https://api.github.com/users/bernatsampera/followers",
+        "following_url": "https://api.github.com/users/bernatsampera/following{/other_user}",
+        "gists_url": "https://api.github.com/users/bernatsampera/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/bernatsampera",
+        "id": 28709882,
+        "login": "bernatsampera",
+        "node_id": "MDQ6VXNlcjI4NzA5ODgy",
+        "organizations_url": "https://api.github.com/users/bernatsampera/orgs",
+        "received_events_url": "https://api.github.com/users/bernatsampera/received_events",
+        "repos_url": "https://api.github.com/users/bernatsampera/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/bernatsampera/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/bernatsampera/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/bernatsampera",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/bernatsampera/show-context/commit/1abeb39a2dedd313e6c941d40cb7d3382e4488dc",
+      "node_id": "C_kwDOVyRyXtoAKDFhYmViMzlhMmRlZGQzMTNlNmM5NDFkNDBjYjdkMzM4MmU0NDg4ZGM",
+      "parents": [
+        {
+          "html_url": "https://github.com/bernatsampera/show-context/commit/bdecf63184388f3990008bcebe7e266e6c0247a8",
+          "sha": "bdecf63184388f3990008bcebe7e266e6c0247a8",
+          "url": "https://api.github.com/repos/bernatsampera/show-context/commits/bdecf63184388f3990008bcebe7e266e6c0247a8"
+        }
+      ],
+      "sha": "1abeb39a2dedd313e6c941d40cb7d3382e4488dc",
+      "url": "https://api.github.com/repos/bernatsampera/show-context/commits/1abeb39a2dedd313e6c941d40cb7d3382e4488dc"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/28709882?v=4",
+        "events_url": "https://api.github.com/users/bernatsampera/events{/privacy}",
+        "followers_url": "https://api.github.com/users/bernatsampera/followers",
+        "following_url": "https://api.github.com/users/bernatsampera/following{/other_user}",
+        "gists_url": "https://api.github.com/users/bernatsampera/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/bernatsampera",
+        "id": 28709882,
+        "login": "bernatsampera",
+        "node_id": "MDQ6VXNlcjI4NzA5ODgy",
+        "organizations_url": "https://api.github.com/users/bernatsampera/orgs",
+        "received_events_url": "https://api.github.com/users/bernatsampera/received_events",
+        "repos_url": "https://api.github.com/users/bernatsampera/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/bernatsampera/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/bernatsampera/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/bernatsampera",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/bernatsampera/show-context/commits/bdecf63184388f3990008bcebe7e266e6c0247a8/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-17T21:45:47Z",
+          "email": "28709882+bernatsampera@users.noreply.github.com",
+          "name": "bernatsampera"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-17T21:45:47Z",
+          "email": "28709882+bernatsampera@users.noreply.github.com",
+          "name": "bernatsampera"
+        },
+        "message": "Initial release of show-context\n\nA zero-dependency CLI that shows what one Claude Code session read,\nas one local HTML page.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "551ebda034fb5a1751949b837f978c878681d72e",
+          "url": "https://api.github.com/repos/bernatsampera/show-context/git/trees/551ebda034fb5a1751949b837f978c878681d72e"
+        },
+        "url": "https://api.github.com/repos/bernatsampera/show-context/git/commits/bdecf63184388f3990008bcebe7e266e6c0247a8",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/28709882?v=4",
+        "events_url": "https://api.github.com/users/bernatsampera/events{/privacy}",
+        "followers_url": "https://api.github.com/users/bernatsampera/followers",
+        "following_url": "https://api.github.com/users/bernatsampera/following{/other_user}",
+        "gists_url": "https://api.github.com/users/bernatsampera/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/bernatsampera",
+        "id": 28709882,
+        "login": "bernatsampera",
+        "node_id": "MDQ6VXNlcjI4NzA5ODgy",
+        "organizations_url": "https://api.github.com/users/bernatsampera/orgs",
+        "received_events_url": "https://api.github.com/users/bernatsampera/received_events",
+        "repos_url": "https://api.github.com/users/bernatsampera/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/bernatsampera/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/bernatsampera/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/bernatsampera",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/bernatsampera/show-context/commit/bdecf63184388f3990008bcebe7e266e6c0247a8",
+      "node_id": "C_kwDOVyRyXtoAKGJkZWNmNjMxODQzODhmMzk5MDAwOGJjZWJlN2UyNjZlNmMwMjQ3YTg",
+      "parents": [],
+      "sha": "bdecf63184388f3990008bcebe7e266e6c0247a8",
+      "url": "https://api.github.com/repos/bernatsampera/show-context/commits/bdecf63184388f3990008bcebe7e266e6c0247a8"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

@@ -1,0 +1,498 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/32021952?v=4",
+        "events_url": "https://api.github.com/users/hendrikdemir/events{/privacy}",
+        "followers_url": "https://api.github.com/users/hendrikdemir/followers",
+        "following_url": "https://api.github.com/users/hendrikdemir/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hendrikdemir/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/hendrikdemir",
+        "id": 32021952,
+        "login": "hendrikdemir",
+        "node_id": "MDQ6VXNlcjMyMDIxOTUy",
+        "organizations_url": "https://api.github.com/users/hendrikdemir/orgs",
+        "received_events_url": "https://api.github.com/users/hendrikdemir/received_events",
+        "repos_url": "https://api.github.com/users/hendrikdemir/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/hendrikdemir/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hendrikdemir/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/hendrikdemir",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/hendrikdemir/budget/commits/a7325139679baabf0a1086c5011cacf209444f5f/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T21:03:33Z",
+          "email": "32021952+hendrikdemir@users.noreply.github.com",
+          "name": "Hendrik"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T21:03:33Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Offer both shortfall amounts when taking money from savings (#4)\n\nThe transfer dialog now shows what next month needs from savings, with a button\nfor the amount if the rest of this month's budget stays unspent and one for the\namount if it's spent, like the save direction's leftover hint.\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "f8fc2e84061e7c816f12505332ffdd30abb19a55",
+          "url": "https://api.github.com/repos/hendrikdemir/budget/git/trees/f8fc2e84061e7c816f12505332ffdd30abb19a55"
+        },
+        "url": "https://api.github.com/repos/hendrikdemir/budget/git/commits/a7325139679baabf0a1086c5011cacf209444f5f",
+        "verification": {
+          "payload": "tree f8fc2e84061e7c816f12505332ffdd30abb19a55\nparent 6b7d0706c7c3010704d10d370e78a4d1f4cdc4a3\nauthor Hendrik <32021952+hendrikdemir@users.noreply.github.com> 1796072613 -0800\ncommitter GitHub <noreply@github.com> 1796072613 -0800\n\nOffer both shortfall amounts when taking money from savings (#4)\n\nThe transfer dialog now shows what next month needs from savings, with a button\nfor the amount if the rest of this month's budget stays unspent and one for the\namount if it's spent, like the save direction's leftover hint.\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDeSlCRC1aQ7uu5UhlAAA0pcQAIxWKsm348deCrljOxoU17xH\nK8lCVBkCyB5uhg5kxCrmeI/eJ6sX3wwYzwNVO19USpfIb3LSGLrziES47K3aYN3A\nVyrntsgkPfLC00POGmn8MLNfjG6UhvxWW4+rm+cblWbS13DtV5TG4pvRpXgoAmBM\na6rBH5NVSTR2tEALODajRFtrzTPDpM1aezGu1WlWOukST733AnkFoeYKkOQgEFEg\nxr05GzgwhByyMUzbXgsHIRLHglz80lqjT/BkuuaNjV2jg11G8moPzQlz2setNBMP\nkLCYeQubUhoqCHZr+Az+8Tzel3sRIGGgXds9aa/v6jtZQq495uVHg1HUehZHVvc+\nTnqGcKI0o71aJQOXXJeBmL/DQQBzrBxGJDY00OHEDqRxhIT/JKkms9puAk/0AC/Z\nzl8Xxly8ohDWIfIziR5IHlta9IX7yvLIs1Th5FoZcQqFF0AhvUuJAxSlZ0CIWY78\n0AX+lsYmgn/SlpRvXlh6K13n1Yh7NWVMk8W0boXJ9IEdAAXZGZgMavhyGpGmT3Mm\n2yebW2XNg/CHwfkE6RP0lRKEJPjaBaTTfB0aLuT8qeS2MegNoGRMBGsWjO9YXXn/\nYeHH+2U/2xlYc/Nhg/c1U5lLogJrtR6PVf+bWjtp//8hGYMvhYjm0Ai2zgnPciUO\nqQ24WAyQV2AUq+Z+5fIP\n=fgMA\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-30T21:03:33Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/hendrikdemir/budget/commit/a7325139679baabf0a1086c5011cacf209444f5f",
+      "node_id": "C_kwDOVda3TNoAKGE3MzI1MTM5Njc5YmFhYmYwYTEwODZjNTAxMWNhY2YyMDk0NDRmNWY",
+      "parents": [
+        {
+          "html_url": "https://github.com/hendrikdemir/budget/commit/6b7d0706c7c3010704d10d370e78a4d1f4cdc4a3",
+          "sha": "6b7d0706c7c3010704d10d370e78a4d1f4cdc4a3",
+          "url": "https://api.github.com/repos/hendrikdemir/budget/commits/6b7d0706c7c3010704d10d370e78a4d1f4cdc4a3"
+        }
+      ],
+      "sha": "a7325139679baabf0a1086c5011cacf209444f5f",
+      "url": "https://api.github.com/repos/hendrikdemir/budget/commits/a7325139679baabf0a1086c5011cacf209444f5f"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/32021952?v=4",
+        "events_url": "https://api.github.com/users/hendrikdemir/events{/privacy}",
+        "followers_url": "https://api.github.com/users/hendrikdemir/followers",
+        "following_url": "https://api.github.com/users/hendrikdemir/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hendrikdemir/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/hendrikdemir",
+        "id": 32021952,
+        "login": "hendrikdemir",
+        "node_id": "MDQ6VXNlcjMyMDIxOTUy",
+        "organizations_url": "https://api.github.com/users/hendrikdemir/orgs",
+        "received_events_url": "https://api.github.com/users/hendrikdemir/received_events",
+        "repos_url": "https://api.github.com/users/hendrikdemir/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/hendrikdemir/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hendrikdemir/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/hendrikdemir",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/hendrikdemir/budget/commits/6b7d0706c7c3010704d10d370e78a4d1f4cdc4a3/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T20:00:10Z",
+          "email": "32021952+hendrikdemir@users.noreply.github.com",
+          "name": "Hendrik"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T20:00:10Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Website: link preview, search engine tags and lighter screenshots (#3)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "ca08712d8bafb68273684d20227b3ec6d2b3d872",
+          "url": "https://api.github.com/repos/hendrikdemir/budget/git/trees/ca08712d8bafb68273684d20227b3ec6d2b3d872"
+        },
+        "url": "https://api.github.com/repos/hendrikdemir/budget/git/commits/6b7d0706c7c3010704d10d370e78a4d1f4cdc4a3",
+        "verification": {
+          "payload": "tree ca08712d8bafb68273684d20227b3ec6d2b3d872\nparent 0b6feaf1d2a0aefe17c4e410d4efaee84c0a51d0\nauthor Hendrik <32021952+hendrikdemir@users.noreply.github.com> 1795896010 -0800\ncommitter GitHub <noreply@github.com> 1795896010 -0800\n\nWebsite: link preview, search engine tags and lighter screenshots (#3)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCzLKCRC1aQ7uu5UhlAAA6ZsQABnUryVfCIWE/tblYiKE8+ao\njfVdI8yftsMbu+PbfJyf6RdeKPMllNmZwwdKpnQODGldeMXM8AyjYweP/ZRsgyS+\ntLk2Je6jLtgmD2N1a/tKPgECtuk2QLQcHq/7IhxxS5XhRbiwrMRsNn/rPoqrzK8X\nnkAES776MUq65NEu5lO/KYl1FVbWeZCW5DnmqLM2RMs5nkTUcKvZ9DCtbR0qHAlj\nr2A4SFqi6BGs/Rx/jNw8D4K9sjTyr3dpmtIAfKrgvPTC6hrJLt/Rav+eYMACb7TH\npCVda3QaD3nPIFsQNk8+kkUcB72KznfeEmvidk7UrYSNEStJKyAocbarD7VqyXno\nEn8qlbCqenYjITmg8Gv9szI542uF3pyA2RyyjvLbLMx1fe64oanNPg2CtF2N+6kS\nPfaocSgeay32ln+YmkH/2sPYnW/IXt30K1Dmc2UtHDdOUvHggjABec5HMHd9KfFp\n1BM637docikC8VlzuZ00TORH0cBSirOq3RdTDwncEkkpupY/ybQ+b1wlf7MoCP4H\nxQLMIRdLw7dVf8R/sB7ff0ybUJOo2KM30KuZqv5uYZtT+C6jRWBvaycnPM+OuNzb\nrHACVLJqDvXf2J+RQlbJ+00+BDc8CcvggY/etSnVjcCaOqhn/bmWruhVPy5SoBqw\nClupNVI6SWncbDg8fhX0\n=v45z\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-28T20:00:10Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/hendrikdemir/budget/commit/6b7d0706c7c3010704d10d370e78a4d1f4cdc4a3",
+      "node_id": "C_kwDOVda3TNoAKDZiN2QwNzA2YzdjMzAxMDcwNGQxMGQzNzBlNzhhNGQxZjRjZGM0YTM",
+      "parents": [
+        {
+          "html_url": "https://github.com/hendrikdemir/budget/commit/0b6feaf1d2a0aefe17c4e410d4efaee84c0a51d0",
+          "sha": "0b6feaf1d2a0aefe17c4e410d4efaee84c0a51d0",
+          "url": "https://api.github.com/repos/hendrikdemir/budget/commits/0b6feaf1d2a0aefe17c4e410d4efaee84c0a51d0"
+        }
+      ],
+      "sha": "6b7d0706c7c3010704d10d370e78a4d1f4cdc4a3",
+      "url": "https://api.github.com/repos/hendrikdemir/budget/commits/6b7d0706c7c3010704d10d370e78a4d1f4cdc4a3"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/32021952?v=4",
+        "events_url": "https://api.github.com/users/hendrikdemir/events{/privacy}",
+        "followers_url": "https://api.github.com/users/hendrikdemir/followers",
+        "following_url": "https://api.github.com/users/hendrikdemir/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hendrikdemir/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/hendrikdemir",
+        "id": 32021952,
+        "login": "hendrikdemir",
+        "node_id": "MDQ6VXNlcjMyMDIxOTUy",
+        "organizations_url": "https://api.github.com/users/hendrikdemir/orgs",
+        "received_events_url": "https://api.github.com/users/hendrikdemir/received_events",
+        "repos_url": "https://api.github.com/users/hendrikdemir/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/hendrikdemir/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hendrikdemir/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/hendrikdemir",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/hendrikdemir/budget/commits/0b6feaf1d2a0aefe17c4e410d4efaee84c0a51d0/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T16:24:01Z",
+          "email": "32021952+hendrikdemir@users.noreply.github.com",
+          "name": "Hendrik Demir"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T16:24:01Z",
+          "email": "32021952+hendrikdemir@users.noreply.github.com",
+          "name": "Hendrik Demir"
+        },
+        "message": "Release 0.12.0",
+        "tree": {
+          "sha": "b3d91c4a8a5c33ab49a699f1959aae829dc40d9a",
+          "url": "https://api.github.com/repos/hendrikdemir/budget/git/trees/b3d91c4a8a5c33ab49a699f1959aae829dc40d9a"
+        },
+        "url": "https://api.github.com/repos/hendrikdemir/budget/git/commits/0b6feaf1d2a0aefe17c4e410d4efaee84c0a51d0",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/32021952?v=4",
+        "events_url": "https://api.github.com/users/hendrikdemir/events{/privacy}",
+        "followers_url": "https://api.github.com/users/hendrikdemir/followers",
+        "following_url": "https://api.github.com/users/hendrikdemir/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hendrikdemir/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/hendrikdemir",
+        "id": 32021952,
+        "login": "hendrikdemir",
+        "node_id": "MDQ6VXNlcjMyMDIxOTUy",
+        "organizations_url": "https://api.github.com/users/hendrikdemir/orgs",
+        "received_events_url": "https://api.github.com/users/hendrikdemir/received_events",
+        "repos_url": "https://api.github.com/users/hendrikdemir/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/hendrikdemir/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hendrikdemir/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/hendrikdemir",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/hendrikdemir/budget/commit/0b6feaf1d2a0aefe17c4e410d4efaee84c0a51d0",
+      "node_id": "C_kwDOVda3TNoAKDBiNmZlYWYxZDJhMGFlZmUxN2M0ZTQxMGQ0ZWZhZWU4NGMwYTUxZDA",
+      "parents": [
+        {
+          "html_url": "https://github.com/hendrikdemir/budget/commit/42aa56f6a13f586418bb881eeab43e6cd1be047a",
+          "sha": "42aa56f6a13f586418bb881eeab43e6cd1be047a",
+          "url": "https://api.github.com/repos/hendrikdemir/budget/commits/42aa56f6a13f586418bb881eeab43e6cd1be047a"
+        }
+      ],
+      "sha": "0b6feaf1d2a0aefe17c4e410d4efaee84c0a51d0",
+      "url": "https://api.github.com/repos/hendrikdemir/budget/commits/0b6feaf1d2a0aefe17c4e410d4efaee84c0a51d0"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/32021952?v=4",
+        "events_url": "https://api.github.com/users/hendrikdemir/events{/privacy}",
+        "followers_url": "https://api.github.com/users/hendrikdemir/followers",
+        "following_url": "https://api.github.com/users/hendrikdemir/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hendrikdemir/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/hendrikdemir",
+        "id": 32021952,
+        "login": "hendrikdemir",
+        "node_id": "MDQ6VXNlcjMyMDIxOTUy",
+        "organizations_url": "https://api.github.com/users/hendrikdemir/orgs",
+        "received_events_url": "https://api.github.com/users/hendrikdemir/received_events",
+        "repos_url": "https://api.github.com/users/hendrikdemir/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/hendrikdemir/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hendrikdemir/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/hendrikdemir",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/hendrikdemir/budget/commits/42aa56f6a13f586418bb881eeab43e6cd1be047a/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T16:18:06Z",
+          "email": "32021952+hendrikdemir@users.noreply.github.com",
+          "name": "Hendrik Demir"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T16:18:06Z",
+          "email": "32021952+hendrikdemir@users.noreply.github.com",
+          "name": "Hendrik Demir"
+        },
+        "message": "Let release.py use release notes written beforehand (--notes)\n\nWithout it, release.py overwrites its notes file with a draft from the commits and\nwaits for it to be edited and saved, so notes written beforehand had to be pasted in,\nand forgetting to save released the draft.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "0f25e49e4157ee21c7d28868f30b8e611c6d5a03",
+          "url": "https://api.github.com/repos/hendrikdemir/budget/git/trees/0f25e49e4157ee21c7d28868f30b8e611c6d5a03"
+        },
+        "url": "https://api.github.com/repos/hendrikdemir/budget/git/commits/42aa56f6a13f586418bb881eeab43e6cd1be047a",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/32021952?v=4",
+        "events_url": "https://api.github.com/users/hendrikdemir/events{/privacy}",
+        "followers_url": "https://api.github.com/users/hendrikdemir/followers",
+        "following_url": "https://api.github.com/users/hendrikdemir/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hendrikdemir/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/hendrikdemir",
+        "id": 32021952,
+        "login": "hendrikdemir",
+        "node_id": "MDQ6VXNlcjMyMDIxOTUy",
+        "organizations_url": "https://api.github.com/users/hendrikdemir/orgs",
+        "received_events_url": "https://api.github.com/users/hendrikdemir/received_events",
+        "repos_url": "https://api.github.com/users/hendrikdemir/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/hendrikdemir/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hendrikdemir/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/hendrikdemir",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/hendrikdemir/budget/commit/42aa56f6a13f586418bb881eeab43e6cd1be047a",
+      "node_id": "C_kwDOVda3TNoAKDQyYWE1NmY2YTEzZjU4NjQxOGJiODgxZWVhYjQzZTZjZDFiZTA0N2E",
+      "parents": [
+        {
+          "html_url": "https://github.com/hendrikdemir/budget/commit/6dda60389bed0b7795a419073319949ebce2662a",
+          "sha": "6dda60389bed0b7795a419073319949ebce2662a",
+          "url": "https://api.github.com/repos/hendrikdemir/budget/commits/6dda60389bed0b7795a419073319949ebce2662a"
+        }
+      ],
+      "sha": "42aa56f6a13f586418bb881eeab43e6cd1be047a",
+      "url": "https://api.github.com/repos/hendrikdemir/budget/commits/42aa56f6a13f586418bb881eeab43e6cd1be047a"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/32021952?v=4",
+        "events_url": "https://api.github.com/users/hendrikdemir/events{/privacy}",
+        "followers_url": "https://api.github.com/users/hendrikdemir/followers",
+        "following_url": "https://api.github.com/users/hendrikdemir/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hendrikdemir/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/hendrikdemir",
+        "id": 32021952,
+        "login": "hendrikdemir",
+        "node_id": "MDQ6VXNlcjMyMDIxOTUy",
+        "organizations_url": "https://api.github.com/users/hendrikdemir/orgs",
+        "received_events_url": "https://api.github.com/users/hendrikdemir/received_events",
+        "repos_url": "https://api.github.com/users/hendrikdemir/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/hendrikdemir/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hendrikdemir/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/hendrikdemir",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/hendrikdemir/budget/commits/6dda60389bed0b7795a419073319949ebce2662a/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T16:07:25Z",
+          "email": "32021952+hendrikdemir@users.noreply.github.com",
+          "name": "Hendrik"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T16:07:25Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Import a CSV from any bank (#1)\n\n* Import exports from Rabobank, ABN AMRO and bunq\n\nReaders for Rabobank's CSV, ABN AMRO's tab-separated TXT (without a header row; the\nsame columns with a header work too) and bunq's CSV, with tests on made-up data.\nBank amounts may now carry a + sign or be written 1,234.56, and files that aren't\nUTF-8 (older Windows exports) are read as Windows-1252.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01PF1vhfXJqh9C6epb5snSd8\n\n* Import a CSV from any bank instead of three bank-specific readers\n\nReplaces the Rabobank, ABN AMRO and bunq readers (which couldn't be tried on real\nfiles) with one reader for any bank's CSV: it recognises the date, amount, in/out,\nname and description columns by their names and contents. When it can't (or the\nfile has no header row), the page asks once which column is which and remembers it\nfor files with the same columns; \"Wrong columns?\" in the review lets you choose\nagain. The ING and Budget readers are unchanged.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01PF1vhfXJqh9C6epb5snSd8\n\n* README: importing a CSV from any bank\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01PF1vhfXJqh9C6epb5snSd8\n\n* README: plainer words for the bank import\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01PF1vhfXJqh9C6epb5snSd8\n\n---------\n\nCo-authored-by: Claude <noreply@anthropic.com>",
+        "tree": {
+          "sha": "fddba22295fa48987fe3e4cd61c08622ae49d9eb",
+          "url": "https://api.github.com/repos/hendrikdemir/budget/git/trees/fddba22295fa48987fe3e4cd61c08622ae49d9eb"
+        },
+        "url": "https://api.github.com/repos/hendrikdemir/budget/git/commits/6dda60389bed0b7795a419073319949ebce2662a",
+        "verification": {
+          "payload": "tree fddba22295fa48987fe3e4cd61c08622ae49d9eb\nparent 96e16af448286357c60ff29cf5609bde6964650e\nauthor Hendrik <32021952+hendrikdemir@users.noreply.github.com> 1795882045 -0800\ncommitter GitHub <noreply@github.com> 1795882045 -0800\n\nImport a CSV from any bank (#1)\n\n* Import exports from Rabobank, ABN AMRO and bunq\n\nReaders for Rabobank's CSV, ABN AMRO's tab-separated TXT (without a header row; the\nsame columns with a header work too) and bunq's CSV, with tests on made-up data.\nBank amounts may now carry a + sign or be written 1,234.56, and files that aren't\nUTF-8 (older Windows exports) are read as Windows-1252.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01PF1vhfXJqh9C6epb5snSd8\n\n* Import a CSV from any bank instead of three bank-specific readers\n\nReplaces the Rabobank, ABN AMRO and bunq readers (which couldn't be tried on real\nfiles) with one reader for any bank's CSV: it recognises the date, amount, in/out,\nname and description columns by their names and contents. When it can't (or the\nfile has no header row), the page asks once which column is which and remembers it\nfor files with the same columns; \"Wrong columns?\" in the review lets you choose\nagain. The ING and Budget readers are unchanged.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01PF1vhfXJqh9C6epb5snSd8\n\n* README: importing a CSV from any bank\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01PF1vhfXJqh9C6epb5snSd8\n\n* README: plainer words for the bank import\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01PF1vhfXJqh9C6epb5snSd8\n\n---------\n\nCo-authored-by: Claude <noreply@anthropic.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCvw9CRC1aQ7uu5UhlAAA1UgQAIp9CjCO1WQoPYAdJlda6Nzh\n768AvzKIER39aOYiz+jk2+Yy1CAsOLPs1mcd9ABsnBIbE7GZvLCnDbbyU7oa2ijA\n4Bc9V7poeIxTOJB3+l6DmdZ3LiKn9zuXzZTSXvMQnTAVUYDwuu0BKQUo1PYVojQ3\nRjHNDwjq7zA2tOo8/C9ktkWpmm0HNtQ6FsrBXqHDwwE2tsVO0QHJ04bnDBxr0Mz3\n9b2odzKa4aAbIARtZS24XAI0VUdHufxMcIqULfcv/2WCbXMcZDsmdTfC4OzvkNsQ\nbWaqhLITG0BmiMufXGHClYeKf16Ps/zQeAjOfrWLfIF1rqPjn8rBeMKj9q9PeYvX\nNKop9zKAIJcQMGayFa3iHs/1nWZ6NmnSFQXwbGytHESaGXkcnrZ0tbyGnNQ3rHiE\nSxWBOXGo3Ce5z6cAA8yupixJFrJTEG8x8Y4gCZW7HiHTpFOliqy4FRvmE2NjNwzv\ncG39Axk96wUy74dZFGA5nKQ6P8LLqhYgZd/38GQkWA4cfXFzwIAwEgT+mgoZ3i6z\neq48FUudVgn6gPstp4m5Ey3jbn+b3Ug0U8JTMZDkwQJySOjb1HD5kWbpHRnoOErD\nqOP3hcNxm2q0CX7mqFPAGCUStQHej+/mkBda/CwSYXDj7iRqa6UgvNZvz9oiwCZA\naRpYeoRhQR3BsLFb09k+\n=5uc0\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-28T16:07:26Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/hendrikdemir/budget/commit/6dda60389bed0b7795a419073319949ebce2662a",
+      "node_id": "C_kwDOVda3TNoAKDZkZGE2MDM4OWJlZDBiNzc5NWE0MTkwNzMzMTk5NDllYmNlMjY2MmE",
+      "parents": [
+        {
+          "html_url": "https://github.com/hendrikdemir/budget/commit/96e16af448286357c60ff29cf5609bde6964650e",
+          "sha": "96e16af448286357c60ff29cf5609bde6964650e",
+          "url": "https://api.github.com/repos/hendrikdemir/budget/commits/96e16af448286357c60ff29cf5609bde6964650e"
+        }
+      ],
+      "sha": "6dda60389bed0b7795a419073319949ebce2662a",
+      "url": "https://api.github.com/repos/hendrikdemir/budget/commits/6dda60389bed0b7795a419073319949ebce2662a"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/32021952?v=4",
+        "events_url": "https://api.github.com/users/hendrikdemir/events{/privacy}",
+        "followers_url": "https://api.github.com/users/hendrikdemir/followers",
+        "following_url": "https://api.github.com/users/hendrikdemir/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hendrikdemir/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/hendrikdemir",
+        "id": 32021952,
+        "login": "hendrikdemir",
+        "node_id": "MDQ6VXNlcjMyMDIxOTUy",
+        "organizations_url": "https://api.github.com/users/hendrikdemir/orgs",
+        "received_events_url": "https://api.github.com/users/hendrikdemir/received_events",
+        "repos_url": "https://api.github.com/users/hendrikdemir/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/hendrikdemir/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hendrikdemir/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/hendrikdemir",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/hendrikdemir/budget/commits/96e16af448286357c60ff29cf5609bde6964650e/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T15:45:47Z",
+          "email": "32021952+hendrikdemir@users.noreply.github.com",
+          "name": "Hendrik"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T15:45:47Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Update \"Ready for next month?\" after changing expected income (#2)\n\n* Update Ready for next month after changing expected income\n\nSaving, changing or deleting a plan in the Outlook only re-rendered the Outlook, so the\noverview kept the month it had loaded, with the old expected income, until a restart.\nLoad the month again instead, which also re-renders the Outlook (data-changed).\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01PF1vhfD4FTBCKn7k9n2RXJ\n\n* Wait for the overview's new expected income instead of a fixed pause\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01PF1vhfD4FTBCKn7k9n2RXJ\n\n---------\n\nCo-authored-by: Claude <noreply@anthropic.com>",
+        "tree": {
+          "sha": "5ca6a84c88c13f0f13b1711cc1d2bc6e4647159b",
+          "url": "https://api.github.com/repos/hendrikdemir/budget/git/trees/5ca6a84c88c13f0f13b1711cc1d2bc6e4647159b"
+        },
+        "url": "https://api.github.com/repos/hendrikdemir/budget/git/commits/96e16af448286357c60ff29cf5609bde6964650e",
+        "verification": {
+          "payload": "tree 5ca6a84c88c13f0f13b1711cc1d2bc6e4647159b\nparent 50e0e1d90d761250a2d10ae2cc3ec2bd7634a806\nauthor Hendrik <32021952+hendrikdemir@users.noreply.github.com> 1795880747 -0800\ncommitter GitHub <noreply@github.com> 1795880747 -0800\n\nUpdate \"Ready for next month?\" after changing expected income (#2)\n\n* Update Ready for next month after changing expected income\n\nSaving, changing or deleting a plan in the Outlook only re-rendered the Outlook, so the\noverview kept the month it had loaded, with the old expected income, until a restart.\nLoad the month again instead, which also re-renders the Outlook (data-changed).\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01PF1vhfD4FTBCKn7k9n2RXJ\n\n* Wait for the overview's new expected income instead of a fixed pause\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01PF1vhfD4FTBCKn7k9n2RXJ\n\n---------\n\nCo-authored-by: Claude <noreply@anthropic.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCvcrCRC1aQ7uu5UhlAAAloMQAIC8OkVCYruom9D+zR/46Rlf\n68zDMR9VMMpNl+jSkedeeJu77ANEyX6UoN8IRWD57puH5Y8hkfRsjf4SGU0jmz0+\nfDhrIklQDcb7GEQK6UGHefNleRomAlPKZhyyIAsowaTyAgeBrswdDbXzIDJm4Cp1\nfWIgZq1XhFjDrgYETnt8cJAr2kQBgcwhGfdCzDqYAQ5sx8YCYJw74r9+UtY0olHF\na+8ZiOgsC1AhDUVI1KyjbqWdI8MrVGMB/3HMuEfLqvgdqOqwToStuQuXe75XTCj6\nGJjp7HBxM5oHqd8c0EH2Qy1jwko6nz1I+WP1myAgXQGPyNvNmwApN//E6tzCvKkA\nxbqSaFG3fASOjlCZDxorBvmU4fMnVCKRy+Nq23au51ydmb3yvWmhHUcOgqitzmIe\nHG4hbPBZ0Q+RwXm1JUqLLqNJK5Xl5bBYxl97eXdlJ7VIdq5cQkt52dC6kMyW+k9s\nbmJs6OvscVj9V3d2C9GgJIgE9Ct63BeEU8znLEfPRO3w50T/fuXP6kHIVA0QDngR\n47vSkBqHsVNPuD+gwq/azxQ7cbnVv/GcPcPtEBvW9igVPnj0t3lurVs8vO1xSNdx\nXzVI0jYS62IKfypS+QfbeZ2TGXZ9Vu1AckTMljnr7ACcUCT6aTrJilkuYE+uyWKt\n+NOAgSL3dVQf/JloczMK\n=fBpp\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-28T15:45:47Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/hendrikdemir/budget/commit/96e16af448286357c60ff29cf5609bde6964650e",
+      "node_id": "C_kwDOVda3TNoAKDk2ZTE2YWY0NDgyODYzNTdjNjBmZjI5Y2Y1NjA5YmRlNjk2NDY1MGU",
+      "parents": [
+        {
+          "html_url": "https://github.com/hendrikdemir/budget/commit/50e0e1d90d761250a2d10ae2cc3ec2bd7634a806",
+          "sha": "50e0e1d90d761250a2d10ae2cc3ec2bd7634a806",
+          "url": "https://api.github.com/repos/hendrikdemir/budget/commits/50e0e1d90d761250a2d10ae2cc3ec2bd7634a806"
+        }
+      ],
+      "sha": "96e16af448286357c60ff29cf5609bde6964650e",
+      "url": "https://api.github.com/repos/hendrikdemir/budget/commits/96e16af448286357c60ff29cf5609bde6964650e"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

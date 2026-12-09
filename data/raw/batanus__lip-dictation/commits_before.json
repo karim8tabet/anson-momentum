@@ -1,0 +1,1394 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/25244017?v=4",
+        "events_url": "https://api.github.com/users/batanus/events{/privacy}",
+        "followers_url": "https://api.github.com/users/batanus/followers",
+        "following_url": "https://api.github.com/users/batanus/following{/other_user}",
+        "gists_url": "https://api.github.com/users/batanus/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/batanus",
+        "id": 25244017,
+        "login": "batanus",
+        "node_id": "MDQ6VXNlcjI1MjQ0MDE3",
+        "organizations_url": "https://api.github.com/users/batanus/orgs",
+        "received_events_url": "https://api.github.com/users/batanus/received_events",
+        "repos_url": "https://api.github.com/users/batanus/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/batanus/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/batanus/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/batanus",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/batanus/lip-dictation/commits/6dbf34aa59f273e9226e293cde17cb4d92fa40d2/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T13:20:40Z",
+          "email": "dima7711@gmail.com",
+          "name": "Dmitrii Medvedev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T13:20:40Z",
+          "email": "dima7711@gmail.com",
+          "name": "Dmitrii Medvedev"
+        },
+        "message": "README: describe silent accuracy without a figure",
+        "tree": {
+          "sha": "83188a58651fedfcc21984ef946f23ee968f2e08",
+          "url": "https://api.github.com/repos/batanus/lip-dictation/git/trees/83188a58651fedfcc21984ef946f23ee968f2e08"
+        },
+        "url": "https://api.github.com/repos/batanus/lip-dictation/git/commits/6dbf34aa59f273e9226e293cde17cb4d92fa40d2",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/25244017?v=4",
+        "events_url": "https://api.github.com/users/batanus/events{/privacy}",
+        "followers_url": "https://api.github.com/users/batanus/followers",
+        "following_url": "https://api.github.com/users/batanus/following{/other_user}",
+        "gists_url": "https://api.github.com/users/batanus/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/batanus",
+        "id": 25244017,
+        "login": "batanus",
+        "node_id": "MDQ6VXNlcjI1MjQ0MDE3",
+        "organizations_url": "https://api.github.com/users/batanus/orgs",
+        "received_events_url": "https://api.github.com/users/batanus/received_events",
+        "repos_url": "https://api.github.com/users/batanus/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/batanus/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/batanus/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/batanus",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/batanus/lip-dictation/commit/6dbf34aa59f273e9226e293cde17cb4d92fa40d2",
+      "node_id": "C_kwDOV85dQdoAKDZkYmYzNGFhNTlmMjczZTkyMjZlMjkzY2RlMTdjYjRkOTJmYTQwZDI",
+      "parents": [
+        {
+          "html_url": "https://github.com/batanus/lip-dictation/commit/e22194bb2326b91c8078d3e0375d5900b02d4c9c",
+          "sha": "e22194bb2326b91c8078d3e0375d5900b02d4c9c",
+          "url": "https://api.github.com/repos/batanus/lip-dictation/commits/e22194bb2326b91c8078d3e0375d5900b02d4c9c"
+        }
+      ],
+      "sha": "6dbf34aa59f273e9226e293cde17cb4d92fa40d2",
+      "url": "https://api.github.com/repos/batanus/lip-dictation/commits/6dbf34aa59f273e9226e293cde17cb4d92fa40d2"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/25244017?v=4",
+        "events_url": "https://api.github.com/users/batanus/events{/privacy}",
+        "followers_url": "https://api.github.com/users/batanus/followers",
+        "following_url": "https://api.github.com/users/batanus/following{/other_user}",
+        "gists_url": "https://api.github.com/users/batanus/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/batanus",
+        "id": 25244017,
+        "login": "batanus",
+        "node_id": "MDQ6VXNlcjI1MjQ0MDE3",
+        "organizations_url": "https://api.github.com/users/batanus/orgs",
+        "received_events_url": "https://api.github.com/users/batanus/received_events",
+        "repos_url": "https://api.github.com/users/batanus/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/batanus/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/batanus/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/batanus",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/batanus/lip-dictation/commits/e22194bb2326b91c8078d3e0375d5900b02d4c9c/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T13:19:37Z",
+          "email": "dima7711@gmail.com",
+          "name": "Dmitrii Medvedev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T13:19:37Z",
+          "email": "dima7711@gmail.com",
+          "name": "Dmitrii Medvedev"
+        },
+        "message": "README: explain each accuracy row briefly",
+        "tree": {
+          "sha": "fa2d683fea839754a425e64eaf0658ccb9038b4e",
+          "url": "https://api.github.com/repos/batanus/lip-dictation/git/trees/fa2d683fea839754a425e64eaf0658ccb9038b4e"
+        },
+        "url": "https://api.github.com/repos/batanus/lip-dictation/git/commits/e22194bb2326b91c8078d3e0375d5900b02d4c9c",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/25244017?v=4",
+        "events_url": "https://api.github.com/users/batanus/events{/privacy}",
+        "followers_url": "https://api.github.com/users/batanus/followers",
+        "following_url": "https://api.github.com/users/batanus/following{/other_user}",
+        "gists_url": "https://api.github.com/users/batanus/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/batanus",
+        "id": 25244017,
+        "login": "batanus",
+        "node_id": "MDQ6VXNlcjI1MjQ0MDE3",
+        "organizations_url": "https://api.github.com/users/batanus/orgs",
+        "received_events_url": "https://api.github.com/users/batanus/received_events",
+        "repos_url": "https://api.github.com/users/batanus/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/batanus/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/batanus/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/batanus",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/batanus/lip-dictation/commit/e22194bb2326b91c8078d3e0375d5900b02d4c9c",
+      "node_id": "C_kwDOV85dQdoAKGUyMjE5NGJiMjMyNmI5MWM4MDc4ZDNlMDM3NWQ1OTAwYjAyZDRjOWM",
+      "parents": [
+        {
+          "html_url": "https://github.com/batanus/lip-dictation/commit/5cf115d9ad0494391b1888da27f94a228a6a5553",
+          "sha": "5cf115d9ad0494391b1888da27f94a228a6a5553",
+          "url": "https://api.github.com/repos/batanus/lip-dictation/commits/5cf115d9ad0494391b1888da27f94a228a6a5553"
+        }
+      ],
+      "sha": "e22194bb2326b91c8078d3e0375d5900b02d4c9c",
+      "url": "https://api.github.com/repos/batanus/lip-dictation/commits/e22194bb2326b91c8078d3e0375d5900b02d4c9c"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/25244017?v=4",
+        "events_url": "https://api.github.com/users/batanus/events{/privacy}",
+        "followers_url": "https://api.github.com/users/batanus/followers",
+        "following_url": "https://api.github.com/users/batanus/following{/other_user}",
+        "gists_url": "https://api.github.com/users/batanus/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/batanus",
+        "id": 25244017,
+        "login": "batanus",
+        "node_id": "MDQ6VXNlcjI1MjQ0MDE3",
+        "organizations_url": "https://api.github.com/users/batanus/orgs",
+        "received_events_url": "https://api.github.com/users/batanus/received_events",
+        "repos_url": "https://api.github.com/users/batanus/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/batanus/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/batanus/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/batanus",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/batanus/lip-dictation/commits/5cf115d9ad0494391b1888da27f94a228a6a5553/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T13:18:53Z",
+          "email": "dima7711@gmail.com",
+          "name": "Dmitrii Medvedev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T13:18:53Z",
+          "email": "dima7711@gmail.com",
+          "name": "Dmitrii Medvedev"
+        },
+        "message": "README: label the accuracy column plainly",
+        "tree": {
+          "sha": "318635264987c75585db187b096f58aae483f692",
+          "url": "https://api.github.com/repos/batanus/lip-dictation/git/trees/318635264987c75585db187b096f58aae483f692"
+        },
+        "url": "https://api.github.com/repos/batanus/lip-dictation/git/commits/5cf115d9ad0494391b1888da27f94a228a6a5553",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/25244017?v=4",
+        "events_url": "https://api.github.com/users/batanus/events{/privacy}",
+        "followers_url": "https://api.github.com/users/batanus/followers",
+        "following_url": "https://api.github.com/users/batanus/following{/other_user}",
+        "gists_url": "https://api.github.com/users/batanus/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/batanus",
+        "id": 25244017,
+        "login": "batanus",
+        "node_id": "MDQ6VXNlcjI1MjQ0MDE3",
+        "organizations_url": "https://api.github.com/users/batanus/orgs",
+        "received_events_url": "https://api.github.com/users/batanus/received_events",
+        "repos_url": "https://api.github.com/users/batanus/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/batanus/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/batanus/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/batanus",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/batanus/lip-dictation/commit/5cf115d9ad0494391b1888da27f94a228a6a5553",
+      "node_id": "C_kwDOV85dQdoAKDVjZjExNWQ5YWQwNDk0MzkxYjE4ODhkYTI3Zjk0YTIyOGE2YTU1NTM",
+      "parents": [
+        {
+          "html_url": "https://github.com/batanus/lip-dictation/commit/12f6922c8e348f39e2615c41feb91020c7fd3fea",
+          "sha": "12f6922c8e348f39e2615c41feb91020c7fd3fea",
+          "url": "https://api.github.com/repos/batanus/lip-dictation/commits/12f6922c8e348f39e2615c41feb91020c7fd3fea"
+        }
+      ],
+      "sha": "5cf115d9ad0494391b1888da27f94a228a6a5553",
+      "url": "https://api.github.com/repos/batanus/lip-dictation/commits/5cf115d9ad0494391b1888da27f94a228a6a5553"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/25244017?v=4",
+        "events_url": "https://api.github.com/users/batanus/events{/privacy}",
+        "followers_url": "https://api.github.com/users/batanus/followers",
+        "following_url": "https://api.github.com/users/batanus/following{/other_user}",
+        "gists_url": "https://api.github.com/users/batanus/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/batanus",
+        "id": 25244017,
+        "login": "batanus",
+        "node_id": "MDQ6VXNlcjI1MjQ0MDE3",
+        "organizations_url": "https://api.github.com/users/batanus/orgs",
+        "received_events_url": "https://api.github.com/users/batanus/received_events",
+        "repos_url": "https://api.github.com/users/batanus/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/batanus/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/batanus/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/batanus",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/batanus/lip-dictation/commits/12f6922c8e348f39e2615c41feb91020c7fd3fea/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T13:18:46Z",
+          "email": "dima7711@gmail.com",
+          "name": "Dmitrii Medvedev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T13:18:46Z",
+          "email": "dima7711@gmail.com",
+          "name": "Dmitrii Medvedev"
+        },
+        "message": "README: simplify the accuracy table",
+        "tree": {
+          "sha": "855f807a3519e854eefe44017e148c9f1e77e8e2",
+          "url": "https://api.github.com/repos/batanus/lip-dictation/git/trees/855f807a3519e854eefe44017e148c9f1e77e8e2"
+        },
+        "url": "https://api.github.com/repos/batanus/lip-dictation/git/commits/12f6922c8e348f39e2615c41feb91020c7fd3fea",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/25244017?v=4",
+        "events_url": "https://api.github.com/users/batanus/events{/privacy}",
+        "followers_url": "https://api.github.com/users/batanus/followers",
+        "following_url": "https://api.github.com/users/batanus/following{/other_user}",
+        "gists_url": "https://api.github.com/users/batanus/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/batanus",
+        "id": 25244017,
+        "login": "batanus",
+        "node_id": "MDQ6VXNlcjI1MjQ0MDE3",
+        "organizations_url": "https://api.github.com/users/batanus/orgs",
+        "received_events_url": "https://api.github.com/users/batanus/received_events",
+        "repos_url": "https://api.github.com/users/batanus/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/batanus/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/batanus/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/batanus",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/batanus/lip-dictation/commit/12f6922c8e348f39e2615c41feb91020c7fd3fea",
+      "node_id": "C_kwDOV85dQdoAKDEyZjY5MjJjOGUzNDhmMzllMjYxNWM0MWZlYjkxMDIwYzdmZDNmZWE",
+      "parents": [
+        {
+          "html_url": "https://github.com/batanus/lip-dictation/commit/75656c4e10c842ba6747acc79aa6e3cab2f26d68",
+          "sha": "75656c4e10c842ba6747acc79aa6e3cab2f26d68",
+          "url": "https://api.github.com/repos/batanus/lip-dictation/commits/75656c4e10c842ba6747acc79aa6e3cab2f26d68"
+        }
+      ],
+      "sha": "12f6922c8e348f39e2615c41feb91020c7fd3fea",
+      "url": "https://api.github.com/repos/batanus/lip-dictation/commits/12f6922c8e348f39e2615c41feb91020c7fd3fea"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/25244017?v=4",
+        "events_url": "https://api.github.com/users/batanus/events{/privacy}",
+        "followers_url": "https://api.github.com/users/batanus/followers",
+        "following_url": "https://api.github.com/users/batanus/following{/other_user}",
+        "gists_url": "https://api.github.com/users/batanus/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/batanus",
+        "id": 25244017,
+        "login": "batanus",
+        "node_id": "MDQ6VXNlcjI1MjQ0MDE3",
+        "organizations_url": "https://api.github.com/users/batanus/orgs",
+        "received_events_url": "https://api.github.com/users/batanus/received_events",
+        "repos_url": "https://api.github.com/users/batanus/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/batanus/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/batanus/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/batanus",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/batanus/lip-dictation/commits/75656c4e10c842ba6747acc79aa6e3cab2f26d68/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T13:18:11Z",
+          "email": "dima7711@gmail.com",
+          "name": "Dmitrii Medvedev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T13:18:11Z",
+          "email": "dima7711@gmail.com",
+          "name": "Dmitrii Medvedev"
+        },
+        "message": "README: state accuracy as words recognized correctly",
+        "tree": {
+          "sha": "4546efe00b558c0b2500f7c701d808f9c466b453",
+          "url": "https://api.github.com/repos/batanus/lip-dictation/git/trees/4546efe00b558c0b2500f7c701d808f9c466b453"
+        },
+        "url": "https://api.github.com/repos/batanus/lip-dictation/git/commits/75656c4e10c842ba6747acc79aa6e3cab2f26d68",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/25244017?v=4",
+        "events_url": "https://api.github.com/users/batanus/events{/privacy}",
+        "followers_url": "https://api.github.com/users/batanus/followers",
+        "following_url": "https://api.github.com/users/batanus/following{/other_user}",
+        "gists_url": "https://api.github.com/users/batanus/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/batanus",
+        "id": 25244017,
+        "login": "batanus",
+        "node_id": "MDQ6VXNlcjI1MjQ0MDE3",
+        "organizations_url": "https://api.github.com/users/batanus/orgs",
+        "received_events_url": "https://api.github.com/users/batanus/received_events",
+        "repos_url": "https://api.github.com/users/batanus/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/batanus/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/batanus/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/batanus",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/batanus/lip-dictation/commit/75656c4e10c842ba6747acc79aa6e3cab2f26d68",
+      "node_id": "C_kwDOV85dQdoAKDc1NjU2YzRlMTBjODQyYmE2NzQ3YWNjNzlhYTZlM2NhYjJmMjZkNjg",
+      "parents": [
+        {
+          "html_url": "https://github.com/batanus/lip-dictation/commit/41a5be562680d58599368d24cd9e9f62236c87c2",
+          "sha": "41a5be562680d58599368d24cd9e9f62236c87c2",
+          "url": "https://api.github.com/repos/batanus/lip-dictation/commits/41a5be562680d58599368d24cd9e9f62236c87c2"
+        }
+      ],
+      "sha": "75656c4e10c842ba6747acc79aa6e3cab2f26d68",
+      "url": "https://api.github.com/repos/batanus/lip-dictation/commits/75656c4e10c842ba6747acc79aa6e3cab2f26d68"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/25244017?v=4",
+        "events_url": "https://api.github.com/users/batanus/events{/privacy}",
+        "followers_url": "https://api.github.com/users/batanus/followers",
+        "following_url": "https://api.github.com/users/batanus/following{/other_user}",
+        "gists_url": "https://api.github.com/users/batanus/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/batanus",
+        "id": 25244017,
+        "login": "batanus",
+        "node_id": "MDQ6VXNlcjI1MjQ0MDE3",
+        "organizations_url": "https://api.github.com/users/batanus/orgs",
+        "received_events_url": "https://api.github.com/users/batanus/received_events",
+        "repos_url": "https://api.github.com/users/batanus/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/batanus/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/batanus/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/batanus",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/batanus/lip-dictation/commits/41a5be562680d58599368d24cd9e9f62236c87c2/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T13:10:59Z",
+          "email": "dima7711@gmail.com",
+          "name": "Dmitrii Medvedev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T13:10:59Z",
+          "email": "dima7711@gmail.com",
+          "name": "Dmitrii Medvedev"
+        },
+        "message": "README: put accuracy first",
+        "tree": {
+          "sha": "89f481e14a1eef7e0719842ba9090d19052b3127",
+          "url": "https://api.github.com/repos/batanus/lip-dictation/git/trees/89f481e14a1eef7e0719842ba9090d19052b3127"
+        },
+        "url": "https://api.github.com/repos/batanus/lip-dictation/git/commits/41a5be562680d58599368d24cd9e9f62236c87c2",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/25244017?v=4",
+        "events_url": "https://api.github.com/users/batanus/events{/privacy}",
+        "followers_url": "https://api.github.com/users/batanus/followers",
+        "following_url": "https://api.github.com/users/batanus/following{/other_user}",
+        "gists_url": "https://api.github.com/users/batanus/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/batanus",
+        "id": 25244017,
+        "login": "batanus",
+        "node_id": "MDQ6VXNlcjI1MjQ0MDE3",
+        "organizations_url": "https://api.github.com/users/batanus/orgs",
+        "received_events_url": "https://api.github.com/users/batanus/received_events",
+        "repos_url": "https://api.github.com/users/batanus/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/batanus/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/batanus/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/batanus",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/batanus/lip-dictation/commit/41a5be562680d58599368d24cd9e9f62236c87c2",
+      "node_id": "C_kwDOV85dQdoAKDQxYTViZTU2MjY4MGQ1ODU5OTM2OGQyNGNkOWU5ZjYyMjM2Yzg3YzI",
+      "parents": [
+        {
+          "html_url": "https://github.com/batanus/lip-dictation/commit/5dbeb54e27d88bbcbedf658f25811ab24bcb2e4d",
+          "sha": "5dbeb54e27d88bbcbedf658f25811ab24bcb2e4d",
+          "url": "https://api.github.com/repos/batanus/lip-dictation/commits/5dbeb54e27d88bbcbedf658f25811ab24bcb2e4d"
+        }
+      ],
+      "sha": "41a5be562680d58599368d24cd9e9f62236c87c2",
+      "url": "https://api.github.com/repos/batanus/lip-dictation/commits/41a5be562680d58599368d24cd9e9f62236c87c2"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/25244017?v=4",
+        "events_url": "https://api.github.com/users/batanus/events{/privacy}",
+        "followers_url": "https://api.github.com/users/batanus/followers",
+        "following_url": "https://api.github.com/users/batanus/following{/other_user}",
+        "gists_url": "https://api.github.com/users/batanus/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/batanus",
+        "id": 25244017,
+        "login": "batanus",
+        "node_id": "MDQ6VXNlcjI1MjQ0MDE3",
+        "organizations_url": "https://api.github.com/users/batanus/orgs",
+        "received_events_url": "https://api.github.com/users/batanus/received_events",
+        "repos_url": "https://api.github.com/users/batanus/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/batanus/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/batanus/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/batanus",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/batanus/lip-dictation/commits/5dbeb54e27d88bbcbedf658f25811ab24bcb2e4d/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T13:10:46Z",
+          "email": "dima7711@gmail.com",
+          "name": "Dmitrii Medvedev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T13:10:46Z",
+          "email": "dima7711@gmail.com",
+          "name": "Dmitrii Medvedev"
+        },
+        "message": "README: add an accuracy section with the model's published WER",
+        "tree": {
+          "sha": "d16de5aefb7681f9feb8d885ee010080f1458eaf",
+          "url": "https://api.github.com/repos/batanus/lip-dictation/git/trees/d16de5aefb7681f9feb8d885ee010080f1458eaf"
+        },
+        "url": "https://api.github.com/repos/batanus/lip-dictation/git/commits/5dbeb54e27d88bbcbedf658f25811ab24bcb2e4d",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/25244017?v=4",
+        "events_url": "https://api.github.com/users/batanus/events{/privacy}",
+        "followers_url": "https://api.github.com/users/batanus/followers",
+        "following_url": "https://api.github.com/users/batanus/following{/other_user}",
+        "gists_url": "https://api.github.com/users/batanus/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/batanus",
+        "id": 25244017,
+        "login": "batanus",
+        "node_id": "MDQ6VXNlcjI1MjQ0MDE3",
+        "organizations_url": "https://api.github.com/users/batanus/orgs",
+        "received_events_url": "https://api.github.com/users/batanus/received_events",
+        "repos_url": "https://api.github.com/users/batanus/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/batanus/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/batanus/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/batanus",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/batanus/lip-dictation/commit/5dbeb54e27d88bbcbedf658f25811ab24bcb2e4d",
+      "node_id": "C_kwDOV85dQdoAKDVkYmViNTRlMjdkODhiYmNiZWRmNjU4ZjI1ODExYWIyNGJjYjJlNGQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/batanus/lip-dictation/commit/da7c65e3253173223015303304272ba7ca93392d",
+          "sha": "da7c65e3253173223015303304272ba7ca93392d",
+          "url": "https://api.github.com/repos/batanus/lip-dictation/commits/da7c65e3253173223015303304272ba7ca93392d"
+        }
+      ],
+      "sha": "5dbeb54e27d88bbcbedf658f25811ab24bcb2e4d",
+      "url": "https://api.github.com/repos/batanus/lip-dictation/commits/5dbeb54e27d88bbcbedf658f25811ab24bcb2e4d"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/25244017?v=4",
+        "events_url": "https://api.github.com/users/batanus/events{/privacy}",
+        "followers_url": "https://api.github.com/users/batanus/followers",
+        "following_url": "https://api.github.com/users/batanus/following{/other_user}",
+        "gists_url": "https://api.github.com/users/batanus/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/batanus",
+        "id": 25244017,
+        "login": "batanus",
+        "node_id": "MDQ6VXNlcjI1MjQ0MDE3",
+        "organizations_url": "https://api.github.com/users/batanus/orgs",
+        "received_events_url": "https://api.github.com/users/batanus/received_events",
+        "repos_url": "https://api.github.com/users/batanus/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/batanus/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/batanus/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/batanus",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/batanus/lip-dictation/commits/da7c65e3253173223015303304272ba7ca93392d/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T13:05:55Z",
+          "email": "dima7711@gmail.com",
+          "name": "Dmitrii Medvedev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T13:05:55Z",
+          "email": "dima7711@gmail.com",
+          "name": "Dmitrii Medvedev"
+        },
+        "message": "Add a social preview image",
+        "tree": {
+          "sha": "b6042df0c6c0865e1f1061d4f05619650997b801",
+          "url": "https://api.github.com/repos/batanus/lip-dictation/git/trees/b6042df0c6c0865e1f1061d4f05619650997b801"
+        },
+        "url": "https://api.github.com/repos/batanus/lip-dictation/git/commits/da7c65e3253173223015303304272ba7ca93392d",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/25244017?v=4",
+        "events_url": "https://api.github.com/users/batanus/events{/privacy}",
+        "followers_url": "https://api.github.com/users/batanus/followers",
+        "following_url": "https://api.github.com/users/batanus/following{/other_user}",
+        "gists_url": "https://api.github.com/users/batanus/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/batanus",
+        "id": 25244017,
+        "login": "batanus",
+        "node_id": "MDQ6VXNlcjI1MjQ0MDE3",
+        "organizations_url": "https://api.github.com/users/batanus/orgs",
+        "received_events_url": "https://api.github.com/users/batanus/received_events",
+        "repos_url": "https://api.github.com/users/batanus/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/batanus/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/batanus/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/batanus",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/batanus/lip-dictation/commit/da7c65e3253173223015303304272ba7ca93392d",
+      "node_id": "C_kwDOV85dQdoAKGRhN2M2NWUzMjUzMTczMjIzMDE1MzAzMzA0MjcyYmE3Y2E5MzM5MmQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/batanus/lip-dictation/commit/e8a94c7fba3768221ee4ce1c3790f84815007e6f",
+          "sha": "e8a94c7fba3768221ee4ce1c3790f84815007e6f",
+          "url": "https://api.github.com/repos/batanus/lip-dictation/commits/e8a94c7fba3768221ee4ce1c3790f84815007e6f"
+        }
+      ],
+      "sha": "da7c65e3253173223015303304272ba7ca93392d",
+      "url": "https://api.github.com/repos/batanus/lip-dictation/commits/da7c65e3253173223015303304272ba7ca93392d"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/25244017?v=4",
+        "events_url": "https://api.github.com/users/batanus/events{/privacy}",
+        "followers_url": "https://api.github.com/users/batanus/followers",
+        "following_url": "https://api.github.com/users/batanus/following{/other_user}",
+        "gists_url": "https://api.github.com/users/batanus/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/batanus",
+        "id": 25244017,
+        "login": "batanus",
+        "node_id": "MDQ6VXNlcjI1MjQ0MDE3",
+        "organizations_url": "https://api.github.com/users/batanus/orgs",
+        "received_events_url": "https://api.github.com/users/batanus/received_events",
+        "repos_url": "https://api.github.com/users/batanus/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/batanus/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/batanus/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/batanus",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/batanus/lip-dictation/commits/e8a94c7fba3768221ee4ce1c3790f84815007e6f/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T13:05:09Z",
+          "email": "dima7711@gmail.com",
+          "name": "Dmitrii Medvedev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T13:05:09Z",
+          "email": "dima7711@gmail.com",
+          "name": "Dmitrii Medvedev"
+        },
+        "message": "Add issue templates and point contributors to Discussions",
+        "tree": {
+          "sha": "48c1734c981ce943d1f2009abe7ae75a24484ea7",
+          "url": "https://api.github.com/repos/batanus/lip-dictation/git/trees/48c1734c981ce943d1f2009abe7ae75a24484ea7"
+        },
+        "url": "https://api.github.com/repos/batanus/lip-dictation/git/commits/e8a94c7fba3768221ee4ce1c3790f84815007e6f",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/25244017?v=4",
+        "events_url": "https://api.github.com/users/batanus/events{/privacy}",
+        "followers_url": "https://api.github.com/users/batanus/followers",
+        "following_url": "https://api.github.com/users/batanus/following{/other_user}",
+        "gists_url": "https://api.github.com/users/batanus/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/batanus",
+        "id": 25244017,
+        "login": "batanus",
+        "node_id": "MDQ6VXNlcjI1MjQ0MDE3",
+        "organizations_url": "https://api.github.com/users/batanus/orgs",
+        "received_events_url": "https://api.github.com/users/batanus/received_events",
+        "repos_url": "https://api.github.com/users/batanus/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/batanus/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/batanus/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/batanus",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/batanus/lip-dictation/commit/e8a94c7fba3768221ee4ce1c3790f84815007e6f",
+      "node_id": "C_kwDOV85dQdoAKGU4YTk0YzdmYmEzNzY4MjIxZWU0Y2UxYzM3OTBmODQ4MTUwMDdlNmY",
+      "parents": [
+        {
+          "html_url": "https://github.com/batanus/lip-dictation/commit/779dbaddc70d0824c43088c6e0caf2efb380f2ad",
+          "sha": "779dbaddc70d0824c43088c6e0caf2efb380f2ad",
+          "url": "https://api.github.com/repos/batanus/lip-dictation/commits/779dbaddc70d0824c43088c6e0caf2efb380f2ad"
+        }
+      ],
+      "sha": "e8a94c7fba3768221ee4ce1c3790f84815007e6f",
+      "url": "https://api.github.com/repos/batanus/lip-dictation/commits/e8a94c7fba3768221ee4ce1c3790f84815007e6f"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/25244017?v=4",
+        "events_url": "https://api.github.com/users/batanus/events{/privacy}",
+        "followers_url": "https://api.github.com/users/batanus/followers",
+        "following_url": "https://api.github.com/users/batanus/following{/other_user}",
+        "gists_url": "https://api.github.com/users/batanus/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/batanus",
+        "id": 25244017,
+        "login": "batanus",
+        "node_id": "MDQ6VXNlcjI1MjQ0MDE3",
+        "organizations_url": "https://api.github.com/users/batanus/orgs",
+        "received_events_url": "https://api.github.com/users/batanus/received_events",
+        "repos_url": "https://api.github.com/users/batanus/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/batanus/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/batanus/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/batanus",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/batanus/lip-dictation/commits/779dbaddc70d0824c43088c6e0caf2efb380f2ad/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T12:52:33Z",
+          "email": "dima7711@gmail.com",
+          "name": "Dmitrii Medvedev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T12:52:33Z",
+          "email": "dima7711@gmail.com",
+          "name": "Dmitrii Medvedev"
+        },
+        "message": "Demo: time each step by how long its caption takes to read",
+        "tree": {
+          "sha": "91fd7348c5ba8070cb78bd5af5842d3f4337021b",
+          "url": "https://api.github.com/repos/batanus/lip-dictation/git/trees/91fd7348c5ba8070cb78bd5af5842d3f4337021b"
+        },
+        "url": "https://api.github.com/repos/batanus/lip-dictation/git/commits/779dbaddc70d0824c43088c6e0caf2efb380f2ad",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/25244017?v=4",
+        "events_url": "https://api.github.com/users/batanus/events{/privacy}",
+        "followers_url": "https://api.github.com/users/batanus/followers",
+        "following_url": "https://api.github.com/users/batanus/following{/other_user}",
+        "gists_url": "https://api.github.com/users/batanus/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/batanus",
+        "id": 25244017,
+        "login": "batanus",
+        "node_id": "MDQ6VXNlcjI1MjQ0MDE3",
+        "organizations_url": "https://api.github.com/users/batanus/orgs",
+        "received_events_url": "https://api.github.com/users/batanus/received_events",
+        "repos_url": "https://api.github.com/users/batanus/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/batanus/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/batanus/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/batanus",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/batanus/lip-dictation/commit/779dbaddc70d0824c43088c6e0caf2efb380f2ad",
+      "node_id": "C_kwDOV85dQdoAKDc3OWRiYWRkYzcwZDA4MjRjNDMwODhjNmUwY2FmMmVmYjM4MGYyYWQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/batanus/lip-dictation/commit/67ba7d692439502f60faeea19bba1099e9c31609",
+          "sha": "67ba7d692439502f60faeea19bba1099e9c31609",
+          "url": "https://api.github.com/repos/batanus/lip-dictation/commits/67ba7d692439502f60faeea19bba1099e9c31609"
+        }
+      ],
+      "sha": "779dbaddc70d0824c43088c6e0caf2efb380f2ad",
+      "url": "https://api.github.com/repos/batanus/lip-dictation/commits/779dbaddc70d0824c43088c6e0caf2efb380f2ad"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/25244017?v=4",
+        "events_url": "https://api.github.com/users/batanus/events{/privacy}",
+        "followers_url": "https://api.github.com/users/batanus/followers",
+        "following_url": "https://api.github.com/users/batanus/following{/other_user}",
+        "gists_url": "https://api.github.com/users/batanus/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/batanus",
+        "id": 25244017,
+        "login": "batanus",
+        "node_id": "MDQ6VXNlcjI1MjQ0MDE3",
+        "organizations_url": "https://api.github.com/users/batanus/orgs",
+        "received_events_url": "https://api.github.com/users/batanus/received_events",
+        "repos_url": "https://api.github.com/users/batanus/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/batanus/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/batanus/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/batanus",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/batanus/lip-dictation/commits/67ba7d692439502f60faeea19bba1099e9c31609/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T12:50:30Z",
+          "email": "dima7711@gmail.com",
+          "name": "Dmitrii Medvedev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T12:50:30Z",
+          "email": "dima7711@gmail.com",
+          "name": "Dmitrii Medvedev"
+        },
+        "message": "Demo: smooth 25 fps animation with a step timeline",
+        "tree": {
+          "sha": "695691f0da4c6f70234aaa3759321e1f84837a4c",
+          "url": "https://api.github.com/repos/batanus/lip-dictation/git/trees/695691f0da4c6f70234aaa3759321e1f84837a4c"
+        },
+        "url": "https://api.github.com/repos/batanus/lip-dictation/git/commits/67ba7d692439502f60faeea19bba1099e9c31609",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/25244017?v=4",
+        "events_url": "https://api.github.com/users/batanus/events{/privacy}",
+        "followers_url": "https://api.github.com/users/batanus/followers",
+        "following_url": "https://api.github.com/users/batanus/following{/other_user}",
+        "gists_url": "https://api.github.com/users/batanus/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/batanus",
+        "id": 25244017,
+        "login": "batanus",
+        "node_id": "MDQ6VXNlcjI1MjQ0MDE3",
+        "organizations_url": "https://api.github.com/users/batanus/orgs",
+        "received_events_url": "https://api.github.com/users/batanus/received_events",
+        "repos_url": "https://api.github.com/users/batanus/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/batanus/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/batanus/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/batanus",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/batanus/lip-dictation/commit/67ba7d692439502f60faeea19bba1099e9c31609",
+      "node_id": "C_kwDOV85dQdoAKDY3YmE3ZDY5MjQzOTUwMmY2MGZhZWVhMTliYmExMDk5ZTljMzE2MDk",
+      "parents": [
+        {
+          "html_url": "https://github.com/batanus/lip-dictation/commit/c786b5bfc60fb4eab32e8d451a0003d72c6bf31f",
+          "sha": "c786b5bfc60fb4eab32e8d451a0003d72c6bf31f",
+          "url": "https://api.github.com/repos/batanus/lip-dictation/commits/c786b5bfc60fb4eab32e8d451a0003d72c6bf31f"
+        }
+      ],
+      "sha": "67ba7d692439502f60faeea19bba1099e9c31609",
+      "url": "https://api.github.com/repos/batanus/lip-dictation/commits/67ba7d692439502f60faeea19bba1099e9c31609"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/25244017?v=4",
+        "events_url": "https://api.github.com/users/batanus/events{/privacy}",
+        "followers_url": "https://api.github.com/users/batanus/followers",
+        "following_url": "https://api.github.com/users/batanus/following{/other_user}",
+        "gists_url": "https://api.github.com/users/batanus/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/batanus",
+        "id": 25244017,
+        "login": "batanus",
+        "node_id": "MDQ6VXNlcjI1MjQ0MDE3",
+        "organizations_url": "https://api.github.com/users/batanus/orgs",
+        "received_events_url": "https://api.github.com/users/batanus/received_events",
+        "repos_url": "https://api.github.com/users/batanus/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/batanus/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/batanus/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/batanus",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/batanus/lip-dictation/commits/c786b5bfc60fb4eab32e8d451a0003d72c6bf31f/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T12:43:36Z",
+          "email": "dima7711@gmail.com",
+          "name": "Dmitrii Medvedev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T12:43:36Z",
+          "email": "dima7711@gmail.com",
+          "name": "Dmitrii Medvedev"
+        },
+        "message": "Redraw the demo to match the app's UI, with a better face",
+        "tree": {
+          "sha": "5b2a292ddbc184be1a37f7899f60c701111d5ff6",
+          "url": "https://api.github.com/repos/batanus/lip-dictation/git/trees/5b2a292ddbc184be1a37f7899f60c701111d5ff6"
+        },
+        "url": "https://api.github.com/repos/batanus/lip-dictation/git/commits/c786b5bfc60fb4eab32e8d451a0003d72c6bf31f",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/25244017?v=4",
+        "events_url": "https://api.github.com/users/batanus/events{/privacy}",
+        "followers_url": "https://api.github.com/users/batanus/followers",
+        "following_url": "https://api.github.com/users/batanus/following{/other_user}",
+        "gists_url": "https://api.github.com/users/batanus/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/batanus",
+        "id": 25244017,
+        "login": "batanus",
+        "node_id": "MDQ6VXNlcjI1MjQ0MDE3",
+        "organizations_url": "https://api.github.com/users/batanus/orgs",
+        "received_events_url": "https://api.github.com/users/batanus/received_events",
+        "repos_url": "https://api.github.com/users/batanus/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/batanus/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/batanus/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/batanus",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/batanus/lip-dictation/commit/c786b5bfc60fb4eab32e8d451a0003d72c6bf31f",
+      "node_id": "C_kwDOV85dQdoAKGM3ODZiNWJmYzYwZmI0ZWFiMzJlOGQ0NTFhMDAwM2Q3MmM2YmYzMWY",
+      "parents": [
+        {
+          "html_url": "https://github.com/batanus/lip-dictation/commit/a4ec76c5957818e3f95507b04c68ac5a17f6f3a3",
+          "sha": "a4ec76c5957818e3f95507b04c68ac5a17f6f3a3",
+          "url": "https://api.github.com/repos/batanus/lip-dictation/commits/a4ec76c5957818e3f95507b04c68ac5a17f6f3a3"
+        }
+      ],
+      "sha": "c786b5bfc60fb4eab32e8d451a0003d72c6bf31f",
+      "url": "https://api.github.com/repos/batanus/lip-dictation/commits/c786b5bfc60fb4eab32e8d451a0003d72c6bf31f"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/25244017?v=4",
+        "events_url": "https://api.github.com/users/batanus/events{/privacy}",
+        "followers_url": "https://api.github.com/users/batanus/followers",
+        "following_url": "https://api.github.com/users/batanus/following{/other_user}",
+        "gists_url": "https://api.github.com/users/batanus/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/batanus",
+        "id": 25244017,
+        "login": "batanus",
+        "node_id": "MDQ6VXNlcjI1MjQ0MDE3",
+        "organizations_url": "https://api.github.com/users/batanus/orgs",
+        "received_events_url": "https://api.github.com/users/batanus/received_events",
+        "repos_url": "https://api.github.com/users/batanus/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/batanus/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/batanus/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/batanus",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/batanus/lip-dictation/commits/a4ec76c5957818e3f95507b04c68ac5a17f6f3a3/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T12:40:48Z",
+          "email": "dima7711@gmail.com",
+          "name": "Dmitrii Medvedev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T12:40:48Z",
+          "email": "dima7711@gmail.com",
+          "name": "Dmitrii Medvedev"
+        },
+        "message": "Add a demo animation to the README",
+        "tree": {
+          "sha": "28433df732395e68977a904bdfb48c85a761658f",
+          "url": "https://api.github.com/repos/batanus/lip-dictation/git/trees/28433df732395e68977a904bdfb48c85a761658f"
+        },
+        "url": "https://api.github.com/repos/batanus/lip-dictation/git/commits/a4ec76c5957818e3f95507b04c68ac5a17f6f3a3",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/25244017?v=4",
+        "events_url": "https://api.github.com/users/batanus/events{/privacy}",
+        "followers_url": "https://api.github.com/users/batanus/followers",
+        "following_url": "https://api.github.com/users/batanus/following{/other_user}",
+        "gists_url": "https://api.github.com/users/batanus/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/batanus",
+        "id": 25244017,
+        "login": "batanus",
+        "node_id": "MDQ6VXNlcjI1MjQ0MDE3",
+        "organizations_url": "https://api.github.com/users/batanus/orgs",
+        "received_events_url": "https://api.github.com/users/batanus/received_events",
+        "repos_url": "https://api.github.com/users/batanus/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/batanus/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/batanus/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/batanus",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/batanus/lip-dictation/commit/a4ec76c5957818e3f95507b04c68ac5a17f6f3a3",
+      "node_id": "C_kwDOV85dQdoAKGE0ZWM3NmM1OTU3ODE4ZTNmOTU1MDdiMDRjNjhhYzVhMTdmNmYzYTM",
+      "parents": [
+        {
+          "html_url": "https://github.com/batanus/lip-dictation/commit/e954a3d7ae31b61de5c7c85c6f1c52e85e7dbafb",
+          "sha": "e954a3d7ae31b61de5c7c85c6f1c52e85e7dbafb",
+          "url": "https://api.github.com/repos/batanus/lip-dictation/commits/e954a3d7ae31b61de5c7c85c6f1c52e85e7dbafb"
+        }
+      ],
+      "sha": "a4ec76c5957818e3f95507b04c68ac5a17f6f3a3",
+      "url": "https://api.github.com/repos/batanus/lip-dictation/commits/a4ec76c5957818e3f95507b04c68ac5a17f6f3a3"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/25244017?v=4",
+        "events_url": "https://api.github.com/users/batanus/events{/privacy}",
+        "followers_url": "https://api.github.com/users/batanus/followers",
+        "following_url": "https://api.github.com/users/batanus/following{/other_user}",
+        "gists_url": "https://api.github.com/users/batanus/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/batanus",
+        "id": 25244017,
+        "login": "batanus",
+        "node_id": "MDQ6VXNlcjI1MjQ0MDE3",
+        "organizations_url": "https://api.github.com/users/batanus/orgs",
+        "received_events_url": "https://api.github.com/users/batanus/received_events",
+        "repos_url": "https://api.github.com/users/batanus/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/batanus/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/batanus/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/batanus",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/batanus/lip-dictation/commits/e954a3d7ae31b61de5c7c85c6f1c52e85e7dbafb/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T12:22:45Z",
+          "email": "dima7711@gmail.com",
+          "name": "Dmitrii Medvedev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T12:22:45Z",
+          "email": "dima7711@gmail.com",
+          "name": "Dmitrii Medvedev"
+        },
+        "message": "Simplify setup and rewrite the README with use cases, screenshots and contributing",
+        "tree": {
+          "sha": "4adfebeb6090b72607d2b430c96de1b58e9693be",
+          "url": "https://api.github.com/repos/batanus/lip-dictation/git/trees/4adfebeb6090b72607d2b430c96de1b58e9693be"
+        },
+        "url": "https://api.github.com/repos/batanus/lip-dictation/git/commits/e954a3d7ae31b61de5c7c85c6f1c52e85e7dbafb",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/25244017?v=4",
+        "events_url": "https://api.github.com/users/batanus/events{/privacy}",
+        "followers_url": "https://api.github.com/users/batanus/followers",
+        "following_url": "https://api.github.com/users/batanus/following{/other_user}",
+        "gists_url": "https://api.github.com/users/batanus/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/batanus",
+        "id": 25244017,
+        "login": "batanus",
+        "node_id": "MDQ6VXNlcjI1MjQ0MDE3",
+        "organizations_url": "https://api.github.com/users/batanus/orgs",
+        "received_events_url": "https://api.github.com/users/batanus/received_events",
+        "repos_url": "https://api.github.com/users/batanus/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/batanus/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/batanus/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/batanus",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/batanus/lip-dictation/commit/e954a3d7ae31b61de5c7c85c6f1c52e85e7dbafb",
+      "node_id": "C_kwDOV85dQdoAKGU5NTRhM2Q3YWUzMWI2MWRlNWM3Yzg1YzZmMWM1MmU4NWU3ZGJhZmI",
+      "parents": [
+        {
+          "html_url": "https://github.com/batanus/lip-dictation/commit/45f58b2952e03bfa259c4c28d71874caf675fae1",
+          "sha": "45f58b2952e03bfa259c4c28d71874caf675fae1",
+          "url": "https://api.github.com/repos/batanus/lip-dictation/commits/45f58b2952e03bfa259c4c28d71874caf675fae1"
+        }
+      ],
+      "sha": "e954a3d7ae31b61de5c7c85c6f1c52e85e7dbafb",
+      "url": "https://api.github.com/repos/batanus/lip-dictation/commits/e954a3d7ae31b61de5c7c85c6f1c52e85e7dbafb"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/25244017?v=4",
+        "events_url": "https://api.github.com/users/batanus/events{/privacy}",
+        "followers_url": "https://api.github.com/users/batanus/followers",
+        "following_url": "https://api.github.com/users/batanus/following{/other_user}",
+        "gists_url": "https://api.github.com/users/batanus/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/batanus",
+        "id": 25244017,
+        "login": "batanus",
+        "node_id": "MDQ6VXNlcjI1MjQ0MDE3",
+        "organizations_url": "https://api.github.com/users/batanus/orgs",
+        "received_events_url": "https://api.github.com/users/batanus/received_events",
+        "repos_url": "https://api.github.com/users/batanus/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/batanus/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/batanus/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/batanus",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/batanus/lip-dictation/commits/45f58b2952e03bfa259c4c28d71874caf675fae1/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T12:17:49Z",
+          "email": "dima7711@gmail.com",
+          "name": "Dmitrii Medvedev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T12:17:49Z",
+          "email": "dima7711@gmail.com",
+          "name": "Dmitrii Medvedev"
+        },
+        "message": "Use a camera icon for lip dictation",
+        "tree": {
+          "sha": "364f3d808a22ce0b42f1c6b2d420250d53cb5a08",
+          "url": "https://api.github.com/repos/batanus/lip-dictation/git/trees/364f3d808a22ce0b42f1c6b2d420250d53cb5a08"
+        },
+        "url": "https://api.github.com/repos/batanus/lip-dictation/git/commits/45f58b2952e03bfa259c4c28d71874caf675fae1",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/25244017?v=4",
+        "events_url": "https://api.github.com/users/batanus/events{/privacy}",
+        "followers_url": "https://api.github.com/users/batanus/followers",
+        "following_url": "https://api.github.com/users/batanus/following{/other_user}",
+        "gists_url": "https://api.github.com/users/batanus/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/batanus",
+        "id": 25244017,
+        "login": "batanus",
+        "node_id": "MDQ6VXNlcjI1MjQ0MDE3",
+        "organizations_url": "https://api.github.com/users/batanus/orgs",
+        "received_events_url": "https://api.github.com/users/batanus/received_events",
+        "repos_url": "https://api.github.com/users/batanus/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/batanus/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/batanus/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/batanus",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/batanus/lip-dictation/commit/45f58b2952e03bfa259c4c28d71874caf675fae1",
+      "node_id": "C_kwDOV85dQdoAKDQ1ZjU4YjI5NTJlMDNiZmEyNTljNGMyOGQ3MTg3NGNhZjY3NWZhZTE",
+      "parents": [
+        {
+          "html_url": "https://github.com/batanus/lip-dictation/commit/3f79b2364111902fda4c20c8f5dacbe850d772d4",
+          "sha": "3f79b2364111902fda4c20c8f5dacbe850d772d4",
+          "url": "https://api.github.com/repos/batanus/lip-dictation/commits/3f79b2364111902fda4c20c8f5dacbe850d772d4"
+        }
+      ],
+      "sha": "45f58b2952e03bfa259c4c28d71874caf675fae1",
+      "url": "https://api.github.com/repos/batanus/lip-dictation/commits/45f58b2952e03bfa259c4c28d71874caf675fae1"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/25244017?v=4",
+        "events_url": "https://api.github.com/users/batanus/events{/privacy}",
+        "followers_url": "https://api.github.com/users/batanus/followers",
+        "following_url": "https://api.github.com/users/batanus/following{/other_user}",
+        "gists_url": "https://api.github.com/users/batanus/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/batanus",
+        "id": 25244017,
+        "login": "batanus",
+        "node_id": "MDQ6VXNlcjI1MjQ0MDE3",
+        "organizations_url": "https://api.github.com/users/batanus/orgs",
+        "received_events_url": "https://api.github.com/users/batanus/received_events",
+        "repos_url": "https://api.github.com/users/batanus/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/batanus/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/batanus/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/batanus",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/batanus/lip-dictation/commits/3f79b2364111902fda4c20c8f5dacbe850d772d4/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T12:15:44Z",
+          "email": "dima7711@gmail.com",
+          "name": "Dmitrii Medvedev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T12:15:44Z",
+          "email": "dima7711@gmail.com",
+          "name": "Dmitrii Medvedev"
+        },
+        "message": "Put the personal model switch first in settings and replace the lips icon",
+        "tree": {
+          "sha": "71382d5a97a5dcfb50b4a7b55e8e3ef22663409a",
+          "url": "https://api.github.com/repos/batanus/lip-dictation/git/trees/71382d5a97a5dcfb50b4a7b55e8e3ef22663409a"
+        },
+        "url": "https://api.github.com/repos/batanus/lip-dictation/git/commits/3f79b2364111902fda4c20c8f5dacbe850d772d4",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/25244017?v=4",
+        "events_url": "https://api.github.com/users/batanus/events{/privacy}",
+        "followers_url": "https://api.github.com/users/batanus/followers",
+        "following_url": "https://api.github.com/users/batanus/following{/other_user}",
+        "gists_url": "https://api.github.com/users/batanus/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/batanus",
+        "id": 25244017,
+        "login": "batanus",
+        "node_id": "MDQ6VXNlcjI1MjQ0MDE3",
+        "organizations_url": "https://api.github.com/users/batanus/orgs",
+        "received_events_url": "https://api.github.com/users/batanus/received_events",
+        "repos_url": "https://api.github.com/users/batanus/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/batanus/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/batanus/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/batanus",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/batanus/lip-dictation/commit/3f79b2364111902fda4c20c8f5dacbe850d772d4",
+      "node_id": "C_kwDOV85dQdoAKDNmNzliMjM2NDExMTkwMmZkYTRjMjBjOGY1ZGFjYmU4NTBkNzcyZDQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/batanus/lip-dictation/commit/2704038776ddde276c9a630c2e3a9435e7d855c6",
+          "sha": "2704038776ddde276c9a630c2e3a9435e7d855c6",
+          "url": "https://api.github.com/repos/batanus/lip-dictation/commits/2704038776ddde276c9a630c2e3a9435e7d855c6"
+        }
+      ],
+      "sha": "3f79b2364111902fda4c20c8f5dacbe850d772d4",
+      "url": "https://api.github.com/repos/batanus/lip-dictation/commits/3f79b2364111902fda4c20c8f5dacbe850d772d4"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/25244017?v=4",
+        "events_url": "https://api.github.com/users/batanus/events{/privacy}",
+        "followers_url": "https://api.github.com/users/batanus/followers",
+        "following_url": "https://api.github.com/users/batanus/following{/other_user}",
+        "gists_url": "https://api.github.com/users/batanus/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/batanus",
+        "id": 25244017,
+        "login": "batanus",
+        "node_id": "MDQ6VXNlcjI1MjQ0MDE3",
+        "organizations_url": "https://api.github.com/users/batanus/orgs",
+        "received_events_url": "https://api.github.com/users/batanus/received_events",
+        "repos_url": "https://api.github.com/users/batanus/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/batanus/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/batanus/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/batanus",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/batanus/lip-dictation/commits/2704038776ddde276c9a630c2e3a9435e7d855c6/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T12:13:51Z",
+          "email": "dima7711@gmail.com",
+          "name": "Dmitrii Medvedev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T12:13:51Z",
+          "email": "dima7711@gmail.com",
+          "name": "Dmitrii Medvedev"
+        },
+        "message": "Lip dictation plugin: silent dictation for Claude Code with a local lip-reading model",
+        "tree": {
+          "sha": "02f2c75b4166b9bf6bf88dc1a1f85e710e90183f",
+          "url": "https://api.github.com/repos/batanus/lip-dictation/git/trees/02f2c75b4166b9bf6bf88dc1a1f85e710e90183f"
+        },
+        "url": "https://api.github.com/repos/batanus/lip-dictation/git/commits/2704038776ddde276c9a630c2e3a9435e7d855c6",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/25244017?v=4",
+        "events_url": "https://api.github.com/users/batanus/events{/privacy}",
+        "followers_url": "https://api.github.com/users/batanus/followers",
+        "following_url": "https://api.github.com/users/batanus/following{/other_user}",
+        "gists_url": "https://api.github.com/users/batanus/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/batanus",
+        "id": 25244017,
+        "login": "batanus",
+        "node_id": "MDQ6VXNlcjI1MjQ0MDE3",
+        "organizations_url": "https://api.github.com/users/batanus/orgs",
+        "received_events_url": "https://api.github.com/users/batanus/received_events",
+        "repos_url": "https://api.github.com/users/batanus/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/batanus/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/batanus/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/batanus",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/batanus/lip-dictation/commit/2704038776ddde276c9a630c2e3a9435e7d855c6",
+      "node_id": "C_kwDOV85dQdoAKDI3MDQwMzg3NzZkZGRlMjc2YzlhNjMwYzJlM2E5NDM1ZTdkODU1YzY",
+      "parents": [],
+      "sha": "2704038776ddde276c9a630c2e3a9435e7d855c6",
+      "url": "https://api.github.com/repos/batanus/lip-dictation/commits/2704038776ddde276c9a630c2e3a9435e7d855c6"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

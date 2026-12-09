@@ -1,0 +1,820 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+        "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+        "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/apps/github-actions",
+        "id": 41898282,
+        "login": "github-actions[bot]",
+        "node_id": "MDM6Qm90NDE4OTgyODI=",
+        "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+        "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+        "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+        "type": "Bot",
+        "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ruairidhflint/news-blocklist/commits/94a94b9cfe90f969c3b57f967eca564188fb502b/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T12:44:35Z",
+          "email": "41898282+github-actions[bot]@users.noreply.github.com",
+          "name": "github-actions[bot]"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T12:44:35Z",
+          "email": "41898282+github-actions[bot]@users.noreply.github.com",
+          "name": "github-actions[bot]"
+        },
+        "message": "Rebuild lists",
+        "tree": {
+          "sha": "7ac90f3eb274c18fd0ac04964247b9a9be3aed88",
+          "url": "https://api.github.com/repos/ruairidhflint/news-blocklist/git/trees/7ac90f3eb274c18fd0ac04964247b9a9be3aed88"
+        },
+        "url": "https://api.github.com/repos/ruairidhflint/news-blocklist/git/commits/94a94b9cfe90f969c3b57f967eca564188fb502b",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+        "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+        "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/apps/github-actions",
+        "id": 41898282,
+        "login": "github-actions[bot]",
+        "node_id": "MDM6Qm90NDE4OTgyODI=",
+        "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+        "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+        "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+        "type": "Bot",
+        "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ruairidhflint/news-blocklist/commit/94a94b9cfe90f969c3b57f967eca564188fb502b",
+      "node_id": "C_kwDOV4naTNoAKDk0YTk0YjljZmU5MGY5NjljM2I1N2Y5NjdlY2E1NjQxODhmYjUwMmI",
+      "parents": [
+        {
+          "html_url": "https://github.com/ruairidhflint/news-blocklist/commit/ecd81ee62faf62a80d9c535180c4b725ba182078",
+          "sha": "ecd81ee62faf62a80d9c535180c4b725ba182078",
+          "url": "https://api.github.com/repos/ruairidhflint/news-blocklist/commits/ecd81ee62faf62a80d9c535180c4b725ba182078"
+        }
+      ],
+      "sha": "94a94b9cfe90f969c3b57f967eca564188fb502b",
+      "url": "https://api.github.com/repos/ruairidhflint/news-blocklist/commits/94a94b9cfe90f969c3b57f967eca564188fb502b"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/49898713?v=4",
+        "events_url": "https://api.github.com/users/ruairidhflint/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ruairidhflint/followers",
+        "following_url": "https://api.github.com/users/ruairidhflint/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ruairidhflint/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ruairidhflint",
+        "id": 49898713,
+        "login": "ruairidhflint",
+        "node_id": "MDQ6VXNlcjQ5ODk4NzEz",
+        "organizations_url": "https://api.github.com/users/ruairidhflint/orgs",
+        "received_events_url": "https://api.github.com/users/ruairidhflint/received_events",
+        "repos_url": "https://api.github.com/users/ruairidhflint/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ruairidhflint/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ruairidhflint/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ruairidhflint",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ruairidhflint/news-blocklist/commits/ecd81ee62faf62a80d9c535180c4b725ba182078/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T12:44:20Z",
+          "email": "roryflintphoto@gmail.com",
+          "name": "Rory Flint"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T12:44:20Z",
+          "email": "roryflintphoto@gmail.com",
+          "name": "Rory Flint"
+        },
+        "message": "Add ten outlets found by comparing with MarByteBeep/BlockNews\n\nWHDH 7News, The Texas Observer, The Village Voice, City Limits, NextShark,\nThe Cipher Brief, and old domains that still redirect to listed outlets\n(theguardian.co.uk, elsevierweekblad.nl, rtlnieuws.nl, sputniknews.com).",
+        "tree": {
+          "sha": "168116f870551ea8475f5a9ca99854f6d2bd7ae0",
+          "url": "https://api.github.com/repos/ruairidhflint/news-blocklist/git/trees/168116f870551ea8475f5a9ca99854f6d2bd7ae0"
+        },
+        "url": "https://api.github.com/repos/ruairidhflint/news-blocklist/git/commits/ecd81ee62faf62a80d9c535180c4b725ba182078",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/49898713?v=4",
+        "events_url": "https://api.github.com/users/ruairidhflint/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ruairidhflint/followers",
+        "following_url": "https://api.github.com/users/ruairidhflint/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ruairidhflint/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ruairidhflint",
+        "id": 49898713,
+        "login": "ruairidhflint",
+        "node_id": "MDQ6VXNlcjQ5ODk4NzEz",
+        "organizations_url": "https://api.github.com/users/ruairidhflint/orgs",
+        "received_events_url": "https://api.github.com/users/ruairidhflint/received_events",
+        "repos_url": "https://api.github.com/users/ruairidhflint/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ruairidhflint/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ruairidhflint/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ruairidhflint",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ruairidhflint/news-blocklist/commit/ecd81ee62faf62a80d9c535180c4b725ba182078",
+      "node_id": "C_kwDOV4naTNoAKGVjZDgxZWU2MmZhZjYyYTgwZDljNTM1MTgwYzRiNzI1YmExODIwNzg",
+      "parents": [
+        {
+          "html_url": "https://github.com/ruairidhflint/news-blocklist/commit/539337655aa46e3df5520f58f45948f95c471d5b",
+          "sha": "539337655aa46e3df5520f58f45948f95c471d5b",
+          "url": "https://api.github.com/repos/ruairidhflint/news-blocklist/commits/539337655aa46e3df5520f58f45948f95c471d5b"
+        }
+      ],
+      "sha": "ecd81ee62faf62a80d9c535180c4b725ba182078",
+      "url": "https://api.github.com/repos/ruairidhflint/news-blocklist/commits/ecd81ee62faf62a80d9c535180c4b725ba182078"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+        "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+        "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/apps/github-actions",
+        "id": 41898282,
+        "login": "github-actions[bot]",
+        "node_id": "MDM6Qm90NDE4OTgyODI=",
+        "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+        "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+        "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+        "type": "Bot",
+        "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ruairidhflint/news-blocklist/commits/539337655aa46e3df5520f58f45948f95c471d5b/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T12:43:33Z",
+          "email": "41898282+github-actions[bot]@users.noreply.github.com",
+          "name": "github-actions[bot]"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T12:43:33Z",
+          "email": "41898282+github-actions[bot]@users.noreply.github.com",
+          "name": "github-actions[bot]"
+        },
+        "message": "Weekly refresh from Wikidata",
+        "tree": {
+          "sha": "d07b902bb45788075dfcc68da75a42e588fee19d",
+          "url": "https://api.github.com/repos/ruairidhflint/news-blocklist/git/trees/d07b902bb45788075dfcc68da75a42e588fee19d"
+        },
+        "url": "https://api.github.com/repos/ruairidhflint/news-blocklist/git/commits/539337655aa46e3df5520f58f45948f95c471d5b",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+        "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+        "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/apps/github-actions",
+        "id": 41898282,
+        "login": "github-actions[bot]",
+        "node_id": "MDM6Qm90NDE4OTgyODI=",
+        "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+        "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+        "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+        "type": "Bot",
+        "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ruairidhflint/news-blocklist/commit/539337655aa46e3df5520f58f45948f95c471d5b",
+      "node_id": "C_kwDOV4naTNoAKDUzOTMzNzY1NWFhNDZlM2RmNTUyMGY1OGY0NTk0OGY5NWM0NzFkNWI",
+      "parents": [
+        {
+          "html_url": "https://github.com/ruairidhflint/news-blocklist/commit/b3b315c538a044acf06a9b94f8d966ca67e03a2e",
+          "sha": "b3b315c538a044acf06a9b94f8d966ca67e03a2e",
+          "url": "https://api.github.com/repos/ruairidhflint/news-blocklist/commits/b3b315c538a044acf06a9b94f8d966ca67e03a2e"
+        }
+      ],
+      "sha": "539337655aa46e3df5520f58f45948f95c471d5b",
+      "url": "https://api.github.com/repos/ruairidhflint/news-blocklist/commits/539337655aa46e3df5520f58f45948f95c471d5b"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/49898713?v=4",
+        "events_url": "https://api.github.com/users/ruairidhflint/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ruairidhflint/followers",
+        "following_url": "https://api.github.com/users/ruairidhflint/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ruairidhflint/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ruairidhflint",
+        "id": 49898713,
+        "login": "ruairidhflint",
+        "node_id": "MDQ6VXNlcjQ5ODk4NzEz",
+        "organizations_url": "https://api.github.com/users/ruairidhflint/orgs",
+        "received_events_url": "https://api.github.com/users/ruairidhflint/received_events",
+        "repos_url": "https://api.github.com/users/ruairidhflint/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ruairidhflint/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ruairidhflint/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ruairidhflint",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ruairidhflint/news-blocklist/commits/b3b315c538a044acf06a9b94f8d966ca67e03a2e/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T12:34:55Z",
+          "email": "roryflintphoto@gmail.com",
+          "name": "Rory Flint"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T12:34:55Z",
+          "email": "roryflintphoto@gmail.com",
+          "name": "Rory Flint"
+        },
+        "message": "Audit news-lite's Wikidata entries; fix the CI race\n\nAudit: of the 2,903 Wikidata sites that reached news-lite, 397 had no\ndescription saying they were news. Each was checked against Wikidata and,\nwhere that wasn't conclusive, its live homepage. 84 are out of scope (tech,\nsport, lifestyle, energy and trade press, press-release wires, and a few\nthat aren't news outlets at all) and are now in allow.txt.\n\nCI: a run that queued behind another checked out the commit that\ntriggered it, so its push was rejected after the run ahead pushed rebuilt\nlists. Both workflows now start from the latest main and rebase before\npushing.",
+        "tree": {
+          "sha": "f2ffd7733665231e8678d1595f64f12fc9ab0691",
+          "url": "https://api.github.com/repos/ruairidhflint/news-blocklist/git/trees/f2ffd7733665231e8678d1595f64f12fc9ab0691"
+        },
+        "url": "https://api.github.com/repos/ruairidhflint/news-blocklist/git/commits/b3b315c538a044acf06a9b94f8d966ca67e03a2e",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/49898713?v=4",
+        "events_url": "https://api.github.com/users/ruairidhflint/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ruairidhflint/followers",
+        "following_url": "https://api.github.com/users/ruairidhflint/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ruairidhflint/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ruairidhflint",
+        "id": 49898713,
+        "login": "ruairidhflint",
+        "node_id": "MDQ6VXNlcjQ5ODk4NzEz",
+        "organizations_url": "https://api.github.com/users/ruairidhflint/orgs",
+        "received_events_url": "https://api.github.com/users/ruairidhflint/received_events",
+        "repos_url": "https://api.github.com/users/ruairidhflint/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ruairidhflint/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ruairidhflint/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ruairidhflint",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ruairidhflint/news-blocklist/commit/b3b315c538a044acf06a9b94f8d966ca67e03a2e",
+      "node_id": "C_kwDOV4naTNoAKGIzYjMxNWM1MzhhMDQ0YWNmMDZhOWI5NGY4ZDk2NmNhNjdlMDNhMmU",
+      "parents": [
+        {
+          "html_url": "https://github.com/ruairidhflint/news-blocklist/commit/3d00dca5a07b63f90431dc7d74994c8f494e2281",
+          "sha": "3d00dca5a07b63f90431dc7d74994c8f494e2281",
+          "url": "https://api.github.com/repos/ruairidhflint/news-blocklist/commits/3d00dca5a07b63f90431dc7d74994c8f494e2281"
+        }
+      ],
+      "sha": "b3b315c538a044acf06a9b94f8d966ca67e03a2e",
+      "url": "https://api.github.com/repos/ruairidhflint/news-blocklist/commits/b3b315c538a044acf06a9b94f8d966ca67e03a2e"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+        "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+        "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/apps/github-actions",
+        "id": 41898282,
+        "login": "github-actions[bot]",
+        "node_id": "MDM6Qm90NDE4OTgyODI=",
+        "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+        "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+        "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+        "type": "Bot",
+        "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ruairidhflint/news-blocklist/commits/3d00dca5a07b63f90431dc7d74994c8f494e2281/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T12:27:20Z",
+          "email": "41898282+github-actions[bot]@users.noreply.github.com",
+          "name": "github-actions[bot]"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T12:27:20Z",
+          "email": "41898282+github-actions[bot]@users.noreply.github.com",
+          "name": "github-actions[bot]"
+        },
+        "message": "Rebuild lists",
+        "tree": {
+          "sha": "dda5e875fef55664e8b5c5102b6e7b7895e6b5cf",
+          "url": "https://api.github.com/repos/ruairidhflint/news-blocklist/git/trees/dda5e875fef55664e8b5c5102b6e7b7895e6b5cf"
+        },
+        "url": "https://api.github.com/repos/ruairidhflint/news-blocklist/git/commits/3d00dca5a07b63f90431dc7d74994c8f494e2281",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+        "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+        "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/apps/github-actions",
+        "id": 41898282,
+        "login": "github-actions[bot]",
+        "node_id": "MDM6Qm90NDE4OTgyODI=",
+        "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+        "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+        "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+        "type": "Bot",
+        "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ruairidhflint/news-blocklist/commit/3d00dca5a07b63f90431dc7d74994c8f494e2281",
+      "node_id": "C_kwDOV4naTNoAKDNkMDBkY2E1YTA3YjYzZjkwNDMxZGM3ZDc0OTk0YzhmNDk0ZTIyODE",
+      "parents": [
+        {
+          "html_url": "https://github.com/ruairidhflint/news-blocklist/commit/45ae3d97e4bcb5cb615211b8a1717711a4c21c98",
+          "sha": "45ae3d97e4bcb5cb615211b8a1717711a4c21c98",
+          "url": "https://api.github.com/repos/ruairidhflint/news-blocklist/commits/45ae3d97e4bcb5cb615211b8a1717711a4c21c98"
+        }
+      ],
+      "sha": "3d00dca5a07b63f90431dc7d74994c8f494e2281",
+      "url": "https://api.github.com/repos/ruairidhflint/news-blocklist/commits/3d00dca5a07b63f90431dc7d74994c8f494e2281"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/49898713?v=4",
+        "events_url": "https://api.github.com/users/ruairidhflint/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ruairidhflint/followers",
+        "following_url": "https://api.github.com/users/ruairidhflint/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ruairidhflint/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ruairidhflint",
+        "id": 49898713,
+        "login": "ruairidhflint",
+        "node_id": "MDQ6VXNlcjQ5ODk4NzEz",
+        "organizations_url": "https://api.github.com/users/ruairidhflint/orgs",
+        "received_events_url": "https://api.github.com/users/ruairidhflint/received_events",
+        "repos_url": "https://api.github.com/users/ruairidhflint/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ruairidhflint/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ruairidhflint/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ruairidhflint",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ruairidhflint/news-blocklist/commits/45ae3d97e4bcb5cb615211b8a1717711a4c21c98/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T12:27:06Z",
+          "email": "roryflintphoto@gmail.com",
+          "name": "Rory Flint"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T12:27:06Z",
+          "email": "roryflintphoto@gmail.com",
+          "name": "Rory Flint"
+        },
+        "message": "Keep specialist outlets out of the Wikidata part\n\nWikidata's \"news website\" class includes \"video game news website\", and\nmany trade, tech, weather and crypto sites are typed as news websites or\nnewspapers without a genre, so they were being added automatically.\n\n- Exclude out-of-scope Wikidata types outright: video game, sports and\n  trade publications, journals, shops, databases and similar.\n- Send sites whose description, genre or hostname suggests a specialist\n  outlet to the review queue instead of adding them. Hostname matches are\n  ignored when the description says it's a general newspaper.\n- Check exclusions against each candidate's own types, not by querying\n  every item of an excluded type.\n- Review this round: 26 general-news sites added to curated files, 325\n  specialist, hijacked or parked sites added to allow.txt, 8 left queued.\n- Test that gaming, weather, trade, crypto and motoring sites from the\n  report are not blocked.\n- README: say the curated core was compiled with an AI model, and describe\n  what the Wikidata filters do and don't catch.",
+        "tree": {
+          "sha": "b217d2f45cfdc4428e00cbdd86328d336238c5a2",
+          "url": "https://api.github.com/repos/ruairidhflint/news-blocklist/git/trees/b217d2f45cfdc4428e00cbdd86328d336238c5a2"
+        },
+        "url": "https://api.github.com/repos/ruairidhflint/news-blocklist/git/commits/45ae3d97e4bcb5cb615211b8a1717711a4c21c98",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/49898713?v=4",
+        "events_url": "https://api.github.com/users/ruairidhflint/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ruairidhflint/followers",
+        "following_url": "https://api.github.com/users/ruairidhflint/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ruairidhflint/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ruairidhflint",
+        "id": 49898713,
+        "login": "ruairidhflint",
+        "node_id": "MDQ6VXNlcjQ5ODk4NzEz",
+        "organizations_url": "https://api.github.com/users/ruairidhflint/orgs",
+        "received_events_url": "https://api.github.com/users/ruairidhflint/received_events",
+        "repos_url": "https://api.github.com/users/ruairidhflint/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ruairidhflint/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ruairidhflint/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ruairidhflint",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ruairidhflint/news-blocklist/commit/45ae3d97e4bcb5cb615211b8a1717711a4c21c98",
+      "node_id": "C_kwDOV4naTNoAKDQ1YWUzZDk3ZTRiY2I1Y2I2MTUyMTFiOGExNzE3NzExYTRjMjFjOTg",
+      "parents": [
+        {
+          "html_url": "https://github.com/ruairidhflint/news-blocklist/commit/43fc5ff9a66931ece77ae879eb62b4e5f479cd23",
+          "sha": "43fc5ff9a66931ece77ae879eb62b4e5f479cd23",
+          "url": "https://api.github.com/repos/ruairidhflint/news-blocklist/commits/43fc5ff9a66931ece77ae879eb62b4e5f479cd23"
+        }
+      ],
+      "sha": "45ae3d97e4bcb5cb615211b8a1717711a4c21c98",
+      "url": "https://api.github.com/repos/ruairidhflint/news-blocklist/commits/45ae3d97e4bcb5cb615211b8a1717711a4c21c98"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/49898713?v=4",
+        "events_url": "https://api.github.com/users/ruairidhflint/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ruairidhflint/followers",
+        "following_url": "https://api.github.com/users/ruairidhflint/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ruairidhflint/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ruairidhflint",
+        "id": 49898713,
+        "login": "ruairidhflint",
+        "node_id": "MDQ6VXNlcjQ5ODk4NzEz",
+        "organizations_url": "https://api.github.com/users/ruairidhflint/orgs",
+        "received_events_url": "https://api.github.com/users/ruairidhflint/received_events",
+        "repos_url": "https://api.github.com/users/ruairidhflint/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ruairidhflint/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ruairidhflint/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ruairidhflint",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ruairidhflint/news-blocklist/commits/43fc5ff9a66931ece77ae879eb62b4e5f479cd23/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T11:21:20Z",
+          "email": "roryflintphoto@gmail.com",
+          "name": "Rory Flint"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T11:21:20Z",
+          "email": "roryflintphoto@gmail.com",
+          "name": "Rory Flint"
+        },
+        "message": "Clarify the refresh log's count of skipped items",
+        "tree": {
+          "sha": "ecb52bbd037cb8f2326e081c7642a5192448d099",
+          "url": "https://api.github.com/repos/ruairidhflint/news-blocklist/git/trees/ecb52bbd037cb8f2326e081c7642a5192448d099"
+        },
+        "url": "https://api.github.com/repos/ruairidhflint/news-blocklist/git/commits/43fc5ff9a66931ece77ae879eb62b4e5f479cd23",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/49898713?v=4",
+        "events_url": "https://api.github.com/users/ruairidhflint/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ruairidhflint/followers",
+        "following_url": "https://api.github.com/users/ruairidhflint/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ruairidhflint/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ruairidhflint",
+        "id": 49898713,
+        "login": "ruairidhflint",
+        "node_id": "MDQ6VXNlcjQ5ODk4NzEz",
+        "organizations_url": "https://api.github.com/users/ruairidhflint/orgs",
+        "received_events_url": "https://api.github.com/users/ruairidhflint/received_events",
+        "repos_url": "https://api.github.com/users/ruairidhflint/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ruairidhflint/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ruairidhflint/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ruairidhflint",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ruairidhflint/news-blocklist/commit/43fc5ff9a66931ece77ae879eb62b4e5f479cd23",
+      "node_id": "C_kwDOV4naTNoAKDQzZmM1ZmY5YTY2OTMxZWNlNzdhZTg3OWViNjJiNGU1ZjQ3OWNkMjM",
+      "parents": [
+        {
+          "html_url": "https://github.com/ruairidhflint/news-blocklist/commit/dc9994c0dc78c7686830daa53cf67c350865ddd3",
+          "sha": "dc9994c0dc78c7686830daa53cf67c350865ddd3",
+          "url": "https://api.github.com/repos/ruairidhflint/news-blocklist/commits/dc9994c0dc78c7686830daa53cf67c350865ddd3"
+        }
+      ],
+      "sha": "43fc5ff9a66931ece77ae879eb62b4e5f479cd23",
+      "url": "https://api.github.com/repos/ruairidhflint/news-blocklist/commits/43fc5ff9a66931ece77ae879eb62b4e5f479cd23"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+        "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+        "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/apps/github-actions",
+        "id": 41898282,
+        "login": "github-actions[bot]",
+        "node_id": "MDM6Qm90NDE4OTgyODI=",
+        "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+        "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+        "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+        "type": "Bot",
+        "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ruairidhflint/news-blocklist/commits/dc9994c0dc78c7686830daa53cf67c350865ddd3/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T11:20:56Z",
+          "email": "41898282+github-actions[bot]@users.noreply.github.com",
+          "name": "github-actions[bot]"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T11:20:56Z",
+          "email": "41898282+github-actions[bot]@users.noreply.github.com",
+          "name": "github-actions[bot]"
+        },
+        "message": "Weekly refresh from Wikidata",
+        "tree": {
+          "sha": "b49326ebd9d6ee0ffdbab05fe037a0f7ddce47ed",
+          "url": "https://api.github.com/repos/ruairidhflint/news-blocklist/git/trees/b49326ebd9d6ee0ffdbab05fe037a0f7ddce47ed"
+        },
+        "url": "https://api.github.com/repos/ruairidhflint/news-blocklist/git/commits/dc9994c0dc78c7686830daa53cf67c350865ddd3",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+        "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+        "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/apps/github-actions",
+        "id": 41898282,
+        "login": "github-actions[bot]",
+        "node_id": "MDM6Qm90NDE4OTgyODI=",
+        "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+        "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+        "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+        "type": "Bot",
+        "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ruairidhflint/news-blocklist/commit/dc9994c0dc78c7686830daa53cf67c350865ddd3",
+      "node_id": "C_kwDOV4naTNoAKGRjOTk5NGMwZGM3OGM3Njg2ODMwZGFhNTNjZjY3YzM1MDg2NWRkZDM",
+      "parents": [
+        {
+          "html_url": "https://github.com/ruairidhflint/news-blocklist/commit/190d93bdcbd09581427ef7edb8cd32e612210fe4",
+          "sha": "190d93bdcbd09581427ef7edb8cd32e612210fe4",
+          "url": "https://api.github.com/repos/ruairidhflint/news-blocklist/commits/190d93bdcbd09581427ef7edb8cd32e612210fe4"
+        }
+      ],
+      "sha": "dc9994c0dc78c7686830daa53cf67c350865ddd3",
+      "url": "https://api.github.com/repos/ruairidhflint/news-blocklist/commits/dc9994c0dc78c7686830daa53cf67c350865ddd3"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+        "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+        "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/apps/github-actions",
+        "id": 41898282,
+        "login": "github-actions[bot]",
+        "node_id": "MDM6Qm90NDE4OTgyODI=",
+        "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+        "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+        "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+        "type": "Bot",
+        "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ruairidhflint/news-blocklist/commits/190d93bdcbd09581427ef7edb8cd32e612210fe4/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T11:12:52Z",
+          "email": "41898282+github-actions[bot]@users.noreply.github.com",
+          "name": "github-actions[bot]"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T11:12:52Z",
+          "email": "41898282+github-actions[bot]@users.noreply.github.com",
+          "name": "github-actions[bot]"
+        },
+        "message": "Rebuild lists",
+        "tree": {
+          "sha": "bfecaf004102d0d78ec58fdc3e5eba627472fa97",
+          "url": "https://api.github.com/repos/ruairidhflint/news-blocklist/git/trees/bfecaf004102d0d78ec58fdc3e5eba627472fa97"
+        },
+        "url": "https://api.github.com/repos/ruairidhflint/news-blocklist/git/commits/190d93bdcbd09581427ef7edb8cd32e612210fe4",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+        "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+        "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/apps/github-actions",
+        "id": 41898282,
+        "login": "github-actions[bot]",
+        "node_id": "MDM6Qm90NDE4OTgyODI=",
+        "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+        "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+        "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+        "type": "Bot",
+        "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ruairidhflint/news-blocklist/commit/190d93bdcbd09581427ef7edb8cd32e612210fe4",
+      "node_id": "C_kwDOV4naTNoAKDE5MGQ5M2JkY2JkMDk1ODE0MjdlZjdlZGI4Y2QzMmU2MTIyMTBmZTQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/ruairidhflint/news-blocklist/commit/df06d3e879dc5d834fb36a380ada3ee33a05769a",
+          "sha": "df06d3e879dc5d834fb36a380ada3ee33a05769a",
+          "url": "https://api.github.com/repos/ruairidhflint/news-blocklist/commits/df06d3e879dc5d834fb36a380ada3ee33a05769a"
+        }
+      ],
+      "sha": "190d93bdcbd09581427ef7edb8cd32e612210fe4",
+      "url": "https://api.github.com/repos/ruairidhflint/news-blocklist/commits/190d93bdcbd09581427ef7edb8cd32e612210fe4"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/49898713?v=4",
+        "events_url": "https://api.github.com/users/ruairidhflint/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ruairidhflint/followers",
+        "following_url": "https://api.github.com/users/ruairidhflint/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ruairidhflint/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ruairidhflint",
+        "id": 49898713,
+        "login": "ruairidhflint",
+        "node_id": "MDQ6VXNlcjQ5ODk4NzEz",
+        "organizations_url": "https://api.github.com/users/ruairidhflint/orgs",
+        "received_events_url": "https://api.github.com/users/ruairidhflint/received_events",
+        "repos_url": "https://api.github.com/users/ruairidhflint/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ruairidhflint/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ruairidhflint/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ruairidhflint",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ruairidhflint/news-blocklist/commits/df06d3e879dc5d834fb36a380ada3ee33a05769a/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T11:08:53Z",
+          "email": "roryflintphoto@gmail.com",
+          "name": "Rory Flint"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T11:08:53Z",
+          "email": "roryflintphoto@gmail.com",
+          "name": "Rory Flint"
+        },
+        "message": "News Blocklist: a DNS blocklist of news and current-affairs sites\n\nHand-reviewed outlets in data/curated/ (3,900+ across every region),\nplus news outlets from Wikidata, checked against DNS. Builds hosts,\ndomains, wildcard, adblock and dnsmasq lists in full and lite variants,\ntested against major sites that must and must not be blocked. GitHub\nActions rebuilds on every change and refreshes from Wikidata weekly.",
+        "tree": {
+          "sha": "cf67fddbfefb40baef3848b25f649f7d0d643117",
+          "url": "https://api.github.com/repos/ruairidhflint/news-blocklist/git/trees/cf67fddbfefb40baef3848b25f649f7d0d643117"
+        },
+        "url": "https://api.github.com/repos/ruairidhflint/news-blocklist/git/commits/df06d3e879dc5d834fb36a380ada3ee33a05769a",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/49898713?v=4",
+        "events_url": "https://api.github.com/users/ruairidhflint/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ruairidhflint/followers",
+        "following_url": "https://api.github.com/users/ruairidhflint/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ruairidhflint/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ruairidhflint",
+        "id": 49898713,
+        "login": "ruairidhflint",
+        "node_id": "MDQ6VXNlcjQ5ODk4NzEz",
+        "organizations_url": "https://api.github.com/users/ruairidhflint/orgs",
+        "received_events_url": "https://api.github.com/users/ruairidhflint/received_events",
+        "repos_url": "https://api.github.com/users/ruairidhflint/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ruairidhflint/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ruairidhflint/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ruairidhflint",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ruairidhflint/news-blocklist/commit/df06d3e879dc5d834fb36a380ada3ee33a05769a",
+      "node_id": "C_kwDOV4naTNoAKGRmMDZkM2U4NzlkYzVkODM0ZmIzNmEzODBhZGEzZWUzM2EwNTc2OWE",
+      "parents": [],
+      "sha": "df06d3e879dc5d834fb36a380ada3ee33a05769a",
+      "url": "https://api.github.com/repos/ruairidhflint/news-blocklist/commits/df06d3e879dc5d834fb36a380ada3ee33a05769a"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

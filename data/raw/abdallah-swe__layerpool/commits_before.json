@@ -1,0 +1,328 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/359582192?v=4",
+        "events_url": "https://api.github.com/users/abdallah-swe/events{/privacy}",
+        "followers_url": "https://api.github.com/users/abdallah-swe/followers",
+        "following_url": "https://api.github.com/users/abdallah-swe/following{/other_user}",
+        "gists_url": "https://api.github.com/users/abdallah-swe/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/abdallah-swe",
+        "id": 359582192,
+        "login": "abdallah-swe",
+        "node_id": "U_kgDOFW7J8A",
+        "organizations_url": "https://api.github.com/users/abdallah-swe/orgs",
+        "received_events_url": "https://api.github.com/users/abdallah-swe/received_events",
+        "repos_url": "https://api.github.com/users/abdallah-swe/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/abdallah-swe/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/abdallah-swe/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/abdallah-swe",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/abdallah-swe/layerpool/commits/45ed347565504f6d64d0013bf59d45c80ef1e10d/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T21:10:38Z",
+          "email": "359582192+abdallah-swe@users.noreply.github.com",
+          "name": "abdallah-swe"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T21:10:38Z",
+          "email": "359582192+abdallah-swe@users.noreply.github.com",
+          "name": "abdallah-swe"
+        },
+        "message": "layerpool 0.1.2: add support for Alpaca, ShareGPT and Hugging Face datasets\n\nlayerpool train read only rows with messages or text, so most public\ndatasets had to be converted first.\n\nRead Alpaca, ShareGPT, prompt/completion and question/answer rows, and\ndatasets by their Hugging Face name, with --split and --subset. Check the\nrows before the model loads, and stop repeating the prompt of preference\nrows that hold whole conversations.",
+        "tree": {
+          "sha": "25c2140771a092bfbde4c40b5bf15212e725357f",
+          "url": "https://api.github.com/repos/abdallah-swe/layerpool/git/trees/25c2140771a092bfbde4c40b5bf15212e725357f"
+        },
+        "url": "https://api.github.com/repos/abdallah-swe/layerpool/git/commits/45ed347565504f6d64d0013bf59d45c80ef1e10d",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/359582192?v=4",
+        "events_url": "https://api.github.com/users/abdallah-swe/events{/privacy}",
+        "followers_url": "https://api.github.com/users/abdallah-swe/followers",
+        "following_url": "https://api.github.com/users/abdallah-swe/following{/other_user}",
+        "gists_url": "https://api.github.com/users/abdallah-swe/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/abdallah-swe",
+        "id": 359582192,
+        "login": "abdallah-swe",
+        "node_id": "U_kgDOFW7J8A",
+        "organizations_url": "https://api.github.com/users/abdallah-swe/orgs",
+        "received_events_url": "https://api.github.com/users/abdallah-swe/received_events",
+        "repos_url": "https://api.github.com/users/abdallah-swe/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/abdallah-swe/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/abdallah-swe/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/abdallah-swe",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/abdallah-swe/layerpool/commit/45ed347565504f6d64d0013bf59d45c80ef1e10d",
+      "node_id": "C_kwDOV30ce9oAKDQ1ZWQzNDc1NjU1MDRmNmQ2NGQwMDEzYmY1OWQ0NWM4MGVmMWUxMGQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/abdallah-swe/layerpool/commit/178748d9df4887dda908c2768199f4a65da10e18",
+          "sha": "178748d9df4887dda908c2768199f4a65da10e18",
+          "url": "https://api.github.com/repos/abdallah-swe/layerpool/commits/178748d9df4887dda908c2768199f4a65da10e18"
+        }
+      ],
+      "sha": "45ed347565504f6d64d0013bf59d45c80ef1e10d",
+      "url": "https://api.github.com/repos/abdallah-swe/layerpool/commits/45ed347565504f6d64d0013bf59d45c80ef1e10d"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/359582192?v=4",
+        "events_url": "https://api.github.com/users/abdallah-swe/events{/privacy}",
+        "followers_url": "https://api.github.com/users/abdallah-swe/followers",
+        "following_url": "https://api.github.com/users/abdallah-swe/following{/other_user}",
+        "gists_url": "https://api.github.com/users/abdallah-swe/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/abdallah-swe",
+        "id": 359582192,
+        "login": "abdallah-swe",
+        "node_id": "U_kgDOFW7J8A",
+        "organizations_url": "https://api.github.com/users/abdallah-swe/orgs",
+        "received_events_url": "https://api.github.com/users/abdallah-swe/received_events",
+        "repos_url": "https://api.github.com/users/abdallah-swe/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/abdallah-swe/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/abdallah-swe/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/abdallah-swe",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/abdallah-swe/layerpool/commits/178748d9df4887dda908c2768199f4a65da10e18/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T21:39:16Z",
+          "email": "359582192+abdallah-swe@users.noreply.github.com",
+          "name": "abdallah-swe"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T21:39:16Z",
+          "email": "359582192+abdallah-swe@users.noreply.github.com",
+          "name": "abdallah-swe"
+        },
+        "message": "layerpool 0.1.1: fix devices dropped right after joining through a tunnel\n\nA fresh tunnel name asked for too early is remembered as missing by DNS\nand by Cloudflare for up to a minute, so a device that had just joined\nover the internet could be dropped as unreachable.\n\nWait until the tunnel is registered before asking for it, and reach it\nthrough its parent domain while DNS catches up.",
+        "tree": {
+          "sha": "b3b48343146fc70d78f787e48f6c0447229aa006",
+          "url": "https://api.github.com/repos/abdallah-swe/layerpool/git/trees/b3b48343146fc70d78f787e48f6c0447229aa006"
+        },
+        "url": "https://api.github.com/repos/abdallah-swe/layerpool/git/commits/178748d9df4887dda908c2768199f4a65da10e18",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/359582192?v=4",
+        "events_url": "https://api.github.com/users/abdallah-swe/events{/privacy}",
+        "followers_url": "https://api.github.com/users/abdallah-swe/followers",
+        "following_url": "https://api.github.com/users/abdallah-swe/following{/other_user}",
+        "gists_url": "https://api.github.com/users/abdallah-swe/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/abdallah-swe",
+        "id": 359582192,
+        "login": "abdallah-swe",
+        "node_id": "U_kgDOFW7J8A",
+        "organizations_url": "https://api.github.com/users/abdallah-swe/orgs",
+        "received_events_url": "https://api.github.com/users/abdallah-swe/received_events",
+        "repos_url": "https://api.github.com/users/abdallah-swe/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/abdallah-swe/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/abdallah-swe/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/abdallah-swe",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/abdallah-swe/layerpool/commit/178748d9df4887dda908c2768199f4a65da10e18",
+      "node_id": "C_kwDOV30ce9oAKDE3ODc0OGQ5ZGY0ODg3ZGRhOTA4YzI3NjgxOTlmNGE2NWRhMTBlMTg",
+      "parents": [
+        {
+          "html_url": "https://github.com/abdallah-swe/layerpool/commit/53b9c97ea2c19353ac901bac09c8c543d3baea8a",
+          "sha": "53b9c97ea2c19353ac901bac09c8c543d3baea8a",
+          "url": "https://api.github.com/repos/abdallah-swe/layerpool/commits/53b9c97ea2c19353ac901bac09c8c543d3baea8a"
+        }
+      ],
+      "sha": "178748d9df4887dda908c2768199f4a65da10e18",
+      "url": "https://api.github.com/repos/abdallah-swe/layerpool/commits/178748d9df4887dda908c2768199f4a65da10e18"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/359582192?v=4",
+        "events_url": "https://api.github.com/users/abdallah-swe/events{/privacy}",
+        "followers_url": "https://api.github.com/users/abdallah-swe/followers",
+        "following_url": "https://api.github.com/users/abdallah-swe/following{/other_user}",
+        "gists_url": "https://api.github.com/users/abdallah-swe/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/abdallah-swe",
+        "id": 359582192,
+        "login": "abdallah-swe",
+        "node_id": "U_kgDOFW7J8A",
+        "organizations_url": "https://api.github.com/users/abdallah-swe/orgs",
+        "received_events_url": "https://api.github.com/users/abdallah-swe/received_events",
+        "repos_url": "https://api.github.com/users/abdallah-swe/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/abdallah-swe/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/abdallah-swe/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/abdallah-swe",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/abdallah-swe/layerpool/commits/53b9c97ea2c19353ac901bac09c8c543d3baea8a/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-22T17:30:26Z",
+          "email": "359582192+abdallah-swe@users.noreply.github.com",
+          "name": "abdallah-swe"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-22T17:30:26Z",
+          "email": "359582192+abdallah-swe@users.noreply.github.com",
+          "name": "abdallah-swe"
+        },
+        "message": "Publish to PyPI from tags",
+        "tree": {
+          "sha": "794644b42f8adbf6b464a6b26e79384af2e97840",
+          "url": "https://api.github.com/repos/abdallah-swe/layerpool/git/trees/794644b42f8adbf6b464a6b26e79384af2e97840"
+        },
+        "url": "https://api.github.com/repos/abdallah-swe/layerpool/git/commits/53b9c97ea2c19353ac901bac09c8c543d3baea8a",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/359582192?v=4",
+        "events_url": "https://api.github.com/users/abdallah-swe/events{/privacy}",
+        "followers_url": "https://api.github.com/users/abdallah-swe/followers",
+        "following_url": "https://api.github.com/users/abdallah-swe/following{/other_user}",
+        "gists_url": "https://api.github.com/users/abdallah-swe/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/abdallah-swe",
+        "id": 359582192,
+        "login": "abdallah-swe",
+        "node_id": "U_kgDOFW7J8A",
+        "organizations_url": "https://api.github.com/users/abdallah-swe/orgs",
+        "received_events_url": "https://api.github.com/users/abdallah-swe/received_events",
+        "repos_url": "https://api.github.com/users/abdallah-swe/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/abdallah-swe/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/abdallah-swe/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/abdallah-swe",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/abdallah-swe/layerpool/commit/53b9c97ea2c19353ac901bac09c8c543d3baea8a",
+      "node_id": "C_kwDOV30ce9oAKDUzYjljOTdlYTJjMTkzNTNhYzkwMWJhYzA5YzhjNTQzZDNiYWVhOGE",
+      "parents": [
+        {
+          "html_url": "https://github.com/abdallah-swe/layerpool/commit/9ffeec58c7696c5b7844d03d149b682dd76648bc",
+          "sha": "9ffeec58c7696c5b7844d03d149b682dd76648bc",
+          "url": "https://api.github.com/repos/abdallah-swe/layerpool/commits/9ffeec58c7696c5b7844d03d149b682dd76648bc"
+        }
+      ],
+      "sha": "53b9c97ea2c19353ac901bac09c8c543d3baea8a",
+      "url": "https://api.github.com/repos/abdallah-swe/layerpool/commits/53b9c97ea2c19353ac901bac09c8c543d3baea8a"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/359582192?v=4",
+        "events_url": "https://api.github.com/users/abdallah-swe/events{/privacy}",
+        "followers_url": "https://api.github.com/users/abdallah-swe/followers",
+        "following_url": "https://api.github.com/users/abdallah-swe/following{/other_user}",
+        "gists_url": "https://api.github.com/users/abdallah-swe/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/abdallah-swe",
+        "id": 359582192,
+        "login": "abdallah-swe",
+        "node_id": "U_kgDOFW7J8A",
+        "organizations_url": "https://api.github.com/users/abdallah-swe/orgs",
+        "received_events_url": "https://api.github.com/users/abdallah-swe/received_events",
+        "repos_url": "https://api.github.com/users/abdallah-swe/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/abdallah-swe/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/abdallah-swe/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/abdallah-swe",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/abdallah-swe/layerpool/commits/9ffeec58c7696c5b7844d03d149b682dd76648bc/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-22T17:18:54Z",
+          "email": "359582192+abdallah-swe@users.noreply.github.com",
+          "name": "abdallah-swe"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-22T17:27:16Z",
+          "email": "359582192+abdallah-swe@users.noreply.github.com",
+          "name": "abdallah-swe"
+        },
+        "message": "layerpool 0.1.0: pool your devices to train one model split by layers",
+        "tree": {
+          "sha": "6a429ce46102f1877a8c5f49f6cf0390911be914",
+          "url": "https://api.github.com/repos/abdallah-swe/layerpool/git/trees/6a429ce46102f1877a8c5f49f6cf0390911be914"
+        },
+        "url": "https://api.github.com/repos/abdallah-swe/layerpool/git/commits/9ffeec58c7696c5b7844d03d149b682dd76648bc",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/359582192?v=4",
+        "events_url": "https://api.github.com/users/abdallah-swe/events{/privacy}",
+        "followers_url": "https://api.github.com/users/abdallah-swe/followers",
+        "following_url": "https://api.github.com/users/abdallah-swe/following{/other_user}",
+        "gists_url": "https://api.github.com/users/abdallah-swe/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/abdallah-swe",
+        "id": 359582192,
+        "login": "abdallah-swe",
+        "node_id": "U_kgDOFW7J8A",
+        "organizations_url": "https://api.github.com/users/abdallah-swe/orgs",
+        "received_events_url": "https://api.github.com/users/abdallah-swe/received_events",
+        "repos_url": "https://api.github.com/users/abdallah-swe/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/abdallah-swe/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/abdallah-swe/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/abdallah-swe",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/abdallah-swe/layerpool/commit/9ffeec58c7696c5b7844d03d149b682dd76648bc",
+      "node_id": "C_kwDOV30ce9oAKDlmZmVlYzU4Yzc2OTZjNWI3ODQ0ZDAzZDE0OWI2ODJkZDc2NjQ4YmM",
+      "parents": [],
+      "sha": "9ffeec58c7696c5b7844d03d149b682dd76648bc",
+      "url": "https://api.github.com/repos/abdallah-swe/layerpool/commits/9ffeec58c7696c5b7844d03d149b682dd76648bc"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

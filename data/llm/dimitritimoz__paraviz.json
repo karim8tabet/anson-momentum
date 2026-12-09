@@ -1,0 +1,15 @@
+{
+  "attempts": [
+    "HTTP 429",
+    "{\"description\":\"ParaViz is a modern 3D scientific visualization studio for Rust/WebGPU that provides fast, zero‑bloat visualizations of scientific data.\",\"verdict\":\"inflated\",\"rationale\":\"All activity comes from the author: no external issues, PRs, contributors, or community engagement, and star decay is 0.0 indicating the early hype vanished immediately. The single fork and three releases in one day do not offset the lack of outside adoption.\",\"confidence\":\"high\"}"
+  ],
+  "model": "openai/gpt-oss-120b",
+  "prompt": "horizon_days: None\ncohort: new\nrepo_age_days: 1\nstars_before: 2\nhn_points: 2\nhn_comments: 0\nstars_early: 7\nstars_late: 0\nstar_decay: 0.0\noutside_people: 0\noutside_issues: 0\noutside_prs: 0\noutside_prs_merged: 0\noutside_contributors: 0\nforks_new: 1\ncommits: 59\nactive_days: 8\nreleases_new: 3\ntopics: []\nlanguage: Rust\nOutside issue/PR titles:\nREADME:\n<p align=\"center\">\n  <img src=\"assets/hero-banner.svg\" width=\"840\" alt=\"ParaViz — Modern 3D Scientific Visualization Studio\">\n</p>\n\n<p align=\"center\">\n  <a href=\"https://dimitritimoz.github.io/paraviz/\"><img src=\"https://img.shields.io/badge/Try_in_Browser-WebGPU-0ea5e9.svg?style=for-the-badge\" alt=\"Try Live Web App\"></a>\n  <a href=\"https://github.com/DimitriTimoz/paraviz/releases\"><img src=\"https://img.shields.io/github/v/release/DimitriTimoz/paraviz?include_prereleases&style=for-the-badge&color=38bdf8\" alt=\"Download Latest Release\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/DimitriTimoz/paraviz/actions/workflows/ci.yml\"><img src=\"https://github.com/DimitriTimoz/paraviz/actions/workflows/ci.yml/badge.svg\" alt=\"CI\"></a>\n  <img src=\"https://img.shields.io/badge/Rust-2024_%2B_WebGPU-6366f1.svg\" alt=\"Rust + WebGPU\">\n  <a href=\"LICENSE-MIT\"><img src=\"https://img.shields.io/badge/License-MIT%20OR%20Apache--2.0-blue.svg\" alt=\"License: MIT OR Apache-2.0\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://dimitritimoz.github.io/paraviz/\"><strong>Live Web App</strong></a> ·\n  <a href=\"#get-started\">Download</a> ·\n  <a href=\"#built-for-your-workflow\">Workflows</a> ·\n  <a href=\"#supported-formats\">Formats</a> ·\n  <a href=\"#why-paraviz\">Why ParaViz</a> ·\n  <a href=\"docs/README.md\">Documentation</a> ·\n  <a href=\"https://github.com/DimitriTimoz/paraviz/issues/new/choose\">Feedback</a>\n</p>\n\n<h3 align=\"center\">\n  Fast, zero-bloat 3D scientific visualization — in a single nativ\nHN comments:",
+  "prompt_sha256": "d34ec5ad33e9d36fc173cf74498a72eb3f868250e49fd0709aa30bd7b0295b30",
+  "result": {
+    "confidence": "high",
+    "description": "ParaViz is a modern 3D scientific visualization studio for Rust/WebGPU that provides fast, zero‑bloat visualizations of scientific data.",
+    "rationale": "All activity comes from the author: no external issues, PRs, contributors, or community engagement, and star decay is 0.0 indicating the early hype vanished immediately. The single fork and three releases in one day do not offset the lack of outside adoption.",
+    "verdict": "inflated"
+  }
+}

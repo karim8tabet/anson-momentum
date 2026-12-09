@@ -1,0 +1,48 @@
+{
+  "body": [
+    {
+      "assets": [],
+      "assets_url": "https://api.github.com/repos/vettoai/terminal-tasks-open/releases/455538383/assets",
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/1613383?v=4",
+        "events_url": "https://api.github.com/users/victorges/events{/privacy}",
+        "followers_url": "https://api.github.com/users/victorges/followers",
+        "following_url": "https://api.github.com/users/victorges/following{/other_user}",
+        "gists_url": "https://api.github.com/users/victorges/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/victorges",
+        "id": 1613383,
+        "login": "victorges",
+        "node_id": "MDQ6VXNlcjE2MTMzODM=",
+        "organizations_url": "https://api.github.com/users/victorges/orgs",
+        "received_events_url": "https://api.github.com/users/victorges/received_events",
+        "repos_url": "https://api.github.com/users/victorges/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/victorges/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/victorges/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/victorges",
+        "user_view_type": "public"
+      },
+      "body": "Terminal Tasks Open 1.0.0: 30 hard terminal tasks across seven categories (Software (8), Science (7), ML (5), Security (4), Operations (4), Hardware (1) and Media (1)).\n\nEach task ships its instruction, the agent's environment, a verifier that runs in its own container, and a reference\nsolution.\n\nRun it with [Harbor](https://harborframework.com):\n\n```bash\nuv tool install harbor\nharbor run -d vettoai/terminal-tasks-open@1.0.0 --agent oracle\nharbor run -d vettoai/terminal-tasks-open@1.0.0 --agent <agent> --model <model>\n```\n\n- Harbor Hub: https://hub.harborframework.com/datasets/vettoai/terminal-tasks-open\n- Hugging Face mirror: https://huggingface.co/datasets/VettoAI/terminal-tasks-open\n- Leaderboard: https://vetto.ai/companies/leaderboard-terminal-tasks-v2/\n- How the tasks were built: https://vetto.ai/companies/terminal-tasks-v2/\n",
+      "created_at": "2026-11-23T14:29:07Z",
+      "draft": false,
+      "html_url": "https://github.com/vettoai/terminal-tasks-open/releases/tag/v1.0.0",
+      "id": 455538383,
+      "immutable": false,
+      "name": "Terminal Tasks Open 1.0.0",
+      "node_id": "RE_kwDOV08lzs4bJvbP",
+      "prerelease": false,
+      "published_at": "2026-11-23T14:29:13Z",
+      "tag_name": "v1.0.0",
+      "tarball_url": "https://api.github.com/repos/vettoai/terminal-tasks-open/tarball/v1.0.0",
+      "target_commitish": "main",
+      "updated_at": "2026-11-23T14:29:13Z",
+      "upload_url": "https://uploads.github.com/repos/vettoai/terminal-tasks-open/releases/455538383/assets{?name,label}",
+      "url": "https://api.github.com/repos/vettoai/terminal-tasks-open/releases/455538383",
+      "zipball_url": "https://api.github.com/repos/vettoai/terminal-tasks-open/zipball/v1.0.0"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

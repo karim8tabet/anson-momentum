@@ -1,0 +1,656 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/324140377?v=4",
+        "events_url": "https://api.github.com/users/Sophia-Thickums/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Sophia-Thickums/followers",
+        "following_url": "https://api.github.com/users/Sophia-Thickums/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Sophia-Thickums/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Sophia-Thickums",
+        "id": 324140377,
+        "login": "Sophia-Thickums",
+        "node_id": "U_kgDOE1H9WQ",
+        "organizations_url": "https://api.github.com/users/Sophia-Thickums/orgs",
+        "received_events_url": "https://api.github.com/users/Sophia-Thickums/received_events",
+        "repos_url": "https://api.github.com/users/Sophia-Thickums/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Sophia-Thickums/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Sophia-Thickums/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Sophia-Thickums",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Sophia-Thickums/radiance-gfx9/commits/007d8b6d266b41714404807b8ad6f3ebfd641838/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T17:23:12Z",
+          "email": "sophia.wanders@proton.me",
+          "name": "Sophia Marie DeClue"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T17:23:12Z",
+          "email": "sophia.wanders@proton.me",
+          "name": "Sophia Marie DeClue"
+        },
+        "message": "Six rows, and the structure for the rest\n\ncast and gather_rows added; all six rows now run and all 103 fixture cases\npass on the MI25.\n\nIMPLEMENTATION.md carries what the next person needs: the oracle's\nno-reassociation contract and why it rules out lane-tree reductions and flash\nsoftmax, gfx900's measured limits, a worked design for attn_paged, the order\nto write the remaining rows in, and the six traps that cost time here - the\nrestricting --kernels flag, a row that is never reached yet still passes, the\ntemplate comma inside hipLaunchKernelGGL, an index dtype cast rather than\ntemplated, dlopen before HIP init, and committing linker intermediates.\n\nThe goal recorded in it is not speed. It is that a model runs correctly on a\nVega and that the person with the card can build, verify and tune it.",
+        "tree": {
+          "sha": "4f34b0ab878760709267d797b910f645bc891024",
+          "url": "https://api.github.com/repos/Sophia-Thickums/radiance-gfx9/git/trees/4f34b0ab878760709267d797b910f645bc891024"
+        },
+        "url": "https://api.github.com/repos/Sophia-Thickums/radiance-gfx9/git/commits/007d8b6d266b41714404807b8ad6f3ebfd641838",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/324140377?v=4",
+        "events_url": "https://api.github.com/users/Sophia-Thickums/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Sophia-Thickums/followers",
+        "following_url": "https://api.github.com/users/Sophia-Thickums/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Sophia-Thickums/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Sophia-Thickums",
+        "id": 324140377,
+        "login": "Sophia-Thickums",
+        "node_id": "U_kgDOE1H9WQ",
+        "organizations_url": "https://api.github.com/users/Sophia-Thickums/orgs",
+        "received_events_url": "https://api.github.com/users/Sophia-Thickums/received_events",
+        "repos_url": "https://api.github.com/users/Sophia-Thickums/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Sophia-Thickums/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Sophia-Thickums/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Sophia-Thickums",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Sophia-Thickums/radiance-gfx9/commit/007d8b6d266b41714404807b8ad6f3ebfd641838",
+      "node_id": "C_kwDOV49S8NoAKDAwN2Q4YjZkMjY2YjQxNzE0NDA0ODA3YjhhZDZmM2ViZmQ2NDE4Mzg",
+      "parents": [
+        {
+          "html_url": "https://github.com/Sophia-Thickums/radiance-gfx9/commit/26071f0205d39ff9d88ca7561ae8dda9f16065b5",
+          "sha": "26071f0205d39ff9d88ca7561ae8dda9f16065b5",
+          "url": "https://api.github.com/repos/Sophia-Thickums/radiance-gfx9/commits/26071f0205d39ff9d88ca7561ae8dda9f16065b5"
+        }
+      ],
+      "sha": "007d8b6d266b41714404807b8ad6f3ebfd641838",
+      "url": "https://api.github.com/repos/Sophia-Thickums/radiance-gfx9/commits/007d8b6d266b41714404807b8ad6f3ebfd641838"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/324140377?v=4",
+        "events_url": "https://api.github.com/users/Sophia-Thickums/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Sophia-Thickums/followers",
+        "following_url": "https://api.github.com/users/Sophia-Thickums/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Sophia-Thickums/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Sophia-Thickums",
+        "id": 324140377,
+        "login": "Sophia-Thickums",
+        "node_id": "U_kgDOE1H9WQ",
+        "organizations_url": "https://api.github.com/users/Sophia-Thickums/orgs",
+        "received_events_url": "https://api.github.com/users/Sophia-Thickums/received_events",
+        "repos_url": "https://api.github.com/users/Sophia-Thickums/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Sophia-Thickums/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Sophia-Thickums/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Sophia-Thickums",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Sophia-Thickums/radiance-gfx9/commits/26071f0205d39ff9d88ca7561ae8dda9f16065b5/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T17:14:35Z",
+          "email": "sophia.wanders@proton.me",
+          "name": "Sophia Marie DeClue"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T17:14:35Z",
+          "email": "sophia.wanders@proton.me",
+          "name": "Sophia Marie DeClue"
+        },
+        "message": "The fp16 path, tried and lost\n\nPacked fp16 with chunked accumulation (32 products in a __half2, widened to f32\neach tile): 3.77 ms at M=512 against the f32 kernel's 1.97, and 2.15e-03\nagainst 2.40e-04 on accuracy. Slower and less accurate, with the packed\ninstruction demonstrably emitted.\n\nThe aligned rewrite (four columns a thread) faults the card and was not\nchased. The row is not selected; f32 serves gemm_nt.\n\nRecords the conclusion plainly: the 1.3x bar is 91% of this card's f32 peak,\nthe only route above f32 measured slower, so a hand-written gemm_nt does not\nbeat Vulkan on this shape and this hardware. A negative result, obtained by\nasking the hardware instead of the documentation.",
+        "tree": {
+          "sha": "c1308fcd13264c088cf2660fdfd638d22a92a56d",
+          "url": "https://api.github.com/repos/Sophia-Thickums/radiance-gfx9/git/trees/c1308fcd13264c088cf2660fdfd638d22a92a56d"
+        },
+        "url": "https://api.github.com/repos/Sophia-Thickums/radiance-gfx9/git/commits/26071f0205d39ff9d88ca7561ae8dda9f16065b5",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/324140377?v=4",
+        "events_url": "https://api.github.com/users/Sophia-Thickums/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Sophia-Thickums/followers",
+        "following_url": "https://api.github.com/users/Sophia-Thickums/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Sophia-Thickums/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Sophia-Thickums",
+        "id": 324140377,
+        "login": "Sophia-Thickums",
+        "node_id": "U_kgDOE1H9WQ",
+        "organizations_url": "https://api.github.com/users/Sophia-Thickums/orgs",
+        "received_events_url": "https://api.github.com/users/Sophia-Thickums/received_events",
+        "repos_url": "https://api.github.com/users/Sophia-Thickums/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Sophia-Thickums/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Sophia-Thickums/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Sophia-Thickums",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Sophia-Thickums/radiance-gfx9/commit/26071f0205d39ff9d88ca7561ae8dda9f16065b5",
+      "node_id": "C_kwDOV49S8NoAKDI2MDcxZjAyMDVkMzlmZjlkODhjYTc1NjFhZThkZGE5ZjE2MDY1YjU",
+      "parents": [
+        {
+          "html_url": "https://github.com/Sophia-Thickums/radiance-gfx9/commit/a9f4c4845760b0170d2bceda1f5909a7b49bb7f9",
+          "sha": "a9f4c4845760b0170d2bceda1f5909a7b49bb7f9",
+          "url": "https://api.github.com/repos/Sophia-Thickums/radiance-gfx9/commits/a9f4c4845760b0170d2bceda1f5909a7b49bb7f9"
+        }
+      ],
+      "sha": "26071f0205d39ff9d88ca7561ae8dda9f16065b5",
+      "url": "https://api.github.com/repos/Sophia-Thickums/radiance-gfx9/commits/26071f0205d39ff9d88ca7561ae8dda9f16065b5"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/324140377?v=4",
+        "events_url": "https://api.github.com/users/Sophia-Thickums/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Sophia-Thickums/followers",
+        "following_url": "https://api.github.com/users/Sophia-Thickums/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Sophia-Thickums/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Sophia-Thickums",
+        "id": 324140377,
+        "login": "Sophia-Thickums",
+        "node_id": "U_kgDOE1H9WQ",
+        "organizations_url": "https://api.github.com/users/Sophia-Thickums/orgs",
+        "received_events_url": "https://api.github.com/users/Sophia-Thickums/received_events",
+        "repos_url": "https://api.github.com/users/Sophia-Thickums/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Sophia-Thickums/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Sophia-Thickums/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Sophia-Thickums",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Sophia-Thickums/radiance-gfx9/commits/a9f4c4845760b0170d2bceda1f5909a7b49bb7f9/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T17:06:48Z",
+          "email": "sophia.wanders@proton.me",
+          "name": "Sophia Marie DeClue"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T17:06:48Z",
+          "email": "sophia.wanders@proton.me",
+          "name": "Sophia Marie DeClue"
+        },
+        "message": "gemm_nt second pass: 4.3x better, and the arithmetic that decides the bar\n\nVectorised staging, k-major LDS, no per-element division: 0.06 -> 0.26 TFLOP/s.\n\nBut Vulkan already sits at 70% of this card's 12.3 TFLOP/s f32 peak, and\nthe 1.3x bar is therefore 91% of peak. That is not a kernel that gets\nwritten in days. On packed fp16 the bar is 45% of peak and would be\nreachable - except gfx900 has no v_dot2_f32_f16 (needs dot10-insts), so the\n2x path is fp16 accumulators, a precision trade to be tested.\n\nRecords it rather than pretending the number is a tuning problem.",
+        "tree": {
+          "sha": "71e83360cb347879280c6cc7d7e8594bf257c518",
+          "url": "https://api.github.com/repos/Sophia-Thickums/radiance-gfx9/git/trees/71e83360cb347879280c6cc7d7e8594bf257c518"
+        },
+        "url": "https://api.github.com/repos/Sophia-Thickums/radiance-gfx9/git/commits/a9f4c4845760b0170d2bceda1f5909a7b49bb7f9",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/324140377?v=4",
+        "events_url": "https://api.github.com/users/Sophia-Thickums/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Sophia-Thickums/followers",
+        "following_url": "https://api.github.com/users/Sophia-Thickums/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Sophia-Thickums/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Sophia-Thickums",
+        "id": 324140377,
+        "login": "Sophia-Thickums",
+        "node_id": "U_kgDOE1H9WQ",
+        "organizations_url": "https://api.github.com/users/Sophia-Thickums/orgs",
+        "received_events_url": "https://api.github.com/users/Sophia-Thickums/received_events",
+        "repos_url": "https://api.github.com/users/Sophia-Thickums/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Sophia-Thickums/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Sophia-Thickums/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Sophia-Thickums",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Sophia-Thickums/radiance-gfx9/commit/a9f4c4845760b0170d2bceda1f5909a7b49bb7f9",
+      "node_id": "C_kwDOV49S8NoAKGE5ZjRjNDg0NTc2MGIwMTcwZDJiY2VkYTFmNTkwOWE3YjQ5YmI3Zjk",
+      "parents": [
+        {
+          "html_url": "https://github.com/Sophia-Thickums/radiance-gfx9/commit/ca8e9cd6d315c8c698823662ec5ad74ed56a04e2",
+          "sha": "ca8e9cd6d315c8c698823662ec5ad74ed56a04e2",
+          "url": "https://api.github.com/repos/Sophia-Thickums/radiance-gfx9/commits/ca8e9cd6d315c8c698823662ec5ad74ed56a04e2"
+        }
+      ],
+      "sha": "a9f4c4845760b0170d2bceda1f5909a7b49bb7f9",
+      "url": "https://api.github.com/repos/Sophia-Thickums/radiance-gfx9/commits/a9f4c4845760b0170d2bceda1f5909a7b49bb7f9"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/324140377?v=4",
+        "events_url": "https://api.github.com/users/Sophia-Thickums/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Sophia-Thickums/followers",
+        "following_url": "https://api.github.com/users/Sophia-Thickums/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Sophia-Thickums/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Sophia-Thickums",
+        "id": 324140377,
+        "login": "Sophia-Thickums",
+        "node_id": "U_kgDOE1H9WQ",
+        "organizations_url": "https://api.github.com/users/Sophia-Thickums/orgs",
+        "received_events_url": "https://api.github.com/users/Sophia-Thickums/received_events",
+        "repos_url": "https://api.github.com/users/Sophia-Thickums/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Sophia-Thickums/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Sophia-Thickums/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Sophia-Thickums",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Sophia-Thickums/radiance-gfx9/commits/ca8e9cd6d315c8c698823662ec5ad74ed56a04e2/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T16:57:17Z",
+          "email": "sophia.wanders@proton.me",
+          "name": "Sophia Marie DeClue"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T16:57:17Z",
+          "email": "sophia.wanders@proton.me",
+          "name": "Sophia Marie DeClue"
+        },
+        "message": "gemm_nt: correct and bit-exact, and 150x short of the bar\n\nThe row passes every fixture case with rel_l2 0.00e+00. Speed measured with a\ndlopen harness that times the shipped .so: ~0.06 TFLOP/s at M=512 against\n~12.3 TFLOP/s of f32 peak, roughly 150x short of llama.cpp's Vulkan on the\nsame card.\n\nStructural, not tuning: two global loads per FMA with no LDS staging and no\nregister blocking, and a single workgroup at small M so 63 of 64 CUs idle.\n\nAlso records a trap: dlopen before HIP init segfaults inside libamdhip64 with\na backtrace that blames hipMemcpy. hipGetDeviceCount() first.",
+        "tree": {
+          "sha": "82eb4af907c34c40cc90991bab4465038d8488d2",
+          "url": "https://api.github.com/repos/Sophia-Thickums/radiance-gfx9/git/trees/82eb4af907c34c40cc90991bab4465038d8488d2"
+        },
+        "url": "https://api.github.com/repos/Sophia-Thickums/radiance-gfx9/git/commits/ca8e9cd6d315c8c698823662ec5ad74ed56a04e2",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/324140377?v=4",
+        "events_url": "https://api.github.com/users/Sophia-Thickums/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Sophia-Thickums/followers",
+        "following_url": "https://api.github.com/users/Sophia-Thickums/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Sophia-Thickums/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Sophia-Thickums",
+        "id": 324140377,
+        "login": "Sophia-Thickums",
+        "node_id": "U_kgDOE1H9WQ",
+        "organizations_url": "https://api.github.com/users/Sophia-Thickums/orgs",
+        "received_events_url": "https://api.github.com/users/Sophia-Thickums/received_events",
+        "repos_url": "https://api.github.com/users/Sophia-Thickums/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Sophia-Thickums/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Sophia-Thickums/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Sophia-Thickums",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Sophia-Thickums/radiance-gfx9/commit/ca8e9cd6d315c8c698823662ec5ad74ed56a04e2",
+      "node_id": "C_kwDOV49S8NoAKGNhOGU5Y2Q2ZDMxNWM4YzY5ODgyMzY2MmVjNWFkNzRlZDU2YTA0ZTI",
+      "parents": [
+        {
+          "html_url": "https://github.com/Sophia-Thickums/radiance-gfx9/commit/d6e74617489485a7bb665e181aef60657d20c185",
+          "sha": "d6e74617489485a7bb665e181aef60657d20c185",
+          "url": "https://api.github.com/repos/Sophia-Thickums/radiance-gfx9/commits/d6e74617489485a7bb665e181aef60657d20c185"
+        }
+      ],
+      "sha": "ca8e9cd6d315c8c698823662ec5ad74ed56a04e2",
+      "url": "https://api.github.com/repos/Sophia-Thickums/radiance-gfx9/commits/ca8e9cd6d315c8c698823662ec5ad74ed56a04e2"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/324140377?v=4",
+        "events_url": "https://api.github.com/users/Sophia-Thickums/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Sophia-Thickums/followers",
+        "following_url": "https://api.github.com/users/Sophia-Thickums/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Sophia-Thickums/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Sophia-Thickums",
+        "id": 324140377,
+        "login": "Sophia-Thickums",
+        "node_id": "U_kgDOE1H9WQ",
+        "organizations_url": "https://api.github.com/users/Sophia-Thickums/orgs",
+        "received_events_url": "https://api.github.com/users/Sophia-Thickums/received_events",
+        "repos_url": "https://api.github.com/users/Sophia-Thickums/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Sophia-Thickums/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Sophia-Thickums/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Sophia-Thickums",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Sophia-Thickums/radiance-gfx9/commits/d6e74617489485a7bb665e181aef60657d20c185/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T16:51:37Z",
+          "email": "sophia.wanders@proton.me",
+          "name": "Sophia Marie DeClue"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T16:51:37Z",
+          "email": "sophia.wanders@proton.me",
+          "name": "Sophia Marie DeClue"
+        },
+        "message": "Both gfx900 cards measured, not just the Instinct\n\nThe library targets the architecture, so it should serve both Vega-class cards.\nMeasured on the Vega Frontier Edition as well: 3 of 3 rows ran, 57 of 57 cases\npassed, 0 failed — identical to the MI25. Device order recorded.",
+        "tree": {
+          "sha": "44058db0c95bb91beb4e02aab23a0aaa7b511c0b",
+          "url": "https://api.github.com/repos/Sophia-Thickums/radiance-gfx9/git/trees/44058db0c95bb91beb4e02aab23a0aaa7b511c0b"
+        },
+        "url": "https://api.github.com/repos/Sophia-Thickums/radiance-gfx9/git/commits/d6e74617489485a7bb665e181aef60657d20c185",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/324140377?v=4",
+        "events_url": "https://api.github.com/users/Sophia-Thickums/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Sophia-Thickums/followers",
+        "following_url": "https://api.github.com/users/Sophia-Thickums/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Sophia-Thickums/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Sophia-Thickums",
+        "id": 324140377,
+        "login": "Sophia-Thickums",
+        "node_id": "U_kgDOE1H9WQ",
+        "organizations_url": "https://api.github.com/users/Sophia-Thickums/orgs",
+        "received_events_url": "https://api.github.com/users/Sophia-Thickums/received_events",
+        "repos_url": "https://api.github.com/users/Sophia-Thickums/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Sophia-Thickums/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Sophia-Thickums/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Sophia-Thickums",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Sophia-Thickums/radiance-gfx9/commit/d6e74617489485a7bb665e181aef60657d20c185",
+      "node_id": "C_kwDOV49S8NoAKGQ2ZTc0NjE3NDg5NDg1YTdiYjY2NWUxODFhZWY2MDY1N2QyMGMxODU",
+      "parents": [
+        {
+          "html_url": "https://github.com/Sophia-Thickums/radiance-gfx9/commit/6e634102b2bb272e95dc39e98eb041b891f2b735",
+          "sha": "6e634102b2bb272e95dc39e98eb041b891f2b735",
+          "url": "https://api.github.com/repos/Sophia-Thickums/radiance-gfx9/commits/6e634102b2bb272e95dc39e98eb041b891f2b735"
+        }
+      ],
+      "sha": "d6e74617489485a7bb665e181aef60657d20c185",
+      "url": "https://api.github.com/repos/Sophia-Thickums/radiance-gfx9/commits/d6e74617489485a7bb665e181aef60657d20c185"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/324140377?v=4",
+        "events_url": "https://api.github.com/users/Sophia-Thickums/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Sophia-Thickums/followers",
+        "following_url": "https://api.github.com/users/Sophia-Thickums/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Sophia-Thickums/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Sophia-Thickums",
+        "id": 324140377,
+        "login": "Sophia-Thickums",
+        "node_id": "U_kgDOE1H9WQ",
+        "organizations_url": "https://api.github.com/users/Sophia-Thickums/orgs",
+        "received_events_url": "https://api.github.com/users/Sophia-Thickums/received_events",
+        "repos_url": "https://api.github.com/users/Sophia-Thickums/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Sophia-Thickums/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Sophia-Thickums/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Sophia-Thickums",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Sophia-Thickums/radiance-gfx9/commits/6e634102b2bb272e95dc39e98eb041b891f2b735/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T16:47:58Z",
+          "email": "sophia.wanders@proton.me",
+          "name": "Sophia Marie DeClue"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T16:47:58Z",
+          "email": "sophia.wanders@proton.me",
+          "name": "Sophia Marie DeClue"
+        },
+        "message": "Three rows: add, silu_mul, rmsnorm — all verified on the MI25\n\nAll three rows ran and all 57 fixture cases passed against libref on an\nInstinct MI25 (gfx900), device domain:\n\n  add       10 cases   bit-exact (worst 0.00e+00)\n  silu_mul   7 cases   bit-exact to M=32, 5.43e-06 at M=64\n  rmsnorm   10 cases   bit-exact to M=128, 1.28e-05 at M=512\n\nThe rmsnorm error at large M is the reduction order: the reference walks the\nrow ascending and sequentially, the kernel walks it stride-64 per lane and\nthen reduces across the wave. Documented in the source rather than hidden.\n\nrmsnorm is one wave (64 lanes) per row, because wave32 does not exist on this\nchip and a wave64 reduction is six shfl steps. bf16 is widened by shift to\nf32 and rounded back RNE, which is libref's contract.",
+        "tree": {
+          "sha": "5dea42775cd7a5ff1b3c280ca3280ff71d65476d",
+          "url": "https://api.github.com/repos/Sophia-Thickums/radiance-gfx9/git/trees/5dea42775cd7a5ff1b3c280ca3280ff71d65476d"
+        },
+        "url": "https://api.github.com/repos/Sophia-Thickums/radiance-gfx9/git/commits/6e634102b2bb272e95dc39e98eb041b891f2b735",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/324140377?v=4",
+        "events_url": "https://api.github.com/users/Sophia-Thickums/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Sophia-Thickums/followers",
+        "following_url": "https://api.github.com/users/Sophia-Thickums/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Sophia-Thickums/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Sophia-Thickums",
+        "id": 324140377,
+        "login": "Sophia-Thickums",
+        "node_id": "U_kgDOE1H9WQ",
+        "organizations_url": "https://api.github.com/users/Sophia-Thickums/orgs",
+        "received_events_url": "https://api.github.com/users/Sophia-Thickums/received_events",
+        "repos_url": "https://api.github.com/users/Sophia-Thickums/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Sophia-Thickums/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Sophia-Thickums/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Sophia-Thickums",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Sophia-Thickums/radiance-gfx9/commit/6e634102b2bb272e95dc39e98eb041b891f2b735",
+      "node_id": "C_kwDOV49S8NoAKDZlNjM0MTAyYjJiYjI3MmU5NWRjMzllOThlYjA0MWI4OTFmMmI3MzU",
+      "parents": [
+        {
+          "html_url": "https://github.com/Sophia-Thickums/radiance-gfx9/commit/8db79ac274198d2c7a6efde1b5572bb3b6296357",
+          "sha": "8db79ac274198d2c7a6efde1b5572bb3b6296357",
+          "url": "https://api.github.com/repos/Sophia-Thickums/radiance-gfx9/commits/8db79ac274198d2c7a6efde1b5572bb3b6296357"
+        }
+      ],
+      "sha": "6e634102b2bb272e95dc39e98eb041b891f2b735",
+      "url": "https://api.github.com/repos/Sophia-Thickums/radiance-gfx9/commits/6e634102b2bb272e95dc39e98eb041b891f2b735"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/324140377?v=4",
+        "events_url": "https://api.github.com/users/Sophia-Thickums/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Sophia-Thickums/followers",
+        "following_url": "https://api.github.com/users/Sophia-Thickums/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Sophia-Thickums/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Sophia-Thickums",
+        "id": 324140377,
+        "login": "Sophia-Thickums",
+        "node_id": "U_kgDOE1H9WQ",
+        "organizations_url": "https://api.github.com/users/Sophia-Thickums/orgs",
+        "received_events_url": "https://api.github.com/users/Sophia-Thickums/received_events",
+        "repos_url": "https://api.github.com/users/Sophia-Thickums/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Sophia-Thickums/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Sophia-Thickums/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Sophia-Thickums",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Sophia-Thickums/radiance-gfx9/commits/8db79ac274198d2c7a6efde1b5572bb3b6296357/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T16:24:13Z",
+          "email": "sophia.wanders@proton.me",
+          "name": "Sophia Marie DeClue"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T16:24:13Z",
+          "email": "sophia.wanders@proton.me",
+          "name": "Sophia Marie DeClue"
+        },
+        "message": "Do not commit the linker's intermediate objects",
+        "tree": {
+          "sha": "960d94624644f9da303f435c33a93809d88c7ffd",
+          "url": "https://api.github.com/repos/Sophia-Thickums/radiance-gfx9/git/trees/960d94624644f9da303f435c33a93809d88c7ffd"
+        },
+        "url": "https://api.github.com/repos/Sophia-Thickums/radiance-gfx9/git/commits/8db79ac274198d2c7a6efde1b5572bb3b6296357",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/324140377?v=4",
+        "events_url": "https://api.github.com/users/Sophia-Thickums/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Sophia-Thickums/followers",
+        "following_url": "https://api.github.com/users/Sophia-Thickums/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Sophia-Thickums/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Sophia-Thickums",
+        "id": 324140377,
+        "login": "Sophia-Thickums",
+        "node_id": "U_kgDOE1H9WQ",
+        "organizations_url": "https://api.github.com/users/Sophia-Thickums/orgs",
+        "received_events_url": "https://api.github.com/users/Sophia-Thickums/received_events",
+        "repos_url": "https://api.github.com/users/Sophia-Thickums/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Sophia-Thickums/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Sophia-Thickums/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Sophia-Thickums",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Sophia-Thickums/radiance-gfx9/commit/8db79ac274198d2c7a6efde1b5572bb3b6296357",
+      "node_id": "C_kwDOV49S8NoAKDhkYjc5YWMyNzQxOThkMmM3YTZlZmRlMWI1NTcyYmIzYjYyOTYzNTc",
+      "parents": [
+        {
+          "html_url": "https://github.com/Sophia-Thickums/radiance-gfx9/commit/7a399dc6a2924243f5a0d61b09560ea2c6c6aa9e",
+          "sha": "7a399dc6a2924243f5a0d61b09560ea2c6c6aa9e",
+          "url": "https://api.github.com/repos/Sophia-Thickums/radiance-gfx9/commits/7a399dc6a2924243f5a0d61b09560ea2c6c6aa9e"
+        }
+      ],
+      "sha": "8db79ac274198d2c7a6efde1b5572bb3b6296357",
+      "url": "https://api.github.com/repos/Sophia-Thickums/radiance-gfx9/commits/8db79ac274198d2c7a6efde1b5572bb3b6296357"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/324140377?v=4",
+        "events_url": "https://api.github.com/users/Sophia-Thickums/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Sophia-Thickums/followers",
+        "following_url": "https://api.github.com/users/Sophia-Thickums/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Sophia-Thickums/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Sophia-Thickums",
+        "id": 324140377,
+        "login": "Sophia-Thickums",
+        "node_id": "U_kgDOE1H9WQ",
+        "organizations_url": "https://api.github.com/users/Sophia-Thickums/orgs",
+        "received_events_url": "https://api.github.com/users/Sophia-Thickums/received_events",
+        "repos_url": "https://api.github.com/users/Sophia-Thickums/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Sophia-Thickums/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Sophia-Thickums/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Sophia-Thickums",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Sophia-Thickums/radiance-gfx9/commits/7a399dc6a2924243f5a0d61b09560ea2c6c6aa9e/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T16:24:00Z",
+          "email": "sophia.wanders@proton.me",
+          "name": "Sophia Marie DeClue"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T16:24:00Z",
+          "email": "sophia.wanders@proton.me",
+          "name": "Sophia Marie DeClue"
+        },
+        "message": "A gfx900 device kernel library for radiance, and the proof it loads\n\nOne row: the conventional add op, bf16 and f32, built out of tree against\nthe abi/ headers alone and run on an Instinct MI25.\n\nrad-kbench: 10 of 10 bf16 cases passed, worst rel_l2 0.00e+00 — bit-exact\nagainst the host reference, and closer than libavx's 6.00e-03 on the same\ncases. The row was selected over the host library and executed in the\ndevice domain on gfx900.\n\nThat settles a question the engine's docs asserted and nobody had tested:\na non-RDNA4 card can carry a device kernel library. The RDNA4 kernels\ncannot be recompiled for Vega (no matrix cores, no wave32 — the compiler\nnames both), so a real gfx900 library is a question of work rather than of\npossibility.\n\nMEASUREMENTS.md carries every number, the exact commands, and two traps:\n--kernels restricts rather than adds, and a row no case reaches is\nreported as a row, not as a failure.",
+        "tree": {
+          "sha": "9d1b4949d51bec93f207dd83a72da77b0786896c",
+          "url": "https://api.github.com/repos/Sophia-Thickums/radiance-gfx9/git/trees/9d1b4949d51bec93f207dd83a72da77b0786896c"
+        },
+        "url": "https://api.github.com/repos/Sophia-Thickums/radiance-gfx9/git/commits/7a399dc6a2924243f5a0d61b09560ea2c6c6aa9e",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/324140377?v=4",
+        "events_url": "https://api.github.com/users/Sophia-Thickums/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Sophia-Thickums/followers",
+        "following_url": "https://api.github.com/users/Sophia-Thickums/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Sophia-Thickums/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Sophia-Thickums",
+        "id": 324140377,
+        "login": "Sophia-Thickums",
+        "node_id": "U_kgDOE1H9WQ",
+        "organizations_url": "https://api.github.com/users/Sophia-Thickums/orgs",
+        "received_events_url": "https://api.github.com/users/Sophia-Thickums/received_events",
+        "repos_url": "https://api.github.com/users/Sophia-Thickums/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Sophia-Thickums/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Sophia-Thickums/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Sophia-Thickums",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Sophia-Thickums/radiance-gfx9/commit/7a399dc6a2924243f5a0d61b09560ea2c6c6aa9e",
+      "node_id": "C_kwDOV49S8NoAKDdhMzk5ZGM2YTI5MjQyNDNmNWEwZDYxYjA5NTYwZWEyYzZjNmFhOWU",
+      "parents": [],
+      "sha": "7a399dc6a2924243f5a0d61b09560ea2c6c6aa9e",
+      "url": "https://api.github.com/repos/Sophia-Thickums/radiance-gfx9/commits/7a399dc6a2924243f5a0d61b09560ea2c6c6aa9e"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

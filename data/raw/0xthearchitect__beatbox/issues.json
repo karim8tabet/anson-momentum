@@ -1,0 +1,110 @@
+{
+  "body": [
+    {
+      "active_lock_reason": null,
+      "assignee": null,
+      "assignees": [],
+      "author_association": "OWNER",
+      "body": "Networks, servers and the practice labs work on Windows from version 0.1.4\n(#4). We tried them in a virtual machine; what is left needs a real PC.\n\n**What to do**\n1. Install `BeatBox_0.1.4_x64-setup.exe` from the\n   [latest release](https://github.com/0xthearchitect/beatbox/releases/latest).\n2. Make a network with two light PCs. On one, type `ping` and the other\n   one's name.\n3. Open one of the practice labs and try it.\n4. Make a machine from an installer disc (`.iso`) you already have, put it\n   on the network and start it. Does it get an address? Once it is up,\n   download something big in it.\n5. Close BeatBox, open it again. Does the network still work?\n\n**Tell us in a comment**\n- Windows 10 or 11, and which edition.\n- Did Windows Defender Firewall ask anything? What?\n- Which steps worked and what went wrong, with a screenshot if you can.\n- Whether the download was slow or stopped.\n\nNo code needed. \"It just worked\" helps too.\n",
+      "closed_at": null,
+      "closed_by": null,
+      "comments": 0,
+      "comments_url": "https://api.github.com/repos/0xthearchitect/beatbox/issues/15/comments",
+      "created_at": "2026-11-24T18:00:21Z",
+      "events_url": "https://api.github.com/repos/0xthearchitect/beatbox/issues/15/events",
+      "html_url": "https://github.com/0xthearchitect/beatbox/issues/15",
+      "id": 6588171718,
+      "issue_dependencies_summary": {
+        "blocked_by": 0,
+        "blocking": 0,
+        "total_blocked_by": 0,
+        "total_blocking": 0
+      },
+      "issue_field_values": [],
+      "labels": [
+        {
+          "archived_at": null,
+          "archived_by": null,
+          "color": "008672",
+          "default": true,
+          "description": "Extra attention is needed",
+          "id": 12857939498,
+          "name": "help wanted",
+          "node_id": "LA_kwDOVZde688AAAAC_mSWKg",
+          "url": "https://api.github.com/repos/0xthearchitect/beatbox/labels/help%20wanted"
+        },
+        {
+          "archived_at": null,
+          "archived_by": null,
+          "color": "7057ff",
+          "default": true,
+          "description": "Good for newcomers",
+          "id": 12857939518,
+          "name": "good first issue",
+          "node_id": "LA_kwDOVZde688AAAAC_mSWPg",
+          "url": "https://api.github.com/repos/0xthearchitect/beatbox/labels/good%20first%20issue"
+        }
+      ],
+      "labels_url": "https://api.github.com/repos/0xthearchitect/beatbox/issues/15/labels{/name}",
+      "locked": false,
+      "milestone": null,
+      "node_id": "I_kwDOVZde688AAAABiK-Fxg",
+      "number": 15,
+      "performed_via_github_app": null,
+      "pinned_comment": null,
+      "reactions": {
+        "+1": 0,
+        "-1": 0,
+        "confused": 0,
+        "eyes": 0,
+        "heart": 0,
+        "hooray": 0,
+        "laugh": 0,
+        "rocket": 0,
+        "total_count": 0,
+        "url": "https://api.github.com/repos/0xthearchitect/beatbox/issues/15/reactions"
+      },
+      "repository_url": "https://api.github.com/repos/0xthearchitect/beatbox",
+      "state": "open",
+      "state_reason": null,
+      "status": {
+        "category": "backlog",
+        "id": 2,
+        "name": "Backlog"
+      },
+      "sub_issues_summary": {
+        "completed": 0,
+        "percent_completed": 0,
+        "total": 0
+      },
+      "timeline_url": "https://api.github.com/repos/0xthearchitect/beatbox/issues/15/timeline",
+      "title": "Try networks on a Windows PC",
+      "type": null,
+      "updated_at": "2026-11-24T18:00:21Z",
+      "url": "https://api.github.com/repos/0xthearchitect/beatbox/issues/15",
+      "user": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/151155051?v=4",
+        "events_url": "https://api.github.com/users/0xthearchitect/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0xthearchitect/followers",
+        "following_url": "https://api.github.com/users/0xthearchitect/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0xthearchitect/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0xthearchitect",
+        "id": 151155051,
+        "login": "0xthearchitect",
+        "node_id": "U_kgDOCQJxaw",
+        "organizations_url": "https://api.github.com/users/0xthearchitect/orgs",
+        "received_events_url": "https://api.github.com/users/0xthearchitect/received_events",
+        "repos_url": "https://api.github.com/users/0xthearchitect/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0xthearchitect/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0xthearchitect/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0xthearchitect",
+        "user_view_type": "public"
+      }
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

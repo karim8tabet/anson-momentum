@@ -1,0 +1,170 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/4786694?v=4",
+        "events_url": "https://api.github.com/users/NISH1001/events{/privacy}",
+        "followers_url": "https://api.github.com/users/NISH1001/followers",
+        "following_url": "https://api.github.com/users/NISH1001/following{/other_user}",
+        "gists_url": "https://api.github.com/users/NISH1001/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/NISH1001",
+        "id": 4786694,
+        "login": "NISH1001",
+        "node_id": "MDQ6VXNlcjQ3ODY2OTQ=",
+        "organizations_url": "https://api.github.com/users/NISH1001/orgs",
+        "received_events_url": "https://api.github.com/users/NISH1001/received_events",
+        "repos_url": "https://api.github.com/users/NISH1001/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/NISH1001/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/NISH1001/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/NISH1001",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/igaurab/gpython/commits/cc6b61e8c640b543460f43dac01e69acfef3a13c/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-29T00:39:35Z",
+          "email": "nishanpantha@gmail.com",
+          "name": "Nish"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-29T00:39:35Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Top-level await runs on Python 3.14 (#26)\n\n* Top-level await runs on Python 3.14: the cell analysis no longer calls it a syntax error\n\nsymtable on Python 3.14 rejects await, async for and async with at the top\nlevel of a cell, so gpython showed \"SyntaxError: 'await' outside function\"\nand never sent the cell to the kernel. When symtable refuses a cell, the\nnames are read from the same cell with those keywords taken out.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n* Errors in a cell with top-level await keep their real line numbers\n\nThe 3.14 symtable retry rebuilt the cell with ast.unparse, which drops comments and\nblank lines, so a later syntax error pointed at the wrong line. The retry now deletes\nthe await and async keywords in place with tokenize, so every line keeps its number,\nand it only retries when the text actually changed.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n---------\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "9feeabf9efe34d4d6a8c8fd4bd11abaa0f481760",
+          "url": "https://api.github.com/repos/igaurab/gpython/git/trees/9feeabf9efe34d4d6a8c8fd4bd11abaa0f481760"
+        },
+        "url": "https://api.github.com/repos/igaurab/gpython/git/commits/cc6b61e8c640b543460f43dac01e69acfef3a13c",
+        "verification": {
+          "payload": "tree 9feeabf9efe34d4d6a8c8fd4bd11abaa0f481760\nparent 169bbde5385ba6920bd5c30150f54f8b677e35b1\nauthor Nish <nishanpantha@gmail.com> 1795912775 -0600\ncommitter GitHub <noreply@github.com> 1795912775 -0600\n\nTop-level await runs on Python 3.14 (#26)\n\n* Top-level await runs on Python 3.14: the cell analysis no longer calls it a syntax error\n\nsymtable on Python 3.14 rejects await, async for and async with at the top\nlevel of a cell, so gpython showed \"SyntaxError: 'await' outside function\"\nand never sent the cell to the kernel. When symtable refuses a cell, the\nnames are read from the same cell with those keywords taken out.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n* Errors in a cell with top-level await keep their real line numbers\n\nThe 3.14 symtable retry rebuilt the cell with ast.unparse, which drops comments and\nblank lines, so a later syntax error pointed at the wrong line. The retry now deletes\nthe await and async keywords in place with tokenize, so every line keeps its number,\nand it only retries when the text actually changed.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n---------\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrC3RHCRC1aQ7uu5UhlAAALUQQADIcBLNuorc67TWRCY7SSAxj\n8brZEbBkFRrCUvucQJOoR1TWMrwTH5CxMSIeX6r8tHnGYhjMnvrrMO54SmuAYj3a\n9E4irT8+YK7Psu2pthQeqXcfZG7sw7nkS9c8Gt2fiVesorFF/6zVK9V+5OkgvwFf\nQHzqdpEnsJTZGL+ODHCVBZkoMqZhcWqjRo1YWHj8S19O65KW8eElhq3mbGssOsd+\ngNSHID7wYI6a+wmbL6Fh5P69eAnb6cF/4h+4fv6zwsnVNPPNJdGFCjnKuLG8grDa\ng2H9UTclSfX4pAEK7v9ZP/d1vrjJdKeI3lMbeoE2xT3H4Kvgy2l6YDDd82C9t2td\nghXCFOVQ3q5XEbH195yRTvL0Z+HCb4+OgZTeKx3E+dwBJTt5ANgYQxdk9gBqJTX6\n1SAErc8IVHWhX2ke3yYs3VR9fUWQ7djn6Y6RorcVT0aCs/p7cnqNr40ai7o4cr9z\nsEDMIlCwhUNJhVHVZKgeSAyMk1oM1pMytkmWKTUgbvfzgXEWdJD4hNLX4W/TNmhE\nA9xGdJwo/ZL+U3QgrdJPAfY1ObzP52+3sWung1pt19XMXWRnRcC412VYlvXAEjQR\nSGpL7XWw2NpACxjgp67wweqIHiURPchS21wX1HiRdV99A8y4hX9d0upS7XAYWCVq\nHAg8WI3FWyXfCiJgddty\n=F/rm\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-29T00:39:36Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/igaurab/gpython/commit/cc6b61e8c640b543460f43dac01e69acfef3a13c",
+      "node_id": "C_kwDOVcoMG9oAKGNjNmI2MWU4YzY0MGI1NDM0NjBmNDNkYWMwMWU2OWFjZmVmM2ExM2M",
+      "parents": [
+        {
+          "html_url": "https://github.com/igaurab/gpython/commit/169bbde5385ba6920bd5c30150f54f8b677e35b1",
+          "sha": "169bbde5385ba6920bd5c30150f54f8b677e35b1",
+          "url": "https://api.github.com/repos/igaurab/gpython/commits/169bbde5385ba6920bd5c30150f54f8b677e35b1"
+        }
+      ],
+      "sha": "cc6b61e8c640b543460f43dac01e69acfef3a13c",
+      "url": "https://api.github.com/repos/igaurab/gpython/commits/cc6b61e8c640b543460f43dac01e69acfef3a13c"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/28226423?v=4",
+        "events_url": "https://api.github.com/users/igaurab/events{/privacy}",
+        "followers_url": "https://api.github.com/users/igaurab/followers",
+        "following_url": "https://api.github.com/users/igaurab/following{/other_user}",
+        "gists_url": "https://api.github.com/users/igaurab/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/igaurab",
+        "id": 28226423,
+        "login": "igaurab",
+        "node_id": "MDQ6VXNlcjI4MjI2NDIz",
+        "organizations_url": "https://api.github.com/users/igaurab/orgs",
+        "received_events_url": "https://api.github.com/users/igaurab/received_events",
+        "repos_url": "https://api.github.com/users/igaurab/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/igaurab/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/igaurab/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/igaurab",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/igaurab/gpython/commits/169bbde5385ba6920bd5c30150f54f8b677e35b1/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T21:21:30Z",
+          "email": "dev@igaurab.com",
+          "name": "igaurab"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T21:21:30Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Agent panel (:agent), gpython mcp, and ctrl+shift+enter splits a cell (#27)\n\n* Agent panel: a coding agent beside the notebook (:agent), and gpython mcp\n\nThe panel speaks the Agent Client Protocol, so one widget serves Claude Code,\nCodex, OpenCode, Gemini, pi and any agent named in the config. The agent gets\nthe notebook as MCP tools (read, edit, insert, delete and run cells, variables,\npython_eval) through a local link into the running app, on the user's kernel.\nNothing is imported or started before the first :agent.\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\n\n* Agent panel: tool calls and thoughts fold when the turn ends; :agent default, tools, thoughts\n\n[agent] default, tools and thoughts in the config (keep, fold or hide; fold is\nthe default: shown while the agent works, then one line says how many tool\ncalls there were). A tool title is one line, cut at the panel's edge.\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\n\n* ctrl+shift+enter splits a cell: the lines below the cursor line move to a new cell (:splitcell)\n\nctrl+shift+enter no longer runs the cell; ctrl+enter does.\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\n\n* Agent panel: the mouse drags its left edge to resize it; the width is kept\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\n\n* Agent panel: /model chooses the agent's model, the title shows it, space a opens the panel\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\n\n---------\n\nCo-authored-by: Claude Fable 5.2 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "9bf85ec1649bb3045935aee056cc90e150205b45",
+          "url": "https://api.github.com/repos/igaurab/gpython/git/trees/9bf85ec1649bb3045935aee056cc90e150205b45"
+        },
+        "url": "https://api.github.com/repos/igaurab/gpython/git/commits/169bbde5385ba6920bd5c30150f54f8b677e35b1",
+        "verification": {
+          "payload": "tree 9bf85ec1649bb3045935aee056cc90e150205b45\nparent c39bfcc2366098e630aa1462f011c09be02f07cc\nauthor igaurab <dev@igaurab.com> 1795814490 -0600\ncommitter GitHub <noreply@github.com> 1795814490 -0600\n\nAgent panel (:agent), gpython mcp, and ctrl+shift+enter splits a cell (#27)\n\n* Agent panel: a coding agent beside the notebook (:agent), and gpython mcp\n\nThe panel speaks the Agent Client Protocol, so one widget serves Claude Code,\nCodex, OpenCode, Gemini, pi and any agent named in the config. The agent gets\nthe notebook as MCP tools (read, edit, insert, delete and run cells, variables,\npython_eval) through a local link into the running app, on the user's kernel.\nNothing is imported or started before the first :agent.\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\n\n* Agent panel: tool calls and thoughts fold when the turn ends; :agent default, tools, thoughts\n\n[agent] default, tools and thoughts in the config (keep, fold or hide; fold is\nthe default: shown while the agent works, then one line says how many tool\ncalls there were). A tool title is one line, cut at the panel's edge.\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\n\n* ctrl+shift+enter splits a cell: the lines below the cursor line move to a new cell (:splitcell)\n\nctrl+shift+enter no longer runs the cell; ctrl+enter does.\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\n\n* Agent panel: the mouse drags its left edge to resize it; the width is kept\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\n\n* Agent panel: /model chooses the agent's model, the title shows it, space a opens the panel\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\n\n---------\n\nCo-authored-by: Claude Fable 5.2 <noreply@anthropic.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCfRaCRC1aQ7uu5UhlAAAxXMQAE20hrH5wThCYLg5G0MwVOFl\nC5acqQxxO+I1t3XT8ifU2E3gKWZt5GTf67CXKQ2hPDZ9/VoWH88sZ5ZDBG+Ktv8n\n6hu6QD6MCjtTl/Oa39BJQZiPX/JVrLkTTAnzfcs0pch5QNtoZ9DSbSl+hnAkZPXk\nAQuhgNb4n/92sPS15qUOPOFMGPmYXqzTEwEx5YhlPBu4zLJd7LodFg+Eb5HW17u+\n7qSK0xjpO9fEPQjWHM2IKFfchcCpl3INZHr4BQ8jF/95uq6yc1Oar94RxVTixAUY\nkYKZqu8ZPLw1EpE0zaFeY1RFxQNMwm84nNcryQrtcMK+kXFB5LK96HEFyZ9MrcD9\nmr0vR0rSajYxTME5C+UB/zmXxMv4Dw2Ld7EvOR5lEPKWLd+55KTCeaKXZU6n9NWC\no8VKRdi0Gjct6PtxwSYkHIAP4QAvd6YNA5t8uFVf6Yfb+ZklSS4gJC8iqMaDTRyo\nlgR3kqbbrlviTGxvw6iN799xV3PFFoltlYi1RIFUfTLOdFoetdvnDTkt2Vy9Dfuy\nUxS6Cwb8fnGT5+F+paexakIPlWgQTTnWXpINm2JtusdLZVCMjAF4OgLb1koba51X\nxrWCOX+rBQ43hPanYV1e2d/y8KfwJRpFRhhwbcHgJXvI7ViQGUJxPSuxMsBPMj7R\ny7svVRze3vyTn4Sdlk7k\n=47nY\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-27T21:21:30Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/igaurab/gpython/commit/169bbde5385ba6920bd5c30150f54f8b677e35b1",
+      "node_id": "C_kwDOVcoMG9oAKDE2OWJiZGU1Mzg1YmE2OTIwYmQ1YzMwMTUwZjU0ZjhiNjc3ZTM1YjE",
+      "parents": [
+        {
+          "html_url": "https://github.com/igaurab/gpython/commit/c39bfcc2366098e630aa1462f011c09be02f07cc",
+          "sha": "c39bfcc2366098e630aa1462f011c09be02f07cc",
+          "url": "https://api.github.com/repos/igaurab/gpython/commits/c39bfcc2366098e630aa1462f011c09be02f07cc"
+        }
+      ],
+      "sha": "169bbde5385ba6920bd5c30150f54f8b677e35b1",
+      "url": "https://api.github.com/repos/igaurab/gpython/commits/169bbde5385ba6920bd5c30150f54f8b677e35b1"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

@@ -1,0 +1,1974 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/179650828?v=4",
+        "events_url": "https://api.github.com/users/lab700xdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/lab700xdev/followers",
+        "following_url": "https://api.github.com/users/lab700xdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/lab700xdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/lab700xdev",
+        "id": 179650828,
+        "login": "lab700xdev",
+        "node_id": "U_kgDOCrVBDA",
+        "organizations_url": "https://api.github.com/users/lab700xdev/orgs",
+        "received_events_url": "https://api.github.com/users/lab700xdev/received_events",
+        "repos_url": "https://api.github.com/users/lab700xdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/lab700xdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/lab700xdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/lab700xdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/1800fc88814b06dddc1c676e1c4eb11cd76a4f31/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-04T04:12:33Z",
+          "email": "lab700xdev@gmail.com",
+          "name": "lab700xdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-04T04:12:33Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "fix: an object NEWOBJ builds from an allowlisted class is not an import name (#174)\n\n* fix: an object NEWOBJ builds from an allowlisted class is not an import name\n\njoblib 1.5 and later write an object array as a second pickle inside the\nfile, read with a fresh memo, and reuse a memo slot number that the first\npart gave to a NumpyArrayWrapper built by NEWOBJ. Walked as one stream,\nthat object looked like a name computed at load time, and every such file\nwas rated CRITICAL as UNRESOLVED_IMPORT.\n\nAn unpickler takes an import name only if it is exactly a str. A NEWOBJ\nresult is now treated as an ordinary object when its class is on strict\nmode's allowlist and is not str or an alias of it. Other classes keep\ncounting as a possible name: ast.Index.__new__, for one, returns its\nargument unchanged. REDUCE, OBJ and INST are unchanged, because they can\ncall a function that returns a string.\n\n* fix: exempt only NEWOBJ classes checked one by one\n\nA whole allowlisted package can hold str under another name: NumPy\n1.26's numpy.compat.py3k.unicode and basestring both pass the allowlist.\nThe exemption is now the one class the joblib layout needs,\njoblib.numpy_pickle.NumpyArrayWrapper, which inherits object.__new__ in\njoblib 1.3, 1.5 and 1.6. Every other NEWOBJ result still counts as a\npossible name.",
+        "tree": {
+          "sha": "2e2cddfcf4189168ffe98dce85758028cc45839a",
+          "url": "https://api.github.com/repos/Lab700xOrg/aisbom/git/trees/2e2cddfcf4189168ffe98dce85758028cc45839a"
+        },
+        "url": "https://api.github.com/repos/Lab700xOrg/aisbom/git/commits/1800fc88814b06dddc1c676e1c4eb11cd76a4f31",
+        "verification": {
+          "payload": "tree 2e2cddfcf4189168ffe98dce85758028cc45839a\nparent 5e1840b2f9cafbaf51d49e161598607f8a9092a9\nauthor lab700xdev <lab700xdev@gmail.com> 1796357553 -0600\ncommitter GitHub <noreply@github.com> 1796357553 -0600\n\nfix: an object NEWOBJ builds from an allowlisted class is not an import name (#174)\n\n* fix: an object NEWOBJ builds from an allowlisted class is not an import name\n\njoblib 1.5 and later write an object array as a second pickle inside the\nfile, read with a fresh memo, and reuse a memo slot number that the first\npart gave to a NumpyArrayWrapper built by NEWOBJ. Walked as one stream,\nthat object looked like a name computed at load time, and every such file\nwas rated CRITICAL as UNRESOLVED_IMPORT.\n\nAn unpickler takes an import name only if it is exactly a str. A NEWOBJ\nresult is now treated as an ordinary object when its class is on strict\nmode's allowlist and is not str or an alias of it. Other classes keep\ncounting as a possible name: ast.Index.__new__, for one, returns its\nargument unchanged. REDUCE, OBJ and INST are unchanged, because they can\ncall a function that returns a string.\n\n* fix: exempt only NEWOBJ classes checked one by one\n\nA whole allowlisted package can hold str under another name: NumPy\n1.26's numpy.compat.py3k.unicode and basestring both pass the allowlist.\nThe exemption is now the one class the joblib layout needs,\njoblib.numpy_pickle.NumpyArrayWrapper, which inherits object.__new__ in\njoblib 1.3, 1.5 and 1.6. Every other NEWOBJ result still counts as a\npossible name.",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrEj2xCRC1aQ7uu5UhlAAAREsQAA4y48VNvb4EkzYn3x/CdDJZ\nBbZqzqby37M/ZeLoBTU6p28snkjbNyfMxsX5K2lt2YgH+JLal9ewHTK7A116Pepb\nKM+qTEUrP8z+r1ZAGqKk8VdpbNPDTEszNYmfysjYqh2EkQc8uWbqMKWVleSpZN9t\nieMlO1BaC01ewUMHOvmqDYoccNWgZMMOLwvUFHeSlOOlVheUPU50CTuhsMy1BwYQ\nHP8hf3MAP01l7luzwzsciNFYGnTUpU8ITmirPb7b7c5yfd7Tpejh3npELxji187M\nVKXe9Ekz28F7loLvKJ9EI3x3spw45MmTm6xgfVrmprj4wHHPKiW0RDVFDkC3lKEp\nBgCkWg0Vgv9mxftfAhs0E09zq6mCvPCg/7VXNsdbW+Bw0lRRIV/GU1z+z52HHsvS\nv03YxIS+y1lJRn0b5GbC4JNyaAH/8qCHNi/3DwDWsazfMtrv66J4ePzTjX26NNB1\nCcJB4o1VLJ8PiDzUgMFqiNap8ZdU6J7irMq3bjuje6Y9MjP8HZT9WlJkmpPYJMcE\n4tIPVw8NeqaqKP64uovgdes5umwgXnlJtpXVbMrZYJONZqI4R/mb7fu4ZME8r8LN\nIq63qmechFBA1kXsxrBxEoh1+NsTubJ+pT2DMhBN8aOie6YUdI73/ZvsSYQfU8bD\n3Phv1M0eFmHS4xgG155I\n=0m7f\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-12-04T04:12:33Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Lab700xOrg/aisbom/commit/1800fc88814b06dddc1c676e1c4eb11cd76a4f31",
+      "node_id": "C_kwDOQkCN-toAKDE4MDBmYzg4ODE0YjA2ZGRkYzFjNjc2ZTFjNGViMTFjZDc2YTRmMzE",
+      "parents": [
+        {
+          "html_url": "https://github.com/Lab700xOrg/aisbom/commit/5e1840b2f9cafbaf51d49e161598607f8a9092a9",
+          "sha": "5e1840b2f9cafbaf51d49e161598607f8a9092a9",
+          "url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/5e1840b2f9cafbaf51d49e161598607f8a9092a9"
+        }
+      ],
+      "sha": "1800fc88814b06dddc1c676e1c4eb11cd76a4f31",
+      "url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/1800fc88814b06dddc1c676e1c4eb11cd76a4f31"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/179650828?v=4",
+        "events_url": "https://api.github.com/users/lab700xdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/lab700xdev/followers",
+        "following_url": "https://api.github.com/users/lab700xdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/lab700xdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/lab700xdev",
+        "id": 179650828,
+        "login": "lab700xdev",
+        "node_id": "U_kgDOCrVBDA",
+        "organizations_url": "https://api.github.com/users/lab700xdev/orgs",
+        "received_events_url": "https://api.github.com/users/lab700xdev/received_events",
+        "repos_url": "https://api.github.com/users/lab700xdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/lab700xdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/lab700xdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/lab700xdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/5e1840b2f9cafbaf51d49e161598607f8a9092a9/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-04T03:16:44Z",
+          "email": "lab700xdev@gmail.com",
+          "name": "lab700xdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-04T03:16:44Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "fix: check names a pickle fetches or builds at load time (#173)\n\n* fix: check names a pickle fetches or builds at load time\n\nThree routes reached a sink without the file importing it by name:\n\n- getattr on an import is judged as the dotted name it amounts to, and\n  on anything else by whether the name reaches a namespace. Bound\n  methods, which Python pickles with getattr, stay clean.\n- An import, or a name given to getattr or a dual-use constructor, that\n  is the result of a call during the load is reported as\n  UNRESOLVED_IMPORT.\n- functools.partial around methodcaller, attrgetter or getattr is judged\n  by the arguments it is given, including those restored by BUILD.\n\n* fix: keep a partial's restored state in step with the memo, and bound it\n\n- BUILD now changes the tracked partial in place, so a copy fetched from\n  the memo sees the restored function and arguments.\n- A partial of nothing worth judging keeps no arguments, and the rest\n  keep at most eight. A call past that is reported as not fully\n  scanned, instead of nested partials copying ever longer tuples.\n- An empty tuple counts as a known, empty argument list.",
+        "tree": {
+          "sha": "375c9c0c465aced42f20700e07b33dc69374d013",
+          "url": "https://api.github.com/repos/Lab700xOrg/aisbom/git/trees/375c9c0c465aced42f20700e07b33dc69374d013"
+        },
+        "url": "https://api.github.com/repos/Lab700xOrg/aisbom/git/commits/5e1840b2f9cafbaf51d49e161598607f8a9092a9",
+        "verification": {
+          "payload": "tree 375c9c0c465aced42f20700e07b33dc69374d013\nparent 9f58f8fbed893529a27707dd9c7d0271b06280ff\nauthor lab700xdev <lab700xdev@gmail.com> 1796354204 -0600\ncommitter GitHub <noreply@github.com> 1796354204 -0600\n\nfix: check names a pickle fetches or builds at load time (#173)\n\n* fix: check names a pickle fetches or builds at load time\n\nThree routes reached a sink without the file importing it by name:\n\n- getattr on an import is judged as the dotted name it amounts to, and\n  on anything else by whether the name reaches a namespace. Bound\n  methods, which Python pickles with getattr, stay clean.\n- An import, or a name given to getattr or a dual-use constructor, that\n  is the result of a call during the load is reported as\n  UNRESOLVED_IMPORT.\n- functools.partial around methodcaller, attrgetter or getattr is judged\n  by the arguments it is given, including those restored by BUILD.\n\n* fix: keep a partial's restored state in step with the memo, and bound it\n\n- BUILD now changes the tracked partial in place, so a copy fetched from\n  the memo sees the restored function and arguments.\n- A partial of nothing worth judging keeps no arguments, and the rest\n  keep at most eight. A call past that is reported as not fully\n  scanned, instead of nested partials copying ever longer tuples.\n- An empty tuple counts as a known, empty argument list.",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrEjCcCRC1aQ7uu5UhlAAAZJEQAFf0JAq/1kBHA4e9qSbc9sWa\nepIJ0snuzt6hj32m7xfSIlbNOM3u/rGrxeC13WuARJ+Cs22Am220uNc9MJREzncG\nOP+luLmpMEivHWiLTEuN6925g2vJYDvpnYZ56n42rKnUPnSbjpsElEWl3mBkGRs3\n/O64lamoOOnyKSf7JBpUirwngIFy+vCtiF7C8CVNCFrON1XyRM40QvXZbgFdIFGO\n6nGp9vsZesT0KZe+Gv1IDJZFbm6wlJ8/rcQPxycnq2MS+h3dE/1RB3+PcKZhXDQ4\ncPfn/NT66spbs3+Em0Uwi5wA8wBG3JsazjE7r6YeXG5dTT9e37boRWGNUmhATHOI\n179aL8zKKkdLc3wnudeQfdpRwyYZjSfuYtHyAnT3xiZE/ZLZA3YCRxUb6nvGKL5Z\nuJbhazWpcbCLxoaTx+jy33gjubR9hdmCTb2lsdUliATdTrkj839hRYXlSsyWaMmw\ndyzYlKh8bVJG2ZrMKBUFpeaZY6A6JwmwKPujfYjO/bcTValFKxIEsf1WT+q0i8iw\nYeJZ0Oi67dOqIhoxzs0rgJfJEui6xNHCiY0kpCdd9eH/TPNBc1TJiDVMmipPYAA6\nvLmdr4Kx7EF0SKWckTHj1D/t/sNHEcukofyrbudBWZ5XQSHzxs9HJqxeZIwfUw64\nNN8UP76V5ZH8iDIBSeE+\n=Xw8e\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-12-04T03:16:44Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Lab700xOrg/aisbom/commit/5e1840b2f9cafbaf51d49e161598607f8a9092a9",
+      "node_id": "C_kwDOQkCN-toAKDVlMTg0MGIyZjljYWZiYWY1MWQ0OWUxNjE1OTg2MDdmOGE5MDkyYTk",
+      "parents": [
+        {
+          "html_url": "https://github.com/Lab700xOrg/aisbom/commit/9f58f8fbed893529a27707dd9c7d0271b06280ff",
+          "sha": "9f58f8fbed893529a27707dd9c7d0271b06280ff",
+          "url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/9f58f8fbed893529a27707dd9c7d0271b06280ff"
+        }
+      ],
+      "sha": "5e1840b2f9cafbaf51d49e161598607f8a9092a9",
+      "url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/5e1840b2f9cafbaf51d49e161598607f8a9092a9"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/179650828?v=4",
+        "events_url": "https://api.github.com/users/lab700xdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/lab700xdev/followers",
+        "following_url": "https://api.github.com/users/lab700xdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/lab700xdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/lab700xdev",
+        "id": 179650828,
+        "login": "lab700xdev",
+        "node_id": "U_kgDOCrVBDA",
+        "organizations_url": "https://api.github.com/users/lab700xdev/orgs",
+        "received_events_url": "https://api.github.com/users/lab700xdev/received_events",
+        "repos_url": "https://api.github.com/users/lab700xdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/lab700xdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/lab700xdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/lab700xdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/9f58f8fbed893529a27707dd9c7d0271b06280ff/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-02T03:48:49Z",
+          "email": "lab700xdev@gmail.com",
+          "name": "lab700xdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-02T03:48:49Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "fix: read pickle imports the way loaders do (#172)\n\n* fix: judge INST imports and scan pickles that resemble a codec\n\n* fix: read names, operands and damaged codecs the way loaders do\n\n* fix: follow dotted names and read every compressed stream\n\n* fix: report imports of a module's namespace\n\n* fix: recognize LZMA files by their header\n\n* fix: report builtins that return a namespace",
+        "tree": {
+          "sha": "71e53234025b96af0b92b30b9af03fc1b14d4b2d",
+          "url": "https://api.github.com/repos/Lab700xOrg/aisbom/git/trees/71e53234025b96af0b92b30b9af03fc1b14d4b2d"
+        },
+        "url": "https://api.github.com/repos/Lab700xOrg/aisbom/git/commits/9f58f8fbed893529a27707dd9c7d0271b06280ff",
+        "verification": {
+          "payload": "tree 71e53234025b96af0b92b30b9af03fc1b14d4b2d\nparent 853765fce471236d97568ec4159cd0702006c9f2\nauthor lab700xdev <lab700xdev@gmail.com> 1796183329 -0600\ncommitter GitHub <noreply@github.com> 1796183329 -0600\n\nfix: read pickle imports the way loaders do (#172)\n\n* fix: judge INST imports and scan pickles that resemble a codec\n\n* fix: read names, operands and damaged codecs the way loaders do\n\n* fix: follow dotted names and read every compressed stream\n\n* fix: report imports of a module's namespace\n\n* fix: recognize LZMA files by their header\n\n* fix: report builtins that return a namespace",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrD5UhCRC1aQ7uu5UhlAAAUe0QADIdEjnoQkzusxOwVIDtSkvD\nxM7ZmHiKcuGOXUAJra1rCYfXfzzEYfIm5MYVR0ojDPaRQwoIKsv07cE9C9POL+Ij\nD5deXcUVvQcYRJi2GHnFKNq21y/M4K6gCTUYIZOKnhre+773PpRq5a9K7gfYXQFI\nk0QFtHYXSl2NmCFkkFCUpGW8Ywls1SkOF95u8Ve/2zMWTxg6eWCkOgHOZqRVkcuT\nvqrV8GN8fqdcfdpYgxHD1WpklrtNppqpnt1x6i7fBwY3Q/18EyR7+bFNv6hoC7PY\nolljEcN5FlPs5eN7IvGoOG1q3cvMnMlfhZs1XEom4rMUt9CA5AlQkjG8hsBczw8u\n8TLwEMhNLdI3uptvY6xuQzV8wWZmNOo8OVP+gluq7yGdUez2nsXKpGP7xB5u9KRR\nBMkaElz/oGWinaPesdIHv2G2Y2GfQECm7fmFOR9WhzGlnxNJ1djtNSlgdIEeHBZH\nhWtkhLiUC8i7tSslv8KBhnkGipWK/OIE/mAdmxep0zh8i2OfAvJ8VWuJ8k9khOv+\n+sx00R8LDjAnMahblFeESdZDoPGkDm6YFGhLfjXMM15hM0OZmd+TDYGamYhwaUcV\nGmU0wBHGngTKJ2JROaHK4Ff8HTjL6vX6kICnYL+4z5P/10y9NoMd6EIQj6XCg8iU\nLVJ+dqTUlGu6LVt+4Pp/\n=gXmP\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-12-02T03:48:50Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Lab700xOrg/aisbom/commit/9f58f8fbed893529a27707dd9c7d0271b06280ff",
+      "node_id": "C_kwDOQkCN-toAKDlmNThmOGZiZWQ4OTM1MjlhMjc3MDdkZDljN2QwMjcxYjA2MjgwZmY",
+      "parents": [
+        {
+          "html_url": "https://github.com/Lab700xOrg/aisbom/commit/853765fce471236d97568ec4159cd0702006c9f2",
+          "sha": "853765fce471236d97568ec4159cd0702006c9f2",
+          "url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/853765fce471236d97568ec4159cd0702006c9f2"
+        }
+      ],
+      "sha": "9f58f8fbed893529a27707dd9c7d0271b06280ff",
+      "url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/9f58f8fbed893529a27707dd9c7d0271b06280ff"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/179650828?v=4",
+        "events_url": "https://api.github.com/users/lab700xdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/lab700xdev/followers",
+        "following_url": "https://api.github.com/users/lab700xdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/lab700xdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/lab700xdev",
+        "id": 179650828,
+        "login": "lab700xdev",
+        "node_id": "U_kgDOCrVBDA",
+        "organizations_url": "https://api.github.com/users/lab700xdev/orgs",
+        "received_events_url": "https://api.github.com/users/lab700xdev/received_events",
+        "repos_url": "https://api.github.com/users/lab700xdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/lab700xdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/lab700xdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/lab700xdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/853765fce471236d97568ec4159cd0702006c9f2/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T05:30:29Z",
+          "email": "lab700xdev@gmail.com",
+          "name": "lab700xdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T05:30:29Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "fix(scanner): accept two ordinary chat-template shapes (#171)\n\nAsking whether lipsum, cycler or joiner is defined, and reading a system field on the template's own namespace, scored CRITICAL.",
+        "tree": {
+          "sha": "caf8943583d3a69818b56268dd7a440c7e9b0cee",
+          "url": "https://api.github.com/repos/Lab700xOrg/aisbom/git/trees/caf8943583d3a69818b56268dd7a440c7e9b0cee"
+        },
+        "url": "https://api.github.com/repos/Lab700xOrg/aisbom/git/commits/853765fce471236d97568ec4159cd0702006c9f2",
+        "verification": {
+          "payload": "tree caf8943583d3a69818b56268dd7a440c7e9b0cee\nparent 9486dbdc632bbc7250187efdc546e423504c7a27\nauthor lab700xdev <lab700xdev@gmail.com> 1796016629 -0600\ncommitter GitHub <noreply@github.com> 1796016629 -0600\n\nfix(scanner): accept two ordinary chat-template shapes (#171)\n\nAsking whether lipsum, cycler or joiner is defined, and reading a system field on the template's own namespace, scored CRITICAL.",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDQn1CRC1aQ7uu5UhlAAAGLAQAJcU8R9ho5n6m6/R4k2EsTNx\n8W5mFdqaiF46mAkn/emAhl8Oo2LFX+RG0vtNey5qwMwcZKj97YbzFn9aaInQ3dIA\n6CnyYt4Ca+RfFLoexWSboDnxxUgrLqBBbskmytjK8JjOKQHRvxhKQPhuRxhS1orn\nXAFHE/HokubPKeD2fcu2xJff/rNaEBv3IXXfAUKYvGSkCaFxc6vSfZq0nCfHLDqK\nts7Zw3ejv34mwFmiNoOB+U3hmdrjLdOOYrfkKMLmnh3gq3q6zqRvHAu2lNFbIRkg\nbKHdg71MAbvZerPTn/t0ZQCU1PkG65dDfPPiHeqSCZVeQKirLrVC56CvZI3BLHVk\nRvoolduLzl8vjFHFi9phmUlXUkdegvUMymveoxcGVlYZpY6CZll0N+gPaUev/trG\nfoEyC97Q+Q8+fxdFIxeLJxyXhBflllpMyXpyp48ziKnuREHOVAxrFvzPGDSfmJUC\nc7jKLnWRv1mGGJPEmCWsCrYc09uCYlfh0rYqKMVkXQSVcZWzLtPBJA4LRvrDhkw4\nzBokaPO/y4BKQNRAOXZtDCYcivS97C0EGQOxxk40Mfhh4t92e3aJ84nzlmlgOlD8\nDg8N6KVSqON0HirjIj+RYqBp4AHKzQ2a0zJqShrLe54MLCAeS7aapk9ruTYXOgu9\nkjia3zGnEGf4vECpJT3T\n=Qo5M\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-30T05:30:29Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Lab700xOrg/aisbom/commit/853765fce471236d97568ec4159cd0702006c9f2",
+      "node_id": "C_kwDOQkCN-toAKDg1Mzc2NWZjZTQ3MTIzNmQ5NzU2OGVjNDE1OWNkMDcwMjAwNmM5ZjI",
+      "parents": [
+        {
+          "html_url": "https://github.com/Lab700xOrg/aisbom/commit/9486dbdc632bbc7250187efdc546e423504c7a27",
+          "sha": "9486dbdc632bbc7250187efdc546e423504c7a27",
+          "url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/9486dbdc632bbc7250187efdc546e423504c7a27"
+        }
+      ],
+      "sha": "853765fce471236d97568ec4159cd0702006c9f2",
+      "url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/853765fce471236d97568ec4159cd0702006c9f2"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/179650828?v=4",
+        "events_url": "https://api.github.com/users/lab700xdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/lab700xdev/followers",
+        "following_url": "https://api.github.com/users/lab700xdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/lab700xdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/lab700xdev",
+        "id": 179650828,
+        "login": "lab700xdev",
+        "node_id": "U_kgDOCrVBDA",
+        "organizations_url": "https://api.github.com/users/lab700xdev/orgs",
+        "received_events_url": "https://api.github.com/users/lab700xdev/received_events",
+        "repos_url": "https://api.github.com/users/lab700xdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/lab700xdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/lab700xdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/lab700xdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/9486dbdc632bbc7250187efdc546e423504c7a27/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T05:27:02Z",
+          "email": "lab700xdev@gmail.com",
+          "name": "lab700xdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T05:27:02Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "docs(changelog): note the packaging 26.4 parsing change (#170)",
+        "tree": {
+          "sha": "5617a630e2e1ef2533f750bf2453291762ecf381",
+          "url": "https://api.github.com/repos/Lab700xOrg/aisbom/git/trees/5617a630e2e1ef2533f750bf2453291762ecf381"
+        },
+        "url": "https://api.github.com/repos/Lab700xOrg/aisbom/git/commits/9486dbdc632bbc7250187efdc546e423504c7a27",
+        "verification": {
+          "payload": "tree 5617a630e2e1ef2533f750bf2453291762ecf381\nparent f040338d7da4ee1c9481cb17d2af9b044e04841b\nauthor lab700xdev <lab700xdev@gmail.com> 1796016422 -0600\ncommitter GitHub <noreply@github.com> 1796016422 -0600\n\ndocs(changelog): note the packaging 26.4 parsing change (#170)",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDQkmCRC1aQ7uu5UhlAAAYWsQAG/k9Syc5K+Kxd6dAcT66wuR\nK4qLvE+LiXzOq1btXnR6+ri9vjnUQqolirPMgjeg5HTo/+jge7dEQwacoppbCb0r\nblxUuHzUtSFgzeLDHwjmCietRjb3OIveULOKNSYYHU00QOGcFL04ncxOevQ4vwqe\nFQnq4qzbpJTAtiO57selwXoGsIlsvtVbta20DJce+Y1sV8pzDzSEo2eCqyN/fR+o\nR5kDbCsZ2meW6Y0g1+r78USkYeFiQjnSKi2D8ey9XC0YSCFQJBZPtdeQnp7bkRqJ\nR4jNukn7+C8moaBeOq0iCICOjEEYCSmfrpitRPs7fcIwWVtwJQwnUhJiVs39lV++\nd7/LHF0SaFhk6LY8YGJRMsqDVOO8e242VBJf7akBQDlnpMQZchy9NhEm+ddhYwng\nAl7q6v/dyEZybLD5PGhB1zQqsvIWamplhjn/3/de+JgTQ+sEOjGT40ePaemvx7lZ\nPm69w1vLIOp1AhR2RIq1mclHcx9OIuD3ugBZ2rajqWx2v1ye/Acue7jGN0nJKB78\nt9fiYFgibPh3U/AxAdbZu9zMdG9wcepT0ds+sZumncrf4YDX6wf0IxICCbclUUoy\n3Zbt3dYZ2LK2Z/0INYNZEOxljxOhf1fLtGw5ptVLKmjINXpOcFaj9m9oqLebsk4W\nRyIf3OSJHfp4W1IzSc1f\n=rXoC\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-30T05:27:02Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Lab700xOrg/aisbom/commit/9486dbdc632bbc7250187efdc546e423504c7a27",
+      "node_id": "C_kwDOQkCN-toAKDk0ODZkYmRjNjMyYmJjNzI1MDE4N2VmZGM1NDZlNDIzNTA0YzdhMjc",
+      "parents": [
+        {
+          "html_url": "https://github.com/Lab700xOrg/aisbom/commit/f040338d7da4ee1c9481cb17d2af9b044e04841b",
+          "sha": "f040338d7da4ee1c9481cb17d2af9b044e04841b",
+          "url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/f040338d7da4ee1c9481cb17d2af9b044e04841b"
+        }
+      ],
+      "sha": "9486dbdc632bbc7250187efdc546e423504c7a27",
+      "url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/9486dbdc632bbc7250187efdc546e423504c7a27"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4",
+        "events_url": "https://api.github.com/users/dependabot%5Bbot%5D/events{/privacy}",
+        "followers_url": "https://api.github.com/users/dependabot%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/dependabot%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/dependabot%5Bbot%5D/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/apps/dependabot",
+        "id": 49699333,
+        "login": "dependabot[bot]",
+        "node_id": "MDM6Qm90NDk2OTkzMzM=",
+        "organizations_url": "https://api.github.com/users/dependabot%5Bbot%5D/orgs",
+        "received_events_url": "https://api.github.com/users/dependabot%5Bbot%5D/received_events",
+        "repos_url": "https://api.github.com/users/dependabot%5Bbot%5D/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/dependabot%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/dependabot%5Bbot%5D/subscriptions",
+        "type": "Bot",
+        "url": "https://api.github.com/users/dependabot%5Bbot%5D",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/f040338d7da4ee1c9481cb17d2af9b044e04841b/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T04:57:06Z",
+          "email": "49699333+dependabot[bot]@users.noreply.github.com",
+          "name": "dependabot[bot]"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T04:57:06Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "chore(deps): bump packaging from 26.3 to 26.4 (#151)\n\nBumps [packaging](https://github.com/pypa/packaging) from 26.3 to 26.4.\n- [Release notes](https://github.com/pypa/packaging/releases)\n- [Changelog](https://github.com/pypa/packaging/blob/main/CHANGELOG.rst)\n- [Commits](https://github.com/pypa/packaging/compare/26.3...26.4)\n\n---\nupdated-dependencies:\n- dependency-name: packaging\n  dependency-version: '26.4'\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+        "tree": {
+          "sha": "98749e6e04375c05e9b1484741f7cbb1a5250f24",
+          "url": "https://api.github.com/repos/Lab700xOrg/aisbom/git/trees/98749e6e04375c05e9b1484741f7cbb1a5250f24"
+        },
+        "url": "https://api.github.com/repos/Lab700xOrg/aisbom/git/commits/f040338d7da4ee1c9481cb17d2af9b044e04841b",
+        "verification": {
+          "payload": "tree 98749e6e04375c05e9b1484741f7cbb1a5250f24\nparent f6d0dfc58ffdaafae741a5b0fe0dc56ca91d2746\nauthor dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com> 1796014626 -0600\ncommitter GitHub <noreply@github.com> 1796014626 -0600\n\nchore(deps): bump packaging from 26.3 to 26.4 (#151)\n\nBumps [packaging](https://github.com/pypa/packaging) from 26.3 to 26.4.\n- [Release notes](https://github.com/pypa/packaging/releases)\n- [Changelog](https://github.com/pypa/packaging/blob/main/CHANGELOG.rst)\n- [Commits](https://github.com/pypa/packaging/compare/26.3...26.4)\n\n---\nupdated-dependencies:\n- dependency-name: packaging\n  dependency-version: '26.4'\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDQIiCRC1aQ7uu5UhlAAAzIwQAFkPkDGqDSIoHUK1KECmTajZ\nUZfsLzgolIm1EKorXwdJvZrdJU+4WM7aQTQjcccKJZhPIvIMfUZ1eu4KXSddr+ay\nGz811Iuz8JzGeMg5JBLiwFS4m66GKS3ZT8DrDAKJfv88Vnd9sR88iukc0ZoTu7v/\nT4BEHA8byccSVsPVG+Sr4V/bThHQ8EoksyuQ81ZIwTCR/E/8BUGspe0Vtmz9t9Y1\natvnMA84pgn82S7ob2HNYcdxHHpPcSW4i/ztiBDSSyM2fgNIjouX4cJ1ebM2pZTN\npH+cIaAzvT2Sr0MZ7Pz4XWcyW7cXDrSUp5bS9Sgu2dDt8InNrblCbI5ztPfvv9Kl\n5sM7W5ZIrvyiM9x7r1v8YRUDuRPEZiOc+qEsuBuQBknhequ39UG3vYFRSshgZKU1\nLDkp4DTabKqBo+FekbTBU1oDaKvyrT7yS9MEc6lNSkWSdMNMtAf9yFpeiwZFfcvC\nLo/r4N5NrhteWVVRMCsRFMXVXQGfVTEyLu1p6ELRNHjA+HHo3Nh4y0t7Vr0WlgVS\n4ggnLr7+9yhmDDxkcGqiZiQ1R0ZCezv6AmppvLKPBdRRigohpuO0SpMsFihcXPm8\nEfHhkLk1VS/GosMG1Q2KzlMXYJ0LS3VEs863dnk2wvv5h6KXABuE2JU8x3l5tpX0\nR0VKgG1nxVPPYDSXloKj\n=Zo3/\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-30T04:57:06Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Lab700xOrg/aisbom/commit/f040338d7da4ee1c9481cb17d2af9b044e04841b",
+      "node_id": "C_kwDOQkCN-toAKGYwNDAzMzhkN2RhNGVlMWM5NDgxY2IxN2QyYWY5YjA0NGUwNDg0MWI",
+      "parents": [
+        {
+          "html_url": "https://github.com/Lab700xOrg/aisbom/commit/f6d0dfc58ffdaafae741a5b0fe0dc56ca91d2746",
+          "sha": "f6d0dfc58ffdaafae741a5b0fe0dc56ca91d2746",
+          "url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/f6d0dfc58ffdaafae741a5b0fe0dc56ca91d2746"
+        }
+      ],
+      "sha": "f040338d7da4ee1c9481cb17d2af9b044e04841b",
+      "url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/f040338d7da4ee1c9481cb17d2af9b044e04841b"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/179650828?v=4",
+        "events_url": "https://api.github.com/users/lab700xdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/lab700xdev/followers",
+        "following_url": "https://api.github.com/users/lab700xdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/lab700xdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/lab700xdev",
+        "id": 179650828,
+        "login": "lab700xdev",
+        "node_id": "U_kgDOCrVBDA",
+        "organizations_url": "https://api.github.com/users/lab700xdev/orgs",
+        "received_events_url": "https://api.github.com/users/lab700xdev/received_events",
+        "repos_url": "https://api.github.com/users/lab700xdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/lab700xdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/lab700xdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/lab700xdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/f6d0dfc58ffdaafae741a5b0fe0dc56ca91d2746/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T04:33:37Z",
+          "email": "lab700xdev@gmail.com",
+          "name": "lab700xdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T04:33:37Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "fix(scanner): rate raw binaries that cannot run on load MEDIUM, not CRITICAL (#168)",
+        "tree": {
+          "sha": "764b79b0d1da849b352b5f347b3161c913afafa1",
+          "url": "https://api.github.com/repos/Lab700xOrg/aisbom/git/trees/764b79b0d1da849b352b5f347b3161c913afafa1"
+        },
+        "url": "https://api.github.com/repos/Lab700xOrg/aisbom/git/commits/f6d0dfc58ffdaafae741a5b0fe0dc56ca91d2746",
+        "verification": {
+          "payload": "tree 764b79b0d1da849b352b5f347b3161c913afafa1\nparent c88156efe701b116151c84e75724c6d5d720bbc7\nauthor lab700xdev <lab700xdev@gmail.com> 1796013217 -0600\ncommitter GitHub <noreply@github.com> 1796013217 -0600\n\nfix(scanner): rate raw binaries that cannot run on load MEDIUM, not CRITICAL (#168)",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDPyhCRC1aQ7uu5UhlAAAoKwQAFJz/8ByQSYbl9NXCepCEkpQ\nVrJCmDflzt0JE2RBU3O+q98N8srxAsoOkyyUTQfqTUYfYWOE2HyHF1MPsDNMh2sG\ntpVf/X219+Gbe5eiARseB3lmJ4GTcLNz8RkdLrNmv1soO3wLOPfY2qz1Yvk+QWvq\nk0N/46WLvXe4ywrYXtujTONgLgkx1v4xGZfPDmreSJmi2LDDVP8Gyx4qv7cINdbk\nTYhs4xAgRM/ugW7SFgpmYRKQF7EJVI36DKOfWyrqQrwPACKiw0f/t7my/6Duhjer\nWM/zTUWrlZF26Ak1ZVRBvDv/9ZAqxclj+wwXTSkHZkBE5ybEe7M3YMwYs9qwcXDG\nohhE4HPjekQJdcSDieRsm9eADWN7lrRCOmjkxYDGxreu3VosOYUscXSAM/rq6f94\nV2qjuN6LDur4y6Rp20NtIzU5+klCNOPZ6TgBeK8aehOLILZRfQYVjP+e5IkXBLjX\n+JG8QUpUwq98rXMc1DckSO9LJRCmAmY5I7kSiHiXPQgTSXJjUNZswLuGYsKtXUYU\npzT+8AUQ8Yl8k/eF5xB9D6nx7dMrNEpDTlTgcpjz2bN84Xm2cER8N+NywN6IS8US\nC3BCL2e4QSZeCehD+DIO8e6X4MW6Fsd5yH13X3T+Ut46DNMzoIjA6U9ftPaPu/Yw\nBARbB0ya8qHJMzunoHqp\n=j1y/\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-30T04:33:37Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Lab700xOrg/aisbom/commit/f6d0dfc58ffdaafae741a5b0fe0dc56ca91d2746",
+      "node_id": "C_kwDOQkCN-toAKGY2ZDBkZmM1OGZmZGFhZmFlNzQxYTViMGZlMGRjNTZjYTkxZDI3NDY",
+      "parents": [
+        {
+          "html_url": "https://github.com/Lab700xOrg/aisbom/commit/c88156efe701b116151c84e75724c6d5d720bbc7",
+          "sha": "c88156efe701b116151c84e75724c6d5d720bbc7",
+          "url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/c88156efe701b116151c84e75724c6d5d720bbc7"
+        }
+      ],
+      "sha": "f6d0dfc58ffdaafae741a5b0fe0dc56ca91d2746",
+      "url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/f6d0dfc58ffdaafae741a5b0fe0dc56ca91d2746"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/179650828?v=4",
+        "events_url": "https://api.github.com/users/lab700xdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/lab700xdev/followers",
+        "following_url": "https://api.github.com/users/lab700xdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/lab700xdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/lab700xdev",
+        "id": 179650828,
+        "login": "lab700xdev",
+        "node_id": "U_kgDOCrVBDA",
+        "organizations_url": "https://api.github.com/users/lab700xdev/orgs",
+        "received_events_url": "https://api.github.com/users/lab700xdev/received_events",
+        "repos_url": "https://api.github.com/users/lab700xdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/lab700xdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/lab700xdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/lab700xdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/c88156efe701b116151c84e75724c6d5d720bbc7/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T04:30:07Z",
+          "email": "lab700xdev@gmail.com",
+          "name": "lab700xdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T04:30:07Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "fix(scanner): report nameless requirements and bound requirements.txt parsing (#169)",
+        "tree": {
+          "sha": "5b7ec7a66ee5e0235e6f1362bf31f0eee94306c6",
+          "url": "https://api.github.com/repos/Lab700xOrg/aisbom/git/trees/5b7ec7a66ee5e0235e6f1362bf31f0eee94306c6"
+        },
+        "url": "https://api.github.com/repos/Lab700xOrg/aisbom/git/commits/c88156efe701b116151c84e75724c6d5d720bbc7",
+        "verification": {
+          "payload": "tree 5b7ec7a66ee5e0235e6f1362bf31f0eee94306c6\nparent cafb90ba81985766e7af23685a5c85e05c57de5f\nauthor lab700xdev <lab700xdev@gmail.com> 1796013007 -0600\ncommitter GitHub <noreply@github.com> 1796013007 -0600\n\nfix(scanner): report nameless requirements and bound requirements.txt parsing (#169)",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDPvPCRC1aQ7uu5UhlAAAxFYQABLylHTyO/FslgAJ52dmO1pF\nquvo/tiMQZtFyWcEOCFC87k89NymRZGWPVA6Nl3+342uCpeNQCg4W/qsYUVx67eC\n7aImXlVRCXYYSs/gh+BdrWs1yaL6LRNckjbDn2lXAspD8TUcISOSWhHl+wjZFmt/\ncQz5uvV0zUiZiybBGhlQJE/2jdQ2GbqpwdgDKEz/t9vIl2MmJ6eOuQfCik6DnANY\nHh0UHA1qw/qv42EP8u0avLUNkKVy7gbXgypBYyuaeekyz2A49bZb2DqhS7F/Fg/Y\nw6M7ESfg17IAoClKxe+jZUSAQ+CERMyg2tX2ShGMxLmR8byWYxwSuCFq0EuFnBfZ\nxhFoGGMRWj/PaXMQlPD6cYjYvw3INj+S2qcBbOS1FJn7i0rFG6LPup27B8IQq8Qg\nyzj5NQGSL2MEjpIeVf5bQj2eZQwNW+jnXTrbGfCmzrhDnbSM75Z9Xf2md8koLM6A\nDzlXhP7C8Qg3n/B5/KGH45ClFw4oDTbN8WRMV2yJhQTJ4Gj62iqiEYD2scvBSNGs\nzgt4Sn8gc+mVCLF18hhyVKBEe7HHcjMwbxz88Jya1TyYoTxSr3M7IkUI20+MPQhW\nwYeEyAIMX1oPyfV2IzJGHhQDD9gYPo9auz+I+ER0a1X7OawYDToOHEP5sNMljeiI\nUbbMcobL9mRG6g0bQ1kd\n=KChj\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-30T04:30:07Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Lab700xOrg/aisbom/commit/c88156efe701b116151c84e75724c6d5d720bbc7",
+      "node_id": "C_kwDOQkCN-toAKGM4ODE1NmVmZTcwMWIxMTYxNTFjODRlNzU3MjRjNmQ1ZDcyMGJiYzc",
+      "parents": [
+        {
+          "html_url": "https://github.com/Lab700xOrg/aisbom/commit/cafb90ba81985766e7af23685a5c85e05c57de5f",
+          "sha": "cafb90ba81985766e7af23685a5c85e05c57de5f",
+          "url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/cafb90ba81985766e7af23685a5c85e05c57de5f"
+        }
+      ],
+      "sha": "c88156efe701b116151c84e75724c6d5d720bbc7",
+      "url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/c88156efe701b116151c84e75724c6d5d720bbc7"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/179650828?v=4",
+        "events_url": "https://api.github.com/users/lab700xdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/lab700xdev/followers",
+        "following_url": "https://api.github.com/users/lab700xdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/lab700xdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/lab700xdev",
+        "id": 179650828,
+        "login": "lab700xdev",
+        "node_id": "U_kgDOCrVBDA",
+        "organizations_url": "https://api.github.com/users/lab700xdev/orgs",
+        "received_events_url": "https://api.github.com/users/lab700xdev/received_events",
+        "repos_url": "https://api.github.com/users/lab700xdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/lab700xdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/lab700xdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/lab700xdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/cafb90ba81985766e7af23685a5c85e05c57de5f/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T04:25:47Z",
+          "email": "lab700xdev@gmail.com",
+          "name": "lab700xdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T04:25:47Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "chore(deps): allow typer 0.28, stay below 0.29 (#167)",
+        "tree": {
+          "sha": "c8ac8a3c0c6156f8694cf6770caa9cc07bcc788d",
+          "url": "https://api.github.com/repos/Lab700xOrg/aisbom/git/trees/c8ac8a3c0c6156f8694cf6770caa9cc07bcc788d"
+        },
+        "url": "https://api.github.com/repos/Lab700xOrg/aisbom/git/commits/cafb90ba81985766e7af23685a5c85e05c57de5f",
+        "verification": {
+          "payload": "tree c8ac8a3c0c6156f8694cf6770caa9cc07bcc788d\nparent 6135fc8b6f6137bdcd3e071acb86f0257928392b\nauthor lab700xdev <lab700xdev@gmail.com> 1796012747 -0600\ncommitter GitHub <noreply@github.com> 1796012747 -0600\n\nchore(deps): allow typer 0.28, stay below 0.29 (#167)",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDPrLCRC1aQ7uu5UhlAAA+agQAHBTsIV95OQjnj1qEzPXOjJI\nmCPSsIcCYXZZMDHn3m/CLB1YYcSNYQX/eOuqIR9uXINP567WJ1eJ/+XuPTaX/vQp\nW6cAjEaq5pFg8mctpC8Ge2phRVyPsR1DffV4HT99TpSNm3/jBWaWRReisX0DJuK+\nBLz/vHf9EslGz77ypnIvJ+4IXg4djHVceQUrGxGdLsvQQu8Zzv3Mj7t/SRg3FXuq\nJgin8Am2ugQqYWIHbFLcHzWj7eeqwkGEXKVfqaHZFGPS8SOcaM/s7ArNqITA8ELy\nYflhio81BLoPqmPZZKOEy0LcNEdQ2szKaDvDynpuc25bPMTNMGmYQWuUPuaGxVHc\nF/JGTVvflbYxvE5EffYrtPOrsc2G3sCTPOYXDzEre+5eDaHh1ZmtWI4CUtxbCI0j\nPnv/eXHB5xH5Nm9imNb8tovPL6AyQHpnA9g3EKRuwS9ohGxK9cN4MStamlYjNj6c\nTag+VrOBPBGOYbyhIkhsSIJs0mU+osZOCEDHP3AesCGuTwycV3xpEH2SKaZWzDKf\nGe1S5WE8DhePXdRSwA/SmcgP9Ht48mwO4xg93fZo/Bnj5kKmtTsWp+WmVWKpkeyC\nHE2GxFxcw28T5FwD5APBJfKyCGyWKYqvP0FhGvYKR66ah2d+f+lE6JGVVCr3zMWQ\n5AAWGwv50e8kxI8UnORc\n=wMYk\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-30T04:25:47Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Lab700xOrg/aisbom/commit/cafb90ba81985766e7af23685a5c85e05c57de5f",
+      "node_id": "C_kwDOQkCN-toAKGNhZmI5MGJhODE5ODU3NjZlN2FmMjM2ODVhNWM4NWUwNWM1N2RlNWY",
+      "parents": [
+        {
+          "html_url": "https://github.com/Lab700xOrg/aisbom/commit/6135fc8b6f6137bdcd3e071acb86f0257928392b",
+          "sha": "6135fc8b6f6137bdcd3e071acb86f0257928392b",
+          "url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/6135fc8b6f6137bdcd3e071acb86f0257928392b"
+        }
+      ],
+      "sha": "cafb90ba81985766e7af23685a5c85e05c57de5f",
+      "url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/cafb90ba81985766e7af23685a5c85e05c57de5f"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/179650828?v=4",
+        "events_url": "https://api.github.com/users/lab700xdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/lab700xdev/followers",
+        "following_url": "https://api.github.com/users/lab700xdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/lab700xdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/lab700xdev",
+        "id": 179650828,
+        "login": "lab700xdev",
+        "node_id": "U_kgDOCrVBDA",
+        "organizations_url": "https://api.github.com/users/lab700xdev/orgs",
+        "received_events_url": "https://api.github.com/users/lab700xdev/received_events",
+        "repos_url": "https://api.github.com/users/lab700xdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/lab700xdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/lab700xdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/lab700xdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/6135fc8b6f6137bdcd3e071acb86f0257928392b/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T04:25:34Z",
+          "email": "lab700xdev@gmail.com",
+          "name": "lab700xdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T04:25:34Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "fix(scanner): read chat-template names written as strings (#164)\n\nCalls and attribute names spelled in string literals were not reported.\nJoined and escaped literals are now resolved before names are checked,\nand a call on a computed value is a MEDIUM finding. A list literal is\ntold apart from a string lookup by position.",
+        "tree": {
+          "sha": "e8ff60ce190cb7320b7bd9f00aaa9335f601dacb",
+          "url": "https://api.github.com/repos/Lab700xOrg/aisbom/git/trees/e8ff60ce190cb7320b7bd9f00aaa9335f601dacb"
+        },
+        "url": "https://api.github.com/repos/Lab700xOrg/aisbom/git/commits/6135fc8b6f6137bdcd3e071acb86f0257928392b",
+        "verification": {
+          "payload": "tree e8ff60ce190cb7320b7bd9f00aaa9335f601dacb\nparent 9f0b7703f2164c91f052b783d72f43c345bf1316\nauthor lab700xdev <lab700xdev@gmail.com> 1796012734 -0600\ncommitter GitHub <noreply@github.com> 1796012734 -0600\n\nfix(scanner): read chat-template names written as strings (#164)\n\nCalls and attribute names spelled in string literals were not reported.\nJoined and escaped literals are now resolved before names are checked,\nand a call on a computed value is a MEDIUM finding. A list literal is\ntold apart from a string lookup by position.",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDPq+CRC1aQ7uu5UhlAAAmuIQAFlyhuijw85hF5Cdql3c11/g\nZawajvMhAXDPZzKsC1PuuVjG6aodeZOBZBpL3hnwhdO/oJBWu6SvLLj15O4cF6p5\nEh4T/xN7Ey7ag1zYKM77+zK+ZQ2ULFLl7TC8/v3Xjfs3UbxMnp2AL6HieJE7z/xI\nSqp9M5kYA4kzOGlKSPkdP7nLti7CXHxZSFP7ldhT51LbOyCK/SXi0azSD0ZezD45\n3JvpoCNG4vVjqiDvH9IxvbVXsUegoGKCbZoMOFLdMHIz/lb4sdFfphzrcxlQrJX/\n1VY3dG2Wa3kZVL/eY9ld6WM19UHEoTDT9j62/gvOucN3jv49fZVJ+DZu/4fBSfEu\ntNCJJHAsE9RKOl2zFwlrftH45BhRms0Mmf/UYDqFLmIe4hboH2q5f+Nuwd4VmzzQ\n6QZo4cp1TqUzwYPjtNhl/pp4rufYKHr5il5TFJlAmW589sVkrV1YHyqhdJpKrpdj\n3V8TyMOwhj7vwks3XigEz7PLMMFU/Z1rI/vMTM3O3bQRVW5DWXnC9fhJX58wxFl6\n1CEbvnbYGZHo1zLki0GBvjDGKawD8zobhPdsxHPEDwyPnbWqlRuLvJ+wQuwrSXGq\nv/7CZ2KYWpuQYXwXRQhs6k/TmFEGfg1eI0aOfdsVg9LUT3ba+gvOc81FQDNgBASu\njl2P7nTEPXjBokoXFVY0\n=vzOB\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-30T04:25:34Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Lab700xOrg/aisbom/commit/6135fc8b6f6137bdcd3e071acb86f0257928392b",
+      "node_id": "C_kwDOQkCN-toAKDYxMzVmYzhiNmY2MTM3YmRjZDNlMDcxYWNiODZmMDI1NzkyODM5MmI",
+      "parents": [
+        {
+          "html_url": "https://github.com/Lab700xOrg/aisbom/commit/9f0b7703f2164c91f052b783d72f43c345bf1316",
+          "sha": "9f0b7703f2164c91f052b783d72f43c345bf1316",
+          "url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/9f0b7703f2164c91f052b783d72f43c345bf1316"
+        }
+      ],
+      "sha": "6135fc8b6f6137bdcd3e071acb86f0257928392b",
+      "url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/6135fc8b6f6137bdcd3e071acb86f0257928392b"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/179650828?v=4",
+        "events_url": "https://api.github.com/users/lab700xdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/lab700xdev/followers",
+        "following_url": "https://api.github.com/users/lab700xdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/lab700xdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/lab700xdev",
+        "id": 179650828,
+        "login": "lab700xdev",
+        "node_id": "U_kgDOCrVBDA",
+        "organizations_url": "https://api.github.com/users/lab700xdev/orgs",
+        "received_events_url": "https://api.github.com/users/lab700xdev/received_events",
+        "repos_url": "https://api.github.com/users/lab700xdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/lab700xdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/lab700xdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/lab700xdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/9f0b7703f2164c91f052b783d72f43c345bf1316/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T04:14:04Z",
+          "email": "lab700xdev@gmail.com",
+          "name": "lab700xdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T04:14:04Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "fix(scanner): report requirements.txt lines that cannot be read (#165)",
+        "tree": {
+          "sha": "355ac8be2c500dfe3af852d642af8a794f1d2a9f",
+          "url": "https://api.github.com/repos/Lab700xOrg/aisbom/git/trees/355ac8be2c500dfe3af852d642af8a794f1d2a9f"
+        },
+        "url": "https://api.github.com/repos/Lab700xOrg/aisbom/git/commits/9f0b7703f2164c91f052b783d72f43c345bf1316",
+        "verification": {
+          "payload": "tree 355ac8be2c500dfe3af852d642af8a794f1d2a9f\nparent b44d8bf27216f5accef01d99afcd9cf2985b7189\nauthor lab700xdev <lab700xdev@gmail.com> 1796012044 -0600\ncommitter GitHub <noreply@github.com> 1796012044 -0600\n\nfix(scanner): report requirements.txt lines that cannot be read (#165)",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDPgMCRC1aQ7uu5UhlAAAohsQAFLWi9Al43Sg5lpN/rSvXuMg\na1pjRWgf6uODS1Jy6fCrR9KeaD/pn1H06zTs2MF0jcANjqh5GRd5r8yR6tjmMNu8\nfF1duffwUlrxbgEB9lCIQeo77+/CWjNy5DJCoHPTlWQpzvFfUYMKXyDJUtoYqKvj\nbqZX7ENbzjbXCS3GzHabUaG4py0lurydpkLZOFzB4ppUHwZwGJEtgAW5rzsG1e8q\nX3csEptHxsbZHXXKoNNqChB6fUJU3p7PFSXFQpD3elbrBbcXNiE7QDfs4l89vyJ5\nGv4cI8SYcYPZIVLXRm7CAqyXlQBfvRQ/vWmD1rqwPZ+PDs9+zRViRGZipbFhDKm6\nuKHonipSEjuA8kG2yUbx+kZapzThP7KHCtBO1RQ2Ve3W4ponJBXq8yONxOirZuUU\nYCN+8bgkAc8NVbcstUqXhr+q35GxOovaX895h0PKwmZ9/jDRwyDtPXuRKDJepAWT\nkpDDchC59idpti+YcCV0bo9sZ2X3N3dbttJEQIlHt5PopnXIVymflyCN5wyHNP/W\n0Mc3TIhmh2eiv359MaXm81fRqU6QKGMZbz9VpFSLQfX2e+vZud2TfK8kdnYxLhH4\ne1rrx8ZQzp1eg443Nxc8VU/pPy11HTU1nQUp/KPfwSXKXKdtt1RgO6r/W1kZ6h8w\nFeczfdOHkVNooxwHzyDh\n=8jQL\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-30T04:14:05Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Lab700xOrg/aisbom/commit/9f0b7703f2164c91f052b783d72f43c345bf1316",
+      "node_id": "C_kwDOQkCN-toAKDlmMGI3NzAzZjIxNjRjOTFmMDUyYjc4M2Q3MmY0M2MzNDViZjEzMTY",
+      "parents": [
+        {
+          "html_url": "https://github.com/Lab700xOrg/aisbom/commit/b44d8bf27216f5accef01d99afcd9cf2985b7189",
+          "sha": "b44d8bf27216f5accef01d99afcd9cf2985b7189",
+          "url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/b44d8bf27216f5accef01d99afcd9cf2985b7189"
+        }
+      ],
+      "sha": "9f0b7703f2164c91f052b783d72f43c345bf1316",
+      "url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/9f0b7703f2164c91f052b783d72f43c345bf1316"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/179650828?v=4",
+        "events_url": "https://api.github.com/users/lab700xdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/lab700xdev/followers",
+        "following_url": "https://api.github.com/users/lab700xdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/lab700xdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/lab700xdev",
+        "id": 179650828,
+        "login": "lab700xdev",
+        "node_id": "U_kgDOCrVBDA",
+        "organizations_url": "https://api.github.com/users/lab700xdev/orgs",
+        "received_events_url": "https://api.github.com/users/lab700xdev/received_events",
+        "repos_url": "https://api.github.com/users/lab700xdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/lab700xdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/lab700xdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/lab700xdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/b44d8bf27216f5accef01d99afcd9cf2985b7189/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T04:01:26Z",
+          "email": "lab700xdev@gmail.com",
+          "name": "lab700xdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T04:01:26Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "test: keep suite subprocesses out of the real ~/.aisbom (#166)\n\nThe CLI integration tests run the real `aisbom` in a subprocess, where\nconftest's module patches do not apply. AISBOM_OFFLINE stops its network\ncalls but not its state file, so a passing local scan in the suite deleted\nthe developer's own ~/.aisbom/loop_state.json when it recorded a local\ntarget.\n\nEvery test now runs with HOME set to an empty temporary folder, which its\nsubprocesses inherit. Starting a process with the real home, or with no\nHOME at all, fails the test before the process starts.",
+        "tree": {
+          "sha": "1da51a9d58820ac65ae388ca70b244a63846a501",
+          "url": "https://api.github.com/repos/Lab700xOrg/aisbom/git/trees/1da51a9d58820ac65ae388ca70b244a63846a501"
+        },
+        "url": "https://api.github.com/repos/Lab700xOrg/aisbom/git/commits/b44d8bf27216f5accef01d99afcd9cf2985b7189",
+        "verification": {
+          "payload": "tree 1da51a9d58820ac65ae388ca70b244a63846a501\nparent a180429acdf0c4d3bfd5f1bfb164e32290c2f811\nauthor lab700xdev <lab700xdev@gmail.com> 1796011286 -0600\ncommitter GitHub <noreply@github.com> 1796011286 -0600\n\ntest: keep suite subprocesses out of the real ~/.aisbom (#166)\n\nThe CLI integration tests run the real `aisbom` in a subprocess, where\nconftest's module patches do not apply. AISBOM_OFFLINE stops its network\ncalls but not its state file, so a passing local scan in the suite deleted\nthe developer's own ~/.aisbom/loop_state.json when it recorded a local\ntarget.\n\nEvery test now runs with HOME set to an empty temporary folder, which its\nsubprocesses inherit. Starting a process with the real home, or with no\nHOME at all, fails the test before the process starts.",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDPUWCRC1aQ7uu5UhlAAAQ54QAH0yaMKdb1I2m0vhMeialQYF\nZ+YMQRw9xw5qSEJ3O9iGXrxGBhJltJ0RIg6d6yJribfOQmjUKTJ/Y/Y8VUbxAOVQ\nhYZ/NyODhWEh7ebJgATRxyvCyuviT5ZVFp8dNCmmD5typbhRn+Q/QOm843xmLsAB\n+MUN7dduEdcS2lNfOxMW//hHkiwEBv/fGsNe0qRAq2XJbKx1gA4+3Rn431Aj3Gqi\nPhEklpJGC5ZmdkK5ziUpawFDrYXQS5yTJVGQDMmlX9yfq5LQkrIIkXDCfv7AbZa+\nlNVuYoo06hcj9ILtzVxZShqhmzMKgcnQxYS/JwyKd2ZBsklI1Zgjr3zSjX7mLggd\nZr8b1sYoobsMogfcPciIxsd6FgwueAdSsUwooEzcAu49IEhRYI5xFypWGvk4yer0\nr08hLyEgcVyUlUNfdSe11+cFa4EvFgUQS02xmAEOSp9ogDr7Msvq4k/+0Cn8lEP1\nJrKSghcrdQrtqPPBJfavwB3Lf2MI5D6FlpWIQjBv+vPed2pO/iH8xGLfE5Q1OoaZ\nM2g+KgxKIO6yAZXWyOoo6sJtZV7M91UojcIIp1DT99J5xVCALHtuOyGwTEq6vE+v\ny+7boy8pFdjnjnX0qEdTlzZeex7DR5/xAvEkOdu4Q/4txX751zBebxZtBe51uVEY\nLvo3oYkMqQfnScVf8f6k\n=j5OI\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-30T04:01:26Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Lab700xOrg/aisbom/commit/b44d8bf27216f5accef01d99afcd9cf2985b7189",
+      "node_id": "C_kwDOQkCN-toAKGI0NGQ4YmYyNzIxNmY1YWNjZWYwMWQ5OWFmY2Q5Y2YyOTg1YjcxODk",
+      "parents": [
+        {
+          "html_url": "https://github.com/Lab700xOrg/aisbom/commit/a180429acdf0c4d3bfd5f1bfb164e32290c2f811",
+          "sha": "a180429acdf0c4d3bfd5f1bfb164e32290c2f811",
+          "url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/a180429acdf0c4d3bfd5f1bfb164e32290c2f811"
+        }
+      ],
+      "sha": "b44d8bf27216f5accef01d99afcd9cf2985b7189",
+      "url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/b44d8bf27216f5accef01d99afcd9cf2985b7189"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4",
+        "events_url": "https://api.github.com/users/dependabot%5Bbot%5D/events{/privacy}",
+        "followers_url": "https://api.github.com/users/dependabot%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/dependabot%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/dependabot%5Bbot%5D/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/apps/dependabot",
+        "id": 49699333,
+        "login": "dependabot[bot]",
+        "node_id": "MDM6Qm90NDk2OTkzMzM=",
+        "organizations_url": "https://api.github.com/users/dependabot%5Bbot%5D/orgs",
+        "received_events_url": "https://api.github.com/users/dependabot%5Bbot%5D/received_events",
+        "repos_url": "https://api.github.com/users/dependabot%5Bbot%5D/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/dependabot%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/dependabot%5Bbot%5D/subscriptions",
+        "type": "Bot",
+        "url": "https://api.github.com/users/dependabot%5Bbot%5D",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/a180429acdf0c4d3bfd5f1bfb164e32290c2f811/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T03:53:32Z",
+          "email": "49699333+dependabot[bot]@users.noreply.github.com",
+          "name": "dependabot[bot]"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T03:53:32Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "chore(deps): bump torch from 2.14.1 to 2.15.0 (#132)\n\nBumps [torch](https://github.com/pytorch/pytorch) from 2.14.1 to 2.15.0.\n- [Release notes](https://github.com/pytorch/pytorch/releases)\n- [Changelog](https://github.com/pytorch/pytorch/blob/main/RELEASE.md)\n- [Commits](https://github.com/pytorch/pytorch/compare/v2.14.1...v2.15.0)\n\n---\nupdated-dependencies:\n- dependency-name: torch\n  dependency-version: 2.15.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+        "tree": {
+          "sha": "8162332ade96b3efc6e3cfe1a36d714abc6b52dc",
+          "url": "https://api.github.com/repos/Lab700xOrg/aisbom/git/trees/8162332ade96b3efc6e3cfe1a36d714abc6b52dc"
+        },
+        "url": "https://api.github.com/repos/Lab700xOrg/aisbom/git/commits/a180429acdf0c4d3bfd5f1bfb164e32290c2f811",
+        "verification": {
+          "payload": "tree 8162332ade96b3efc6e3cfe1a36d714abc6b52dc\nparent 018d80ab5e984618fe498ccadb023b43a86c13ba\nauthor dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com> 1796010812 -0600\ncommitter GitHub <noreply@github.com> 1796010812 -0600\n\nchore(deps): bump torch from 2.14.1 to 2.15.0 (#132)\n\nBumps [torch](https://github.com/pytorch/pytorch) from 2.14.1 to 2.15.0.\n- [Release notes](https://github.com/pytorch/pytorch/releases)\n- [Changelog](https://github.com/pytorch/pytorch/blob/main/RELEASE.md)\n- [Commits](https://github.com/pytorch/pytorch/compare/v2.14.1...v2.15.0)\n\n---\nupdated-dependencies:\n- dependency-name: torch\n  dependency-version: 2.15.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDPM8CRC1aQ7uu5UhlAAAiiUQAHJpdeL9THFx4mxtxasd1Y9D\nUzCZxLcVxYR3UhJmoL9rUJzpwENShzAo2BO2KK0Z5uaRU5kSBnsdf1OqG/nnmYY4\nbNQk9mptpdoxmaHyWVNf8mN26UliPFSG7CDzq5M+aKTrBSf6xmH43+JhHyM6h1Fs\nOiHBZDgtPI6ur7GVDKVonTHQU77QvZMI6dffUoPyDGJejBYCKyImDyEwnbu09hQU\nabphaNI91mpTqjoQO5I/T0Y6y8sw4Kak2Jp67dW3re5IKvkxct12j8ifdVkm0WU+\nwIi+r71PTa4KkJby9tQ/zcw15WdpEWHCS6pXO8qXod+5yTAfotkm1nCCPlfr9Tag\nVEpvHQMH6f8yzLVQ1x6LB9fNoVagQANGqxMrf1wb8DB5ZGLZ5ISY2x2ro+h0xiQ3\ndzoPycITBcHZ25CP4JhcAZKxUZk3yisV3ZMCi66AZ+dkeRDXAvCmStlhnjD6peOV\n0CIUVThCmyDkCREi1iDNGPjERTJn8UqSMXf8F4OjHWaBXdDJugA6bEFygSM0wx+T\n5aE0VFMV3ThLgz2Md3wHqE5LDFJQutkIHTeGIclQBpA6Pm9LGJr4MTOVQgfutYMc\ntjEFVOAw1pw4Lo4U72VEia4wAJ/CnOFBq7yAUB1GZcDud7UDPAeqYcM5cZRkdkL8\nBW26s2+ZEk1neUquWdCK\n=1VAf\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-30T03:53:33Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Lab700xOrg/aisbom/commit/a180429acdf0c4d3bfd5f1bfb164e32290c2f811",
+      "node_id": "C_kwDOQkCN-toAKGExODA0MjlhY2RmMGM0ZDNiZmQ1ZjFiZmIxNjRlMzIyOTBjMmY4MTE",
+      "parents": [
+        {
+          "html_url": "https://github.com/Lab700xOrg/aisbom/commit/018d80ab5e984618fe498ccadb023b43a86c13ba",
+          "sha": "018d80ab5e984618fe498ccadb023b43a86c13ba",
+          "url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/018d80ab5e984618fe498ccadb023b43a86c13ba"
+        }
+      ],
+      "sha": "a180429acdf0c4d3bfd5f1bfb164e32290c2f811",
+      "url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/a180429acdf0c4d3bfd5f1bfb164e32290c2f811"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4",
+        "events_url": "https://api.github.com/users/dependabot%5Bbot%5D/events{/privacy}",
+        "followers_url": "https://api.github.com/users/dependabot%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/dependabot%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/dependabot%5Bbot%5D/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/apps/dependabot",
+        "id": 49699333,
+        "login": "dependabot[bot]",
+        "node_id": "MDM6Qm90NDk2OTkzMzM=",
+        "organizations_url": "https://api.github.com/users/dependabot%5Bbot%5D/orgs",
+        "received_events_url": "https://api.github.com/users/dependabot%5Bbot%5D/received_events",
+        "repos_url": "https://api.github.com/users/dependabot%5Bbot%5D/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/dependabot%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/dependabot%5Bbot%5D/subscriptions",
+        "type": "Bot",
+        "url": "https://api.github.com/users/dependabot%5Bbot%5D",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/018d80ab5e984618fe498ccadb023b43a86c13ba/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T03:53:02Z",
+          "email": "49699333+dependabot[bot]@users.noreply.github.com",
+          "name": "dependabot[bot]"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T03:53:02Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "chore(deps): bump pyyaml from 6.0.3 to 6.0.4 (#153)\n\nBumps [pyyaml](https://github.com/yaml/pyyaml) from 6.0.3 to 6.0.4.\n- [Release notes](https://github.com/yaml/pyyaml/releases)\n- [Changelog](https://github.com/yaml/pyyaml/blob/6.0.4/CHANGES)\n- [Commits](https://github.com/yaml/pyyaml/compare/6.0.3...6.0.4)\n\n---\nupdated-dependencies:\n- dependency-name: pyyaml\n  dependency-version: 6.0.4\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+        "tree": {
+          "sha": "58e29e7b008c14ae27594fb65bc7b6d4c5cd2bf2",
+          "url": "https://api.github.com/repos/Lab700xOrg/aisbom/git/trees/58e29e7b008c14ae27594fb65bc7b6d4c5cd2bf2"
+        },
+        "url": "https://api.github.com/repos/Lab700xOrg/aisbom/git/commits/018d80ab5e984618fe498ccadb023b43a86c13ba",
+        "verification": {
+          "payload": "tree 58e29e7b008c14ae27594fb65bc7b6d4c5cd2bf2\nparent bc338a42868ee96ec78b8600671e74fd2fca5307\nauthor dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com> 1796010782 -0600\ncommitter GitHub <noreply@github.com> 1796010782 -0600\n\nchore(deps): bump pyyaml from 6.0.3 to 6.0.4 (#153)\n\nBumps [pyyaml](https://github.com/yaml/pyyaml) from 6.0.3 to 6.0.4.\n- [Release notes](https://github.com/yaml/pyyaml/releases)\n- [Changelog](https://github.com/yaml/pyyaml/blob/6.0.4/CHANGES)\n- [Commits](https://github.com/yaml/pyyaml/compare/6.0.3...6.0.4)\n\n---\nupdated-dependencies:\n- dependency-name: pyyaml\n  dependency-version: 6.0.4\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDPMeCRC1aQ7uu5UhlAAA6GkQAEBreShouf0GUHSwjxef7lMn\npDydYk07pJl+8tHGmBhI2uP8GSufOM05lcXUpIKq0IaRMONdcYbo5WOM9rvv3EcO\n0EzWrzHSFXRBYxax1R4vGXTQg5Sb36ScNCLuDMs4adFQwi7PMWfkWzrP0jU6duod\nsSoRPnoZcXXNDIkret8+rTEZSh17vd3WhLNdq72nbHh911+huFHpvFHyHgvU2Voh\n/VUIu51khxrUV8td9Rv3X+hwNsmD5aVb+1nNipuae2ajhFMo/SvIWonsOqSGgMGY\ntdpB2EiaPvzzoykRvqDQKgLpI+nzwxaG34mXSvCDSrapVikDhd3g4W876XZbSENW\nlUmm8x3vQyH1/BBjKrfjfashVyDU7+piip0JDFoZQ0/kJ73uYXTnyydnUH8yKsib\n3OKKEShGjDvekydQY7OJAVQWcmS+8sa6hblLaJsU/zmwPs+6MdBzgXkdwJBo1kU5\nZi+jvdotF+l3Pd+2yVWrL4+1BMuv7qoJP7BxOMB1ai4RNvvIDQfhRjEjzMMxPJjj\nVKrBhj9koD731yFgkuAj2hVysZ7GbCdW+nsPw55j2ko/6u8GThPYK2QKAHH0ddpP\nPmDz1vEAPJer43iKLhuUdZ6typATQ2qtI1yHoJ6MMJIN8Ur/wJeMpfeLgF2/iUYt\n3SYx2E5WfwA6GaNDjgtg\n=qkji\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-30T03:53:02Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Lab700xOrg/aisbom/commit/018d80ab5e984618fe498ccadb023b43a86c13ba",
+      "node_id": "C_kwDOQkCN-toAKDAxOGQ4MGFiNWU5ODQ2MThmZTQ5OGNjYWRiMDIzYjQzYTg2YzEzYmE",
+      "parents": [
+        {
+          "html_url": "https://github.com/Lab700xOrg/aisbom/commit/bc338a42868ee96ec78b8600671e74fd2fca5307",
+          "sha": "bc338a42868ee96ec78b8600671e74fd2fca5307",
+          "url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/bc338a42868ee96ec78b8600671e74fd2fca5307"
+        }
+      ],
+      "sha": "018d80ab5e984618fe498ccadb023b43a86c13ba",
+      "url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/018d80ab5e984618fe498ccadb023b43a86c13ba"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4",
+        "events_url": "https://api.github.com/users/dependabot%5Bbot%5D/events{/privacy}",
+        "followers_url": "https://api.github.com/users/dependabot%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/dependabot%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/dependabot%5Bbot%5D/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/apps/dependabot",
+        "id": 49699333,
+        "login": "dependabot[bot]",
+        "node_id": "MDM6Qm90NDk2OTkzMzM=",
+        "organizations_url": "https://api.github.com/users/dependabot%5Bbot%5D/orgs",
+        "received_events_url": "https://api.github.com/users/dependabot%5Bbot%5D/received_events",
+        "repos_url": "https://api.github.com/users/dependabot%5Bbot%5D/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/dependabot%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/dependabot%5Bbot%5D/subscriptions",
+        "type": "Bot",
+        "url": "https://api.github.com/users/dependabot%5Bbot%5D",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/bc338a42868ee96ec78b8600671e74fd2fca5307/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T03:52:30Z",
+          "email": "49699333+dependabot[bot]@users.noreply.github.com",
+          "name": "dependabot[bot]"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T03:52:30Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "chore(deps): bump click from 8.5.0 to 8.5.1 (#134)\n\nBumps [click](https://github.com/pallets/click) from 8.5.0 to 8.5.1.\n- [Release notes](https://github.com/pallets/click/releases)\n- [Changelog](https://github.com/pallets/click/blob/main/CHANGES.md)\n- [Commits](https://github.com/pallets/click/compare/8.5.0...8.5.1)\n\n---\nupdated-dependencies:\n- dependency-name: click\n  dependency-version: 8.5.1\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+        "tree": {
+          "sha": "5dd0857678eb8495166ee47199ad183ae8949ff7",
+          "url": "https://api.github.com/repos/Lab700xOrg/aisbom/git/trees/5dd0857678eb8495166ee47199ad183ae8949ff7"
+        },
+        "url": "https://api.github.com/repos/Lab700xOrg/aisbom/git/commits/bc338a42868ee96ec78b8600671e74fd2fca5307",
+        "verification": {
+          "payload": "tree 5dd0857678eb8495166ee47199ad183ae8949ff7\nparent 068daf9ddf134641a6701004f4a977a3a8be305a\nauthor dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com> 1796010750 -0600\ncommitter GitHub <noreply@github.com> 1796010750 -0600\n\nchore(deps): bump click from 8.5.0 to 8.5.1 (#134)\n\nBumps [click](https://github.com/pallets/click) from 8.5.0 to 8.5.1.\n- [Release notes](https://github.com/pallets/click/releases)\n- [Changelog](https://github.com/pallets/click/blob/main/CHANGES.md)\n- [Commits](https://github.com/pallets/click/compare/8.5.0...8.5.1)\n\n---\nupdated-dependencies:\n- dependency-name: click\n  dependency-version: 8.5.1\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDPL+CRC1aQ7uu5UhlAAA2isQAJAIrQGuOpWAVvxJ1bDs1+vq\nqy47OkwnRz1OvPR/zL4zQqvPFctYIYVSpZpE4uecyV8SJ7gdQhu2fSFbnWfQAF5Y\ndb+Isn0nR5pZ0ScMoXYQymDB4JrXAejnZqA+tBSqyNOC0QCb7rGudUrecl2aXKA8\n/soYGT2XWVRXnL5nfhqIiGFq8Nt9aicf32JEOkwj9wLbCT43CBMcJCyNsvz+dpHa\nEyckSiXhGrJEdd9y3dy+lgl7Leoi0TpD7WWwJ1XSMyvm4JsjL9odlJ903NQgjro9\nC5J9fTMXypWQtE9MoF4+U6aTDnxd95uusviEJ9bJFOqQ468KZl12tFiGGGv8KFw+\nVg9nXqb7hbmAkbc4SQBaAArP5Bv00GGqkbexS1T212JVAmDFHVl+px8gWVJq2eCL\nNpeyBj5JhHQ4t9J6xdODVjBWQKs8mkNZP/Q9zpOyHGB/VUnl786bZ8SVBcDqu0yT\nKmq/h1Bv/PNKRetbqsbikhSnIZC92OBQP6KdZ8gHXVJz7AiVcGZQW10peUq5JHdQ\nJoEfWGeu69Y5psC++3paqM5Z75gCfAKBrNpE3UaDFYvocETd0OXu7UJNLP3la82s\n+Si/YMptZCjTuMOq7eUzy8oh2ZqqkDNRw4AaiM69o+lLn5WRevN1nXkdclgLGKfU\n5+F/cdjbq0w12/K3cVjp\n=DfJ/\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-30T03:52:30Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Lab700xOrg/aisbom/commit/bc338a42868ee96ec78b8600671e74fd2fca5307",
+      "node_id": "C_kwDOQkCN-toAKGJjMzM4YTQyODY4ZWU5NmVjNzhiODYwMDY3MWU3NGZkMmZjYTUzMDc",
+      "parents": [
+        {
+          "html_url": "https://github.com/Lab700xOrg/aisbom/commit/068daf9ddf134641a6701004f4a977a3a8be305a",
+          "sha": "068daf9ddf134641a6701004f4a977a3a8be305a",
+          "url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/068daf9ddf134641a6701004f4a977a3a8be305a"
+        }
+      ],
+      "sha": "bc338a42868ee96ec78b8600671e74fd2fca5307",
+      "url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/bc338a42868ee96ec78b8600671e74fd2fca5307"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/179650828?v=4",
+        "events_url": "https://api.github.com/users/lab700xdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/lab700xdev/followers",
+        "following_url": "https://api.github.com/users/lab700xdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/lab700xdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/lab700xdev",
+        "id": 179650828,
+        "login": "lab700xdev",
+        "node_id": "U_kgDOCrVBDA",
+        "organizations_url": "https://api.github.com/users/lab700xdev/orgs",
+        "received_events_url": "https://api.github.com/users/lab700xdev/received_events",
+        "repos_url": "https://api.github.com/users/lab700xdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/lab700xdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/lab700xdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/lab700xdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/068daf9ddf134641a6701004f4a977a3a8be305a/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T03:36:49Z",
+          "email": "lab700xdev@gmail.com",
+          "name": "lab700xdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T03:36:49Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "fix(scanner): check chat-template code, not the text around it (#163)\n\nThe call, context and inclusion checks on a GGUF chat template ran over\nthe text it prints as well as its code, so prose such as \"operating\nsystem.\" scored CRITICAL. Stripping comments and strings one after the\nother also let a template hide a call, for example between two\napostrophes in ordinary text.\n\nA small lexer now reads the template in one pass and keeps only the\ncontents of its blocks. A malformed template is read unstripped from\nwhere its structure breaks.",
+        "tree": {
+          "sha": "0e1de83aee71c8140f6a7c52a10a3b83c6aed9ee",
+          "url": "https://api.github.com/repos/Lab700xOrg/aisbom/git/trees/0e1de83aee71c8140f6a7c52a10a3b83c6aed9ee"
+        },
+        "url": "https://api.github.com/repos/Lab700xOrg/aisbom/git/commits/068daf9ddf134641a6701004f4a977a3a8be305a",
+        "verification": {
+          "payload": "tree 0e1de83aee71c8140f6a7c52a10a3b83c6aed9ee\nparent 0f6c747af4881acf39ab1d31a6f7f04c0dd0dba1\nauthor lab700xdev <lab700xdev@gmail.com> 1796009809 -0600\ncommitter GitHub <noreply@github.com> 1796009809 -0600\n\nfix(scanner): check chat-template code, not the text around it (#163)\n\nThe call, context and inclusion checks on a GGUF chat template ran over\nthe text it prints as well as its code, so prose such as \"operating\nsystem.\" scored CRITICAL. Stripping comments and strings one after the\nother also let a template hide a call, for example between two\napostrophes in ordinary text.\n\nA small lexer now reads the template in one pass and keeps only the\ncontents of its blocks. A malformed template is read unstripped from\nwhere its structure breaks.",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDO9RCRC1aQ7uu5UhlAAAf8AQACVVl5FrYRgN4XFgE9YPmrBI\nIzKRsT8e8YIH5T7a40zo6kQWlnbtkljt1Yue9prPaRRdVwK6SKh5Fdd4YwJH3gfV\nDNbTOvuTDW8ZQQDpXqR9IPPew8xQXBgMql0AB9jtXQv6ewr+DiXvkpP9H02f7BJg\nzjcLZDZlD+jx4MiTHe1saw82jyzIZzJMSAO/jBSNuRcgiZy2KCqNKc+Axx388Q9W\nFThGOquMm5yyHvC4aDPYlUPQMM5dpLd/Fvonz0y74DyUIee06QUOsc4hMtK9h/7L\niYgI/QvE8iJW5dAKDus+RKRN23cxXMR4/jpZwX8JwdkLkISGj0yRWEWVXPtg+aXN\nXrcSDBw+RPbZ78uzwh7VPMGQGp5v7wzrsJR+V0AgTo/7JLv8uYfVTWwU/BUNlqql\n5Z1saSdvDoWmHlZbF7AVyZ5LttyemJlgJsN4dIg7SjWhIGI2c5qPtkHpaNl9PWT3\nXmSXV4sABS0Om05Pv29FgfPmm5sJCRXPBbWR8Q/S0g5BFbDgrRtcGeq+tjX6/raq\nxaDGv2jOvv15CHwEMCjpOnSO/CTA4KqzXfRMS5nQh/tlJjRgSb99xKRu5lhXi4Bw\nxF389VEmAsEqLr45MrbCeMRlYt5vskmm2+vtGB1KHk6TfGFPTd8I7fGPd1XbiMRr\nIHmAYcq1FOiLnxnceadQ\n=mwvj\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-30T03:36:50Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Lab700xOrg/aisbom/commit/068daf9ddf134641a6701004f4a977a3a8be305a",
+      "node_id": "C_kwDOQkCN-toAKDA2OGRhZjlkZGYxMzQ2NDFhNjcwMTAwNGY0YTk3N2EzYThiZTMwNWE",
+      "parents": [
+        {
+          "html_url": "https://github.com/Lab700xOrg/aisbom/commit/0f6c747af4881acf39ab1d31a6f7f04c0dd0dba1",
+          "sha": "0f6c747af4881acf39ab1d31a6f7f04c0dd0dba1",
+          "url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/0f6c747af4881acf39ab1d31a6f7f04c0dd0dba1"
+        }
+      ],
+      "sha": "068daf9ddf134641a6701004f4a977a3a8be305a",
+      "url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/068daf9ddf134641a6701004f4a977a3a8be305a"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/179650828?v=4",
+        "events_url": "https://api.github.com/users/lab700xdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/lab700xdev/followers",
+        "following_url": "https://api.github.com/users/lab700xdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/lab700xdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/lab700xdev",
+        "id": 179650828,
+        "login": "lab700xdev",
+        "node_id": "U_kgDOCrVBDA",
+        "organizations_url": "https://api.github.com/users/lab700xdev/orgs",
+        "received_events_url": "https://api.github.com/users/lab700xdev/received_events",
+        "repos_url": "https://api.github.com/users/lab700xdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/lab700xdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/lab700xdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/lab700xdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/0f6c747af4881acf39ab1d31a6f7f04c0dd0dba1/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T03:16:23Z",
+          "email": "lab700xdev@gmail.com",
+          "name": "lab700xdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T03:16:23Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "fix(scanner): report a non-text safetensors license instead of crashing (#162)",
+        "tree": {
+          "sha": "8096ec7fcc015636637546632066325861a70e8d",
+          "url": "https://api.github.com/repos/Lab700xOrg/aisbom/git/trees/8096ec7fcc015636637546632066325861a70e8d"
+        },
+        "url": "https://api.github.com/repos/Lab700xOrg/aisbom/git/commits/0f6c747af4881acf39ab1d31a6f7f04c0dd0dba1",
+        "verification": {
+          "payload": "tree 8096ec7fcc015636637546632066325861a70e8d\nparent dc08c4650d904596b7b779c2109c35743dc20aa3\nauthor lab700xdev <lab700xdev@gmail.com> 1796008583 -0600\ncommitter GitHub <noreply@github.com> 1796008583 -0600\n\nfix(scanner): report a non-text safetensors license instead of crashing (#162)",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDOqHCRC1aQ7uu5UhlAAA26cQADazbEEV+nq/xox8u4qBePEI\n1OghaXJcbyyytNSD9C1Hyic/4idYOjcrHbq+YVeEhj/lCui/VFoF5Unfwq1UaJEc\nHtzfqm5szAhiIMagkIJHyX/kBKmUnzQGRBUWhJKwuUJ+S7dHXEpSLuCHqDr3ebO1\nYuBXErEx0SIP5//aphAz3qu3k6UY6yk9gfZKgs5Tanhs4oorvmlSB6nYoKeHH206\nB6EjYq28SuhxBcsNeFi8cAbBepaav65MFlQzqUDFKX9NKJIL+XmXPqUT7wj2dMxd\ntWOBD0GIDIQ7g/XOFzcFsv8T23gHeFutfe7FXJl3yNN+WydaRFSbdt2Wz3W2CWw8\nDsZEQ2ZEeMuSGVMuDByUEwRgR8NtCSv7/f6bjO4kFncKwBhiaevy6dKVIHFmewia\nFXfxrImpeEiEBgDgEazZpzePWngLcbovqu4hojbbAGfNA5yWMTihlkYCG+UItb2C\nj2mtUAF6AFugrZjPneYphL+FJBZiirtFOfwtF6nHT/rmFsAa8dCJfRy3bJtYv71v\nbFdIhC4kPRjVynfUoLOYoIBbiX1YnPtWldzouKqim3uos+Cc5916MBsPFGL54sM0\nXMtONbnQqVSp4hp3/xUslv0dlx6F5Tm+anbDzgtj3Ca/EKEa0hAI4Lac91/AWwCT\nJm3CSwJupazFrkm4gvbK\n=3L7f\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-30T03:16:24Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Lab700xOrg/aisbom/commit/0f6c747af4881acf39ab1d31a6f7f04c0dd0dba1",
+      "node_id": "C_kwDOQkCN-toAKDBmNmM3NDdhZjQ4ODFhY2YzOWFiMWQzMWE2ZjdmMDRjMGRkMGRiYTE",
+      "parents": [
+        {
+          "html_url": "https://github.com/Lab700xOrg/aisbom/commit/dc08c4650d904596b7b779c2109c35743dc20aa3",
+          "sha": "dc08c4650d904596b7b779c2109c35743dc20aa3",
+          "url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/dc08c4650d904596b7b779c2109c35743dc20aa3"
+        }
+      ],
+      "sha": "0f6c747af4881acf39ab1d31a6f7f04c0dd0dba1",
+      "url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/0f6c747af4881acf39ab1d31a6f7f04c0dd0dba1"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/179650828?v=4",
+        "events_url": "https://api.github.com/users/lab700xdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/lab700xdev/followers",
+        "following_url": "https://api.github.com/users/lab700xdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/lab700xdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/lab700xdev",
+        "id": 179650828,
+        "login": "lab700xdev",
+        "node_id": "U_kgDOCrVBDA",
+        "organizations_url": "https://api.github.com/users/lab700xdev/orgs",
+        "received_events_url": "https://api.github.com/users/lab700xdev/received_events",
+        "repos_url": "https://api.github.com/users/lab700xdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/lab700xdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/lab700xdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/lab700xdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/dc08c4650d904596b7b779c2109c35743dc20aa3/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T03:16:13Z",
+          "email": "lab700xdev@gmail.com",
+          "name": "lab700xdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T03:16:13Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "fix(cli): show scanned text literally in terminal output (#161)",
+        "tree": {
+          "sha": "d8434197d37631d92dd7cd0196e750ee274fb0be",
+          "url": "https://api.github.com/repos/Lab700xOrg/aisbom/git/trees/d8434197d37631d92dd7cd0196e750ee274fb0be"
+        },
+        "url": "https://api.github.com/repos/Lab700xOrg/aisbom/git/commits/dc08c4650d904596b7b779c2109c35743dc20aa3",
+        "verification": {
+          "payload": "tree d8434197d37631d92dd7cd0196e750ee274fb0be\nparent 7ec64776cfc19958f8fa549d0b492192b2b852e9\nauthor lab700xdev <lab700xdev@gmail.com> 1796008573 -0600\ncommitter GitHub <noreply@github.com> 1796008573 -0600\n\nfix(cli): show scanned text literally in terminal output (#161)",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDOp9CRC1aQ7uu5UhlAAAO3sQAKjUqBeBg/Qn0FvbirQ924tw\nJiKoDYOu6bM8ztV4yWc+PN4V/gKUsrz+T0yzUczLRwwTlhFouRZoiof3IBiMlsgd\nM4XXf+7EfHIsJLMlOIbWwp+h5UGB1baVhracQlxdfK4R1opZ+Wf6+ZX1smXlFr/v\n0Itw41iJ3R+d3oQgl0rFOLI4THCQcnrChsQVreY4SZNGV76K2QVwKC1vdiBIVbLN\n+EO3nmOW8le2a8ya7hcW2xE0ThJnw876OCGSReLyRtOqobmoGEaaHAtcJILbFl21\n+p0S3quSKiTKDp7DHfCTIMyBhozyfzjks1zWYbNcVNXdmOHnOumcQJvNm0wLMcMN\nOChBupz0QDcbXYQQYLAbBBwaDbSz1R0kqALaxXY0tm0Nye25c/lBzHE7SWKk3TlU\n3/YQTAoehMXYcfGVKdEmL8LRy+W7M3UyE8apuq/3HEzS6YvulVRllMFESQgU6aUP\n9VzXYJFtlcY/CON4Ot23HNiuGwWFJv2FnjgS/JJ7OslYAM0oMMqX4urEPCZgCJg/\n1wckscaarbWHw5Gt3S9bl8YaO+yWjSuKiluv1rq9n0bi4nKqPypbaDFmYz4Wgzol\nQhpaGUGwhhb06buvF4D5RCONKd0IWEQMxH4OdiM9H7A0jdZ2nIaATdmogJ/1jSu8\nHkxOramlBUi0SlBZ4L+M\n=e6Uf\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-30T03:16:14Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Lab700xOrg/aisbom/commit/dc08c4650d904596b7b779c2109c35743dc20aa3",
+      "node_id": "C_kwDOQkCN-toAKGRjMDhjNDY1MGQ5MDQ1OTZiN2I3NzljMjEwOWMzNTc0M2RjMjBhYTM",
+      "parents": [
+        {
+          "html_url": "https://github.com/Lab700xOrg/aisbom/commit/7ec64776cfc19958f8fa549d0b492192b2b852e9",
+          "sha": "7ec64776cfc19958f8fa549d0b492192b2b852e9",
+          "url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/7ec64776cfc19958f8fa549d0b492192b2b852e9"
+        }
+      ],
+      "sha": "dc08c4650d904596b7b779c2109c35743dc20aa3",
+      "url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/dc08c4650d904596b7b779c2109c35743dc20aa3"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/179650828?v=4",
+        "events_url": "https://api.github.com/users/lab700xdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/lab700xdev/followers",
+        "following_url": "https://api.github.com/users/lab700xdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/lab700xdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/lab700xdev",
+        "id": 179650828,
+        "login": "lab700xdev",
+        "node_id": "U_kgDOCrVBDA",
+        "organizations_url": "https://api.github.com/users/lab700xdev/orgs",
+        "received_events_url": "https://api.github.com/users/lab700xdev/received_events",
+        "repos_url": "https://api.github.com/users/lab700xdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/lab700xdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/lab700xdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/lab700xdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/7ec64776cfc19958f8fa549d0b492192b2b852e9/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T00:21:58Z",
+          "email": "lab700xdev@gmail.com",
+          "name": "lab700xdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T00:21:58Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "docs(changelog): add the 1.8.1 release section (#160)",
+        "tree": {
+          "sha": "d0aaa7d3ab177beff588f44fdd7dbc095584567d",
+          "url": "https://api.github.com/repos/Lab700xOrg/aisbom/git/trees/d0aaa7d3ab177beff588f44fdd7dbc095584567d"
+        },
+        "url": "https://api.github.com/repos/Lab700xOrg/aisbom/git/commits/7ec64776cfc19958f8fa549d0b492192b2b852e9",
+        "verification": {
+          "payload": "tree d0aaa7d3ab177beff588f44fdd7dbc095584567d\nparent f0fd123036bbd9849a98ec48e617c08b0bb90fe5\nauthor lab700xdev <lab700xdev@gmail.com> 1795998118 -0600\ncommitter GitHub <noreply@github.com> 1795998118 -0600\n\ndocs(changelog): add the 1.8.1 release section (#160)",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDMGmCRC1aQ7uu5UhlAAAxFoQACDIDm2lF2+NsUbF8q0wLsTO\n/2FjGBMc0ZCM3jili60DBEWrRGQECE/+K/h2bBERE+hKBm98pyRtCv95LIhr1H5c\n4ATph0jbwbBYOaAF2ytmIVoInh5BMZ1eB9WQVr3I9K76RBAZCPx6N+kKZAUmYF+5\nSlj7LGkbg4FaXCbBAXlKFxTjaplNDwEICpkMi868p9PxZfCfsznJ1MK6r74QMiN2\ng1jX0u9onh7JFoZVuN92haFbnwdINj/71E2PJ+Mdih5dQ+hAJTfKxzMgvfgerDKy\nYz1TkcmsA4P4y8UJLnDjig6lrHGRJ58nv2687ttfpkopGlTn7q4XE/U/AuWY7TWH\nZI+6MJZz7CiCWg70526eVlp+pNEmaF4N/4EEQ9f6cS/hivi/+oMm50lPgQ48C2NO\ntUSjTd0Q9G995zTdEPHJ8iDMKKUbARN5TlKtOIA1APcxPrFoqtWm9XmRdzZKOs0v\ngC40E/tLv2uBJmrIHfnXmw5YIxpGPl8GSrd82CZOeJHTYH8C8KMy2EMVoaf7RVdo\nw5ZxSNhe8ZRLm4xEB2TEelLP6Q6X3xtLhTviDai1i5R7HCOF9/LFni3OEgWv9CC/\naHmezm6i736IZwEWcvKpomTAmkbnjoA3kb5amdRYud3AljkHb9cu/VyzInGMJZbO\neyAMms1lwELBcyc/vJfp\n=9rpb\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-30T00:21:58Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Lab700xOrg/aisbom/commit/7ec64776cfc19958f8fa549d0b492192b2b852e9",
+      "node_id": "C_kwDOQkCN-toAKDdlYzY0Nzc2Y2ZjMTk5NThmOGZhNTQ5ZDBiNDkyMTkyYjJiODUyZTk",
+      "parents": [
+        {
+          "html_url": "https://github.com/Lab700xOrg/aisbom/commit/f0fd123036bbd9849a98ec48e617c08b0bb90fe5",
+          "sha": "f0fd123036bbd9849a98ec48e617c08b0bb90fe5",
+          "url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/f0fd123036bbd9849a98ec48e617c08b0bb90fe5"
+        }
+      ],
+      "sha": "7ec64776cfc19958f8fa549d0b492192b2b852e9",
+      "url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/7ec64776cfc19958f8fa549d0b492192b2b852e9"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/179650828?v=4",
+        "events_url": "https://api.github.com/users/lab700xdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/lab700xdev/followers",
+        "following_url": "https://api.github.com/users/lab700xdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/lab700xdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/lab700xdev",
+        "id": 179650828,
+        "login": "lab700xdev",
+        "node_id": "U_kgDOCrVBDA",
+        "organizations_url": "https://api.github.com/users/lab700xdev/orgs",
+        "received_events_url": "https://api.github.com/users/lab700xdev/received_events",
+        "repos_url": "https://api.github.com/users/lab700xdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/lab700xdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/lab700xdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/lab700xdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/f0fd123036bbd9849a98ec48e617c08b0bb90fe5/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-29T23:15:28Z",
+          "email": "lab700xdev@gmail.com",
+          "name": "lab700xdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-29T23:15:28Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "fix(action): stop scanned files changing their own result in the comment (#158)\n\nThe comment read the risk level from text that also holds the file's\nlicense, so a \"|\" in the license could turn a CRITICAL finding into a\nclean comment and a clean severity in telemetry. Read it from the start\nof the string instead, which only the scanner writes.\n\nShow names, licenses, threat details and the directory as literal text,\nso they can't add links, images, mentions or table rows. Values over 300\ncharacters are cut short. Scan results, the SBOM and exit codes are\nunchanged.",
+        "tree": {
+          "sha": "c7c9a6dbb0d54c3bf992b7dd3af384a83f886ee2",
+          "url": "https://api.github.com/repos/Lab700xOrg/aisbom/git/trees/c7c9a6dbb0d54c3bf992b7dd3af384a83f886ee2"
+        },
+        "url": "https://api.github.com/repos/Lab700xOrg/aisbom/git/commits/f0fd123036bbd9849a98ec48e617c08b0bb90fe5",
+        "verification": {
+          "payload": "tree c7c9a6dbb0d54c3bf992b7dd3af384a83f886ee2\nparent 554b3e4af6e56dea7215009e2fa927b4fb60d0de\nauthor lab700xdev <lab700xdev@gmail.com> 1795994128 -0600\ncommitter GitHub <noreply@github.com> 1795994128 -0600\n\nfix(action): stop scanned files changing their own result in the comment (#158)\n\nThe comment read the risk level from text that also holds the file's\nlicense, so a \"|\" in the license could turn a CRITICAL finding into a\nclean comment and a clean severity in telemetry. Read it from the start\nof the string instead, which only the scanner writes.\n\nShow names, licenses, threat details and the directory as literal text,\nso they can't add links, images, mentions or table rows. Values over 300\ncharacters are cut short. Scan results, the SBOM and exit codes are\nunchanged.",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDLIQCRC1aQ7uu5UhlAAAo8sQAB24VFH2U2ZNrNK2/+Tqv2Po\n4c2FW2afDlgbzuJdAskx98fNCnBughUB+XP487+LGDhb3uK2zaTn7M3ozCyPRtdE\naHF/uM/U8DsD/tsa0dJNRWC1soaefV4CAe/CMeFr/QeDlkJJXmYRCs6Q+BgkvKty\nbTEqk2ueKS3UgvlloKFsqfN3ffpewVZUOiKN7rpLSl5c7qfRYzlKnxjQcuNBvXFg\nFyl63x0c2X+4RAtQWz4UDQu7HZyD192du1On8om4udL6QDut7A2XDlNFchOSf08Y\n0paCI3rag+uPFMqaUnQfh0C21PqgQ5m/mHn4e4nYpgvAs4CuDSbjmljDN2JPqMhO\nZNNIqY412EY12+W2hm916xHy3i3m9BIjjN73SU0M5F7piDMXHMYBSRNA+flJdhCp\nD4AnUBcSXKhjS7rRde6LOjRRY1ItYvKrFdv7Ycho7MXggolmXpvX/1Rw9Yy9rIeZ\nDJev9vlU12VngN6r9cVqPIPfMubBwZe24MLKEzMq/bauZGmoC4UeJWErxmcAoGwM\nrHNrNbn4dTZGzRqdvkg5OyzbFCK8SQ4FXcX+3s42xw54utZ7QG5TTxU8MVRYZQJl\ni/q1qtl7bSOPhErlaHS/zpS9xYzeqs9HXZp5ph+4jvQgDCUIAHWWgHKhnf2tHpRQ\ncx9BfzFvKlpxaCXuvdvF\n=vHx9\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-29T23:15:28Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Lab700xOrg/aisbom/commit/f0fd123036bbd9849a98ec48e617c08b0bb90fe5",
+      "node_id": "C_kwDOQkCN-toAKGYwZmQxMjMwMzZiYmQ5ODQ5YTk4ZWM0OGU2MTdjMDhiMGJiOTBmZTU",
+      "parents": [
+        {
+          "html_url": "https://github.com/Lab700xOrg/aisbom/commit/554b3e4af6e56dea7215009e2fa927b4fb60d0de",
+          "sha": "554b3e4af6e56dea7215009e2fa927b4fb60d0de",
+          "url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/554b3e4af6e56dea7215009e2fa927b4fb60d0de"
+        }
+      ],
+      "sha": "f0fd123036bbd9849a98ec48e617c08b0bb90fe5",
+      "url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/f0fd123036bbd9849a98ec48e617c08b0bb90fe5"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/179650828?v=4",
+        "events_url": "https://api.github.com/users/lab700xdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/lab700xdev/followers",
+        "following_url": "https://api.github.com/users/lab700xdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/lab700xdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/lab700xdev",
+        "id": 179650828,
+        "login": "lab700xdev",
+        "node_id": "U_kgDOCrVBDA",
+        "organizations_url": "https://api.github.com/users/lab700xdev/orgs",
+        "received_events_url": "https://api.github.com/users/lab700xdev/received_events",
+        "repos_url": "https://api.github.com/users/lab700xdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/lab700xdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/lab700xdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/lab700xdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/554b3e4af6e56dea7215009e2fa927b4fb60d0de/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-29T19:46:47Z",
+          "email": "lab700xdev@gmail.com",
+          "name": "lab700xdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-29T19:46:47Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "feat(action): show results in the job summary when the comment fails (#157)\n\nWhen the PR comment can't be posted, as on fork PRs where GitHub makes the\ntoken read-only, the results were visible only in the log. Append the same\nrendered body to $GITHUB_STEP_SUMMARY. A missing or unwritable summary logs\none line and never fails the job. Telemetry and exit codes are unchanged.\n\nThe changelog also gains the is_fork_pr telemetry param, which was missing.",
+        "tree": {
+          "sha": "4d1735aba01b08b7afde184a069bf85971be157f",
+          "url": "https://api.github.com/repos/Lab700xOrg/aisbom/git/trees/4d1735aba01b08b7afde184a069bf85971be157f"
+        },
+        "url": "https://api.github.com/repos/Lab700xOrg/aisbom/git/commits/554b3e4af6e56dea7215009e2fa927b4fb60d0de",
+        "verification": {
+          "payload": "tree 4d1735aba01b08b7afde184a069bf85971be157f\nparent 211372dced643e49f5a5b1a254f5a38c22fded73\nauthor lab700xdev <lab700xdev@gmail.com> 1795981607 -0600\ncommitter GitHub <noreply@github.com> 1795981607 -0600\n\nfeat(action): show results in the job summary when the comment fails (#157)\n\nWhen the PR comment can't be posted, as on fork PRs where GitHub makes the\ntoken read-only, the results were visible only in the log. Append the same\nrendered body to $GITHUB_STEP_SUMMARY. A missing or unwritable summary logs\none line and never fails the job. Telemetry and exit codes are unchanged.\n\nThe changelog also gains the is_fork_pr telemetry param, which was missing.",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDIEnCRC1aQ7uu5UhlAAA2W4QAJVaX3+Emf/m+x3jJjEsUxu9\nme719xvpPF0VwPbWmDvs5eDD/F6Ply4sd6axcb6lXxAQOnE4lY78CXC7TsWcP4e2\niczod2LR7Fn87UN2j6k63AjkcPsIoUDdO5ifFUadQm2dG0T7umbO0QJnsB0xzICq\na2G7znnvVRhIRZ//p0yN1gu5o+w9FGB8d74SBpKIfklseDfUkhEHqTFNl2FLhNWK\nYMEmcRzrzi7dZiO8fagTXdolysPc+vQDggUkmN9GI89y3n+GQA3FUVbiKdTJxCwb\nMTm5SzFWde4p/7byEwf1V8/1UZAqYLWENOrqqLuDwOa9lzou0cs3vYymx5/veAEm\nPj3+ppzVMek1j6XZFWJqmQjj5VToh/BypBJmQMG4bsmWuoPl8hapSznW3QBv9aJc\nQym4GEEeB6D55OUB3QGN4AbWeSmYicPtxIov7QcnOW9e1ZCacS7YYyJNKZqbBusd\nhXo2f+BvSiSlFFMUw9zbrSJxlXVIJV64z1uKNJJA/KA/7Tg2WDot43HRIaUgwz6V\n85q7pkvncYS/akFF7PXvhuiBTNEqP9oAgbKJsA7ttNosuNgF+hd5Ay3FUtpzNWf2\n9ZQh5CZ+L+/uF61cbk3JBjW6T+aWygen6HoWPKbbd434YCJfq43l8kIBZQY+Tlts\nj0Y+m4U1I8SljSdZ0/bX\n=erAU\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-29T19:46:48Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Lab700xOrg/aisbom/commit/554b3e4af6e56dea7215009e2fa927b4fb60d0de",
+      "node_id": "C_kwDOQkCN-toAKDU1NGIzZTRhZjZlNTZkZWE3MjE1MDA5ZTJmYTkyN2I0ZmI2MGQwZGU",
+      "parents": [
+        {
+          "html_url": "https://github.com/Lab700xOrg/aisbom/commit/211372dced643e49f5a5b1a254f5a38c22fded73",
+          "sha": "211372dced643e49f5a5b1a254f5a38c22fded73",
+          "url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/211372dced643e49f5a5b1a254f5a38c22fded73"
+        }
+      ],
+      "sha": "554b3e4af6e56dea7215009e2fa927b4fb60d0de",
+      "url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/554b3e4af6e56dea7215009e2fa927b4fb60d0de"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/179650828?v=4",
+        "events_url": "https://api.github.com/users/lab700xdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/lab700xdev/followers",
+        "following_url": "https://api.github.com/users/lab700xdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/lab700xdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/lab700xdev",
+        "id": 179650828,
+        "login": "lab700xdev",
+        "node_id": "U_kgDOCrVBDA",
+        "organizations_url": "https://api.github.com/users/lab700xdev/orgs",
+        "received_events_url": "https://api.github.com/users/lab700xdev/received_events",
+        "repos_url": "https://api.github.com/users/lab700xdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/lab700xdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/lab700xdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/lab700xdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/211372dced643e49f5a5b1a254f5a38c22fded73/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-29T18:43:28Z",
+          "email": "lab700xdev@gmail.com",
+          "name": "lab700xdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-29T18:43:28Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "feat(action): tag blocked-comment telemetry with is_fork_pr (#156)\n\nWhen the Action can't post its PR comment, its github_action_run event now\nsays whether the pull request's head and base repositories differ (\"true\",\n\"false\" or \"unknown\"). Fork PRs get a read-only token, which users can't fix;\na missing pull-requests: write permission they can.\n\nNeither repository's name nor id is sent, and every other event's payload is\nunchanged. The README now describes both Action events in full.",
+        "tree": {
+          "sha": "960b14b39d1c187c0d1c491d78e4c1e4757113b7",
+          "url": "https://api.github.com/repos/Lab700xOrg/aisbom/git/trees/960b14b39d1c187c0d1c491d78e4c1e4757113b7"
+        },
+        "url": "https://api.github.com/repos/Lab700xOrg/aisbom/git/commits/211372dced643e49f5a5b1a254f5a38c22fded73",
+        "verification": {
+          "payload": "tree 960b14b39d1c187c0d1c491d78e4c1e4757113b7\nparent 33bd3a38bb85cbb392950822f18e0a35336e91e9\nauthor lab700xdev <lab700xdev@gmail.com> 1795977808 -0600\ncommitter GitHub <noreply@github.com> 1795977808 -0600\n\nfeat(action): tag blocked-comment telemetry with is_fork_pr (#156)\n\nWhen the Action can't post its PR comment, its github_action_run event now\nsays whether the pull request's head and base repositories differ (\"true\",\n\"false\" or \"unknown\"). Fork PRs get a read-only token, which users can't fix;\na missing pull-requests: write permission they can.\n\nNeither repository's name nor id is sent, and every other event's payload is\nunchanged. The README now describes both Action events in full.",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDHJQCRC1aQ7uu5UhlAAAN64QAKXm3p0j5CCXB3rFhASNKVjh\nPIMnhrDjEsZnMAlrGMuwZAAGxKcP8gcRPlCaJ0y7f4X5tE4jrlsnhZjPtnb6aCRk\nXyh0nBpzQ/IMNJ1jJJci68xDscP94t7CiuPi09yrVtFSr4ZtmPUA2xBIfgMeBHp6\n4rJsVC5OLDOca5+2bHcpfNEZQ4+mQBnBxaAqMd+/tV9jsMDSR0UiNes5ByY0cyN8\nup92jpQb3MmilL2fULgYa5B0/YI1+9LmZXzJkrPjicXskAWsuJ1VCL1WyeLEwl19\nmIxrHVAcZIDS4Bn03b3Yr2u1tsU4ATcEFcRSZUfIoEW0tTrtx3oBVBRlv//mUWCK\ngl707TkEzWkxMdFLFbyFcxqWtSVH7BmLB3eFg2Ro2Gb7kaK67yPfGSKoKZ/ne/pJ\nokKphgYscePPOGixwQv/BVtOP/nIfo+ECOhsBesDy26JR6SfefjRG/U8eHPLx0Km\ndDECekB1IWpsbvscC4aanf6x1yWuhVM0FsBI26dMZE1KTmtEr0BxxM5ezgv7Os8f\n4YqrbXbMxKof+JjpDEti8LfD/qREQ5+kfWELLPPzj1cUKPN0GIfOfHkn2++MB8Jl\nLYHleeL8QCvWKg4FMHdE2z15Ek02wC2j1HSSq9cee/qdv/lhbzv1P4zlWTw+o07j\n6ytb85TIiH87/xJCNa0G\n=O4M5\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-29T18:43:28Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Lab700xOrg/aisbom/commit/211372dced643e49f5a5b1a254f5a38c22fded73",
+      "node_id": "C_kwDOQkCN-toAKDIxMTM3MmRjZWQ2NDNlNDlmNWE1YjFhMjU0ZjVhMzhjMjJmZGVkNzM",
+      "parents": [
+        {
+          "html_url": "https://github.com/Lab700xOrg/aisbom/commit/33bd3a38bb85cbb392950822f18e0a35336e91e9",
+          "sha": "33bd3a38bb85cbb392950822f18e0a35336e91e9",
+          "url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/33bd3a38bb85cbb392950822f18e0a35336e91e9"
+        }
+      ],
+      "sha": "211372dced643e49f5a5b1a254f5a38c22fded73",
+      "url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/211372dced643e49f5a5b1a254f5a38c22fded73"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/179650828?v=4",
+        "events_url": "https://api.github.com/users/lab700xdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/lab700xdev/followers",
+        "following_url": "https://api.github.com/users/lab700xdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/lab700xdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/lab700xdev",
+        "id": 179650828,
+        "login": "lab700xdev",
+        "node_id": "U_kgDOCrVBDA",
+        "organizations_url": "https://api.github.com/users/lab700xdev/orgs",
+        "received_events_url": "https://api.github.com/users/lab700xdev/received_events",
+        "repos_url": "https://api.github.com/users/lab700xdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/lab700xdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/lab700xdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/lab700xdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/33bd3a38bb85cbb392950822f18e0a35336e91e9/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-29T18:35:38Z",
+          "email": "lab700xdev@gmail.com",
+          "name": "lab700xdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-29T18:35:38Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "fix(diff): refuse files that are not CycloneDX SBOMs (#155)\n\nA JSON object with no components was read as an SBOM with none. Diffing a\nbaseline against an SPDX or VEX file reported every component as removed,\ncompared nothing and exited 0. Such files now exit 1 with a message naming\nthe file. A CycloneDX SBOM with no components and a bare component list\nstill compare.",
+        "tree": {
+          "sha": "4862a3f390aa7db0f7c4d6bae0a70cbe5093a292",
+          "url": "https://api.github.com/repos/Lab700xOrg/aisbom/git/trees/4862a3f390aa7db0f7c4d6bae0a70cbe5093a292"
+        },
+        "url": "https://api.github.com/repos/Lab700xOrg/aisbom/git/commits/33bd3a38bb85cbb392950822f18e0a35336e91e9",
+        "verification": {
+          "payload": "tree 4862a3f390aa7db0f7c4d6bae0a70cbe5093a292\nparent 143d41d26bbb8e7c750884d29301b9c600dfdff1\nauthor lab700xdev <lab700xdev@gmail.com> 1795977338 -0600\ncommitter GitHub <noreply@github.com> 1795977338 -0600\n\nfix(diff): refuse files that are not CycloneDX SBOMs (#155)\n\nA JSON object with no components was read as an SBOM with none. Diffing a\nbaseline against an SPDX or VEX file reported every component as removed,\ncompared nothing and exited 0. Such files now exit 1 with a message naming\nthe file. A CycloneDX SBOM with no components and a bare component list\nstill compare.",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDHB6CRC1aQ7uu5UhlAAAWnsQAAGLOmVSzPzse5SUo9w59+BW\ndXuxKDttY/lkl3N+lg9399c3R8ax/Ddr+XHV/SNP5vjNxuBlYUeFSt1ehwjbrr6z\n7320zGiGN3COt5MjSCUV0MFmQlbM542ajhpSEk1et8tLj//weFeQgkOz9OGxlRJi\n1LuKiqpuIvfehTfSY4a2y7zACy4XTY/PSEs+NppiyUEFo376Ce5PaQcVhV11AxeF\n60kPRqzSgTS8td9Df2mYm7XqBE4HqvcQgvVNC758FJDLbDD0vL77YdVjJ5razQod\nGGgeHaioXHP0kUBZ+9hveJedhbcMOAWPReatif4cmzEqoIGD9JNBSnMuptMssftf\ne/pTWB8s8Lo310FYXhlctEYxEKNjnvVB7Bvcpk16OMVZpUPlN2oyJ6Z0NQJ3Hi/B\ng5tfkgYTuR3+izuqBPSSedIWozStR9l4sXXiAPr4cWkQqAKpHlc5xwEC41mCgT5z\nHbSHmKivxVRlthA7GgSyl6Qu2ozX0g+NexpQJjsD67VD7/oZz61gA1busLn8oM4k\nitOqi24Ig5oVbD+yLJw/6ZOIjNklK03JWQyEIVhjKozUdVeeRiFW/mTQTs3fSjH0\nESArUQToj3LaV/ByKPs6MAB9xUQ1fMyqWEEgCIYKNttbh/VHzc0JGR9J4jMauL7/\nf0UKRH93g3ht6j2/Ott4\n=iPAR\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-29T18:35:38Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Lab700xOrg/aisbom/commit/33bd3a38bb85cbb392950822f18e0a35336e91e9",
+      "node_id": "C_kwDOQkCN-toAKDMzYmQzYTM4YmI4NWNiYjM5Mjk1MDgyMmYxOGUwYTM1MzM2ZTkxZTk",
+      "parents": [
+        {
+          "html_url": "https://github.com/Lab700xOrg/aisbom/commit/143d41d26bbb8e7c750884d29301b9c600dfdff1",
+          "sha": "143d41d26bbb8e7c750884d29301b9c600dfdff1",
+          "url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/143d41d26bbb8e7c750884d29301b9c600dfdff1"
+        }
+      ],
+      "sha": "33bd3a38bb85cbb392950822f18e0a35336e91e9",
+      "url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/33bd3a38bb85cbb392950822f18e0a35336e91e9"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/179650828?v=4",
+        "events_url": "https://api.github.com/users/lab700xdev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/lab700xdev/followers",
+        "following_url": "https://api.github.com/users/lab700xdev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/lab700xdev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/lab700xdev",
+        "id": 179650828,
+        "login": "lab700xdev",
+        "node_id": "U_kgDOCrVBDA",
+        "organizations_url": "https://api.github.com/users/lab700xdev/orgs",
+        "received_events_url": "https://api.github.com/users/lab700xdev/received_events",
+        "repos_url": "https://api.github.com/users/lab700xdev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/lab700xdev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/lab700xdev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/lab700xdev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/143d41d26bbb8e7c750884d29301b9c600dfdff1/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-29T17:12:27Z",
+          "email": "lab700xdev@gmail.com",
+          "name": "lab700xdev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-29T17:12:27Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "fix(diff): report malformed SBOMs clearly; raise the coverage gate to 95% (#154)\n\n* fix(diff): report a malformed SBOM instead of failing with a bare TypeError\n\n* ci: raise the coverage gate from 85% to 95%",
+        "tree": {
+          "sha": "6615bec347b0ad7f718f8d28feef458336ec44ae",
+          "url": "https://api.github.com/repos/Lab700xOrg/aisbom/git/trees/6615bec347b0ad7f718f8d28feef458336ec44ae"
+        },
+        "url": "https://api.github.com/repos/Lab700xOrg/aisbom/git/commits/143d41d26bbb8e7c750884d29301b9c600dfdff1",
+        "verification": {
+          "payload": "tree 6615bec347b0ad7f718f8d28feef458336ec44ae\nparent bdb8ab05c015679e99751a69b0bef2b9eb2a0bc7\nauthor lab700xdev <lab700xdev@gmail.com> 1795972347 -0600\ncommitter GitHub <noreply@github.com> 1795972347 -0600\n\nfix(diff): report malformed SBOMs clearly; raise the coverage gate to 95% (#154)\n\n* fix(diff): report a malformed SBOM instead of failing with a bare TypeError\n\n* ci: raise the coverage gate from 85% to 95%",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDFz7CRC1aQ7uu5UhlAAAUiEQAHlR/u6pYkQFxYQFU9njz7/g\np0zoZdAk3Eae0CYqmf8EXCRJfa3049KTcBQBIHgVdk6WwMkOnbuL3ULo3FvVVDCn\nF3QzkmnwmxHA4cctHPdIjhoNBKDhgJ5ieEsytY87tQIHaHE4O0vecquN1nx4nX9z\n5ZziOg/nyM03DFDcZrvSfDb1bDABPOana32fiArbXG5QV0+zuTu3cSuJVH0x5eZu\n66gL1MekGhCKHB16T+xXZPWyhsaRziB0ceuosWOp6XZGm9mHtgjBjQcDq2sLs0hA\nmcj9Y7DK1ERwwtna6MVsJFIJxOHHGtrC2VpvBH9gNx9/MeFcJuSmHMPQuYNPcWB2\nth4fRih3H4/p/ji2QGMk4tvq1/RfJa4QQmnMLxrAwACtg/j5Zh1U70SKL/799nRa\nIvg+uQFX3pxJwxGRWWaVXBYGR5/wgDicj6AnL58YQnwrHwempei9pzWLE9pITOBu\n3BEEe3gUgkrlIFpopIX4VN1TRrs1yf3MxePSZpWu9qJ8zINmovOGraUmsrUMTmCc\nItBc+bklBVNhwdJXvadUeIrB8TQKIUEY9ts+AiL/So+YBdtlGpAAqawoftuIHAsA\ntscgEpBrViJWLlxSGRUAkMBqR2Oi5GrWKYsCx4TZ3h4jqUXLydfCFRhH+7xER1SV\nAHLXOhwxZnWI3lsqk5M6\n=pvXX\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-29T17:12:27Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Lab700xOrg/aisbom/commit/143d41d26bbb8e7c750884d29301b9c600dfdff1",
+      "node_id": "C_kwDOQkCN-toAKDE0M2Q0MWQyNmJiYjhlN2M3NTA4ODRkMjkzMDFiOWM2MDBkZmRmZjE",
+      "parents": [
+        {
+          "html_url": "https://github.com/Lab700xOrg/aisbom/commit/bdb8ab05c015679e99751a69b0bef2b9eb2a0bc7",
+          "sha": "bdb8ab05c015679e99751a69b0bef2b9eb2a0bc7",
+          "url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/bdb8ab05c015679e99751a69b0bef2b9eb2a0bc7"
+        }
+      ],
+      "sha": "143d41d26bbb8e7c750884d29301b9c600dfdff1",
+      "url": "https://api.github.com/repos/Lab700xOrg/aisbom/commits/143d41d26bbb8e7c750884d29301b9c600dfdff1"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

@@ -1,0 +1,662 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/9850720?v=4",
+        "events_url": "https://api.github.com/users/candiun/events{/privacy}",
+        "followers_url": "https://api.github.com/users/candiun/followers",
+        "following_url": "https://api.github.com/users/candiun/following{/other_user}",
+        "gists_url": "https://api.github.com/users/candiun/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/candiun",
+        "id": 9850720,
+        "login": "candiun",
+        "node_id": "MDQ6VXNlcjk4NTA3MjA=",
+        "organizations_url": "https://api.github.com/users/candiun/orgs",
+        "received_events_url": "https://api.github.com/users/candiun/received_events",
+        "repos_url": "https://api.github.com/users/candiun/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/candiun/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/candiun/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/candiun",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/candiun/agents-director/commits/e3826276823015efa09a5b67607dbd233de77c5a/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-02T20:19:19Z",
+          "email": "thaxsillion@gmail.com",
+          "name": "Aleksander Lorenc"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-02T20:19:19Z",
+          "email": "thaxsillion@gmail.com",
+          "name": "Aleksander Lorenc"
+        },
+        "message": "Add instruction document analysis",
+        "tree": {
+          "sha": "86bbfb0b821a8ff735c2a3fcd1e0e9b2798c5d30",
+          "url": "https://api.github.com/repos/candiun/agents-director/git/trees/86bbfb0b821a8ff735c2a3fcd1e0e9b2798c5d30"
+        },
+        "url": "https://api.github.com/repos/candiun/agents-director/git/commits/e3826276823015efa09a5b67607dbd233de77c5a",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/9850720?v=4",
+        "events_url": "https://api.github.com/users/candiun/events{/privacy}",
+        "followers_url": "https://api.github.com/users/candiun/followers",
+        "following_url": "https://api.github.com/users/candiun/following{/other_user}",
+        "gists_url": "https://api.github.com/users/candiun/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/candiun",
+        "id": 9850720,
+        "login": "candiun",
+        "node_id": "MDQ6VXNlcjk4NTA3MjA=",
+        "organizations_url": "https://api.github.com/users/candiun/orgs",
+        "received_events_url": "https://api.github.com/users/candiun/received_events",
+        "repos_url": "https://api.github.com/users/candiun/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/candiun/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/candiun/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/candiun",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/candiun/agents-director/commit/e3826276823015efa09a5b67607dbd233de77c5a",
+      "node_id": "C_kwDOV-WyitoAKGUzODI2Mjc2ODIzMDE1ZWZhMDlhNWI2NzYwN2RiZDIzM2RlNzdjNWE",
+      "parents": [
+        {
+          "html_url": "https://github.com/candiun/agents-director/commit/0489502ef9a4aa2d7c2e01c7fd2410b494e69b85",
+          "sha": "0489502ef9a4aa2d7c2e01c7fd2410b494e69b85",
+          "url": "https://api.github.com/repos/candiun/agents-director/commits/0489502ef9a4aa2d7c2e01c7fd2410b494e69b85"
+        }
+      ],
+      "sha": "e3826276823015efa09a5b67607dbd233de77c5a",
+      "url": "https://api.github.com/repos/candiun/agents-director/commits/e3826276823015efa09a5b67607dbd233de77c5a"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/9850720?v=4",
+        "events_url": "https://api.github.com/users/candiun/events{/privacy}",
+        "followers_url": "https://api.github.com/users/candiun/followers",
+        "following_url": "https://api.github.com/users/candiun/following{/other_user}",
+        "gists_url": "https://api.github.com/users/candiun/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/candiun",
+        "id": 9850720,
+        "login": "candiun",
+        "node_id": "MDQ6VXNlcjk4NTA3MjA=",
+        "organizations_url": "https://api.github.com/users/candiun/orgs",
+        "received_events_url": "https://api.github.com/users/candiun/received_events",
+        "repos_url": "https://api.github.com/users/candiun/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/candiun/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/candiun/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/candiun",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/candiun/agents-director/commits/0489502ef9a4aa2d7c2e01c7fd2410b494e69b85/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T13:39:39Z",
+          "email": "thaxsillion@gmail.com",
+          "name": "Aleksander Lorenc"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T13:39:39Z",
+          "email": "thaxsillion@gmail.com",
+          "name": "Aleksander Lorenc"
+        },
+        "message": "Release v0.2.4\n\n- Add evidence-based Playground analysis and comparison views.\n- Document the analysis workflow with screenshots.",
+        "tree": {
+          "sha": "eda82006ffef971c8b01879022f6e9b928932272",
+          "url": "https://api.github.com/repos/candiun/agents-director/git/trees/eda82006ffef971c8b01879022f6e9b928932272"
+        },
+        "url": "https://api.github.com/repos/candiun/agents-director/git/commits/0489502ef9a4aa2d7c2e01c7fd2410b494e69b85",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/9850720?v=4",
+        "events_url": "https://api.github.com/users/candiun/events{/privacy}",
+        "followers_url": "https://api.github.com/users/candiun/followers",
+        "following_url": "https://api.github.com/users/candiun/following{/other_user}",
+        "gists_url": "https://api.github.com/users/candiun/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/candiun",
+        "id": 9850720,
+        "login": "candiun",
+        "node_id": "MDQ6VXNlcjk4NTA3MjA=",
+        "organizations_url": "https://api.github.com/users/candiun/orgs",
+        "received_events_url": "https://api.github.com/users/candiun/received_events",
+        "repos_url": "https://api.github.com/users/candiun/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/candiun/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/candiun/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/candiun",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/candiun/agents-director/commit/0489502ef9a4aa2d7c2e01c7fd2410b494e69b85",
+      "node_id": "C_kwDOV-WyitoAKDA0ODk1MDJlZjlhNGFhMmQ3YzJlMDFjN2ZkMjQxMGI0OTRlNjliODU",
+      "parents": [
+        {
+          "html_url": "https://github.com/candiun/agents-director/commit/ecd98aa874c967d5f6c13a9357f293188432016a",
+          "sha": "ecd98aa874c967d5f6c13a9357f293188432016a",
+          "url": "https://api.github.com/repos/candiun/agents-director/commits/ecd98aa874c967d5f6c13a9357f293188432016a"
+        }
+      ],
+      "sha": "0489502ef9a4aa2d7c2e01c7fd2410b494e69b85",
+      "url": "https://api.github.com/repos/candiun/agents-director/commits/0489502ef9a4aa2d7c2e01c7fd2410b494e69b85"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/9850720?v=4",
+        "events_url": "https://api.github.com/users/candiun/events{/privacy}",
+        "followers_url": "https://api.github.com/users/candiun/followers",
+        "following_url": "https://api.github.com/users/candiun/following{/other_user}",
+        "gists_url": "https://api.github.com/users/candiun/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/candiun",
+        "id": 9850720,
+        "login": "candiun",
+        "node_id": "MDQ6VXNlcjk4NTA3MjA=",
+        "organizations_url": "https://api.github.com/users/candiun/orgs",
+        "received_events_url": "https://api.github.com/users/candiun/received_events",
+        "repos_url": "https://api.github.com/users/candiun/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/candiun/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/candiun/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/candiun",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/candiun/agents-director/commits/ecd98aa874c967d5f6c13a9357f293188432016a/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T12:24:22Z",
+          "email": "thaxsillion@gmail.com",
+          "name": "Aleksander Lorenc"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T12:24:22Z",
+          "email": "thaxsillion@gmail.com",
+          "name": "Aleksander Lorenc"
+        },
+        "message": "Release v0.2.3\n\n- Improve reference change review and playground onboarding\n- Refresh screenshots and capture workflow",
+        "tree": {
+          "sha": "3016dce2e5c9355499b9d0eeeb4bef19705f7a87",
+          "url": "https://api.github.com/repos/candiun/agents-director/git/trees/3016dce2e5c9355499b9d0eeeb4bef19705f7a87"
+        },
+        "url": "https://api.github.com/repos/candiun/agents-director/git/commits/ecd98aa874c967d5f6c13a9357f293188432016a",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/9850720?v=4",
+        "events_url": "https://api.github.com/users/candiun/events{/privacy}",
+        "followers_url": "https://api.github.com/users/candiun/followers",
+        "following_url": "https://api.github.com/users/candiun/following{/other_user}",
+        "gists_url": "https://api.github.com/users/candiun/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/candiun",
+        "id": 9850720,
+        "login": "candiun",
+        "node_id": "MDQ6VXNlcjk4NTA3MjA=",
+        "organizations_url": "https://api.github.com/users/candiun/orgs",
+        "received_events_url": "https://api.github.com/users/candiun/received_events",
+        "repos_url": "https://api.github.com/users/candiun/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/candiun/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/candiun/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/candiun",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/candiun/agents-director/commit/ecd98aa874c967d5f6c13a9357f293188432016a",
+      "node_id": "C_kwDOV-WyitoAKGVjZDk4YWE4NzRjOTY3ZDVmNmMxM2E5MzU3ZjI5MzE4ODQzMjAxNmE",
+      "parents": [
+        {
+          "html_url": "https://github.com/candiun/agents-director/commit/a862fb5b4ae2e801e973aaf6d8e3505ec1cda303",
+          "sha": "a862fb5b4ae2e801e973aaf6d8e3505ec1cda303",
+          "url": "https://api.github.com/repos/candiun/agents-director/commits/a862fb5b4ae2e801e973aaf6d8e3505ec1cda303"
+        }
+      ],
+      "sha": "ecd98aa874c967d5f6c13a9357f293188432016a",
+      "url": "https://api.github.com/repos/candiun/agents-director/commits/ecd98aa874c967d5f6c13a9357f293188432016a"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/9850720?v=4",
+        "events_url": "https://api.github.com/users/candiun/events{/privacy}",
+        "followers_url": "https://api.github.com/users/candiun/followers",
+        "following_url": "https://api.github.com/users/candiun/following{/other_user}",
+        "gists_url": "https://api.github.com/users/candiun/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/candiun",
+        "id": 9850720,
+        "login": "candiun",
+        "node_id": "MDQ6VXNlcjk4NTA3MjA=",
+        "organizations_url": "https://api.github.com/users/candiun/orgs",
+        "received_events_url": "https://api.github.com/users/candiun/received_events",
+        "repos_url": "https://api.github.com/users/candiun/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/candiun/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/candiun/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/candiun",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/candiun/agents-director/commits/a862fb5b4ae2e801e973aaf6d8e3505ec1cda303/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-29T20:43:05Z",
+          "email": "thaxsillion@gmail.com",
+          "name": "Aleksander Lorenc"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-29T20:43:05Z",
+          "email": "thaxsillion@gmail.com",
+          "name": "Aleksander Lorenc"
+        },
+        "message": "fix: include objc2 MIT attribution in notices\n\n- Include the upstream MIT notice for the pinned objc2 core crates instead of cargo-about's generic placeholder.\n- Record the remaining third-party rights questions and bump to v0.2.2 for rebuilt assets.",
+        "tree": {
+          "sha": "ad92a2b52a2564a9ff7bdc6774516696615fd7bf",
+          "url": "https://api.github.com/repos/candiun/agents-director/git/trees/ad92a2b52a2564a9ff7bdc6774516696615fd7bf"
+        },
+        "url": "https://api.github.com/repos/candiun/agents-director/git/commits/a862fb5b4ae2e801e973aaf6d8e3505ec1cda303",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/9850720?v=4",
+        "events_url": "https://api.github.com/users/candiun/events{/privacy}",
+        "followers_url": "https://api.github.com/users/candiun/followers",
+        "following_url": "https://api.github.com/users/candiun/following{/other_user}",
+        "gists_url": "https://api.github.com/users/candiun/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/candiun",
+        "id": 9850720,
+        "login": "candiun",
+        "node_id": "MDQ6VXNlcjk4NTA3MjA=",
+        "organizations_url": "https://api.github.com/users/candiun/orgs",
+        "received_events_url": "https://api.github.com/users/candiun/received_events",
+        "repos_url": "https://api.github.com/users/candiun/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/candiun/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/candiun/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/candiun",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/candiun/agents-director/commit/a862fb5b4ae2e801e973aaf6d8e3505ec1cda303",
+      "node_id": "C_kwDOV-WyitoAKGE4NjJmYjViNGFlMmU4MDFlOTczYWFmNmQ4ZTM1MDVlYzFjZGEzMDM",
+      "parents": [
+        {
+          "html_url": "https://github.com/candiun/agents-director/commit/0dd6145ed7600aa25f275dbdfc45ca50e0919657",
+          "sha": "0dd6145ed7600aa25f275dbdfc45ca50e0919657",
+          "url": "https://api.github.com/repos/candiun/agents-director/commits/0dd6145ed7600aa25f275dbdfc45ca50e0919657"
+        }
+      ],
+      "sha": "a862fb5b4ae2e801e973aaf6d8e3505ec1cda303",
+      "url": "https://api.github.com/repos/candiun/agents-director/commits/a862fb5b4ae2e801e973aaf6d8e3505ec1cda303"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/9850720?v=4",
+        "events_url": "https://api.github.com/users/candiun/events{/privacy}",
+        "followers_url": "https://api.github.com/users/candiun/followers",
+        "following_url": "https://api.github.com/users/candiun/following{/other_user}",
+        "gists_url": "https://api.github.com/users/candiun/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/candiun",
+        "id": 9850720,
+        "login": "candiun",
+        "node_id": "MDQ6VXNlcjk4NTA3MjA=",
+        "organizations_url": "https://api.github.com/users/candiun/orgs",
+        "received_events_url": "https://api.github.com/users/candiun/received_events",
+        "repos_url": "https://api.github.com/users/candiun/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/candiun/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/candiun/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/candiun",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/candiun/agents-director/commits/0dd6145ed7600aa25f275dbdfc45ca50e0919657/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-29T20:28:07Z",
+          "email": "thaxsillion@gmail.com",
+          "name": "Aleksander Lorenc"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-29T20:28:07Z",
+          "email": "thaxsillion@gmail.com",
+          "name": "Aleksander Lorenc"
+        },
+        "message": "chore: prepare v0.2.1 release\n\n- Bump desktop, web, and Rust workspace versions to 0.2.1.\n- Regenerate notices for the release version.",
+        "tree": {
+          "sha": "80234aebca071017ef4bea8d5c2155179e92aed2",
+          "url": "https://api.github.com/repos/candiun/agents-director/git/trees/80234aebca071017ef4bea8d5c2155179e92aed2"
+        },
+        "url": "https://api.github.com/repos/candiun/agents-director/git/commits/0dd6145ed7600aa25f275dbdfc45ca50e0919657",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/9850720?v=4",
+        "events_url": "https://api.github.com/users/candiun/events{/privacy}",
+        "followers_url": "https://api.github.com/users/candiun/followers",
+        "following_url": "https://api.github.com/users/candiun/following{/other_user}",
+        "gists_url": "https://api.github.com/users/candiun/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/candiun",
+        "id": 9850720,
+        "login": "candiun",
+        "node_id": "MDQ6VXNlcjk4NTA3MjA=",
+        "organizations_url": "https://api.github.com/users/candiun/orgs",
+        "received_events_url": "https://api.github.com/users/candiun/received_events",
+        "repos_url": "https://api.github.com/users/candiun/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/candiun/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/candiun/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/candiun",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/candiun/agents-director/commit/0dd6145ed7600aa25f275dbdfc45ca50e0919657",
+      "node_id": "C_kwDOV-WyitoAKDBkZDYxNDVlZDc2MDBhYTI1ZjI3NWRiZGZjNDVjYTUwZTA5MTk2NTc",
+      "parents": [
+        {
+          "html_url": "https://github.com/candiun/agents-director/commit/f26b874e5ef6c221e6af342384a9f47a20440a5d",
+          "sha": "f26b874e5ef6c221e6af342384a9f47a20440a5d",
+          "url": "https://api.github.com/repos/candiun/agents-director/commits/f26b874e5ef6c221e6af342384a9f47a20440a5d"
+        }
+      ],
+      "sha": "0dd6145ed7600aa25f275dbdfc45ca50e0919657",
+      "url": "https://api.github.com/repos/candiun/agents-director/commits/0dd6145ed7600aa25f275dbdfc45ca50e0919657"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/9850720?v=4",
+        "events_url": "https://api.github.com/users/candiun/events{/privacy}",
+        "followers_url": "https://api.github.com/users/candiun/followers",
+        "following_url": "https://api.github.com/users/candiun/following{/other_user}",
+        "gists_url": "https://api.github.com/users/candiun/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/candiun",
+        "id": 9850720,
+        "login": "candiun",
+        "node_id": "MDQ6VXNlcjk4NTA3MjA=",
+        "organizations_url": "https://api.github.com/users/candiun/orgs",
+        "received_events_url": "https://api.github.com/users/candiun/received_events",
+        "repos_url": "https://api.github.com/users/candiun/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/candiun/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/candiun/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/candiun",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/candiun/agents-director/commits/f26b874e5ef6c221e6af342384a9f47a20440a5d/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-29T20:18:12Z",
+          "email": "thaxsillion@gmail.com",
+          "name": "Aleksander Lorenc"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-29T20:18:33Z",
+          "email": "thaxsillion@gmail.com",
+          "name": "Aleksander Lorenc"
+        },
+        "message": "docs: clarify alpha release checks and licenses\n\n- Allow alpha releases to document untested targets instead of requiring target-platform runtime checks.\n- Generate scoped notices with the repository's exact first-party license and the declared Apache alternative for eventsource-stream.\n- Record remaining legal clearance questions in the audit.",
+        "tree": {
+          "sha": "37057f5947a3af81c2d37fd43498516e32b8d4e6",
+          "url": "https://api.github.com/repos/candiun/agents-director/git/trees/37057f5947a3af81c2d37fd43498516e32b8d4e6"
+        },
+        "url": "https://api.github.com/repos/candiun/agents-director/git/commits/f26b874e5ef6c221e6af342384a9f47a20440a5d",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/9850720?v=4",
+        "events_url": "https://api.github.com/users/candiun/events{/privacy}",
+        "followers_url": "https://api.github.com/users/candiun/followers",
+        "following_url": "https://api.github.com/users/candiun/following{/other_user}",
+        "gists_url": "https://api.github.com/users/candiun/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/candiun",
+        "id": 9850720,
+        "login": "candiun",
+        "node_id": "MDQ6VXNlcjk4NTA3MjA=",
+        "organizations_url": "https://api.github.com/users/candiun/orgs",
+        "received_events_url": "https://api.github.com/users/candiun/received_events",
+        "repos_url": "https://api.github.com/users/candiun/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/candiun/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/candiun/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/candiun",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/candiun/agents-director/commit/f26b874e5ef6c221e6af342384a9f47a20440a5d",
+      "node_id": "C_kwDOV-WyitoAKGYyNmI4NzRlNWVmNmMyMjFlNmFmMzQyMzg0YTlmNDdhMjA0NDBhNWQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/candiun/agents-director/commit/cb7e415bb8399ec9f7def5859fc5d084d9bbeda3",
+          "sha": "cb7e415bb8399ec9f7def5859fc5d084d9bbeda3",
+          "url": "https://api.github.com/repos/candiun/agents-director/commits/cb7e415bb8399ec9f7def5859fc5d084d9bbeda3"
+        }
+      ],
+      "sha": "f26b874e5ef6c221e6af342384a9f47a20440a5d",
+      "url": "https://api.github.com/repos/candiun/agents-director/commits/f26b874e5ef6c221e6af342384a9f47a20440a5d"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/9850720?v=4",
+        "events_url": "https://api.github.com/users/candiun/events{/privacy}",
+        "followers_url": "https://api.github.com/users/candiun/followers",
+        "following_url": "https://api.github.com/users/candiun/following{/other_user}",
+        "gists_url": "https://api.github.com/users/candiun/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/candiun",
+        "id": 9850720,
+        "login": "candiun",
+        "node_id": "MDQ6VXNlcjk4NTA3MjA=",
+        "organizations_url": "https://api.github.com/users/candiun/orgs",
+        "received_events_url": "https://api.github.com/users/candiun/received_events",
+        "repos_url": "https://api.github.com/users/candiun/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/candiun/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/candiun/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/candiun",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/candiun/agents-director/commits/cb7e415bb8399ec9f7def5859fc5d084d9bbeda3/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-29T19:16:23Z",
+          "email": "thaxsillion@gmail.com",
+          "name": "Aleksander Lorenc"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-29T19:16:23Z",
+          "email": "thaxsillion@gmail.com",
+          "name": "Aleksander Lorenc"
+        },
+        "message": "fix(release): align runner lock version",
+        "tree": {
+          "sha": "6ebb85c83912c1bfffc40eee96383b705f904281",
+          "url": "https://api.github.com/repos/candiun/agents-director/git/trees/6ebb85c83912c1bfffc40eee96383b705f904281"
+        },
+        "url": "https://api.github.com/repos/candiun/agents-director/git/commits/cb7e415bb8399ec9f7def5859fc5d084d9bbeda3",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/9850720?v=4",
+        "events_url": "https://api.github.com/users/candiun/events{/privacy}",
+        "followers_url": "https://api.github.com/users/candiun/followers",
+        "following_url": "https://api.github.com/users/candiun/following{/other_user}",
+        "gists_url": "https://api.github.com/users/candiun/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/candiun",
+        "id": 9850720,
+        "login": "candiun",
+        "node_id": "MDQ6VXNlcjk4NTA3MjA=",
+        "organizations_url": "https://api.github.com/users/candiun/orgs",
+        "received_events_url": "https://api.github.com/users/candiun/received_events",
+        "repos_url": "https://api.github.com/users/candiun/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/candiun/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/candiun/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/candiun",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/candiun/agents-director/commit/cb7e415bb8399ec9f7def5859fc5d084d9bbeda3",
+      "node_id": "C_kwDOV-WyitoAKGNiN2U0MTViYjgzOTllYzlmN2RlZjU4NTlmYzVkMDg0ZDliYmVkYTM",
+      "parents": [
+        {
+          "html_url": "https://github.com/candiun/agents-director/commit/e62ac1c3ed0908a2e2b1cd382350ceef91f20260",
+          "sha": "e62ac1c3ed0908a2e2b1cd382350ceef91f20260",
+          "url": "https://api.github.com/repos/candiun/agents-director/commits/e62ac1c3ed0908a2e2b1cd382350ceef91f20260"
+        }
+      ],
+      "sha": "cb7e415bb8399ec9f7def5859fc5d084d9bbeda3",
+      "url": "https://api.github.com/repos/candiun/agents-director/commits/cb7e415bb8399ec9f7def5859fc5d084d9bbeda3"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/9850720?v=4",
+        "events_url": "https://api.github.com/users/candiun/events{/privacy}",
+        "followers_url": "https://api.github.com/users/candiun/followers",
+        "following_url": "https://api.github.com/users/candiun/following{/other_user}",
+        "gists_url": "https://api.github.com/users/candiun/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/candiun",
+        "id": 9850720,
+        "login": "candiun",
+        "node_id": "MDQ6VXNlcjk4NTA3MjA=",
+        "organizations_url": "https://api.github.com/users/candiun/orgs",
+        "received_events_url": "https://api.github.com/users/candiun/received_events",
+        "repos_url": "https://api.github.com/users/candiun/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/candiun/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/candiun/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/candiun",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/candiun/agents-director/commits/e62ac1c3ed0908a2e2b1cd382350ceef91f20260/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-29T19:13:40Z",
+          "email": "thaxsillion@gmail.com",
+          "name": "Aleksander Lorenc"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-29T19:13:40Z",
+          "email": "thaxsillion@gmail.com",
+          "name": "Aleksander Lorenc"
+        },
+        "message": "chore(release): prepare v0.2.0\n\n- Bump the application and lockfile versions for the first full multi-platform release.",
+        "tree": {
+          "sha": "18828019e9e6a91a78a246f50b4cc9d38f25c1e8",
+          "url": "https://api.github.com/repos/candiun/agents-director/git/trees/18828019e9e6a91a78a246f50b4cc9d38f25c1e8"
+        },
+        "url": "https://api.github.com/repos/candiun/agents-director/git/commits/e62ac1c3ed0908a2e2b1cd382350ceef91f20260",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/9850720?v=4",
+        "events_url": "https://api.github.com/users/candiun/events{/privacy}",
+        "followers_url": "https://api.github.com/users/candiun/followers",
+        "following_url": "https://api.github.com/users/candiun/following{/other_user}",
+        "gists_url": "https://api.github.com/users/candiun/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/candiun",
+        "id": 9850720,
+        "login": "candiun",
+        "node_id": "MDQ6VXNlcjk4NTA3MjA=",
+        "organizations_url": "https://api.github.com/users/candiun/orgs",
+        "received_events_url": "https://api.github.com/users/candiun/received_events",
+        "repos_url": "https://api.github.com/users/candiun/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/candiun/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/candiun/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/candiun",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/candiun/agents-director/commit/e62ac1c3ed0908a2e2b1cd382350ceef91f20260",
+      "node_id": "C_kwDOV-WyitoAKGU2MmFjMWMzZWQwOTA4YTJlMmIxY2QzODIzNTBjZWVmOTFmMjAyNjA",
+      "parents": [
+        {
+          "html_url": "https://github.com/candiun/agents-director/commit/3f6ccfd2ecfebad710c51e7dd8b1070d01ab5b1d",
+          "sha": "3f6ccfd2ecfebad710c51e7dd8b1070d01ab5b1d",
+          "url": "https://api.github.com/repos/candiun/agents-director/commits/3f6ccfd2ecfebad710c51e7dd8b1070d01ab5b1d"
+        }
+      ],
+      "sha": "e62ac1c3ed0908a2e2b1cd382350ceef91f20260",
+      "url": "https://api.github.com/repos/candiun/agents-director/commits/e62ac1c3ed0908a2e2b1cd382350ceef91f20260"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

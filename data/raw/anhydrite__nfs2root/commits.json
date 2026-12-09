@@ -1,0 +1,252 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/49342114?v=4",
+        "events_url": "https://api.github.com/users/Anhydrite/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Anhydrite/followers",
+        "following_url": "https://api.github.com/users/Anhydrite/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Anhydrite/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Anhydrite",
+        "id": 49342114,
+        "login": "Anhydrite",
+        "node_id": "MDQ6VXNlcjQ5MzQyMTE0",
+        "organizations_url": "https://api.github.com/users/Anhydrite/orgs",
+        "received_events_url": "https://api.github.com/users/Anhydrite/received_events",
+        "repos_url": "https://api.github.com/users/Anhydrite/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Anhydrite/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Anhydrite/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Anhydrite",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Anhydrite/nfs2root/commits/2ab984a8c6ab30fdb5f5cf5506953ed39bd2bd09/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-01T11:52:24Z",
+          "email": "Anhydrite@users.noreply.github.com",
+          "name": "Anhydrite"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-01T11:53:02Z",
+          "email": "Anhydrite@users.noreply.github.com",
+          "name": "Anhydrite"
+        },
+        "message": "blocked targets: generic exploit branch, integrated next to the preserved chain\n\nTargets whose mountd/idmapd serves auth.unix.gid replace every slot cred's\ncr_group_info, so the kmalloc-64 group_info triplet cannot exist.  Add the\nend-to-end blocked branch (conn-page + usermode-helper) and wire it into the\nshipped endgame:\n\n- experiments/blocked_chain.py: phaseS slide (or reuse the vote), conn-page\n  acquisition, fresh singleton conn A/X, real RECLAIM_COMPLETE carrier,\n  reclaim A/S/T with 64-byte OPEN owner names, trigger via close(X).\n- tf2_endgame2: when gid_census reports the target as blocked, dispatch to\n  blocked_chain.run(slide=<voted>) on a fresh chain instead of aborting\n  (TF_BLOCKED=0 keeps the old diagnostic).\n- reclaim reliability: free conn A is still linked from se_conns/xpt_users;\n  the laundromat walks it within ~1s.  Pre-fill S/T, drain the page so the\n  slab is full, then kfree A and immediately spray it, so SLUB returns A on\n  the next allocation (measured: sparse 3-conn page, PASS).\n- docs: agents/BRIEF.md + agent experiments/probes.\n\nVerified on a 1-vCPU lab instance, unprivileged, TF_KC=0:\n  proof=b'uid=0(root) gid=0(root) groups=0(root)\\n' -> PASS",
+        "tree": {
+          "sha": "9e3dd8e6df96340da16d747abf67e9aae4048779",
+          "url": "https://api.github.com/repos/Anhydrite/nfs2root/git/trees/9e3dd8e6df96340da16d747abf67e9aae4048779"
+        },
+        "url": "https://api.github.com/repos/Anhydrite/nfs2root/git/commits/2ab984a8c6ab30fdb5f5cf5506953ed39bd2bd09",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/49342114?v=4",
+        "events_url": "https://api.github.com/users/Anhydrite/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Anhydrite/followers",
+        "following_url": "https://api.github.com/users/Anhydrite/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Anhydrite/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Anhydrite",
+        "id": 49342114,
+        "login": "Anhydrite",
+        "node_id": "MDQ6VXNlcjQ5MzQyMTE0",
+        "organizations_url": "https://api.github.com/users/Anhydrite/orgs",
+        "received_events_url": "https://api.github.com/users/Anhydrite/received_events",
+        "repos_url": "https://api.github.com/users/Anhydrite/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Anhydrite/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Anhydrite/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Anhydrite",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Anhydrite/nfs2root/commit/2ab984a8c6ab30fdb5f5cf5506953ed39bd2bd09",
+      "node_id": "C_kwDOV-WeBdoAKDJhYjk4NGE4YzZhYjMwZmRiNWY1Y2Y1NTA2OTUzZWQzOWJkMmJkMDk",
+      "parents": [
+        {
+          "html_url": "https://github.com/Anhydrite/nfs2root/commit/273d6957f48d65b2ad66101511eccd306b58efb9",
+          "sha": "273d6957f48d65b2ad66101511eccd306b58efb9",
+          "url": "https://api.github.com/repos/Anhydrite/nfs2root/commits/273d6957f48d65b2ad66101511eccd306b58efb9"
+        }
+      ],
+      "sha": "2ab984a8c6ab30fdb5f5cf5506953ed39bd2bd09",
+      "url": "https://api.github.com/repos/Anhydrite/nfs2root/commits/2ab984a8c6ab30fdb5f5cf5506953ed39bd2bd09"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/49342114?v=4",
+        "events_url": "https://api.github.com/users/Anhydrite/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Anhydrite/followers",
+        "following_url": "https://api.github.com/users/Anhydrite/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Anhydrite/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Anhydrite",
+        "id": 49342114,
+        "login": "Anhydrite",
+        "node_id": "MDQ6VXNlcjQ5MzQyMTE0",
+        "organizations_url": "https://api.github.com/users/Anhydrite/orgs",
+        "received_events_url": "https://api.github.com/users/Anhydrite/received_events",
+        "repos_url": "https://api.github.com/users/Anhydrite/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Anhydrite/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Anhydrite/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Anhydrite",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Anhydrite/nfs2root/commits/273d6957f48d65b2ad66101511eccd306b58efb9/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-29T14:50:41Z",
+          "email": "robin@robinzmuda.fr",
+          "name": "Anhydrite"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-29T14:50:41Z",
+          "email": "robin@robinzmuda.fr",
+          "name": "Anhydrite"
+        },
+        "message": "readme: restructure for readers (quick start, install, options table, troubleshooting)",
+        "tree": {
+          "sha": "881a97159e67fd8019bb5763197cb60010e58af1",
+          "url": "https://api.github.com/repos/Anhydrite/nfs2root/git/trees/881a97159e67fd8019bb5763197cb60010e58af1"
+        },
+        "url": "https://api.github.com/repos/Anhydrite/nfs2root/git/commits/273d6957f48d65b2ad66101511eccd306b58efb9",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/49342114?v=4",
+        "events_url": "https://api.github.com/users/Anhydrite/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Anhydrite/followers",
+        "following_url": "https://api.github.com/users/Anhydrite/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Anhydrite/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Anhydrite",
+        "id": 49342114,
+        "login": "Anhydrite",
+        "node_id": "MDQ6VXNlcjQ5MzQyMTE0",
+        "organizations_url": "https://api.github.com/users/Anhydrite/orgs",
+        "received_events_url": "https://api.github.com/users/Anhydrite/received_events",
+        "repos_url": "https://api.github.com/users/Anhydrite/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Anhydrite/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Anhydrite/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Anhydrite",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Anhydrite/nfs2root/commit/273d6957f48d65b2ad66101511eccd306b58efb9",
+      "node_id": "C_kwDOV-WeBdoAKDI3M2Q2OTU3ZjQ4ZDY1YjJhZDY2MTAxNTExZWNjZDMwNmI1OGVmYjk",
+      "parents": [
+        {
+          "html_url": "https://github.com/Anhydrite/nfs2root/commit/cc90a1638e750675e16461d5c01a3e23a8806625",
+          "sha": "cc90a1638e750675e16461d5c01a3e23a8806625",
+          "url": "https://api.github.com/repos/Anhydrite/nfs2root/commits/cc90a1638e750675e16461d5c01a3e23a8806625"
+        }
+      ],
+      "sha": "273d6957f48d65b2ad66101511eccd306b58efb9",
+      "url": "https://api.github.com/repos/Anhydrite/nfs2root/commits/273d6957f48d65b2ad66101511eccd306b58efb9"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/49342114?v=4",
+        "events_url": "https://api.github.com/users/Anhydrite/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Anhydrite/followers",
+        "following_url": "https://api.github.com/users/Anhydrite/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Anhydrite/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Anhydrite",
+        "id": 49342114,
+        "login": "Anhydrite",
+        "node_id": "MDQ6VXNlcjQ5MzQyMTE0",
+        "organizations_url": "https://api.github.com/users/Anhydrite/orgs",
+        "received_events_url": "https://api.github.com/users/Anhydrite/received_events",
+        "repos_url": "https://api.github.com/users/Anhydrite/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Anhydrite/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Anhydrite/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Anhydrite",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Anhydrite/nfs2root/commits/cc90a1638e750675e16461d5c01a3e23a8806625/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-29T14:49:27Z",
+          "email": "robin@robinzmuda.fr",
+          "name": "Anhydrite"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-29T14:49:27Z",
+          "email": "robin@robinzmuda.fr",
+          "name": "Anhydrite"
+        },
+        "message": "readme: keyword line under the title (seo: exploit/poc/pentest)",
+        "tree": {
+          "sha": "320a8457c268d817ce99d4069462a2271cd92a45",
+          "url": "https://api.github.com/repos/Anhydrite/nfs2root/git/trees/320a8457c268d817ce99d4069462a2271cd92a45"
+        },
+        "url": "https://api.github.com/repos/Anhydrite/nfs2root/git/commits/cc90a1638e750675e16461d5c01a3e23a8806625",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/49342114?v=4",
+        "events_url": "https://api.github.com/users/Anhydrite/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Anhydrite/followers",
+        "following_url": "https://api.github.com/users/Anhydrite/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Anhydrite/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Anhydrite",
+        "id": 49342114,
+        "login": "Anhydrite",
+        "node_id": "MDQ6VXNlcjQ5MzQyMTE0",
+        "organizations_url": "https://api.github.com/users/Anhydrite/orgs",
+        "received_events_url": "https://api.github.com/users/Anhydrite/received_events",
+        "repos_url": "https://api.github.com/users/Anhydrite/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Anhydrite/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Anhydrite/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Anhydrite",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Anhydrite/nfs2root/commit/cc90a1638e750675e16461d5c01a3e23a8806625",
+      "node_id": "C_kwDOV-WeBdoAKGNjOTBhMTYzOGU3NTA2NzVlMTY0NjFkNWMwMWEzZTIzYTg4MDY2MjU",
+      "parents": [
+        {
+          "html_url": "https://github.com/Anhydrite/nfs2root/commit/efa8f51f94c10b3e8d7007df75443d052085f926",
+          "sha": "efa8f51f94c10b3e8d7007df75443d052085f926",
+          "url": "https://api.github.com/repos/Anhydrite/nfs2root/commits/efa8f51f94c10b3e8d7007df75443d052085f926"
+        }
+      ],
+      "sha": "cc90a1638e750675e16461d5c01a3e23a8806625",
+      "url": "https://api.github.com/repos/Anhydrite/nfs2root/commits/cc90a1638e750675e16461d5c01a3e23a8806625"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

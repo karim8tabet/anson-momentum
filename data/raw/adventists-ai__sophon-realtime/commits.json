@@ -1,0 +1,2548 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/108165712?v=4",
+        "events_url": "https://api.github.com/users/BKtensor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/BKtensor/followers",
+        "following_url": "https://api.github.com/users/BKtensor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/BKtensor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/BKtensor",
+        "id": 108165712,
+        "login": "BKtensor",
+        "node_id": "U_kgDOBnJ6UA",
+        "organizations_url": "https://api.github.com/users/BKtensor/orgs",
+        "received_events_url": "https://api.github.com/users/BKtensor/received_events",
+        "repos_url": "https://api.github.com/users/BKtensor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/BKtensor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/BKtensor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/BKtensor",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/8a3d92a2a3380374b02f7be26730681adce31759/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-09T03:33:10Z",
+          "email": "108165712+BKtensor@users.noreply.github.com",
+          "name": "BKtensor"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-09T03:33:10Z",
+          "email": "108165712+BKtensor@users.noreply.github.com",
+          "name": "BKtensor"
+        },
+        "message": "README: v2 technical report on arXiv (2612.12517): badge, link, News, citation\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01WCxaoKn8HnKcFr6UBozE9k",
+        "tree": {
+          "sha": "c3b378b3104bbce7f2c9d03619209d8a9afc5606",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/trees/c3b378b3104bbce7f2c9d03619209d8a9afc5606"
+        },
+        "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/commits/8a3d92a2a3380374b02f7be26730681adce31759",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/108165712?v=4",
+        "events_url": "https://api.github.com/users/BKtensor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/BKtensor/followers",
+        "following_url": "https://api.github.com/users/BKtensor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/BKtensor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/BKtensor",
+        "id": 108165712,
+        "login": "BKtensor",
+        "node_id": "U_kgDOBnJ6UA",
+        "organizations_url": "https://api.github.com/users/BKtensor/orgs",
+        "received_events_url": "https://api.github.com/users/BKtensor/received_events",
+        "repos_url": "https://api.github.com/users/BKtensor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/BKtensor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/BKtensor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/BKtensor",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/8a3d92a2a3380374b02f7be26730681adce31759",
+      "node_id": "C_kwDOVjRyvdoAKDhhM2Q5MmEyYTMzODAzNzRiMDJmN2JlMjY3MzA2ODFhZGNlMzE3NTk",
+      "parents": [
+        {
+          "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/804e13a7851ccb4643dbcb8228f61cced44fcb4d",
+          "sha": "804e13a7851ccb4643dbcb8228f61cced44fcb4d",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/804e13a7851ccb4643dbcb8228f61cced44fcb4d"
+        }
+      ],
+      "sha": "8a3d92a2a3380374b02f7be26730681adce31759",
+      "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/8a3d92a2a3380374b02f7be26730681adce31759"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/108165712?v=4",
+        "events_url": "https://api.github.com/users/BKtensor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/BKtensor/followers",
+        "following_url": "https://api.github.com/users/BKtensor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/BKtensor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/BKtensor",
+        "id": 108165712,
+        "login": "BKtensor",
+        "node_id": "U_kgDOBnJ6UA",
+        "organizations_url": "https://api.github.com/users/BKtensor/orgs",
+        "received_events_url": "https://api.github.com/users/BKtensor/received_events",
+        "repos_url": "https://api.github.com/users/BKtensor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/BKtensor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/BKtensor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/BKtensor",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/804e13a7851ccb4643dbcb8228f61cced44fcb4d/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-09T02:13:34Z",
+          "email": "108165712+BKtensor@users.noreply.github.com",
+          "name": "BKtensor"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-09T02:13:34Z",
+          "email": "108165712+BKtensor@users.noreply.github.com",
+          "name": "BKtensor"
+        },
+        "message": "v2 open package update: tool calling, Live mode (serve.sh --live), vision and cloning in the package; duplexjev-vllm 0.6.0\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01WCxaoKn8HnKcFr6UBozE9k",
+        "tree": {
+          "sha": "43351c27d09a65720c0899afbe8d12843798aad6",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/trees/43351c27d09a65720c0899afbe8d12843798aad6"
+        },
+        "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/commits/804e13a7851ccb4643dbcb8228f61cced44fcb4d",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/108165712?v=4",
+        "events_url": "https://api.github.com/users/BKtensor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/BKtensor/followers",
+        "following_url": "https://api.github.com/users/BKtensor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/BKtensor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/BKtensor",
+        "id": 108165712,
+        "login": "BKtensor",
+        "node_id": "U_kgDOBnJ6UA",
+        "organizations_url": "https://api.github.com/users/BKtensor/orgs",
+        "received_events_url": "https://api.github.com/users/BKtensor/received_events",
+        "repos_url": "https://api.github.com/users/BKtensor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/BKtensor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/BKtensor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/BKtensor",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/804e13a7851ccb4643dbcb8228f61cced44fcb4d",
+      "node_id": "C_kwDOVjRyvdoAKDgwNGUxM2E3ODUxY2NiNDY0M2RiY2I4MjI4ZjYxY2NlZDQ0ZmNiNGQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/8c0a0c1fb2e50c3f586380348fc1b68934798d4f",
+          "sha": "8c0a0c1fb2e50c3f586380348fc1b68934798d4f",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/8c0a0c1fb2e50c3f586380348fc1b68934798d4f"
+        }
+      ],
+      "sha": "804e13a7851ccb4643dbcb8228f61cced44fcb4d",
+      "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/804e13a7851ccb4643dbcb8228f61cced44fcb4d"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/108165712?v=4",
+        "events_url": "https://api.github.com/users/BKtensor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/BKtensor/followers",
+        "following_url": "https://api.github.com/users/BKtensor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/BKtensor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/BKtensor",
+        "id": 108165712,
+        "login": "BKtensor",
+        "node_id": "U_kgDOBnJ6UA",
+        "organizations_url": "https://api.github.com/users/BKtensor/orgs",
+        "received_events_url": "https://api.github.com/users/BKtensor/received_events",
+        "repos_url": "https://api.github.com/users/BKtensor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/BKtensor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/BKtensor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/BKtensor",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/8c0a0c1fb2e50c3f586380348fc1b68934798d4f/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-08T12:23:28Z",
+          "email": "108165712+BKtensor@users.noreply.github.com",
+          "name": "BKtensor"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-08T12:23:28Z",
+          "email": "108165712+BKtensor@users.noreply.github.com",
+          "name": "BKtensor"
+        },
+        "message": "README: add the GGUF (llama.cpp) build to the v2 family\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_017YFpy8HumGNSWfLatfzDqC",
+        "tree": {
+          "sha": "96c8b98b515978cf58965c77eb1f004a3ca3f4b8",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/trees/96c8b98b515978cf58965c77eb1f004a3ca3f4b8"
+        },
+        "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/commits/8c0a0c1fb2e50c3f586380348fc1b68934798d4f",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/108165712?v=4",
+        "events_url": "https://api.github.com/users/BKtensor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/BKtensor/followers",
+        "following_url": "https://api.github.com/users/BKtensor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/BKtensor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/BKtensor",
+        "id": 108165712,
+        "login": "BKtensor",
+        "node_id": "U_kgDOBnJ6UA",
+        "organizations_url": "https://api.github.com/users/BKtensor/orgs",
+        "received_events_url": "https://api.github.com/users/BKtensor/received_events",
+        "repos_url": "https://api.github.com/users/BKtensor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/BKtensor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/BKtensor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/BKtensor",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/8c0a0c1fb2e50c3f586380348fc1b68934798d4f",
+      "node_id": "C_kwDOVjRyvdoAKDhjMGEwYzFmYjJlNTBjM2Y1ODYzODAzNDhmYzFiNjg5MzQ3OThkNGY",
+      "parents": [
+        {
+          "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/1db66abdc29a213f18db86a32e843b1cf1ff260c",
+          "sha": "1db66abdc29a213f18db86a32e843b1cf1ff260c",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/1db66abdc29a213f18db86a32e843b1cf1ff260c"
+        }
+      ],
+      "sha": "8c0a0c1fb2e50c3f586380348fc1b68934798d4f",
+      "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/8c0a0c1fb2e50c3f586380348fc1b68934798d4f"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/108165712?v=4",
+        "events_url": "https://api.github.com/users/BKtensor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/BKtensor/followers",
+        "following_url": "https://api.github.com/users/BKtensor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/BKtensor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/BKtensor",
+        "id": 108165712,
+        "login": "BKtensor",
+        "node_id": "U_kgDOBnJ6UA",
+        "organizations_url": "https://api.github.com/users/BKtensor/orgs",
+        "received_events_url": "https://api.github.com/users/BKtensor/received_events",
+        "repos_url": "https://api.github.com/users/BKtensor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/BKtensor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/BKtensor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/BKtensor",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/1db66abdc29a213f18db86a32e843b1cf1ff260c/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-08T12:23:25Z",
+          "email": "108165712+BKtensor@users.noreply.github.com",
+          "name": "BKtensor"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-08T12:23:25Z",
+          "email": "108165712+BKtensor@users.noreply.github.com",
+          "name": "BKtensor"
+        },
+        "message": "README: add the GGUF (llama.cpp) build to the v2 family\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_017YFpy8HumGNSWfLatfzDqC",
+        "tree": {
+          "sha": "532189bd8d7fda8764484babe4f724215e899c27",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/trees/532189bd8d7fda8764484babe4f724215e899c27"
+        },
+        "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/commits/1db66abdc29a213f18db86a32e843b1cf1ff260c",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/108165712?v=4",
+        "events_url": "https://api.github.com/users/BKtensor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/BKtensor/followers",
+        "following_url": "https://api.github.com/users/BKtensor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/BKtensor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/BKtensor",
+        "id": 108165712,
+        "login": "BKtensor",
+        "node_id": "U_kgDOBnJ6UA",
+        "organizations_url": "https://api.github.com/users/BKtensor/orgs",
+        "received_events_url": "https://api.github.com/users/BKtensor/received_events",
+        "repos_url": "https://api.github.com/users/BKtensor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/BKtensor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/BKtensor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/BKtensor",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/1db66abdc29a213f18db86a32e843b1cf1ff260c",
+      "node_id": "C_kwDOVjRyvdoAKDFkYjY2YWJkYzI5YTIxM2YxOGRiODZhMzJlODQzYjFjZjFmZjI2MGM",
+      "parents": [
+        {
+          "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/32b3e1bc2ee27128ccd84b0b7abf1a33477e3a1d",
+          "sha": "32b3e1bc2ee27128ccd84b0b7abf1a33477e3a1d",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/32b3e1bc2ee27128ccd84b0b7abf1a33477e3a1d"
+        }
+      ],
+      "sha": "1db66abdc29a213f18db86a32e843b1cf1ff260c",
+      "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/1db66abdc29a213f18db86a32e843b1cf1ff260c"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/108165712?v=4",
+        "events_url": "https://api.github.com/users/BKtensor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/BKtensor/followers",
+        "following_url": "https://api.github.com/users/BKtensor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/BKtensor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/BKtensor",
+        "id": 108165712,
+        "login": "BKtensor",
+        "node_id": "U_kgDOBnJ6UA",
+        "organizations_url": "https://api.github.com/users/BKtensor/orgs",
+        "received_events_url": "https://api.github.com/users/BKtensor/received_events",
+        "repos_url": "https://api.github.com/users/BKtensor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/BKtensor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/BKtensor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/BKtensor",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/32b3e1bc2ee27128ccd84b0b7abf1a33477e3a1d/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-08T11:36:33Z",
+          "email": "108165712+BKtensor@users.noreply.github.com",
+          "name": "BKtensor"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-08T11:36:33Z",
+          "email": "108165712+BKtensor@users.noreply.github.com",
+          "name": "BKtensor"
+        },
+        "message": "README: quote the fastest first word, 0.25 s\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_017YFpy8HumGNSWfLatfzDqC",
+        "tree": {
+          "sha": "428505d03514c38800df318117c2b7716adc7b40",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/trees/428505d03514c38800df318117c2b7716adc7b40"
+        },
+        "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/commits/32b3e1bc2ee27128ccd84b0b7abf1a33477e3a1d",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/108165712?v=4",
+        "events_url": "https://api.github.com/users/BKtensor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/BKtensor/followers",
+        "following_url": "https://api.github.com/users/BKtensor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/BKtensor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/BKtensor",
+        "id": 108165712,
+        "login": "BKtensor",
+        "node_id": "U_kgDOBnJ6UA",
+        "organizations_url": "https://api.github.com/users/BKtensor/orgs",
+        "received_events_url": "https://api.github.com/users/BKtensor/received_events",
+        "repos_url": "https://api.github.com/users/BKtensor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/BKtensor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/BKtensor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/BKtensor",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/32b3e1bc2ee27128ccd84b0b7abf1a33477e3a1d",
+      "node_id": "C_kwDOVjRyvdoAKDMyYjNlMWJjMmVlMjcxMjhjY2Q4NGIwYjdhYmYxYTMzNDc3ZTNhMWQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/156c245ea2d7819ebf051781416911100c399991",
+          "sha": "156c245ea2d7819ebf051781416911100c399991",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/156c245ea2d7819ebf051781416911100c399991"
+        }
+      ],
+      "sha": "32b3e1bc2ee27128ccd84b0b7abf1a33477e3a1d",
+      "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/32b3e1bc2ee27128ccd84b0b7abf1a33477e3a1d"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/108165712?v=4",
+        "events_url": "https://api.github.com/users/BKtensor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/BKtensor/followers",
+        "following_url": "https://api.github.com/users/BKtensor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/BKtensor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/BKtensor",
+        "id": 108165712,
+        "login": "BKtensor",
+        "node_id": "U_kgDOBnJ6UA",
+        "organizations_url": "https://api.github.com/users/BKtensor/orgs",
+        "received_events_url": "https://api.github.com/users/BKtensor/received_events",
+        "repos_url": "https://api.github.com/users/BKtensor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/BKtensor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/BKtensor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/BKtensor",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/156c245ea2d7819ebf051781416911100c399991/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-08T11:36:30Z",
+          "email": "108165712+BKtensor@users.noreply.github.com",
+          "name": "BKtensor"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-08T11:36:30Z",
+          "email": "108165712+BKtensor@users.noreply.github.com",
+          "name": "BKtensor"
+        },
+        "message": "README: quote the fastest first word, 0.25 s\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_017YFpy8HumGNSWfLatfzDqC",
+        "tree": {
+          "sha": "f7c92a9d0536448dbbdfa8b5f13a9837f1729eeb",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/trees/f7c92a9d0536448dbbdfa8b5f13a9837f1729eeb"
+        },
+        "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/commits/156c245ea2d7819ebf051781416911100c399991",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/108165712?v=4",
+        "events_url": "https://api.github.com/users/BKtensor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/BKtensor/followers",
+        "following_url": "https://api.github.com/users/BKtensor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/BKtensor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/BKtensor",
+        "id": 108165712,
+        "login": "BKtensor",
+        "node_id": "U_kgDOBnJ6UA",
+        "organizations_url": "https://api.github.com/users/BKtensor/orgs",
+        "received_events_url": "https://api.github.com/users/BKtensor/received_events",
+        "repos_url": "https://api.github.com/users/BKtensor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/BKtensor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/BKtensor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/BKtensor",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/156c245ea2d7819ebf051781416911100c399991",
+      "node_id": "C_kwDOVjRyvdoAKDE1NmMyNDVlYTJkNzgxOWViZjA1MTc4MTQxNjkxMTEwMGMzOTk5OTE",
+      "parents": [
+        {
+          "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/73a02976aa0f5012eeb591c17890d7e6a7c8ed08",
+          "sha": "73a02976aa0f5012eeb591c17890d7e6a7c8ed08",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/73a02976aa0f5012eeb591c17890d7e6a7c8ed08"
+        }
+      ],
+      "sha": "156c245ea2d7819ebf051781416911100c399991",
+      "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/156c245ea2d7819ebf051781416911100c399991"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/108165712?v=4",
+        "events_url": "https://api.github.com/users/BKtensor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/BKtensor/followers",
+        "following_url": "https://api.github.com/users/BKtensor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/BKtensor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/BKtensor",
+        "id": 108165712,
+        "login": "BKtensor",
+        "node_id": "U_kgDOBnJ6UA",
+        "organizations_url": "https://api.github.com/users/BKtensor/orgs",
+        "received_events_url": "https://api.github.com/users/BKtensor/received_events",
+        "repos_url": "https://api.github.com/users/BKtensor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/BKtensor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/BKtensor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/BKtensor",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/73a02976aa0f5012eeb591c17890d7e6a7c8ed08/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-08T06:23:05Z",
+          "email": "108165712+BKtensor@users.noreply.github.com",
+          "name": "BKtensor"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-08T06:23:05Z",
+          "email": "108165712+BKtensor@users.noreply.github.com",
+          "name": "BKtensor"
+        },
+        "message": "README: release-configuration numbers (BBA 97.1, Full-Duplex-Bench 98.2, mm-hm 0%); new demo poster\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_017YFpy8HumGNSWfLatfzDqC",
+        "tree": {
+          "sha": "8d0f8eb3458ab9ca675ed6710c86166c944d6f9e",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/trees/8d0f8eb3458ab9ca675ed6710c86166c944d6f9e"
+        },
+        "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/commits/73a02976aa0f5012eeb591c17890d7e6a7c8ed08",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/108165712?v=4",
+        "events_url": "https://api.github.com/users/BKtensor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/BKtensor/followers",
+        "following_url": "https://api.github.com/users/BKtensor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/BKtensor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/BKtensor",
+        "id": 108165712,
+        "login": "BKtensor",
+        "node_id": "U_kgDOBnJ6UA",
+        "organizations_url": "https://api.github.com/users/BKtensor/orgs",
+        "received_events_url": "https://api.github.com/users/BKtensor/received_events",
+        "repos_url": "https://api.github.com/users/BKtensor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/BKtensor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/BKtensor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/BKtensor",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/73a02976aa0f5012eeb591c17890d7e6a7c8ed08",
+      "node_id": "C_kwDOVjRyvdoAKDczYTAyOTc2YWEwZjUwMTJlZWI1OTFjMTc4OTBkN2U2YTdjOGVkMDg",
+      "parents": [
+        {
+          "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/a95c1a8d8cf2906531706ba9f2a1563fe843a51e",
+          "sha": "a95c1a8d8cf2906531706ba9f2a1563fe843a51e",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/a95c1a8d8cf2906531706ba9f2a1563fe843a51e"
+        }
+      ],
+      "sha": "73a02976aa0f5012eeb591c17890d7e6a7c8ed08",
+      "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/73a02976aa0f5012eeb591c17890d7e6a7c8ed08"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/108165712?v=4",
+        "events_url": "https://api.github.com/users/BKtensor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/BKtensor/followers",
+        "following_url": "https://api.github.com/users/BKtensor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/BKtensor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/BKtensor",
+        "id": 108165712,
+        "login": "BKtensor",
+        "node_id": "U_kgDOBnJ6UA",
+        "organizations_url": "https://api.github.com/users/BKtensor/orgs",
+        "received_events_url": "https://api.github.com/users/BKtensor/received_events",
+        "repos_url": "https://api.github.com/users/BKtensor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/BKtensor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/BKtensor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/BKtensor",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/a95c1a8d8cf2906531706ba9f2a1563fe843a51e/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-08T06:16:25Z",
+          "email": "108165712+BKtensor@users.noreply.github.com",
+          "name": "BKtensor"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-08T06:16:25Z",
+          "email": "108165712+BKtensor@users.noreply.github.com",
+          "name": "BKtensor"
+        },
+        "message": "Banner: adds paralinguistics #1\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_017YFpy8HumGNSWfLatfzDqC",
+        "tree": {
+          "sha": "7881459d193972f3ac92d0c1ceddcc76d9f101c6",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/trees/7881459d193972f3ac92d0c1ceddcc76d9f101c6"
+        },
+        "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/commits/a95c1a8d8cf2906531706ba9f2a1563fe843a51e",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/108165712?v=4",
+        "events_url": "https://api.github.com/users/BKtensor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/BKtensor/followers",
+        "following_url": "https://api.github.com/users/BKtensor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/BKtensor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/BKtensor",
+        "id": 108165712,
+        "login": "BKtensor",
+        "node_id": "U_kgDOBnJ6UA",
+        "organizations_url": "https://api.github.com/users/BKtensor/orgs",
+        "received_events_url": "https://api.github.com/users/BKtensor/received_events",
+        "repos_url": "https://api.github.com/users/BKtensor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/BKtensor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/BKtensor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/BKtensor",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/a95c1a8d8cf2906531706ba9f2a1563fe843a51e",
+      "node_id": "C_kwDOVjRyvdoAKGE5NWMxYThkOGNmMjkwNjUzMTcwNmJhOWYyYTE1NjNmZTg0M2E1MWU",
+      "parents": [
+        {
+          "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/295c71b47ef2b9c0f0a21f8b6f69961955029af9",
+          "sha": "295c71b47ef2b9c0f0a21f8b6f69961955029af9",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/295c71b47ef2b9c0f0a21f8b6f69961955029af9"
+        }
+      ],
+      "sha": "a95c1a8d8cf2906531706ba9f2a1563fe843a51e",
+      "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/a95c1a8d8cf2906531706ba9f2a1563fe843a51e"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/108165712?v=4",
+        "events_url": "https://api.github.com/users/BKtensor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/BKtensor/followers",
+        "following_url": "https://api.github.com/users/BKtensor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/BKtensor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/BKtensor",
+        "id": 108165712,
+        "login": "BKtensor",
+        "node_id": "U_kgDOBnJ6UA",
+        "organizations_url": "https://api.github.com/users/BKtensor/orgs",
+        "received_events_url": "https://api.github.com/users/BKtensor/received_events",
+        "repos_url": "https://api.github.com/users/BKtensor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/BKtensor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/BKtensor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/BKtensor",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/295c71b47ef2b9c0f0a21f8b6f69961955029af9/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-08T06:12:43Z",
+          "email": "108165712+BKtensor@users.noreply.github.com",
+          "name": "BKtensor"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-08T06:12:43Z",
+          "email": "108165712+BKtensor@users.noreply.github.com",
+          "name": "BKtensor"
+        },
+        "message": "Banner: first-word latency, 29B on an RTX 5090 or a Mac\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_017YFpy8HumGNSWfLatfzDqC",
+        "tree": {
+          "sha": "ad7a218e989c86292f691a959f961878060f9ff9",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/trees/ad7a218e989c86292f691a959f961878060f9ff9"
+        },
+        "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/commits/295c71b47ef2b9c0f0a21f8b6f69961955029af9",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/108165712?v=4",
+        "events_url": "https://api.github.com/users/BKtensor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/BKtensor/followers",
+        "following_url": "https://api.github.com/users/BKtensor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/BKtensor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/BKtensor",
+        "id": 108165712,
+        "login": "BKtensor",
+        "node_id": "U_kgDOBnJ6UA",
+        "organizations_url": "https://api.github.com/users/BKtensor/orgs",
+        "received_events_url": "https://api.github.com/users/BKtensor/received_events",
+        "repos_url": "https://api.github.com/users/BKtensor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/BKtensor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/BKtensor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/BKtensor",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/295c71b47ef2b9c0f0a21f8b6f69961955029af9",
+      "node_id": "C_kwDOVjRyvdoAKDI5NWM3MWI0N2VmMmI5YzBmMGEyMWY4YjZmNjk5NjE5NTUwMjlhZjk",
+      "parents": [
+        {
+          "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/695ddc09a48033f9e8c7123f693cfa2be8ba7ec0",
+          "sha": "695ddc09a48033f9e8c7123f693cfa2be8ba7ec0",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/695ddc09a48033f9e8c7123f693cfa2be8ba7ec0"
+        }
+      ],
+      "sha": "295c71b47ef2b9c0f0a21f8b6f69961955029af9",
+      "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/295c71b47ef2b9c0f0a21f8b6f69961955029af9"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/108165712?v=4",
+        "events_url": "https://api.github.com/users/BKtensor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/BKtensor/followers",
+        "following_url": "https://api.github.com/users/BKtensor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/BKtensor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/BKtensor",
+        "id": 108165712,
+        "login": "BKtensor",
+        "node_id": "U_kgDOBnJ6UA",
+        "organizations_url": "https://api.github.com/users/BKtensor/orgs",
+        "received_events_url": "https://api.github.com/users/BKtensor/received_events",
+        "repos_url": "https://api.github.com/users/BKtensor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/BKtensor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/BKtensor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/BKtensor",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/695ddc09a48033f9e8c7123f693cfa2be8ba7ec0/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-08T05:57:36Z",
+          "email": "108165712+BKtensor@users.noreply.github.com",
+          "name": "BKtensor"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-08T05:57:36Z",
+          "email": "108165712+BKtensor@users.noreply.github.com",
+          "name": "BKtensor"
+        },
+        "message": "README: back to the original figures\n\nThis reverts commit 801ca17.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_017YFpy8HumGNSWfLatfzDqC",
+        "tree": {
+          "sha": "901ecd1e03a7559fa83a974cc6e7830dd62395fe",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/trees/901ecd1e03a7559fa83a974cc6e7830dd62395fe"
+        },
+        "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/commits/695ddc09a48033f9e8c7123f693cfa2be8ba7ec0",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/108165712?v=4",
+        "events_url": "https://api.github.com/users/BKtensor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/BKtensor/followers",
+        "following_url": "https://api.github.com/users/BKtensor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/BKtensor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/BKtensor",
+        "id": 108165712,
+        "login": "BKtensor",
+        "node_id": "U_kgDOBnJ6UA",
+        "organizations_url": "https://api.github.com/users/BKtensor/orgs",
+        "received_events_url": "https://api.github.com/users/BKtensor/received_events",
+        "repos_url": "https://api.github.com/users/BKtensor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/BKtensor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/BKtensor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/BKtensor",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/695ddc09a48033f9e8c7123f693cfa2be8ba7ec0",
+      "node_id": "C_kwDOVjRyvdoAKDY5NWRkYzA5YTQ4MDMzZjllOGM3MTIzZjY5M2NmYTJiZThiYTdlYzA",
+      "parents": [
+        {
+          "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/801ca176cb984664c99161d5019b0cefc0d410ad",
+          "sha": "801ca176cb984664c99161d5019b0cefc0d410ad",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/801ca176cb984664c99161d5019b0cefc0d410ad"
+        }
+      ],
+      "sha": "695ddc09a48033f9e8c7123f693cfa2be8ba7ec0",
+      "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/695ddc09a48033f9e8c7123f693cfa2be8ba7ec0"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/108165712?v=4",
+        "events_url": "https://api.github.com/users/BKtensor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/BKtensor/followers",
+        "following_url": "https://api.github.com/users/BKtensor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/BKtensor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/BKtensor",
+        "id": 108165712,
+        "login": "BKtensor",
+        "node_id": "U_kgDOBnJ6UA",
+        "organizations_url": "https://api.github.com/users/BKtensor/orgs",
+        "received_events_url": "https://api.github.com/users/BKtensor/received_events",
+        "repos_url": "https://api.github.com/users/BKtensor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/BKtensor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/BKtensor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/BKtensor",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/801ca176cb984664c99161d5019b0cefc0d410ad/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-08T05:33:38Z",
+          "email": "108165712+BKtensor@users.noreply.github.com",
+          "name": "BKtensor"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-08T05:33:38Z",
+          "email": "108165712+BKtensor@users.noreply.github.com",
+          "name": "BKtensor"
+        },
+        "message": "README: hand-drawn figures for benchmarks, v1 to v2 and How it works\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_017YFpy8HumGNSWfLatfzDqC",
+        "tree": {
+          "sha": "08ae7361bd110692ea8d2fba485493e835135615",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/trees/08ae7361bd110692ea8d2fba485493e835135615"
+        },
+        "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/commits/801ca176cb984664c99161d5019b0cefc0d410ad",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/108165712?v=4",
+        "events_url": "https://api.github.com/users/BKtensor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/BKtensor/followers",
+        "following_url": "https://api.github.com/users/BKtensor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/BKtensor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/BKtensor",
+        "id": 108165712,
+        "login": "BKtensor",
+        "node_id": "U_kgDOBnJ6UA",
+        "organizations_url": "https://api.github.com/users/BKtensor/orgs",
+        "received_events_url": "https://api.github.com/users/BKtensor/received_events",
+        "repos_url": "https://api.github.com/users/BKtensor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/BKtensor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/BKtensor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/BKtensor",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/801ca176cb984664c99161d5019b0cefc0d410ad",
+      "node_id": "C_kwDOVjRyvdoAKDgwMWNhMTc2Y2I5ODQ2NjRjOTkxNjFkNTAxOWIwY2VmYzBkNDEwYWQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/20fcc22d295ce1df606c2c8f773e75441f042805",
+          "sha": "20fcc22d295ce1df606c2c8f773e75441f042805",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/20fcc22d295ce1df606c2c8f773e75441f042805"
+        }
+      ],
+      "sha": "801ca176cb984664c99161d5019b0cefc0d410ad",
+      "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/801ca176cb984664c99161d5019b0cefc0d410ad"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/108165712?v=4",
+        "events_url": "https://api.github.com/users/BKtensor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/BKtensor/followers",
+        "following_url": "https://api.github.com/users/BKtensor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/BKtensor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/BKtensor",
+        "id": 108165712,
+        "login": "BKtensor",
+        "node_id": "U_kgDOBnJ6UA",
+        "organizations_url": "https://api.github.com/users/BKtensor/orgs",
+        "received_events_url": "https://api.github.com/users/BKtensor/received_events",
+        "repos_url": "https://api.github.com/users/BKtensor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/BKtensor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/BKtensor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/BKtensor",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/20fcc22d295ce1df606c2c8f773e75441f042805/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-08T03:08:12Z",
+          "email": "108165712+BKtensor@users.noreply.github.com",
+          "name": "BKtensor"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-08T03:08:12Z",
+          "email": "108165712+BKtensor@users.noreply.github.com",
+          "name": "BKtensor"
+        },
+        "message": "README: How it works, folded by default, with figures from the technical report\n\nArchitecture, the five rules of speak early / commit late, pacing, a same-weights\ncontrolled comparison, how we got here, and fine-tuning notes (EN + CN).\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_017YFpy8HumGNSWfLatfzDqC",
+        "tree": {
+          "sha": "901ecd1e03a7559fa83a974cc6e7830dd62395fe",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/trees/901ecd1e03a7559fa83a974cc6e7830dd62395fe"
+        },
+        "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/commits/20fcc22d295ce1df606c2c8f773e75441f042805",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/108165712?v=4",
+        "events_url": "https://api.github.com/users/BKtensor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/BKtensor/followers",
+        "following_url": "https://api.github.com/users/BKtensor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/BKtensor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/BKtensor",
+        "id": 108165712,
+        "login": "BKtensor",
+        "node_id": "U_kgDOBnJ6UA",
+        "organizations_url": "https://api.github.com/users/BKtensor/orgs",
+        "received_events_url": "https://api.github.com/users/BKtensor/received_events",
+        "repos_url": "https://api.github.com/users/BKtensor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/BKtensor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/BKtensor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/BKtensor",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/20fcc22d295ce1df606c2c8f773e75441f042805",
+      "node_id": "C_kwDOVjRyvdoAKDIwZmNjMjJkMjk1Y2UxZGY2MDZjMmM4Zjc3M2U3NTQ0MWYwNDI4MDU",
+      "parents": [
+        {
+          "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/75b83fa516222b7004eb50152fbcfc08b4899c6e",
+          "sha": "75b83fa516222b7004eb50152fbcfc08b4899c6e",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/75b83fa516222b7004eb50152fbcfc08b4899c6e"
+        }
+      ],
+      "sha": "20fcc22d295ce1df606c2c8f773e75441f042805",
+      "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/20fcc22d295ce1df606c2c8f773e75441f042805"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/108165712?v=4",
+        "events_url": "https://api.github.com/users/BKtensor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/BKtensor/followers",
+        "following_url": "https://api.github.com/users/BKtensor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/BKtensor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/BKtensor",
+        "id": 108165712,
+        "login": "BKtensor",
+        "node_id": "U_kgDOBnJ6UA",
+        "organizations_url": "https://api.github.com/users/BKtensor/orgs",
+        "received_events_url": "https://api.github.com/users/BKtensor/received_events",
+        "repos_url": "https://api.github.com/users/BKtensor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/BKtensor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/BKtensor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/BKtensor",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/75b83fa516222b7004eb50152fbcfc08b4899c6e/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-08T02:32:19Z",
+          "email": "108165712+BKtensor@users.noreply.github.com",
+          "name": "BKtensor"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-08T02:32:19Z",
+          "email": "108165712+BKtensor@users.noreply.github.com",
+          "name": "BKtensor"
+        },
+        "message": "README: benchmarks right after the highlights, v2 against the best OpenAI voice model and v1\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_017YFpy8HumGNSWfLatfzDqC",
+        "tree": {
+          "sha": "80be31e1ff27b43d88093c9f638b2dde562d1ef8",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/trees/80be31e1ff27b43d88093c9f638b2dde562d1ef8"
+        },
+        "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/commits/75b83fa516222b7004eb50152fbcfc08b4899c6e",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/108165712?v=4",
+        "events_url": "https://api.github.com/users/BKtensor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/BKtensor/followers",
+        "following_url": "https://api.github.com/users/BKtensor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/BKtensor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/BKtensor",
+        "id": 108165712,
+        "login": "BKtensor",
+        "node_id": "U_kgDOBnJ6UA",
+        "organizations_url": "https://api.github.com/users/BKtensor/orgs",
+        "received_events_url": "https://api.github.com/users/BKtensor/received_events",
+        "repos_url": "https://api.github.com/users/BKtensor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/BKtensor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/BKtensor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/BKtensor",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/75b83fa516222b7004eb50152fbcfc08b4899c6e",
+      "node_id": "C_kwDOVjRyvdoAKDc1YjgzZmE1MTYyMjJiNzAwNGViNTAxNTJmYmNmYzA4YjQ4OTljNmU",
+      "parents": [
+        {
+          "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/80a2640702212316fa18172ae802ee7d809204c0",
+          "sha": "80a2640702212316fa18172ae802ee7d809204c0",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/80a2640702212316fa18172ae802ee7d809204c0"
+        }
+      ],
+      "sha": "75b83fa516222b7004eb50152fbcfc08b4899c6e",
+      "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/75b83fa516222b7004eb50152fbcfc08b4899c6e"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/108165712?v=4",
+        "events_url": "https://api.github.com/users/BKtensor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/BKtensor/followers",
+        "following_url": "https://api.github.com/users/BKtensor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/BKtensor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/BKtensor",
+        "id": 108165712,
+        "login": "BKtensor",
+        "node_id": "U_kgDOBnJ6UA",
+        "organizations_url": "https://api.github.com/users/BKtensor/orgs",
+        "received_events_url": "https://api.github.com/users/BKtensor/received_events",
+        "repos_url": "https://api.github.com/users/BKtensor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/BKtensor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/BKtensor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/BKtensor",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/80a2640702212316fa18172ae802ee7d809204c0/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-08T02:31:41Z",
+          "email": "108165712+BKtensor@users.noreply.github.com",
+          "name": "BKtensor"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-08T02:31:41Z",
+          "email": "108165712+BKtensor@users.noreply.github.com",
+          "name": "BKtensor"
+        },
+        "message": "README: character names as shown in the Space\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_017YFpy8HumGNSWfLatfzDqC",
+        "tree": {
+          "sha": "7bba2a40ef4233cbbba60791471c857f7e63b6e6",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/trees/7bba2a40ef4233cbbba60791471c857f7e63b6e6"
+        },
+        "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/commits/80a2640702212316fa18172ae802ee7d809204c0",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/108165712?v=4",
+        "events_url": "https://api.github.com/users/BKtensor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/BKtensor/followers",
+        "following_url": "https://api.github.com/users/BKtensor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/BKtensor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/BKtensor",
+        "id": 108165712,
+        "login": "BKtensor",
+        "node_id": "U_kgDOBnJ6UA",
+        "organizations_url": "https://api.github.com/users/BKtensor/orgs",
+        "received_events_url": "https://api.github.com/users/BKtensor/received_events",
+        "repos_url": "https://api.github.com/users/BKtensor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/BKtensor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/BKtensor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/BKtensor",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/80a2640702212316fa18172ae802ee7d809204c0",
+      "node_id": "C_kwDOVjRyvdoAKDgwYTI2NDA3MDIyMTIzMTZmYTE4MTcyYWU4MDJlZTdkODA5MjA0YzA",
+      "parents": [
+        {
+          "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/4b6a6b1459fac58b481b80157cb50afab4d7be61",
+          "sha": "4b6a6b1459fac58b481b80157cb50afab4d7be61",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/4b6a6b1459fac58b481b80157cb50afab4d7be61"
+        }
+      ],
+      "sha": "80a2640702212316fa18172ae802ee7d809204c0",
+      "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/80a2640702212316fa18172ae802ee7d809204c0"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/108165712?v=4",
+        "events_url": "https://api.github.com/users/BKtensor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/BKtensor/followers",
+        "following_url": "https://api.github.com/users/BKtensor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/BKtensor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/BKtensor",
+        "id": 108165712,
+        "login": "BKtensor",
+        "node_id": "U_kgDOBnJ6UA",
+        "organizations_url": "https://api.github.com/users/BKtensor/orgs",
+        "received_events_url": "https://api.github.com/users/BKtensor/received_events",
+        "repos_url": "https://api.github.com/users/BKtensor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/BKtensor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/BKtensor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/BKtensor",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/4b6a6b1459fac58b481b80157cb50afab4d7be61/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-08T02:31:25Z",
+          "email": "108165712+BKtensor@users.noreply.github.com",
+          "name": "BKtensor"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-08T02:31:25Z",
+          "email": "108165712+BKtensor@users.noreply.github.com",
+          "name": "BKtensor"
+        },
+        "message": "README: \"Any character\" covers the Space characters, system prompts, the persona harness and SillyTavern\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_017YFpy8HumGNSWfLatfzDqC",
+        "tree": {
+          "sha": "1c3ce156aa2d8767fa79c98e4624c518918344ea",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/trees/1c3ce156aa2d8767fa79c98e4624c518918344ea"
+        },
+        "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/commits/4b6a6b1459fac58b481b80157cb50afab4d7be61",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/108165712?v=4",
+        "events_url": "https://api.github.com/users/BKtensor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/BKtensor/followers",
+        "following_url": "https://api.github.com/users/BKtensor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/BKtensor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/BKtensor",
+        "id": 108165712,
+        "login": "BKtensor",
+        "node_id": "U_kgDOBnJ6UA",
+        "organizations_url": "https://api.github.com/users/BKtensor/orgs",
+        "received_events_url": "https://api.github.com/users/BKtensor/received_events",
+        "repos_url": "https://api.github.com/users/BKtensor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/BKtensor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/BKtensor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/BKtensor",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/4b6a6b1459fac58b481b80157cb50afab4d7be61",
+      "node_id": "C_kwDOVjRyvdoAKDRiNmE2YjE0NTlmYWM1OGI0ODFiODAxNTdjYjUwYWZhYjRkN2JlNjE",
+      "parents": [
+        {
+          "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/604b07f0ad6c9940fa95137f9e1c394215ad71ae",
+          "sha": "604b07f0ad6c9940fa95137f9e1c394215ad71ae",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/604b07f0ad6c9940fa95137f9e1c394215ad71ae"
+        }
+      ],
+      "sha": "4b6a6b1459fac58b481b80157cb50afab4d7be61",
+      "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/4b6a6b1459fac58b481b80157cb50afab4d7be61"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/108165712?v=4",
+        "events_url": "https://api.github.com/users/BKtensor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/BKtensor/followers",
+        "following_url": "https://api.github.com/users/BKtensor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/BKtensor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/BKtensor",
+        "id": 108165712,
+        "login": "BKtensor",
+        "node_id": "U_kgDOBnJ6UA",
+        "organizations_url": "https://api.github.com/users/BKtensor/orgs",
+        "received_events_url": "https://api.github.com/users/BKtensor/received_events",
+        "repos_url": "https://api.github.com/users/BKtensor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/BKtensor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/BKtensor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/BKtensor",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/604b07f0ad6c9940fa95137f9e1c394215ad71ae/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-08T02:28:21Z",
+          "email": "108165712+BKtensor@users.noreply.github.com",
+          "name": "BKtensor"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-08T02:28:21Z",
+          "email": "108165712+BKtensor@users.noreply.github.com",
+          "name": "BKtensor"
+        },
+        "message": "README: a recorded clip for think-while-talking, the paralinguistics chart under \"Hears\", a real vision exchange; 14 languages\n\nLanguages: a live check on Dec 8 asked v2 in 12 more languages; all understood and answered correctly.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_017YFpy8HumGNSWfLatfzDqC",
+        "tree": {
+          "sha": "ba3829f97006e13a4fe43a211d6d8871a0b0f51a",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/trees/ba3829f97006e13a4fe43a211d6d8871a0b0f51a"
+        },
+        "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/commits/604b07f0ad6c9940fa95137f9e1c394215ad71ae",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/108165712?v=4",
+        "events_url": "https://api.github.com/users/BKtensor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/BKtensor/followers",
+        "following_url": "https://api.github.com/users/BKtensor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/BKtensor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/BKtensor",
+        "id": 108165712,
+        "login": "BKtensor",
+        "node_id": "U_kgDOBnJ6UA",
+        "organizations_url": "https://api.github.com/users/BKtensor/orgs",
+        "received_events_url": "https://api.github.com/users/BKtensor/received_events",
+        "repos_url": "https://api.github.com/users/BKtensor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/BKtensor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/BKtensor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/BKtensor",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/604b07f0ad6c9940fa95137f9e1c394215ad71ae",
+      "node_id": "C_kwDOVjRyvdoAKDYwNGIwN2YwYWQ2Yzk5NDBmYTk1MTM3ZjllMWMzOTQyMTVhZDcxYWU",
+      "parents": [
+        {
+          "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/8f8096a52d88298f10ab1cdb8cd6308a85fcb899",
+          "sha": "8f8096a52d88298f10ab1cdb8cd6308a85fcb899",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/8f8096a52d88298f10ab1cdb8cd6308a85fcb899"
+        }
+      ],
+      "sha": "604b07f0ad6c9940fa95137f9e1c394215ad71ae",
+      "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/604b07f0ad6c9940fa95137f9e1c394215ad71ae"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/108165712?v=4",
+        "events_url": "https://api.github.com/users/BKtensor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/BKtensor/followers",
+        "following_url": "https://api.github.com/users/BKtensor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/BKtensor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/BKtensor",
+        "id": 108165712,
+        "login": "BKtensor",
+        "node_id": "U_kgDOBnJ6UA",
+        "organizations_url": "https://api.github.com/users/BKtensor/orgs",
+        "received_events_url": "https://api.github.com/users/BKtensor/received_events",
+        "repos_url": "https://api.github.com/users/BKtensor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/BKtensor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/BKtensor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/BKtensor",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/8f8096a52d88298f10ab1cdb8cd6308a85fcb899/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-08T02:19:48Z",
+          "email": "108165712+BKtensor@users.noreply.github.com",
+          "name": "BKtensor"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-08T02:19:48Z",
+          "email": "108165712+BKtensor@users.noreply.github.com",
+          "name": "BKtensor"
+        },
+        "message": "README: numbers-first highlights with charts; every family capability up front\n\nHighlights are now scores and charts (Big Bench Audio, paralinguistics, v1 -> v2). Voice cloning, Live mode and tool\ncalling, languages, integrations and fine-tuning move out of the v1 fold into \"Everything it can do\". Notes on v2 are folded.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_017YFpy8HumGNSWfLatfzDqC",
+        "tree": {
+          "sha": "7b6cd0fad1157bc89ee1ea6523fcf1b68ea2b27c",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/trees/7b6cd0fad1157bc89ee1ea6523fcf1b68ea2b27c"
+        },
+        "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/commits/8f8096a52d88298f10ab1cdb8cd6308a85fcb899",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/108165712?v=4",
+        "events_url": "https://api.github.com/users/BKtensor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/BKtensor/followers",
+        "following_url": "https://api.github.com/users/BKtensor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/BKtensor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/BKtensor",
+        "id": 108165712,
+        "login": "BKtensor",
+        "node_id": "U_kgDOBnJ6UA",
+        "organizations_url": "https://api.github.com/users/BKtensor/orgs",
+        "received_events_url": "https://api.github.com/users/BKtensor/received_events",
+        "repos_url": "https://api.github.com/users/BKtensor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/BKtensor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/BKtensor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/BKtensor",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/8f8096a52d88298f10ab1cdb8cd6308a85fcb899",
+      "node_id": "C_kwDOVjRyvdoAKDhmODA5NmE1MmQ4ODI5OGYxMGFiMWNkYjhjZDYzMDhhODVmY2I4OTk",
+      "parents": [
+        {
+          "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/3265dc2e37795bd5b57eb2c2ae3207b63ceb9440",
+          "sha": "3265dc2e37795bd5b57eb2c2ae3207b63ceb9440",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/3265dc2e37795bd5b57eb2c2ae3207b63ceb9440"
+        }
+      ],
+      "sha": "8f8096a52d88298f10ab1cdb8cd6308a85fcb899",
+      "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/8f8096a52d88298f10ab1cdb8cd6308a85fcb899"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/108165712?v=4",
+        "events_url": "https://api.github.com/users/BKtensor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/BKtensor/followers",
+        "following_url": "https://api.github.com/users/BKtensor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/BKtensor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/BKtensor",
+        "id": 108165712,
+        "login": "BKtensor",
+        "node_id": "U_kgDOBnJ6UA",
+        "organizations_url": "https://api.github.com/users/BKtensor/orgs",
+        "received_events_url": "https://api.github.com/users/BKtensor/received_events",
+        "repos_url": "https://api.github.com/users/BKtensor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/BKtensor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/BKtensor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/BKtensor",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/3265dc2e37795bd5b57eb2c2ae3207b63ceb9440/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-08T02:07:46Z",
+          "email": "108165712+BKtensor@users.noreply.github.com",
+          "name": "BKtensor"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-08T02:07:46Z",
+          "email": "108165712+BKtensor@users.noreply.github.com",
+          "name": "BKtensor"
+        },
+        "message": "v2.0.0: front page rebuilt around Sophon-Realtime v2; CHANGELOG\n\nv2 (29B, 4-bit, MLX) is open today on Hugging Face and ModelScope. The v1 family stays below, folded.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_017YFpy8HumGNSWfLatfzDqC",
+        "tree": {
+          "sha": "e34da8b4dcc6552eb531d8c7e76b576f5e550356",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/trees/e34da8b4dcc6552eb531d8c7e76b576f5e550356"
+        },
+        "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/commits/3265dc2e37795bd5b57eb2c2ae3207b63ceb9440",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/108165712?v=4",
+        "events_url": "https://api.github.com/users/BKtensor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/BKtensor/followers",
+        "following_url": "https://api.github.com/users/BKtensor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/BKtensor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/BKtensor",
+        "id": 108165712,
+        "login": "BKtensor",
+        "node_id": "U_kgDOBnJ6UA",
+        "organizations_url": "https://api.github.com/users/BKtensor/orgs",
+        "received_events_url": "https://api.github.com/users/BKtensor/received_events",
+        "repos_url": "https://api.github.com/users/BKtensor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/BKtensor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/BKtensor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/BKtensor",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/3265dc2e37795bd5b57eb2c2ae3207b63ceb9440",
+      "node_id": "C_kwDOVjRyvdoAKDMyNjVkYzJlMzc3OTViZDViNTdlYjJjMmFlMzIwN2I2M2NlYjk0NDA",
+      "parents": [
+        {
+          "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/2eddefbdee84fe32e4b27b8c1b67b5e3af0e68b6",
+          "sha": "2eddefbdee84fe32e4b27b8c1b67b5e3af0e68b6",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/2eddefbdee84fe32e4b27b8c1b67b5e3af0e68b6"
+        }
+      ],
+      "sha": "3265dc2e37795bd5b57eb2c2ae3207b63ceb9440",
+      "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/3265dc2e37795bd5b57eb2c2ae3207b63ceb9440"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/108165712?v=4",
+        "events_url": "https://api.github.com/users/BKtensor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/BKtensor/followers",
+        "following_url": "https://api.github.com/users/BKtensor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/BKtensor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/BKtensor",
+        "id": 108165712,
+        "login": "BKtensor",
+        "node_id": "U_kgDOBnJ6UA",
+        "organizations_url": "https://api.github.com/users/BKtensor/orgs",
+        "received_events_url": "https://api.github.com/users/BKtensor/received_events",
+        "repos_url": "https://api.github.com/users/BKtensor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/BKtensor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/BKtensor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/BKtensor",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/2eddefbdee84fe32e4b27b8c1b67b5e3af0e68b6/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-03T00:55:08Z",
+          "email": "108165712+BKtensor@users.noreply.github.com",
+          "name": "BKtensor"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-03T00:55:08Z",
+          "email": "108165712+BKtensor@users.noreply.github.com",
+          "name": "BKtensor"
+        },
+        "message": "README: one full-width benchmark scorecard; detailed charts folded\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_017YFpy8HumGNSWfLatfzDqC",
+        "tree": {
+          "sha": "2dbbed79c3931d81f651c3599ceae8f8498b61a4",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/trees/2dbbed79c3931d81f651c3599ceae8f8498b61a4"
+        },
+        "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/commits/2eddefbdee84fe32e4b27b8c1b67b5e3af0e68b6",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/108165712?v=4",
+        "events_url": "https://api.github.com/users/BKtensor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/BKtensor/followers",
+        "following_url": "https://api.github.com/users/BKtensor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/BKtensor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/BKtensor",
+        "id": 108165712,
+        "login": "BKtensor",
+        "node_id": "U_kgDOBnJ6UA",
+        "organizations_url": "https://api.github.com/users/BKtensor/orgs",
+        "received_events_url": "https://api.github.com/users/BKtensor/received_events",
+        "repos_url": "https://api.github.com/users/BKtensor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/BKtensor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/BKtensor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/BKtensor",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/2eddefbdee84fe32e4b27b8c1b67b5e3af0e68b6",
+      "node_id": "C_kwDOVjRyvdoAKDJlZGRlZmJkZWU4NGZlMzJlNGIyN2I4YzFiNjdiNWUzYWYwZTY4YjY",
+      "parents": [
+        {
+          "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/74b581e56420e2bf63e3af5d9e90b6011d1861c6",
+          "sha": "74b581e56420e2bf63e3af5d9e90b6011d1861c6",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/74b581e56420e2bf63e3af5d9e90b6011d1861c6"
+        }
+      ],
+      "sha": "2eddefbdee84fe32e4b27b8c1b67b5e3af0e68b6",
+      "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/2eddefbdee84fe32e4b27b8c1b67b5e3af0e68b6"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/108165712?v=4",
+        "events_url": "https://api.github.com/users/BKtensor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/BKtensor/followers",
+        "following_url": "https://api.github.com/users/BKtensor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/BKtensor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/BKtensor",
+        "id": 108165712,
+        "login": "BKtensor",
+        "node_id": "U_kgDOBnJ6UA",
+        "organizations_url": "https://api.github.com/users/BKtensor/orgs",
+        "received_events_url": "https://api.github.com/users/BKtensor/received_events",
+        "repos_url": "https://api.github.com/users/BKtensor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/BKtensor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/BKtensor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/BKtensor",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/74b581e56420e2bf63e3af5d9e90b6011d1861c6/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-02T02:09:13Z",
+          "email": "108165712+BKtensor@users.noreply.github.com",
+          "name": "BKtensor"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-02T02:09:13Z",
+          "email": "108165712+BKtensor@users.noreply.github.com",
+          "name": "BKtensor"
+        },
+        "message": "CHANGELOG: Flash talker entry wording",
+        "tree": {
+          "sha": "c82f32fa11ecfbc6188e0e19359807ca77cefdbc",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/trees/c82f32fa11ecfbc6188e0e19359807ca77cefdbc"
+        },
+        "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/commits/74b581e56420e2bf63e3af5d9e90b6011d1861c6",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/108165712?v=4",
+        "events_url": "https://api.github.com/users/BKtensor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/BKtensor/followers",
+        "following_url": "https://api.github.com/users/BKtensor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/BKtensor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/BKtensor",
+        "id": 108165712,
+        "login": "BKtensor",
+        "node_id": "U_kgDOBnJ6UA",
+        "organizations_url": "https://api.github.com/users/BKtensor/orgs",
+        "received_events_url": "https://api.github.com/users/BKtensor/received_events",
+        "repos_url": "https://api.github.com/users/BKtensor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/BKtensor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/BKtensor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/BKtensor",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/74b581e56420e2bf63e3af5d9e90b6011d1861c6",
+      "node_id": "C_kwDOVjRyvdoAKDc0YjU4MWU1NjQyMGUyYmY2M2UzYWY1ZDllOTBiNjAxMWQxODYxYzY",
+      "parents": [
+        {
+          "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/464efd4d36bf8614493b40ea893f5f37c481541a",
+          "sha": "464efd4d36bf8614493b40ea893f5f37c481541a",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/464efd4d36bf8614493b40ea893f5f37c481541a"
+        }
+      ],
+      "sha": "74b581e56420e2bf63e3af5d9e90b6011d1861c6",
+      "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/74b581e56420e2bf63e3af5d9e90b6011d1861c6"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/108165712?v=4",
+        "events_url": "https://api.github.com/users/BKtensor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/BKtensor/followers",
+        "following_url": "https://api.github.com/users/BKtensor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/BKtensor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/BKtensor",
+        "id": 108165712,
+        "login": "BKtensor",
+        "node_id": "U_kgDOBnJ6UA",
+        "organizations_url": "https://api.github.com/users/BKtensor/orgs",
+        "received_events_url": "https://api.github.com/users/BKtensor/received_events",
+        "repos_url": "https://api.github.com/users/BKtensor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/BKtensor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/BKtensor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/BKtensor",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/464efd4d36bf8614493b40ea893f5f37c481541a/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-02T02:08:53Z",
+          "email": "108165712+BKtensor@users.noreply.github.com",
+          "name": "BKtensor"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-02T02:08:53Z",
+          "email": "108165712+BKtensor@users.noreply.github.com",
+          "name": "BKtensor"
+        },
+        "message": "CHANGELOG: Flash talker weights updated on Hugging Face and ModelScope (long replies)",
+        "tree": {
+          "sha": "3c7239c5d0d2262e9dfd8eb949fb45e6c16e1c22",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/trees/3c7239c5d0d2262e9dfd8eb949fb45e6c16e1c22"
+        },
+        "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/commits/464efd4d36bf8614493b40ea893f5f37c481541a",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/108165712?v=4",
+        "events_url": "https://api.github.com/users/BKtensor/events{/privacy}",
+        "followers_url": "https://api.github.com/users/BKtensor/followers",
+        "following_url": "https://api.github.com/users/BKtensor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/BKtensor/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/BKtensor",
+        "id": 108165712,
+        "login": "BKtensor",
+        "node_id": "U_kgDOBnJ6UA",
+        "organizations_url": "https://api.github.com/users/BKtensor/orgs",
+        "received_events_url": "https://api.github.com/users/BKtensor/received_events",
+        "repos_url": "https://api.github.com/users/BKtensor/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/BKtensor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/BKtensor/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/BKtensor",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/464efd4d36bf8614493b40ea893f5f37c481541a",
+      "node_id": "C_kwDOVjRyvdoAKDQ2NGVmZDRkMzZiZjg2MTQ0OTNiNDBlYTg5M2Y1ZjM3YzQ4MTU0MWE",
+      "parents": [
+        {
+          "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/feb6c5755e4a6e89205528e630e5bc59b89ac7d1",
+          "sha": "feb6c5755e4a6e89205528e630e5bc59b89ac7d1",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/feb6c5755e4a6e89205528e630e5bc59b89ac7d1"
+        }
+      ],
+      "sha": "464efd4d36bf8614493b40ea893f5f37c481541a",
+      "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/464efd4d36bf8614493b40ea893f5f37c481541a"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/81847?v=4",
+        "events_url": "https://api.github.com/users/claude/events{/privacy}",
+        "followers_url": "https://api.github.com/users/claude/followers",
+        "following_url": "https://api.github.com/users/claude/following{/other_user}",
+        "gists_url": "https://api.github.com/users/claude/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/claude",
+        "id": 81847,
+        "login": "claude",
+        "node_id": "MDQ6VXNlcjgxODQ3",
+        "organizations_url": "https://api.github.com/users/claude/orgs",
+        "received_events_url": "https://api.github.com/users/claude/received_events",
+        "repos_url": "https://api.github.com/users/claude/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/claude/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/claude/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/claude",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/feb6c5755e4a6e89205528e630e5bc59b89ac7d1/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-01T06:49:52Z",
+          "email": "noreply@anthropic.com",
+          "name": "Claude"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-01T06:49:52Z",
+          "email": "noreply@anthropic.com",
+          "name": "Claude"
+        },
+        "message": "README: show the latest five news items; phone line not limited to two languages\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_017YFpy8HumGNSWfLatfzDqC",
+        "tree": {
+          "sha": "69595075efb6bcaa56f5de28d9dbc7c5bd3746ec",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/trees/69595075efb6bcaa56f5de28d9dbc7c5bd3746ec"
+        },
+        "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/commits/feb6c5755e4a6e89205528e630e5bc59b89ac7d1",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/81847?v=4",
+        "events_url": "https://api.github.com/users/claude/events{/privacy}",
+        "followers_url": "https://api.github.com/users/claude/followers",
+        "following_url": "https://api.github.com/users/claude/following{/other_user}",
+        "gists_url": "https://api.github.com/users/claude/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/claude",
+        "id": 81847,
+        "login": "claude",
+        "node_id": "MDQ6VXNlcjgxODQ3",
+        "organizations_url": "https://api.github.com/users/claude/orgs",
+        "received_events_url": "https://api.github.com/users/claude/received_events",
+        "repos_url": "https://api.github.com/users/claude/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/claude/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/claude/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/claude",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/feb6c5755e4a6e89205528e630e5bc59b89ac7d1",
+      "node_id": "C_kwDOVjRyvdoAKGZlYjZjNTc1NWU0YTZlODkyMDU1MjhlNjMwZTViYzU5Yjg5YWM3ZDE",
+      "parents": [
+        {
+          "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/e0c3db973249641f9323e5be19704a398859d17b",
+          "sha": "e0c3db973249641f9323e5be19704a398859d17b",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/e0c3db973249641f9323e5be19704a398859d17b"
+        }
+      ],
+      "sha": "feb6c5755e4a6e89205528e630e5bc59b89ac7d1",
+      "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/feb6c5755e4a6e89205528e630e5bc59b89ac7d1"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/81847?v=4",
+        "events_url": "https://api.github.com/users/claude/events{/privacy}",
+        "followers_url": "https://api.github.com/users/claude/followers",
+        "following_url": "https://api.github.com/users/claude/following{/other_user}",
+        "gists_url": "https://api.github.com/users/claude/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/claude",
+        "id": 81847,
+        "login": "claude",
+        "node_id": "MDQ6VXNlcjgxODQ3",
+        "organizations_url": "https://api.github.com/users/claude/orgs",
+        "received_events_url": "https://api.github.com/users/claude/received_events",
+        "repos_url": "https://api.github.com/users/claude/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/claude/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/claude/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/claude",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/e0c3db973249641f9323e5be19704a398859d17b/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-01T06:40:29Z",
+          "email": "noreply@anthropic.com",
+          "name": "Claude"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-01T06:40:29Z",
+          "email": "noreply@anthropic.com",
+          "name": "Claude"
+        },
+        "message": "README: News as short one-liners, latest three shown\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_017YFpy8HumGNSWfLatfzDqC",
+        "tree": {
+          "sha": "c70c62c13a099bfa4fcffd4786bb152b284bdc02",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/trees/c70c62c13a099bfa4fcffd4786bb152b284bdc02"
+        },
+        "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/commits/e0c3db973249641f9323e5be19704a398859d17b",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/81847?v=4",
+        "events_url": "https://api.github.com/users/claude/events{/privacy}",
+        "followers_url": "https://api.github.com/users/claude/followers",
+        "following_url": "https://api.github.com/users/claude/following{/other_user}",
+        "gists_url": "https://api.github.com/users/claude/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/claude",
+        "id": 81847,
+        "login": "claude",
+        "node_id": "MDQ6VXNlcjgxODQ3",
+        "organizations_url": "https://api.github.com/users/claude/orgs",
+        "received_events_url": "https://api.github.com/users/claude/received_events",
+        "repos_url": "https://api.github.com/users/claude/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/claude/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/claude/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/claude",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/e0c3db973249641f9323e5be19704a398859d17b",
+      "node_id": "C_kwDOVjRyvdoAKGUwYzNkYjk3MzI0OTY0MWY5MzIzZTViZTE5NzA0YTM5ODg1OWQxN2I",
+      "parents": [
+        {
+          "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/2debdd1bcd281dbaa6d18ea4483e04214cf09716",
+          "sha": "2debdd1bcd281dbaa6d18ea4483e04214cf09716",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/2debdd1bcd281dbaa6d18ea4483e04214cf09716"
+        }
+      ],
+      "sha": "e0c3db973249641f9323e5be19704a398859d17b",
+      "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/e0c3db973249641f9323e5be19704a398859d17b"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/81847?v=4",
+        "events_url": "https://api.github.com/users/claude/events{/privacy}",
+        "followers_url": "https://api.github.com/users/claude/followers",
+        "following_url": "https://api.github.com/users/claude/following{/other_user}",
+        "gists_url": "https://api.github.com/users/claude/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/claude",
+        "id": 81847,
+        "login": "claude",
+        "node_id": "MDQ6VXNlcjgxODQ3",
+        "organizations_url": "https://api.github.com/users/claude/orgs",
+        "received_events_url": "https://api.github.com/users/claude/received_events",
+        "repos_url": "https://api.github.com/users/claude/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/claude/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/claude/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/claude",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/2debdd1bcd281dbaa6d18ea4483e04214cf09716/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-01T06:36:55Z",
+          "email": "noreply@anthropic.com",
+          "name": "Claude"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-01T06:36:55Z",
+          "email": "noreply@anthropic.com",
+          "name": "Claude"
+        },
+        "message": "README: lead with what it can do; fold the build comparison and the one-command scripts\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_017YFpy8HumGNSWfLatfzDqC",
+        "tree": {
+          "sha": "edf4ed723741d3bd00900f3405a9d41bbc996fdf",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/trees/edf4ed723741d3bd00900f3405a9d41bbc996fdf"
+        },
+        "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/commits/2debdd1bcd281dbaa6d18ea4483e04214cf09716",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/81847?v=4",
+        "events_url": "https://api.github.com/users/claude/events{/privacy}",
+        "followers_url": "https://api.github.com/users/claude/followers",
+        "following_url": "https://api.github.com/users/claude/following{/other_user}",
+        "gists_url": "https://api.github.com/users/claude/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/claude",
+        "id": 81847,
+        "login": "claude",
+        "node_id": "MDQ6VXNlcjgxODQ3",
+        "organizations_url": "https://api.github.com/users/claude/orgs",
+        "received_events_url": "https://api.github.com/users/claude/received_events",
+        "repos_url": "https://api.github.com/users/claude/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/claude/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/claude/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/claude",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/2debdd1bcd281dbaa6d18ea4483e04214cf09716",
+      "node_id": "C_kwDOVjRyvdoAKDJkZWJkZDFiY2QyODFkYmFhNmQxOGVhNDQ4M2UwNDIxNGNmMDk3MTY",
+      "parents": [
+        {
+          "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/6bcdaea8babe7da0cd9a014a9f7174df2248f05f",
+          "sha": "6bcdaea8babe7da0cd9a014a9f7174df2248f05f",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/6bcdaea8babe7da0cd9a014a9f7174df2248f05f"
+        }
+      ],
+      "sha": "2debdd1bcd281dbaa6d18ea4483e04214cf09716",
+      "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/2debdd1bcd281dbaa6d18ea4483e04214cf09716"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/81847?v=4",
+        "events_url": "https://api.github.com/users/claude/events{/privacy}",
+        "followers_url": "https://api.github.com/users/claude/followers",
+        "following_url": "https://api.github.com/users/claude/following{/other_user}",
+        "gists_url": "https://api.github.com/users/claude/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/claude",
+        "id": 81847,
+        "login": "claude",
+        "node_id": "MDQ6VXNlcjgxODQ3",
+        "organizations_url": "https://api.github.com/users/claude/orgs",
+        "received_events_url": "https://api.github.com/users/claude/received_events",
+        "repos_url": "https://api.github.com/users/claude/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/claude/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/claude/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/claude",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/6bcdaea8babe7da0cd9a014a9f7174df2248f05f/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-01T06:30:26Z",
+          "email": "noreply@anthropic.com",
+          "name": "Claude"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-01T06:30:26Z",
+          "email": "noreply@anthropic.com",
+          "name": "Claude"
+        },
+        "message": "README: 4B quick start, 4B fine-tuning, drop duplicate Live command and old 'new in' labels\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_017YFpy8HumGNSWfLatfzDqC",
+        "tree": {
+          "sha": "f073b66f762d5cf7a37f279d9c71afeff7e6ce58",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/trees/f073b66f762d5cf7a37f279d9c71afeff7e6ce58"
+        },
+        "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/commits/6bcdaea8babe7da0cd9a014a9f7174df2248f05f",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/81847?v=4",
+        "events_url": "https://api.github.com/users/claude/events{/privacy}",
+        "followers_url": "https://api.github.com/users/claude/followers",
+        "following_url": "https://api.github.com/users/claude/following{/other_user}",
+        "gists_url": "https://api.github.com/users/claude/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/claude",
+        "id": 81847,
+        "login": "claude",
+        "node_id": "MDQ6VXNlcjgxODQ3",
+        "organizations_url": "https://api.github.com/users/claude/orgs",
+        "received_events_url": "https://api.github.com/users/claude/received_events",
+        "repos_url": "https://api.github.com/users/claude/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/claude/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/claude/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/claude",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/6bcdaea8babe7da0cd9a014a9f7174df2248f05f",
+      "node_id": "C_kwDOVjRyvdoAKDZiY2RhZWE4YmFiZTdkYTBjZDlhMDE0YTlmNzE3NGRmMjI0OGYwNWY",
+      "parents": [
+        {
+          "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/3e5ee6e1fd54e089e2f7cf12a38f4ffc505c688c",
+          "sha": "3e5ee6e1fd54e089e2f7cf12a38f4ffc505c688c",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/3e5ee6e1fd54e089e2f7cf12a38f4ffc505c688c"
+        }
+      ],
+      "sha": "6bcdaea8babe7da0cd9a014a9f7174df2248f05f",
+      "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/6bcdaea8babe7da0cd9a014a9f7174df2248f05f"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/81847?v=4",
+        "events_url": "https://api.github.com/users/claude/events{/privacy}",
+        "followers_url": "https://api.github.com/users/claude/followers",
+        "following_url": "https://api.github.com/users/claude/following{/other_user}",
+        "gists_url": "https://api.github.com/users/claude/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/claude",
+        "id": 81847,
+        "login": "claude",
+        "node_id": "MDQ6VXNlcjgxODQ3",
+        "organizations_url": "https://api.github.com/users/claude/orgs",
+        "received_events_url": "https://api.github.com/users/claude/received_events",
+        "repos_url": "https://api.github.com/users/claude/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/claude/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/claude/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/claude",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/3e5ee6e1fd54e089e2f7cf12a38f4ffc505c688c/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-01T06:07:08Z",
+          "email": "noreply@anthropic.com",
+          "name": "Claude"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-01T06:07:08Z",
+          "email": "noreply@anthropic.com",
+          "name": "Claude"
+        },
+        "message": "README: expand Live mode (what it is, how it works, how to try it)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_017YFpy8HumGNSWfLatfzDqC",
+        "tree": {
+          "sha": "7ec1e552e3e0e7872ac97d05009f1bfa970ef3ea",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/trees/7ec1e552e3e0e7872ac97d05009f1bfa970ef3ea"
+        },
+        "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/commits/3e5ee6e1fd54e089e2f7cf12a38f4ffc505c688c",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/81847?v=4",
+        "events_url": "https://api.github.com/users/claude/events{/privacy}",
+        "followers_url": "https://api.github.com/users/claude/followers",
+        "following_url": "https://api.github.com/users/claude/following{/other_user}",
+        "gists_url": "https://api.github.com/users/claude/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/claude",
+        "id": 81847,
+        "login": "claude",
+        "node_id": "MDQ6VXNlcjgxODQ3",
+        "organizations_url": "https://api.github.com/users/claude/orgs",
+        "received_events_url": "https://api.github.com/users/claude/received_events",
+        "repos_url": "https://api.github.com/users/claude/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/claude/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/claude/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/claude",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/3e5ee6e1fd54e089e2f7cf12a38f4ffc505c688c",
+      "node_id": "C_kwDOVjRyvdoAKDNlNWVlNmUxZmQ1NGUwODllMmY3Y2YxMmEzOGY0ZmZjNTA1YzY4OGM",
+      "parents": [
+        {
+          "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/cf60daf2241690168d8432126752858ba09b8eaa",
+          "sha": "cf60daf2241690168d8432126752858ba09b8eaa",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/cf60daf2241690168d8432126752858ba09b8eaa"
+        }
+      ],
+      "sha": "3e5ee6e1fd54e089e2f7cf12a38f4ffc505c688c",
+      "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/3e5ee6e1fd54e089e2f7cf12a38f4ffc505c688c"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/81847?v=4",
+        "events_url": "https://api.github.com/users/claude/events{/privacy}",
+        "followers_url": "https://api.github.com/users/claude/followers",
+        "following_url": "https://api.github.com/users/claude/following{/other_user}",
+        "gists_url": "https://api.github.com/users/claude/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/claude",
+        "id": 81847,
+        "login": "claude",
+        "node_id": "MDQ6VXNlcjgxODQ3",
+        "organizations_url": "https://api.github.com/users/claude/orgs",
+        "received_events_url": "https://api.github.com/users/claude/received_events",
+        "repos_url": "https://api.github.com/users/claude/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/claude/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/claude/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/claude",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/cf60daf2241690168d8432126752858ba09b8eaa/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-01T05:24:18Z",
+          "email": "noreply@anthropic.com",
+          "name": "Claude"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-01T05:24:18Z",
+          "email": "noreply@anthropic.com",
+          "name": "Claude"
+        },
+        "message": "README: Japanese everyday conversation on Flash builds and 4B-E2E (re-tested 12-01)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_017YFpy8HumGNSWfLatfzDqC",
+        "tree": {
+          "sha": "27d73001a9ebe12f619f95d9a1d0fd7a7f6e9958",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/trees/27d73001a9ebe12f619f95d9a1d0fd7a7f6e9958"
+        },
+        "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/commits/cf60daf2241690168d8432126752858ba09b8eaa",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/81847?v=4",
+        "events_url": "https://api.github.com/users/claude/events{/privacy}",
+        "followers_url": "https://api.github.com/users/claude/followers",
+        "following_url": "https://api.github.com/users/claude/following{/other_user}",
+        "gists_url": "https://api.github.com/users/claude/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/claude",
+        "id": 81847,
+        "login": "claude",
+        "node_id": "MDQ6VXNlcjgxODQ3",
+        "organizations_url": "https://api.github.com/users/claude/orgs",
+        "received_events_url": "https://api.github.com/users/claude/received_events",
+        "repos_url": "https://api.github.com/users/claude/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/claude/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/claude/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/claude",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/cf60daf2241690168d8432126752858ba09b8eaa",
+      "node_id": "C_kwDOVjRyvdoAKGNmNjBkYWYyMjQxNjkwMTY4ZDg0MzIxMjY3NTI4NThiYTA5YjhlYWE",
+      "parents": [
+        {
+          "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/3dc1c4545b3b9c76ef8e8d771054639025601b15",
+          "sha": "3dc1c4545b3b9c76ef8e8d771054639025601b15",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/3dc1c4545b3b9c76ef8e8d771054639025601b15"
+        }
+      ],
+      "sha": "cf60daf2241690168d8432126752858ba09b8eaa",
+      "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/cf60daf2241690168d8432126752858ba09b8eaa"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/81847?v=4",
+        "events_url": "https://api.github.com/users/claude/events{/privacy}",
+        "followers_url": "https://api.github.com/users/claude/followers",
+        "following_url": "https://api.github.com/users/claude/following{/other_user}",
+        "gists_url": "https://api.github.com/users/claude/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/claude",
+        "id": 81847,
+        "login": "claude",
+        "node_id": "MDQ6VXNlcjgxODQ3",
+        "organizations_url": "https://api.github.com/users/claude/orgs",
+        "received_events_url": "https://api.github.com/users/claude/received_events",
+        "repos_url": "https://api.github.com/users/claude/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/claude/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/claude/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/claude",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/3dc1c4545b3b9c76ef8e8d771054639025601b15/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-01T00:02:54Z",
+          "email": "noreply@anthropic.com",
+          "name": "Claude"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-01T00:02:54Z",
+          "email": "noreply@anthropic.com",
+          "name": "Claude"
+        },
+        "message": "bench/compare_4b: link the 75 s comparison video\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_017YFpy8HumGNSWfLatfzDqC",
+        "tree": {
+          "sha": "15b591c0a4fa8f873d815fb95f650ba6483ffe13",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/trees/15b591c0a4fa8f873d815fb95f650ba6483ffe13"
+        },
+        "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/commits/3dc1c4545b3b9c76ef8e8d771054639025601b15",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/81847?v=4",
+        "events_url": "https://api.github.com/users/claude/events{/privacy}",
+        "followers_url": "https://api.github.com/users/claude/followers",
+        "following_url": "https://api.github.com/users/claude/following{/other_user}",
+        "gists_url": "https://api.github.com/users/claude/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/claude",
+        "id": 81847,
+        "login": "claude",
+        "node_id": "MDQ6VXNlcjgxODQ3",
+        "organizations_url": "https://api.github.com/users/claude/orgs",
+        "received_events_url": "https://api.github.com/users/claude/received_events",
+        "repos_url": "https://api.github.com/users/claude/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/claude/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/claude/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/claude",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/3dc1c4545b3b9c76ef8e8d771054639025601b15",
+      "node_id": "C_kwDOVjRyvdoAKDNkYzFjNDU0NWIzYjljNzZlZjhlOGQ3NzEwNTQ2MzkwMjU2MDFiMTU",
+      "parents": [
+        {
+          "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/7f745c695ed195b38f6debcbf71dc989a3c4c1fd",
+          "sha": "7f745c695ed195b38f6debcbf71dc989a3c4c1fd",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/7f745c695ed195b38f6debcbf71dc989a3c4c1fd"
+        }
+      ],
+      "sha": "3dc1c4545b3b9c76ef8e8d771054639025601b15",
+      "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/3dc1c4545b3b9c76ef8e8d771054639025601b15"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/81847?v=4",
+        "events_url": "https://api.github.com/users/claude/events{/privacy}",
+        "followers_url": "https://api.github.com/users/claude/followers",
+        "following_url": "https://api.github.com/users/claude/following{/other_user}",
+        "gists_url": "https://api.github.com/users/claude/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/claude",
+        "id": 81847,
+        "login": "claude",
+        "node_id": "MDQ6VXNlcjgxODQ3",
+        "organizations_url": "https://api.github.com/users/claude/orgs",
+        "received_events_url": "https://api.github.com/users/claude/received_events",
+        "repos_url": "https://api.github.com/users/claude/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/claude/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/claude/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/claude",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/7f745c695ed195b38f6debcbf71dc989a3c4c1fd/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T14:01:43Z",
+          "email": "noreply@anthropic.com",
+          "name": "Claude"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T14:01:43Z",
+          "email": "noreply@anthropic.com",
+          "name": "Claude"
+        },
+        "message": "bench/compare_4b: link the write-up\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_017YFpy8HumGNSWfLatfzDqC",
+        "tree": {
+          "sha": "5690df981e6bfc452c0ea71128f767f629c6d903",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/trees/5690df981e6bfc452c0ea71128f767f629c6d903"
+        },
+        "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/commits/7f745c695ed195b38f6debcbf71dc989a3c4c1fd",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/81847?v=4",
+        "events_url": "https://api.github.com/users/claude/events{/privacy}",
+        "followers_url": "https://api.github.com/users/claude/followers",
+        "following_url": "https://api.github.com/users/claude/following{/other_user}",
+        "gists_url": "https://api.github.com/users/claude/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/claude",
+        "id": 81847,
+        "login": "claude",
+        "node_id": "MDQ6VXNlcjgxODQ3",
+        "organizations_url": "https://api.github.com/users/claude/orgs",
+        "received_events_url": "https://api.github.com/users/claude/received_events",
+        "repos_url": "https://api.github.com/users/claude/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/claude/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/claude/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/claude",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/7f745c695ed195b38f6debcbf71dc989a3c4c1fd",
+      "node_id": "C_kwDOVjRyvdoAKDdmNzQ1YzY5NWVkMTk1YjM4ZjZkZWJjYmY3MWRjOTg5YTNjNGMxZmQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/304e9f5c550694f5a50a9ee46d35b902c129bc62",
+          "sha": "304e9f5c550694f5a50a9ee46d35b902c129bc62",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/304e9f5c550694f5a50a9ee46d35b902c129bc62"
+        }
+      ],
+      "sha": "7f745c695ed195b38f6debcbf71dc989a3c4c1fd",
+      "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/7f745c695ed195b38f6debcbf71dc989a3c4c1fd"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/81847?v=4",
+        "events_url": "https://api.github.com/users/claude/events{/privacy}",
+        "followers_url": "https://api.github.com/users/claude/followers",
+        "following_url": "https://api.github.com/users/claude/following{/other_user}",
+        "gists_url": "https://api.github.com/users/claude/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/claude",
+        "id": 81847,
+        "login": "claude",
+        "node_id": "MDQ6VXNlcjgxODQ3",
+        "organizations_url": "https://api.github.com/users/claude/orgs",
+        "received_events_url": "https://api.github.com/users/claude/received_events",
+        "repos_url": "https://api.github.com/users/claude/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/claude/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/claude/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/claude",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/304e9f5c550694f5a50a9ee46d35b902c129bc62/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T13:49:05Z",
+          "email": "noreply@anthropic.com",
+          "name": "Claude"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T13:49:05Z",
+          "email": "noreply@anthropic.com",
+          "name": "Claude"
+        },
+        "message": "bench/compare_4b: Sophon-Realtime-4B vs Haru-4B, PersonaPlex-7B, Moshi on the same spoken questions, pipeline and judge (protocol, scripts, per-item outputs); News 12-01\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_017YFpy8HumGNSWfLatfzDqC",
+        "tree": {
+          "sha": "e2021be37ee00f076d6b26680a1b6896e0a7f864",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/trees/e2021be37ee00f076d6b26680a1b6896e0a7f864"
+        },
+        "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/commits/304e9f5c550694f5a50a9ee46d35b902c129bc62",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/81847?v=4",
+        "events_url": "https://api.github.com/users/claude/events{/privacy}",
+        "followers_url": "https://api.github.com/users/claude/followers",
+        "following_url": "https://api.github.com/users/claude/following{/other_user}",
+        "gists_url": "https://api.github.com/users/claude/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/claude",
+        "id": 81847,
+        "login": "claude",
+        "node_id": "MDQ6VXNlcjgxODQ3",
+        "organizations_url": "https://api.github.com/users/claude/orgs",
+        "received_events_url": "https://api.github.com/users/claude/received_events",
+        "repos_url": "https://api.github.com/users/claude/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/claude/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/claude/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/claude",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/304e9f5c550694f5a50a9ee46d35b902c129bc62",
+      "node_id": "C_kwDOVjRyvdoAKDMwNGU5ZjVjNTUwNjk0ZjVhNTBhOWVlNDZkMzViOTAyYzEyOWJjNjI",
+      "parents": [
+        {
+          "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/90a20f20c82b7f5ab2f526989d16acb66cd16241",
+          "sha": "90a20f20c82b7f5ab2f526989d16acb66cd16241",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/90a20f20c82b7f5ab2f526989d16acb66cd16241"
+        }
+      ],
+      "sha": "304e9f5c550694f5a50a9ee46d35b902c129bc62",
+      "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/304e9f5c550694f5a50a9ee46d35b902c129bc62"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/81847?v=4",
+        "events_url": "https://api.github.com/users/claude/events{/privacy}",
+        "followers_url": "https://api.github.com/users/claude/followers",
+        "following_url": "https://api.github.com/users/claude/following{/other_user}",
+        "gists_url": "https://api.github.com/users/claude/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/claude",
+        "id": 81847,
+        "login": "claude",
+        "node_id": "MDQ6VXNlcjgxODQ3",
+        "organizations_url": "https://api.github.com/users/claude/orgs",
+        "received_events_url": "https://api.github.com/users/claude/received_events",
+        "repos_url": "https://api.github.com/users/claude/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/claude/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/claude/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/claude",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/90a20f20c82b7f5ab2f526989d16acb66cd16241/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-29T13:45:28Z",
+          "email": "noreply@anthropic.com",
+          "name": "Claude"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-29T13:45:28Z",
+          "email": "noreply@anthropic.com",
+          "name": "Claude"
+        },
+        "message": "README: phone line +1 650-547-4466 (badge and News); oldest News item folded\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_017YFpy8HumGNSWfLatfzDqC",
+        "tree": {
+          "sha": "b15f7dd3a888c33c0d5a400b9fcbf25da4a3c3a5",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/trees/b15f7dd3a888c33c0d5a400b9fcbf25da4a3c3a5"
+        },
+        "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/git/commits/90a20f20c82b7f5ab2f526989d16acb66cd16241",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/81847?v=4",
+        "events_url": "https://api.github.com/users/claude/events{/privacy}",
+        "followers_url": "https://api.github.com/users/claude/followers",
+        "following_url": "https://api.github.com/users/claude/following{/other_user}",
+        "gists_url": "https://api.github.com/users/claude/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/claude",
+        "id": 81847,
+        "login": "claude",
+        "node_id": "MDQ6VXNlcjgxODQ3",
+        "organizations_url": "https://api.github.com/users/claude/orgs",
+        "received_events_url": "https://api.github.com/users/claude/received_events",
+        "repos_url": "https://api.github.com/users/claude/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/claude/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/claude/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/claude",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/90a20f20c82b7f5ab2f526989d16acb66cd16241",
+      "node_id": "C_kwDOVjRyvdoAKDkwYTIwZjIwYzgyYjdmNWFiMmY1MjY5ODlkMTZhY2I2NmNkMTYyNDE",
+      "parents": [
+        {
+          "html_url": "https://github.com/adventists-ai/sophon-realtime/commit/8dfc36b27f3bea6adbd299f4e724f3e7c4f91557",
+          "sha": "8dfc36b27f3bea6adbd299f4e724f3e7c4f91557",
+          "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/8dfc36b27f3bea6adbd299f4e724f3e7c4f91557"
+        }
+      ],
+      "sha": "90a20f20c82b7f5ab2f526989d16acb66cd16241",
+      "url": "https://api.github.com/repos/adventists-ai/sophon-realtime/commits/90a20f20c82b7f5ab2f526989d16acb66cd16241"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

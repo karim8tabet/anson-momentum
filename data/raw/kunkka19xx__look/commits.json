@@ -1,0 +1,170 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/219089255?v=4",
+        "events_url": "https://api.github.com/users/gourab026/events{/privacy}",
+        "followers_url": "https://api.github.com/users/gourab026/followers",
+        "following_url": "https://api.github.com/users/gourab026/following{/other_user}",
+        "gists_url": "https://api.github.com/users/gourab026/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/gourab026",
+        "id": 219089255,
+        "login": "gourab026",
+        "node_id": "U_kgDODQ8JZw",
+        "organizations_url": "https://api.github.com/users/gourab026/orgs",
+        "received_events_url": "https://api.github.com/users/gourab026/received_events",
+        "repos_url": "https://api.github.com/users/gourab026/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/gourab026/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/gourab026/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/gourab026",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/kunkka19xx/look/commits/3aec137e245dc37e70a9d1b063632e38a580fab1/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-09T02:53:56Z",
+          "email": "gourab.cyber26@gmail.com",
+          "name": "Gourab Dasgupta"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-09T02:53:56Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "fix(linows): open the launcher on the pointer's monitor on X11 (#769)\n\n* fix(linows): open the launcher on the pointer's monitor on X11\n\ngpui's X11 primary display is the root window, which spans every monitor, so centring on it put the window on the edge between two side by side monitors. Centre on the RandR monitor under the pointer instead, falling back to the primary monitor and then the first.\n\nCloses #768\n\n* fix(linows): size the launcher for the pointer's monitor on X11\n\nOn X11 screen_height read the whole root window, so next to a taller\nmonitor, or with monitors stacked, the launcher was sized for the wrong\nscreen. Pick the monitor once per summon, on the same X connection as the\ncompositor probe, and have screen_height, bounds and fit all read it.\n\nfit no longer asks RandR itself, so a layout switch cannot move the window\nto a different monitor from the one it opened on.\n\n* fix(linows): pin the X11 scale and ignore pointers on other screens\n\n* fix(linows): fit the launcher to the picked monitor's width on X11\n\n* chore(deps): bump serde_json to 1.0.157 for RUSTSEC-2026-0649/0650\n\ncargo audit fails on serde_json 1.0.154 since these advisories were\npublished on 2026-12-06. Update the core, ffi and linows lockfiles.\n\n* help pr, fix the last cra comment\n\n---------\n\nCo-authored-by: kunkka19xx <nobita079x@gmail.com>",
+        "tree": {
+          "sha": "b569d8e72984679dad15da8954c26a110b6f60b0",
+          "url": "https://api.github.com/repos/kunkka19xx/look/git/trees/b569d8e72984679dad15da8954c26a110b6f60b0"
+        },
+        "url": "https://api.github.com/repos/kunkka19xx/look/git/commits/3aec137e245dc37e70a9d1b063632e38a580fab1",
+        "verification": {
+          "payload": "tree b569d8e72984679dad15da8954c26a110b6f60b0\nparent 1e7318089b0f2b6ad1ec373114cda61948daf79c\nauthor Gourab Dasgupta <gourab.cyber26@gmail.com> 1796784836 +0530\ncommitter GitHub <noreply@github.com> 1796784836 +0900\n\nfix(linows): open the launcher on the pointer's monitor on X11 (#769)\n\n* fix(linows): open the launcher on the pointer's monitor on X11\n\ngpui's X11 primary display is the root window, which spans every monitor, so centring on it put the window on the edge between two side by side monitors. Centre on the RandR monitor under the pointer instead, falling back to the primary monitor and then the first.\n\nCloses #768\n\n* fix(linows): size the launcher for the pointer's monitor on X11\n\nOn X11 screen_height read the whole root window, so next to a taller\nmonitor, or with monitors stacked, the launcher was sized for the wrong\nscreen. Pick the monitor once per summon, on the same X connection as the\ncompositor probe, and have screen_height, bounds and fit all read it.\n\nfit no longer asks RandR itself, so a layout switch cannot move the window\nto a different monitor from the one it opened on.\n\n* fix(linows): pin the X11 scale and ignore pointers on other screens\n\n* fix(linows): fit the launcher to the picked monitor's width on X11\n\n* chore(deps): bump serde_json to 1.0.157 for RUSTSEC-2026-0649/0650\n\ncargo audit fails on serde_json 1.0.154 since these advisories were\npublished on 2026-12-06. Update the core, ffi and linows lockfiles.\n\n* help pr, fix the last cra comment\n\n---------\n\nCo-authored-by: kunkka19xx <nobita079x@gmail.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrGMLECRC1aQ7uu5UhlAAAcLUQAKFs7FjDVVx7wJR45xAMbTKo\ncEJ7gRDdYhfO95rVLFxAFCi9pP75rG1z3qB1Une5+3/+XHCmMb+lY2WPb2MjN5GU\ndxyK8CcHZ4o9hpY4ZFcUYncSVGhJV6FFnayP84m5ZkS+9k/eLomKRPUZfI5nIG91\nYIi3YzB5YVantBlKwYzdY7+hcNMR2k/puvsHj/EUrMGSBS61NM2XBIb1UiWMjLyh\nAdzXXfwoSU1bDOd+H4Blq1zn3/+ahuL7LFalyckCxJlUNcuzF+sXArF3rof/VWo1\npN6bBjaIJKPNQTiMhTdlFfMRx301tPLM6HZhLQqGFoOCccllcHmGYU/WIWqStmbk\nPe+WbfU0pc2hv4VdM3JIxkPwuQLlzZxIwfWKNZiw5sr05MUcCHNLCAk5FHtI5psr\nvA5lV2DvtNKFaLMVfyupdooWuJqwic15bNM72Liqd9Ngtc7FcUHxhE1GhJeXiBqs\n6r9lGNn7RdhU31S/7qahitswYtVpszNADRdc+vr5DTXfZYoQgPXCwM8osZuH2csg\nG8Qq8RvNIyD3LmBK7M+zcXUeUKeVoyvHU1GS3jXA/SgtyUmt+ogGCb+3khDiTc61\nws+FjkpR//gVYmfmyj2dY96mWfJaWJYyjKh6UldteKbW8N+scg82+4f0ESlqFv/I\nu1BcrtyFQGwNhPOkkrKB\n=nC6O\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-12-09T02:53:56Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/kunkka19xx/look/commit/3aec137e245dc37e70a9d1b063632e38a580fab1",
+      "node_id": "C_kwDOR5dOJdoAKDNhZWMxMzdlMjQ1ZGMzN2U3MGE5ZDFiMDYzNjMyZTM4YTU4MGZhYjE",
+      "parents": [
+        {
+          "html_url": "https://github.com/kunkka19xx/look/commit/1e7318089b0f2b6ad1ec373114cda61948daf79c",
+          "sha": "1e7318089b0f2b6ad1ec373114cda61948daf79c",
+          "url": "https://api.github.com/repos/kunkka19xx/look/commits/1e7318089b0f2b6ad1ec373114cda61948daf79c"
+        }
+      ],
+      "sha": "3aec137e245dc37e70a9d1b063632e38a580fab1",
+      "url": "https://api.github.com/repos/kunkka19xx/look/commits/3aec137e245dc37e70a9d1b063632e38a580fab1"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/161188313?v=4",
+        "events_url": "https://api.github.com/users/canta-9142/events{/privacy}",
+        "followers_url": "https://api.github.com/users/canta-9142/followers",
+        "following_url": "https://api.github.com/users/canta-9142/following{/other_user}",
+        "gists_url": "https://api.github.com/users/canta-9142/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/canta-9142",
+        "id": 161188313,
+        "login": "canta-9142",
+        "node_id": "U_kgDOCZuJ2Q",
+        "organizations_url": "https://api.github.com/users/canta-9142/orgs",
+        "received_events_url": "https://api.github.com/users/canta-9142/received_events",
+        "repos_url": "https://api.github.com/users/canta-9142/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/canta-9142/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/canta-9142/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/canta-9142",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/kunkka19xx/look/commits/1e7318089b0f2b6ad1ec373114cda61948daf79c/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-03T08:32:38Z",
+          "email": "work@floating-gate.com",
+          "name": "Kanta Imai"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-03T08:32:38Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "fix(nix): use top-level X11 package attributes (#772)",
+        "tree": {
+          "sha": "e95f38c310fbd122edb2aeb850e79813cf669b46",
+          "url": "https://api.github.com/repos/kunkka19xx/look/git/trees/e95f38c310fbd122edb2aeb850e79813cf669b46"
+        },
+        "url": "https://api.github.com/repos/kunkka19xx/look/git/commits/1e7318089b0f2b6ad1ec373114cda61948daf79c",
+        "verification": {
+          "payload": "tree e95f38c310fbd122edb2aeb850e79813cf669b46\nparent 9a6699ec8a760b74161486984eddbf2505a6e5dc\nauthor Kanta Imai <work@floating-gate.com> 1796286758 +0900\ncommitter GitHub <noreply@github.com> 1796286758 +0900\n\nfix(nix): use top-level X11 package attributes (#772)",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrESkmCRC1aQ7uu5UhlAAAdt8QAK6UGR2Jrffr79VbxE25FZ/z\nvD/PmieUX615/F/io9wWvXnSTOm7EcWf3/8uaNHY2sZDRNDacbNeDTWR7tzyXEKx\ntgAbta75RSrpS2C6dM1qLFqv2zQO5gFXkfm6fSIMpBAFNykKG4L6s0fIQR8OFwMu\nhg0bkSgYWbe6P0mLjQQxTB9vCtXph+oJcrMhn4FjXFm4ukxuB1EBZ6kM2VH2cRd2\nd+f6X3YWdMhUkqyPg6lJokZh5iXQ70VAK/J25kHO9oUsW/u6sFkuR8F2STHTmnU0\niut0k1z2qLzNdljucy8WymegRfE9PVjcZfqa81ssWJBew2I/IpY5hTJ4FatIgTCw\nXRhxiM8MuoaOoKgX10weUE7FTWczVzcz2bBktcFHmWeDhjSpqj51qkO1Rgmt2kfJ\nxUDCeseM0fK8rotFThqZxvWERR8zKd4jMBe1su0pwhXZpVhlEunJGBgIluwq0Zv4\nYZrYB2JsXtlbKZRqniglIDb/O/kxALGYAoUccgUDGObe/WIOXVTB8Bi0ym1PIygC\nrvlCpSUoOQsm/AkPFoQ9FJMK/hO/So0mwaSel1/4XWvoKFttB3qFxmg+JR+sRYS8\nxq2nBBcJb4+Z3ulAB5vm7HQYYulN8VhOl6uDqf1USNACOutS8c1aCa/CSR7nJzpz\nDvxyDQW19RUIYjChCn0K\n=bwcl\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-12-03T08:32:38Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/kunkka19xx/look/commit/1e7318089b0f2b6ad1ec373114cda61948daf79c",
+      "node_id": "C_kwDOR5dOJdoAKDFlNzMxODA4OWIwZjJiNmFkMWVjMzczMTE0Y2RhNjE5NDhkYWY3OWM",
+      "parents": [
+        {
+          "html_url": "https://github.com/kunkka19xx/look/commit/9a6699ec8a760b74161486984eddbf2505a6e5dc",
+          "sha": "9a6699ec8a760b74161486984eddbf2505a6e5dc",
+          "url": "https://api.github.com/repos/kunkka19xx/look/commits/9a6699ec8a760b74161486984eddbf2505a6e5dc"
+        }
+      ],
+      "sha": "1e7318089b0f2b6ad1ec373114cda61948daf79c",
+      "url": "https://api.github.com/repos/kunkka19xx/look/commits/1e7318089b0f2b6ad1ec373114cda61948daf79c"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

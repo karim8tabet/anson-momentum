@@ -1,0 +1,48 @@
+{
+  "body": [
+    {
+      "assets": [],
+      "assets_url": "https://api.github.com/repos/policygate-ai/evidence-verifier/releases/454625432/assets",
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/14905806?v=4",
+        "events_url": "https://api.github.com/users/tmustafad/events{/privacy}",
+        "followers_url": "https://api.github.com/users/tmustafad/followers",
+        "following_url": "https://api.github.com/users/tmustafad/following{/other_user}",
+        "gists_url": "https://api.github.com/users/tmustafad/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/tmustafad",
+        "id": 14905806,
+        "login": "tmustafad",
+        "node_id": "MDQ6VXNlcjE0OTA1ODA2",
+        "organizations_url": "https://api.github.com/users/tmustafad/orgs",
+        "received_events_url": "https://api.github.com/users/tmustafad/received_events",
+        "repos_url": "https://api.github.com/users/tmustafad/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/tmustafad/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/tmustafad/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/tmustafad",
+        "user_view_type": "public"
+      },
+      "body": "First public release of the offline evidence verifier.\r\n\r\n- verify-evidence.py: checks signatures, the hash chain, the manifest and RFC 3161 anchors, offline\r\n- sample/: a pack with seven signed decisions and a tampered copy that fails\r\n- SPEC.md: the pack format and the verification steps",
+      "created_at": "2026-11-22T17:14:55Z",
+      "draft": false,
+      "html_url": "https://github.com/policygate-ai/evidence-verifier/releases/tag/v1.0.0",
+      "id": 454625432,
+      "immutable": false,
+      "name": "1.0.0",
+      "node_id": "RE_kwDOV3poRM4bGQiY",
+      "prerelease": false,
+      "published_at": "2026-11-22T17:37:26Z",
+      "tag_name": "v1.0.0",
+      "tarball_url": "https://api.github.com/repos/policygate-ai/evidence-verifier/tarball/v1.0.0",
+      "target_commitish": "main",
+      "updated_at": "2026-11-22T17:37:26Z",
+      "upload_url": "https://uploads.github.com/repos/policygate-ai/evidence-verifier/releases/454625432/assets{?name,label}",
+      "url": "https://api.github.com/repos/policygate-ai/evidence-verifier/releases/454625432",
+      "zipball_url": "https://api.github.com/repos/policygate-ai/evidence-verifier/zipball/v1.0.0"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

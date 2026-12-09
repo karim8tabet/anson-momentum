@@ -1,0 +1,816 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/163923046?v=4",
+        "events_url": "https://api.github.com/users/joelatgildage/events{/privacy}",
+        "followers_url": "https://api.github.com/users/joelatgildage/followers",
+        "following_url": "https://api.github.com/users/joelatgildage/following{/other_user}",
+        "gists_url": "https://api.github.com/users/joelatgildage/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/joelatgildage",
+        "id": 163923046,
+        "login": "joelatgildage",
+        "node_id": "U_kgDOCcVEZg",
+        "organizations_url": "https://api.github.com/users/joelatgildage/orgs",
+        "received_events_url": "https://api.github.com/users/joelatgildage/received_events",
+        "repos_url": "https://api.github.com/users/joelatgildage/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/joelatgildage/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/joelatgildage/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/joelatgildage",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/claimseed/claimseed/commits/a1890a1797a9b7350fe764f661b35fc90f64cd07/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T15:24:10Z",
+          "email": "163923046+joelatgildage@users.noreply.github.com",
+          "name": "joelatgildage"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T15:24:10Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Merge pull request #8 from claimseed/release-0.8.0\n\nclaimseed 0.8.0",
+        "tree": {
+          "sha": "e97b136fb4b5d509178e9ee5fa5ba151813de8d5",
+          "url": "https://api.github.com/repos/claimseed/claimseed/git/trees/e97b136fb4b5d509178e9ee5fa5ba151813de8d5"
+        },
+        "url": "https://api.github.com/repos/claimseed/claimseed/git/commits/a1890a1797a9b7350fe764f661b35fc90f64cd07",
+        "verification": {
+          "payload": "tree e97b136fb4b5d509178e9ee5fa5ba151813de8d5\nparent 6e9edbb41f21980bebf9d53ef6f2eb6e4bba0360\nparent 733aa5dbc246ddff21f61a47bd682a771de24698\nauthor joelatgildage <163923046+joelatgildage@users.noreply.github.com> 1795447450 -0800\ncommitter GitHub <noreply@github.com> 1795447450 -0800\n\nMerge pull request #8 from claimseed/release-0.8.0\n\nclaimseed 0.8.0",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBFqaCRC1aQ7uu5UhlAAAnNkQAETthdB5N1osxKqR3hqNQq4p\nKvw1I9jSxKFARgI0o67YQjSNZuPecKEGVmNzE6GkImJ2S67Ox5woMkCk0EjwrNgi\nsutm+Afm8T05zsC6F3QTXLUyH5Bs8reNfNo6esitgkB2QbBjzdT2t1Wyt0KYOUiC\nieocCghnJuMVje1qIn8rFhNLpO1YYzKgrLrKiTbWy1w2nHxdqBho6BlAUypzD4TT\n+TziDgRcarDHvkTcKlfAOaWmzdZvY+b1jJoqaUN3ejBd6ZwY3W1ySWSWLDKllt5+\nCH9NZYQpGaUJ0fr/awTHBsWe+wsvWbiZu0y5H/8MeR0B2L4aE2Jl8YCLT2rrh9Iq\nc1n0DPTxFLVtYHBPJX3oTlSVJYOEzWRx8+f4d6kMMNvq+YTA8hv4K4OQY4EVzTAQ\nw4Eyit6Sv1pRZRR0k4pxGudx1jaI7ldFFsTbbD8IYBvZIsXxW/L6oshp77j2orPY\nJXPzT01IG/JjoPgp2E3nkuUc9R7rDc97iTIpTuZhXCJT6MGW2scuPrQPXg0TkIlo\n/OsDxmmccKpv+99jwzFILMEBHTG244laA7FYn6f2zGHRnpNk7inSSuW8iFIQ93X0\nFD+mfRvW/Y+f+cJQV1AJllh7tfcOTVlJs6t3GN/2+6FaPYCLtfj+361cGbCqTK7s\neOSwE99HqR+N4Gwx1469\n=Ogb6\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-23T15:24:11Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/claimseed/claimseed/commit/a1890a1797a9b7350fe764f661b35fc90f64cd07",
+      "node_id": "C_kwDOVZ_AIdoAKGExODkwYTE3OTdhOWI3MzUwZmU3NjRmNjYxYjM1ZmM5MGY2NGNkMDc",
+      "parents": [
+        {
+          "html_url": "https://github.com/claimseed/claimseed/commit/6e9edbb41f21980bebf9d53ef6f2eb6e4bba0360",
+          "sha": "6e9edbb41f21980bebf9d53ef6f2eb6e4bba0360",
+          "url": "https://api.github.com/repos/claimseed/claimseed/commits/6e9edbb41f21980bebf9d53ef6f2eb6e4bba0360"
+        },
+        {
+          "html_url": "https://github.com/claimseed/claimseed/commit/733aa5dbc246ddff21f61a47bd682a771de24698",
+          "sha": "733aa5dbc246ddff21f61a47bd682a771de24698",
+          "url": "https://api.github.com/repos/claimseed/claimseed/commits/733aa5dbc246ddff21f61a47bd682a771de24698"
+        }
+      ],
+      "sha": "a1890a1797a9b7350fe764f661b35fc90f64cd07",
+      "url": "https://api.github.com/repos/claimseed/claimseed/commits/a1890a1797a9b7350fe764f661b35fc90f64cd07"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/claimseed/claimseed/commits/733aa5dbc246ddff21f61a47bd682a771de24698/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T11:09:48Z",
+          "email": "maintainers@gildage.co",
+          "name": "claimseed maintainers"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T11:09:48Z",
+          "email": "maintainers@gildage.co",
+          "name": "claimseed maintainers"
+        },
+        "message": "claimseed 0.8.0\n\nSigned-off-by: claimseed maintainers <maintainers@gildage.co>",
+        "tree": {
+          "sha": "e97b136fb4b5d509178e9ee5fa5ba151813de8d5",
+          "url": "https://api.github.com/repos/claimseed/claimseed/git/trees/e97b136fb4b5d509178e9ee5fa5ba151813de8d5"
+        },
+        "url": "https://api.github.com/repos/claimseed/claimseed/git/commits/733aa5dbc246ddff21f61a47bd682a771de24698",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/claimseed/claimseed/commit/733aa5dbc246ddff21f61a47bd682a771de24698",
+      "node_id": "C_kwDOVZ_AIdoAKDczM2FhNWRiYzI0NmRkZmYyMWY2MWE0N2JkNjgyYTc3MWRlMjQ2OTg",
+      "parents": [
+        {
+          "html_url": "https://github.com/claimseed/claimseed/commit/6e9edbb41f21980bebf9d53ef6f2eb6e4bba0360",
+          "sha": "6e9edbb41f21980bebf9d53ef6f2eb6e4bba0360",
+          "url": "https://api.github.com/repos/claimseed/claimseed/commits/6e9edbb41f21980bebf9d53ef6f2eb6e4bba0360"
+        }
+      ],
+      "sha": "733aa5dbc246ddff21f61a47bd682a771de24698",
+      "url": "https://api.github.com/repos/claimseed/claimseed/commits/733aa5dbc246ddff21f61a47bd682a771de24698"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/163923046?v=4",
+        "events_url": "https://api.github.com/users/joelatgildage/events{/privacy}",
+        "followers_url": "https://api.github.com/users/joelatgildage/followers",
+        "following_url": "https://api.github.com/users/joelatgildage/following{/other_user}",
+        "gists_url": "https://api.github.com/users/joelatgildage/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/joelatgildage",
+        "id": 163923046,
+        "login": "joelatgildage",
+        "node_id": "U_kgDOCcVEZg",
+        "organizations_url": "https://api.github.com/users/joelatgildage/orgs",
+        "received_events_url": "https://api.github.com/users/joelatgildage/received_events",
+        "repos_url": "https://api.github.com/users/joelatgildage/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/joelatgildage/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/joelatgildage/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/joelatgildage",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/claimseed/claimseed/commits/6e9edbb41f21980bebf9d53ef6f2eb6e4bba0360/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-19T04:41:50Z",
+          "email": "163923046+joelatgildage@users.noreply.github.com",
+          "name": "joelatgildage"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-19T04:41:50Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Merge pull request #7 from claimseed/release-0.7.0\n\nclaimseed 0.7.0",
+        "tree": {
+          "sha": "831d6c2079b1e5000d2590272679ec5f2cf58324",
+          "url": "https://api.github.com/repos/claimseed/claimseed/git/trees/831d6c2079b1e5000d2590272679ec5f2cf58324"
+        },
+        "url": "https://api.github.com/repos/claimseed/claimseed/git/commits/6e9edbb41f21980bebf9d53ef6f2eb6e4bba0360",
+        "verification": {
+          "payload": "tree 831d6c2079b1e5000d2590272679ec5f2cf58324\nparent 9a2435224b4dab88d4de28a0c90a7d359e618487\nparent 06906dc7869972ba8c2ea2cbc9a412110a188080\nauthor joelatgildage <163923046+joelatgildage@users.noreply.github.com> 1795063310 -0800\ncommitter GitHub <noreply@github.com> 1795063310 -0800\n\nMerge pull request #7 from claimseed/release-0.7.0\n\nclaimseed 0.7.0",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq/n4OCRC1aQ7uu5UhlAAAThAQAKDuzanilsb+eEEFhO5tI2eE\nI/W2GrrDyzmWjygIDQLh2pfJdVRaE5C9QFigsn6L3bj6A3H2MzdcIM6NdPOSB4sz\n5do33uUdTQPCLo8okrWnL6H7Y3u2tYPvmhIuT6UqeNbnJhQqMvWqYVRSM9O5uYO4\n5/5daGX5UwKLH/G9Jv+/Wffacs7dxSMzPDx9Aqw9UfaNIziqxub2qqLvbc6KNufx\nUmd6pQb9pMubGZbpq0b7NLY4Tj89G966xBKSlLfTVMTJWgYoBKmcB9OIXpF4Rgqi\nB6Vct7whL/DCRYcsIv78rJbXxdJ2zr74spohYG+KGrZZNED6w0E++fBsRxPiHdd6\nGLbhCl0RheiPqOfh+cNIY6+HcuqiUdIgsArHQB4sw6Rep8tj811DPpExFl2IjsVu\n6+MYotSIhVrUzIntzDjzPiLG1xpnvxq3cwwNOVqv6JtemQ53LTm3tChFVJ94y2/J\nycq0ySquktgtudNQ6l6T+tX92F5/4gm2g96liXigSjBN8kSB0CZGGB9EL/1+NHlc\n94k+PTAsq19qoWiCbjOgLAfJO7EzlkdgrD+1YqxUSZd0lOImpHDjXwW5uBeCILfM\nUI8joIfCP2RVS6jWDmQaFRWHiQ/erTVj2jnLnIBM5aaDqPw0RJu7CevwhjtnEx3Y\nCru3YkXOEN2wfbqFwVF0\n=m24U\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-19T04:41:50Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/claimseed/claimseed/commit/6e9edbb41f21980bebf9d53ef6f2eb6e4bba0360",
+      "node_id": "C_kwDOVZ_AIdoAKDZlOWVkYmI0MWYyMTk4MGJlYmY5ZDUzZWY2ZjJlYjZlNGJiYTAzNjA",
+      "parents": [
+        {
+          "html_url": "https://github.com/claimseed/claimseed/commit/9a2435224b4dab88d4de28a0c90a7d359e618487",
+          "sha": "9a2435224b4dab88d4de28a0c90a7d359e618487",
+          "url": "https://api.github.com/repos/claimseed/claimseed/commits/9a2435224b4dab88d4de28a0c90a7d359e618487"
+        },
+        {
+          "html_url": "https://github.com/claimseed/claimseed/commit/06906dc7869972ba8c2ea2cbc9a412110a188080",
+          "sha": "06906dc7869972ba8c2ea2cbc9a412110a188080",
+          "url": "https://api.github.com/repos/claimseed/claimseed/commits/06906dc7869972ba8c2ea2cbc9a412110a188080"
+        }
+      ],
+      "sha": "6e9edbb41f21980bebf9d53ef6f2eb6e4bba0360",
+      "url": "https://api.github.com/repos/claimseed/claimseed/commits/6e9edbb41f21980bebf9d53ef6f2eb6e4bba0360"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/claimseed/claimseed/commits/06906dc7869972ba8c2ea2cbc9a412110a188080/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-19T04:23:06Z",
+          "email": "maintainers@gildage.co",
+          "name": "claimseed maintainers"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-19T04:23:06Z",
+          "email": "maintainers@gildage.co",
+          "name": "claimseed maintainers"
+        },
+        "message": "claimseed 0.7.0\n\nSigned-off-by: claimseed maintainers <maintainers@gildage.co>",
+        "tree": {
+          "sha": "831d6c2079b1e5000d2590272679ec5f2cf58324",
+          "url": "https://api.github.com/repos/claimseed/claimseed/git/trees/831d6c2079b1e5000d2590272679ec5f2cf58324"
+        },
+        "url": "https://api.github.com/repos/claimseed/claimseed/git/commits/06906dc7869972ba8c2ea2cbc9a412110a188080",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/claimseed/claimseed/commit/06906dc7869972ba8c2ea2cbc9a412110a188080",
+      "node_id": "C_kwDOVZ_AIdoAKDA2OTA2ZGM3ODY5OTcyYmE4YzJlYTJjYmM5YTQxMjExMGExODgwODA",
+      "parents": [
+        {
+          "html_url": "https://github.com/claimseed/claimseed/commit/9a2435224b4dab88d4de28a0c90a7d359e618487",
+          "sha": "9a2435224b4dab88d4de28a0c90a7d359e618487",
+          "url": "https://api.github.com/repos/claimseed/claimseed/commits/9a2435224b4dab88d4de28a0c90a7d359e618487"
+        }
+      ],
+      "sha": "06906dc7869972ba8c2ea2cbc9a412110a188080",
+      "url": "https://api.github.com/repos/claimseed/claimseed/commits/06906dc7869972ba8c2ea2cbc9a412110a188080"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/163923046?v=4",
+        "events_url": "https://api.github.com/users/joelatgildage/events{/privacy}",
+        "followers_url": "https://api.github.com/users/joelatgildage/followers",
+        "following_url": "https://api.github.com/users/joelatgildage/following{/other_user}",
+        "gists_url": "https://api.github.com/users/joelatgildage/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/joelatgildage",
+        "id": 163923046,
+        "login": "joelatgildage",
+        "node_id": "U_kgDOCcVEZg",
+        "organizations_url": "https://api.github.com/users/joelatgildage/orgs",
+        "received_events_url": "https://api.github.com/users/joelatgildage/received_events",
+        "repos_url": "https://api.github.com/users/joelatgildage/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/joelatgildage/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/joelatgildage/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/joelatgildage",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/claimseed/claimseed/commits/9a2435224b4dab88d4de28a0c90a7d359e618487/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-15T19:46:59Z",
+          "email": "163923046+joelatgildage@users.noreply.github.com",
+          "name": "joelatgildage"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-15T19:46:59Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Merge pull request #5 from claimseed/release-0.6.0\n\nclaimseed 0.6.0",
+        "tree": {
+          "sha": "7ce46842adb8b14cc2c5be009002e94779c1307d",
+          "url": "https://api.github.com/repos/claimseed/claimseed/git/trees/7ce46842adb8b14cc2c5be009002e94779c1307d"
+        },
+        "url": "https://api.github.com/repos/claimseed/claimseed/git/commits/9a2435224b4dab88d4de28a0c90a7d359e618487",
+        "verification": {
+          "payload": "tree 7ce46842adb8b14cc2c5be009002e94779c1307d\nparent c4c9a6b3ff3a10d3a031531aa7d0f338788765bc\nparent 47d7df30fcc742b094108ab0f0e25fc8511df463\nauthor joelatgildage <163923046+joelatgildage@users.noreply.github.com> 1794772019 -0800\ncommitter GitHub <noreply@github.com> 1794772019 -0800\n\nMerge pull request #5 from claimseed/release-0.6.0\n\nclaimseed 0.6.0",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq+gwzCRC1aQ7uu5UhlAAAduwQAFWUhEY4TPkNzDH+fUfHGRzp\nXWRoWP03867qVDW6NxNfnaMpFG4+X1IFmrK9BoZkJI25tXnRpntXkHfcuvdUV69i\nJtfW51DUA6H8IZjf2NMw/FPPWZ/znHV4lxI0pBqqyyjsAVp22EMFQYd5bPgnQelU\nAr/Ppy72WNKg2wUXOtxgUqCeMdYuHHXvKfJ4sFMXX8zK2wI2G2e+hflyOLL3q11Q\nmwtLRDZGd3WBIUUyYJHk+dXxygJ17qjVKFnrx0s+NVgrqoW+aGwWcoDK7+VABTL+\nEBS6qJITq3yJitxDqEB0D4MJdxWVMns7d84duF4HPcoHrUTOm5QIartunKi2C/nf\nmC7C45QziBhYP5QrxYdpkRtq2d/sYlNjLjtHa7viu1vIwOrPoNnmyVcmNRtW8c/p\nmbg3ZfQ3zkh4h428euuHk+ICvX9n5uLkD+2we9ADCuiXeI4dijFJoImAmC6Ad6sl\ntyHZNh/T4O8Aw+uwgewhniuL3Jo0trIRjOaM8BC5zcxL6nXrw7Yh0Poer2BvvhUD\nbN69x8zLDH+Qq8xAGTEu1TdtlUylZK28f6kO5/3iGfQ2KIZxM/MljHpLDPzpY8rG\nlNVw75TZ9p0UcqIRphPXkfh/8Vbs7JZ8cRHXtZIGxgQ/NMGiPvIzDwgBZMWq7ZOf\nF8wlDXRiCNlYyTUUtd4v\n=T5F0\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-15T19:47:00Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/claimseed/claimseed/commit/9a2435224b4dab88d4de28a0c90a7d359e618487",
+      "node_id": "C_kwDOVZ_AIdoAKDlhMjQzNTIyNGI0ZGFiODhkNGRlMjhhMGM5MGE3ZDM1OWU2MTg0ODc",
+      "parents": [
+        {
+          "html_url": "https://github.com/claimseed/claimseed/commit/c4c9a6b3ff3a10d3a031531aa7d0f338788765bc",
+          "sha": "c4c9a6b3ff3a10d3a031531aa7d0f338788765bc",
+          "url": "https://api.github.com/repos/claimseed/claimseed/commits/c4c9a6b3ff3a10d3a031531aa7d0f338788765bc"
+        },
+        {
+          "html_url": "https://github.com/claimseed/claimseed/commit/47d7df30fcc742b094108ab0f0e25fc8511df463",
+          "sha": "47d7df30fcc742b094108ab0f0e25fc8511df463",
+          "url": "https://api.github.com/repos/claimseed/claimseed/commits/47d7df30fcc742b094108ab0f0e25fc8511df463"
+        }
+      ],
+      "sha": "9a2435224b4dab88d4de28a0c90a7d359e618487",
+      "url": "https://api.github.com/repos/claimseed/claimseed/commits/9a2435224b4dab88d4de28a0c90a7d359e618487"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/claimseed/claimseed/commits/47d7df30fcc742b094108ab0f0e25fc8511df463/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-15T05:39:21Z",
+          "email": "maintainers@gildage.co",
+          "name": "claimseed maintainers"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-15T05:39:21Z",
+          "email": "maintainers@gildage.co",
+          "name": "claimseed maintainers"
+        },
+        "message": "claimseed 0.6.0\n\nSigned-off-by: claimseed maintainers <maintainers@gildage.co>",
+        "tree": {
+          "sha": "7ce46842adb8b14cc2c5be009002e94779c1307d",
+          "url": "https://api.github.com/repos/claimseed/claimseed/git/trees/7ce46842adb8b14cc2c5be009002e94779c1307d"
+        },
+        "url": "https://api.github.com/repos/claimseed/claimseed/git/commits/47d7df30fcc742b094108ab0f0e25fc8511df463",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/claimseed/claimseed/commit/47d7df30fcc742b094108ab0f0e25fc8511df463",
+      "node_id": "C_kwDOVZ_AIdoAKDQ3ZDdkZjMwZmNjNzQyYjA5NDEwOGFiMGYwZTI1ZmM4NTExZGY0NjM",
+      "parents": [
+        {
+          "html_url": "https://github.com/claimseed/claimseed/commit/c4c9a6b3ff3a10d3a031531aa7d0f338788765bc",
+          "sha": "c4c9a6b3ff3a10d3a031531aa7d0f338788765bc",
+          "url": "https://api.github.com/repos/claimseed/claimseed/commits/c4c9a6b3ff3a10d3a031531aa7d0f338788765bc"
+        }
+      ],
+      "sha": "47d7df30fcc742b094108ab0f0e25fc8511df463",
+      "url": "https://api.github.com/repos/claimseed/claimseed/commits/47d7df30fcc742b094108ab0f0e25fc8511df463"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/163923046?v=4",
+        "events_url": "https://api.github.com/users/joelatgildage/events{/privacy}",
+        "followers_url": "https://api.github.com/users/joelatgildage/followers",
+        "following_url": "https://api.github.com/users/joelatgildage/following{/other_user}",
+        "gists_url": "https://api.github.com/users/joelatgildage/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/joelatgildage",
+        "id": 163923046,
+        "login": "joelatgildage",
+        "node_id": "U_kgDOCcVEZg",
+        "organizations_url": "https://api.github.com/users/joelatgildage/orgs",
+        "received_events_url": "https://api.github.com/users/joelatgildage/received_events",
+        "repos_url": "https://api.github.com/users/joelatgildage/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/joelatgildage/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/joelatgildage/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/joelatgildage",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/claimseed/claimseed/commits/c4c9a6b3ff3a10d3a031531aa7d0f338788765bc/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-03T05:32:26Z",
+          "email": "163923046+joelatgildage@users.noreply.github.com",
+          "name": "joelatgildage"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-03T05:32:26Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Merge pull request #3 from claimseed/release-0.5.0\n\nclaimseed 0.5.0",
+        "tree": {
+          "sha": "46647dafbf75c3d42db416b9e579f63df2cbd5af",
+          "url": "https://api.github.com/repos/claimseed/claimseed/git/trees/46647dafbf75c3d42db416b9e579f63df2cbd5af"
+        },
+        "url": "https://api.github.com/repos/claimseed/claimseed/git/commits/c4c9a6b3ff3a10d3a031531aa7d0f338788765bc",
+        "verification": {
+          "payload": "tree 46647dafbf75c3d42db416b9e579f63df2cbd5af\nparent 6c1fd34b59229881d5da8e5210f0c7935bbc837e\nparent 248ac87bb13ceac55712597ea84cc8272b77315f\nauthor joelatgildage <163923046+joelatgildage@users.noreply.github.com> 1793683946 -0800\ncommitter GitHub <noreply@github.com> 1793683946 -0800\n\nMerge pull request #3 from claimseed/release-0.5.0\n\nclaimseed 0.5.0",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq6XHqCRC1aQ7uu5UhlAAAm7cQADmeIYnKumRKg8QPH+fou/WY\n5CoiSaYccv4vwRpfzJ6H4a9VZ3Q7B+Yg+e/KEysHtQCDF5YWZqVODd32X0OTALZR\nlWP9gqLD2mVqP5SZ7fQEtBoPMoMZrZ/4mF0V+yfmXskx+T57Tv4XbFjU+ORHJDic\n4I39IFojNuEZAeNCLe8VSi7phxNS+ug8/x8tjtDLGxXFaqjlmPOOLFwXo/V0aQWH\nd2aofXVu7LkYayuXNBygegRGz0aagT2KprXkcb6czCHjf6WjyyzzyxiVB/aeqKIk\nheu6vkI/T7R0cQoKrppwz9jgrqnCGXmOSDjzBbUtRlVAFmmNXIqMFSpDKJ7ArTi0\nijQQlfqTf9mlb6gQsWD81G2+prB4xoxjRbVnr800rIg2zb1npMWY2QEws8kjz40y\nlW+l4IsRAOfLnVXJRQKsq+lNtwV4qs71DqAXDoxA5fR1AfEBUvG3dltW2jKgTtJZ\nxPqIKN5+eNung5bWgnd9Nt2sJJN5YxqBYnnQ0Su41ztABCKg0qvBWsW8CKk06+d5\nj3anTAzKd94RRoescO3ZKNsh5BmBeLpjKOOuNB6NR4k/gZNwNHrZOERdkAm6OvY2\n143lcfKhY6+0n5IGOjEwaKzhr1rALfp5V6PNIRtnbUk0HrT/RWscs5XHWUbiFzXl\nUFZgtNN5e0yIW2T2NQva\n=t5sU\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-03T05:32:27Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/claimseed/claimseed/commit/c4c9a6b3ff3a10d3a031531aa7d0f338788765bc",
+      "node_id": "C_kwDOVZ_AIdoAKGM0YzlhNmIzZmYzYTEwZDNhMDMxNTMxYWE3ZDBmMzM4Nzg4NzY1YmM",
+      "parents": [
+        {
+          "html_url": "https://github.com/claimseed/claimseed/commit/6c1fd34b59229881d5da8e5210f0c7935bbc837e",
+          "sha": "6c1fd34b59229881d5da8e5210f0c7935bbc837e",
+          "url": "https://api.github.com/repos/claimseed/claimseed/commits/6c1fd34b59229881d5da8e5210f0c7935bbc837e"
+        },
+        {
+          "html_url": "https://github.com/claimseed/claimseed/commit/248ac87bb13ceac55712597ea84cc8272b77315f",
+          "sha": "248ac87bb13ceac55712597ea84cc8272b77315f",
+          "url": "https://api.github.com/repos/claimseed/claimseed/commits/248ac87bb13ceac55712597ea84cc8272b77315f"
+        }
+      ],
+      "sha": "c4c9a6b3ff3a10d3a031531aa7d0f338788765bc",
+      "url": "https://api.github.com/repos/claimseed/claimseed/commits/c4c9a6b3ff3a10d3a031531aa7d0f338788765bc"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/claimseed/claimseed/commits/248ac87bb13ceac55712597ea84cc8272b77315f/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-03T02:21:59Z",
+          "email": "maintainers@gildage.co",
+          "name": "claimseed maintainers"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-03T02:21:59Z",
+          "email": "maintainers@gildage.co",
+          "name": "claimseed maintainers"
+        },
+        "message": "claimseed 0.5.0\n\nSigned-off-by: claimseed maintainers <maintainers@gildage.co>",
+        "tree": {
+          "sha": "46647dafbf75c3d42db416b9e579f63df2cbd5af",
+          "url": "https://api.github.com/repos/claimseed/claimseed/git/trees/46647dafbf75c3d42db416b9e579f63df2cbd5af"
+        },
+        "url": "https://api.github.com/repos/claimseed/claimseed/git/commits/248ac87bb13ceac55712597ea84cc8272b77315f",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/claimseed/claimseed/commit/248ac87bb13ceac55712597ea84cc8272b77315f",
+      "node_id": "C_kwDOVZ_AIdoAKDI0OGFjODdiYjEzY2VhYzU1NzEyNTk3ZWE4NGNjODI3MmI3NzMxNWY",
+      "parents": [
+        {
+          "html_url": "https://github.com/claimseed/claimseed/commit/6c1fd34b59229881d5da8e5210f0c7935bbc837e",
+          "sha": "6c1fd34b59229881d5da8e5210f0c7935bbc837e",
+          "url": "https://api.github.com/repos/claimseed/claimseed/commits/6c1fd34b59229881d5da8e5210f0c7935bbc837e"
+        }
+      ],
+      "sha": "248ac87bb13ceac55712597ea84cc8272b77315f",
+      "url": "https://api.github.com/repos/claimseed/claimseed/commits/248ac87bb13ceac55712597ea84cc8272b77315f"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/163923046?v=4",
+        "events_url": "https://api.github.com/users/joelatgildage/events{/privacy}",
+        "followers_url": "https://api.github.com/users/joelatgildage/followers",
+        "following_url": "https://api.github.com/users/joelatgildage/following{/other_user}",
+        "gists_url": "https://api.github.com/users/joelatgildage/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/joelatgildage",
+        "id": 163923046,
+        "login": "joelatgildage",
+        "node_id": "U_kgDOCcVEZg",
+        "organizations_url": "https://api.github.com/users/joelatgildage/orgs",
+        "received_events_url": "https://api.github.com/users/joelatgildage/received_events",
+        "repos_url": "https://api.github.com/users/joelatgildage/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/joelatgildage/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/joelatgildage/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/joelatgildage",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/claimseed/claimseed/commits/6c1fd34b59229881d5da8e5210f0c7935bbc837e/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-01T04:51:12Z",
+          "email": "163923046+joelatgildage@users.noreply.github.com",
+          "name": "joelatgildage"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-01T04:51:12Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Merge pull request #2 from claimseed/release-0.4.0\n\nclaimseed 0.4.0",
+        "tree": {
+          "sha": "8a93d1849908e4f19a06f158d6846c06758983b4",
+          "url": "https://api.github.com/repos/claimseed/claimseed/git/trees/8a93d1849908e4f19a06f158d6846c06758983b4"
+        },
+        "url": "https://api.github.com/repos/claimseed/claimseed/git/commits/6c1fd34b59229881d5da8e5210f0c7935bbc837e",
+        "verification": {
+          "payload": "tree 8a93d1849908e4f19a06f158d6846c06758983b4\nparent 6a4d32762b207109490f1cd676fd3969770f883c\nparent 8e1d7340ba9114f73ac96ab0ba04ba32ab595527\nauthor joelatgildage <163923046+joelatgildage@users.noreply.github.com> 1793508672 -0700\ncommitter GitHub <noreply@github.com> 1793508672 -0700\n\nMerge pull request #2 from claimseed/release-0.4.0\n\nclaimseed 0.4.0",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq5sVACRC1aQ7uu5UhlAAAiKAQADQNAP6rI0cIf+HVoeXqiaxp\nXHp24bWkXMIJxSj0GXLD5nE7mPQqNqnLXpaixoE4Hmc4r/aObkIFTRJ2w8V1Lu/x\n14nje38JqGFd0JsTo7PYN9bNmP6OVekD5fw3U4ASBK3eLmlKeYV0zL0tqHFIYCGJ\na/65SJr9tpTfEhWy0wuRuxEDPKb0yZLSUiPugYjJnjVQ2Vh8Jajfk+g0IBehUj5K\nKNMvGKFUgtsOx7GfEDpqPlsctvF4bIujCy6GT5+lrjYMQZpImgn4Kb9dtPYrKq3z\nBfkMp1oCeFGJG1ZBHxEbtH5OikFplRfl1XSbuzQnwAp4+yiZHgf3/0DVNiMM+0DK\nnv2OmNdLTlGluMPtBtnhbtpLsV8VH65oOFQN06P6oBTcDKi1TDKAsvpbpZG5LV0x\nf29yoljeAf2WMdRxwzWN6Mxl1zS+5eVLybl8T+U8Lu0FK1+IjxBuxpiuUkO7k4Uw\nArBmjZtq+8XWfzUSK8IhRdvJVWtnUUUWSUZK+i0Hr2lqwlzOe/OD5DMEMo4y/gro\ncV4pA48rs6tZqh/KpeVSjbjF2XQ1Um+WEX2eI1o1ZNutzMmR7qyfsNZDBjv6SYMd\nwBvRDW1Djm+Gqb5VJA6PwidbeB3d/fkR1PP0iKq4XagJmsyJXC9WXbQSSnCOpbi3\nr58KspQ8dDFgRW4UaO9K\n=Ya68\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-01T04:51:12Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/claimseed/claimseed/commit/6c1fd34b59229881d5da8e5210f0c7935bbc837e",
+      "node_id": "C_kwDOVZ_AIdoAKDZjMWZkMzRiNTkyMjk4ODFkNWRhOGU1MjEwZjBjNzkzNWJiYzgzN2U",
+      "parents": [
+        {
+          "html_url": "https://github.com/claimseed/claimseed/commit/6a4d32762b207109490f1cd676fd3969770f883c",
+          "sha": "6a4d32762b207109490f1cd676fd3969770f883c",
+          "url": "https://api.github.com/repos/claimseed/claimseed/commits/6a4d32762b207109490f1cd676fd3969770f883c"
+        },
+        {
+          "html_url": "https://github.com/claimseed/claimseed/commit/8e1d7340ba9114f73ac96ab0ba04ba32ab595527",
+          "sha": "8e1d7340ba9114f73ac96ab0ba04ba32ab595527",
+          "url": "https://api.github.com/repos/claimseed/claimseed/commits/8e1d7340ba9114f73ac96ab0ba04ba32ab595527"
+        }
+      ],
+      "sha": "6c1fd34b59229881d5da8e5210f0c7935bbc837e",
+      "url": "https://api.github.com/repos/claimseed/claimseed/commits/6c1fd34b59229881d5da8e5210f0c7935bbc837e"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/claimseed/claimseed/commits/8e1d7340ba9114f73ac96ab0ba04ba32ab595527/comments",
+      "commit": {
+        "author": {
+          "date": "2026-10-31T01:31:07Z",
+          "email": "maintainers@gildage.co",
+          "name": "claimseed maintainers"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-10-31T01:31:07Z",
+          "email": "maintainers@gildage.co",
+          "name": "claimseed maintainers"
+        },
+        "message": "claimseed 0.4.0\n\nSigned-off-by: claimseed maintainers <maintainers@gildage.co>",
+        "tree": {
+          "sha": "8a93d1849908e4f19a06f158d6846c06758983b4",
+          "url": "https://api.github.com/repos/claimseed/claimseed/git/trees/8a93d1849908e4f19a06f158d6846c06758983b4"
+        },
+        "url": "https://api.github.com/repos/claimseed/claimseed/git/commits/8e1d7340ba9114f73ac96ab0ba04ba32ab595527",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/claimseed/claimseed/commit/8e1d7340ba9114f73ac96ab0ba04ba32ab595527",
+      "node_id": "C_kwDOVZ_AIdoAKDhlMWQ3MzQwYmE5MTE0ZjczYWM5NmFiMGJhMDRiYTMyYWI1OTU1Mjc",
+      "parents": [
+        {
+          "html_url": "https://github.com/claimseed/claimseed/commit/6a4d32762b207109490f1cd676fd3969770f883c",
+          "sha": "6a4d32762b207109490f1cd676fd3969770f883c",
+          "url": "https://api.github.com/repos/claimseed/claimseed/commits/6a4d32762b207109490f1cd676fd3969770f883c"
+        }
+      ],
+      "sha": "8e1d7340ba9114f73ac96ab0ba04ba32ab595527",
+      "url": "https://api.github.com/repos/claimseed/claimseed/commits/8e1d7340ba9114f73ac96ab0ba04ba32ab595527"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/163923046?v=4",
+        "events_url": "https://api.github.com/users/joelatgildage/events{/privacy}",
+        "followers_url": "https://api.github.com/users/joelatgildage/followers",
+        "following_url": "https://api.github.com/users/joelatgildage/following{/other_user}",
+        "gists_url": "https://api.github.com/users/joelatgildage/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/joelatgildage",
+        "id": 163923046,
+        "login": "joelatgildage",
+        "node_id": "U_kgDOCcVEZg",
+        "organizations_url": "https://api.github.com/users/joelatgildage/orgs",
+        "received_events_url": "https://api.github.com/users/joelatgildage/received_events",
+        "repos_url": "https://api.github.com/users/joelatgildage/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/joelatgildage/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/joelatgildage/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/joelatgildage",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/claimseed/claimseed/commits/6a4d32762b207109490f1cd676fd3969770f883c/comments",
+      "commit": {
+        "author": {
+          "date": "2026-10-29T20:55:57Z",
+          "email": "163923046+joelatgildage@users.noreply.github.com",
+          "name": "joelatgildage"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-10-29T20:55:57Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Merge pull request #1 from claimseed/release-0.3.0\n\nclaimseed 0.3.0",
+        "tree": {
+          "sha": "70c312c13fbfbbf3534affc476f24b8600a1e5f7",
+          "url": "https://api.github.com/repos/claimseed/claimseed/git/trees/70c312c13fbfbbf3534affc476f24b8600a1e5f7"
+        },
+        "url": "https://api.github.com/repos/claimseed/claimseed/git/commits/6a4d32762b207109490f1cd676fd3969770f883c",
+        "verification": {
+          "payload": "tree 70c312c13fbfbbf3534affc476f24b8600a1e5f7\nparent 44237e58901cc0c9594316f09ff70716605a0f16\nparent bdac1ac583932c36ee31237e0c8a6be1156a7a85\nauthor joelatgildage <163923046+joelatgildage@users.noreply.github.com> 1793307357 -0700\ncommitter GitHub <noreply@github.com> 1793307357 -0700\n\nMerge pull request #1 from claimseed/release-0.3.0\n\nclaimseed 0.3.0",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq47LdCRC1aQ7uu5UhlAAAeNUQAH3JcWXfjYYaxbe31CxCjxiN\nDHcoGs9bA4Qc0xOJIUFy0e4Mw4ZVofZe/YPfuV+NzOPDHQfzHhGLvDbjFG3lAxeb\npOt0B7Z2HMVl5j3aL9e10fb0YoUf4slipVRTSba1CyMPEMwWGdVaPSaHkFA5EdO9\nexUHs61UUhiQAjldEgNy3d8xO2+f4IQ/Wsj3E50TkGnBCDcthF7aAEzR0HpJn38m\ne9kmzaWNQ5Cv+jue7QOx626RzV5xsNalUqGNQpzaN2vze4dYKnbZGOwvTdABIvaC\nl/+eDw0TiJRuffBSEi2vFodZXDw8Jz4JEk3COtQxM61uBwJPdg27Mn8hIogMny2r\nOBRkHm/zDkgUqsul3rHuQUNDU2quwizx0REztj8XO1O7tuoPgk6HmmX1mY+PlpjO\n+qaa7KeyFwdfaEE3l78nY8Z6ABlYHmoMdAaK6qJuVMynhPDMz3KU2L57JXVr1/Pt\nSDf7bc9gcDaLHWcJ1QunbnTQzpn3H0Iz0ZXGuPTBtVBM+pgzBsPOlDCM+1U3KEpG\nRuHWSpmQe6slZOuwf0tUYAoNsZDxoZidyzuVBdxQm5G9v2EekPpcrfimP/gD+8P0\nbmO9a7+vIpvXM6HNSn81mpqk1BR1UzVcCU+SLJ+Ys5v7bkQnf17K1loPJzo854MJ\nKfqzrT7bBeFlsBrWclMQ\n=cQ3m\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-10-29T20:55:58Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/claimseed/claimseed/commit/6a4d32762b207109490f1cd676fd3969770f883c",
+      "node_id": "C_kwDOVZ_AIdoAKDZhNGQzMjc2MmIyMDcxMDk0OTBmMWNkNjc2ZmQzOTY5NzcwZjg4M2M",
+      "parents": [
+        {
+          "html_url": "https://github.com/claimseed/claimseed/commit/44237e58901cc0c9594316f09ff70716605a0f16",
+          "sha": "44237e58901cc0c9594316f09ff70716605a0f16",
+          "url": "https://api.github.com/repos/claimseed/claimseed/commits/44237e58901cc0c9594316f09ff70716605a0f16"
+        },
+        {
+          "html_url": "https://github.com/claimseed/claimseed/commit/bdac1ac583932c36ee31237e0c8a6be1156a7a85",
+          "sha": "bdac1ac583932c36ee31237e0c8a6be1156a7a85",
+          "url": "https://api.github.com/repos/claimseed/claimseed/commits/bdac1ac583932c36ee31237e0c8a6be1156a7a85"
+        }
+      ],
+      "sha": "6a4d32762b207109490f1cd676fd3969770f883c",
+      "url": "https://api.github.com/repos/claimseed/claimseed/commits/6a4d32762b207109490f1cd676fd3969770f883c"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/claimseed/claimseed/commits/bdac1ac583932c36ee31237e0c8a6be1156a7a85/comments",
+      "commit": {
+        "author": {
+          "date": "2026-10-29T20:03:21Z",
+          "email": "maintainers@gildage.co",
+          "name": "claimseed maintainers"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-10-29T20:03:21Z",
+          "email": "maintainers@gildage.co",
+          "name": "claimseed maintainers"
+        },
+        "message": "claimseed 0.3.0\n\nSigned-off-by: claimseed maintainers <maintainers@gildage.co>",
+        "tree": {
+          "sha": "70c312c13fbfbbf3534affc476f24b8600a1e5f7",
+          "url": "https://api.github.com/repos/claimseed/claimseed/git/trees/70c312c13fbfbbf3534affc476f24b8600a1e5f7"
+        },
+        "url": "https://api.github.com/repos/claimseed/claimseed/git/commits/bdac1ac583932c36ee31237e0c8a6be1156a7a85",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/claimseed/claimseed/commit/bdac1ac583932c36ee31237e0c8a6be1156a7a85",
+      "node_id": "C_kwDOVZ_AIdoAKGJkYWMxYWM1ODM5MzJjMzZlZTMxMjM3ZTBjOGE2YmUxMTU2YTdhODU",
+      "parents": [
+        {
+          "html_url": "https://github.com/claimseed/claimseed/commit/44237e58901cc0c9594316f09ff70716605a0f16",
+          "sha": "44237e58901cc0c9594316f09ff70716605a0f16",
+          "url": "https://api.github.com/repos/claimseed/claimseed/commits/44237e58901cc0c9594316f09ff70716605a0f16"
+        }
+      ],
+      "sha": "bdac1ac583932c36ee31237e0c8a6be1156a7a85",
+      "url": "https://api.github.com/repos/claimseed/claimseed/commits/bdac1ac583932c36ee31237e0c8a6be1156a7a85"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/claimseed/claimseed/commits/44237e58901cc0c9594316f09ff70716605a0f16/comments",
+      "commit": {
+        "author": {
+          "date": "2026-10-28T19:45:59Z",
+          "email": "maintainers@gildage.co",
+          "name": "claimseed maintainers"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-10-28T19:45:59Z",
+          "email": "maintainers@gildage.co",
+          "name": "claimseed maintainers"
+        },
+        "message": "claimseed 0.1.0\n\nSigned-off-by: claimseed maintainers <maintainers@gildage.co>",
+        "tree": {
+          "sha": "9187cb7bddf15f5d1496abedc7e18357b7338396",
+          "url": "https://api.github.com/repos/claimseed/claimseed/git/trees/9187cb7bddf15f5d1496abedc7e18357b7338396"
+        },
+        "url": "https://api.github.com/repos/claimseed/claimseed/git/commits/44237e58901cc0c9594316f09ff70716605a0f16",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/claimseed/claimseed/commit/44237e58901cc0c9594316f09ff70716605a0f16",
+      "node_id": "C_kwDOVZ_AIdoAKDQ0MjM3ZTU4OTAxY2MwYzk1OTQzMTZmMDlmZjcwNzE2NjA1YTBmMTY",
+      "parents": [],
+      "sha": "44237e58901cc0c9594316f09ff70716605a0f16",
+      "url": "https://api.github.com/repos/claimseed/claimseed/commits/44237e58901cc0c9594316f09ff70716605a0f16"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

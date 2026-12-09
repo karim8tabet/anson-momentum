@@ -1,0 +1,662 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/139717591?v=4",
+        "events_url": "https://api.github.com/users/hongnoul/events{/privacy}",
+        "followers_url": "https://api.github.com/users/hongnoul/followers",
+        "following_url": "https://api.github.com/users/hongnoul/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hongnoul/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/hongnoul",
+        "id": 139717591,
+        "login": "hongnoul",
+        "node_id": "U_kgDOCFPr1w",
+        "organizations_url": "https://api.github.com/users/hongnoul/orgs",
+        "received_events_url": "https://api.github.com/users/hongnoul/received_events",
+        "repos_url": "https://api.github.com/users/hongnoul/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/hongnoul/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hongnoul/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/hongnoul",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/hongnoul/mangap/commits/1e4ae014b6c6cf94ad3a26107e800af30a5a346a/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T08:07:13Z",
+          "email": "namyang@mit.edu",
+          "name": "Justin Hong"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T08:07:13Z",
+          "email": "namyang@mit.edu",
+          "name": "Justin Hong"
+        },
+        "message": "docs: comparison table, mangal migration pitch, llms.txt",
+        "tree": {
+          "sha": "3ae85c15ce498e0a09b47ad9f5321a64ee96e8e7",
+          "url": "https://api.github.com/repos/hongnoul/mangap/git/trees/3ae85c15ce498e0a09b47ad9f5321a64ee96e8e7"
+        },
+        "url": "https://api.github.com/repos/hongnoul/mangap/git/commits/1e4ae014b6c6cf94ad3a26107e800af30a5a346a",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/139717591?v=4",
+        "events_url": "https://api.github.com/users/hongnoul/events{/privacy}",
+        "followers_url": "https://api.github.com/users/hongnoul/followers",
+        "following_url": "https://api.github.com/users/hongnoul/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hongnoul/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/hongnoul",
+        "id": 139717591,
+        "login": "hongnoul",
+        "node_id": "U_kgDOCFPr1w",
+        "organizations_url": "https://api.github.com/users/hongnoul/orgs",
+        "received_events_url": "https://api.github.com/users/hongnoul/received_events",
+        "repos_url": "https://api.github.com/users/hongnoul/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/hongnoul/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hongnoul/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/hongnoul",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/hongnoul/mangap/commit/1e4ae014b6c6cf94ad3a26107e800af30a5a346a",
+      "node_id": "C_kwDOV2-339oAKDFlNGFlMDE0YjZjNmNmOTRhZDNhMjYxMDdlODAwYWYzMGE1YTM0NmE",
+      "parents": [
+        {
+          "html_url": "https://github.com/hongnoul/mangap/commit/3a8e344c5cb6e877604c8918b9518f5f18429857",
+          "sha": "3a8e344c5cb6e877604c8918b9518f5f18429857",
+          "url": "https://api.github.com/repos/hongnoul/mangap/commits/3a8e344c5cb6e877604c8918b9518f5f18429857"
+        }
+      ],
+      "sha": "1e4ae014b6c6cf94ad3a26107e800af30a5a346a",
+      "url": "https://api.github.com/repos/hongnoul/mangap/commits/1e4ae014b6c6cf94ad3a26107e800af30a5a346a"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/139717591?v=4",
+        "events_url": "https://api.github.com/users/hongnoul/events{/privacy}",
+        "followers_url": "https://api.github.com/users/hongnoul/followers",
+        "following_url": "https://api.github.com/users/hongnoul/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hongnoul/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/hongnoul",
+        "id": 139717591,
+        "login": "hongnoul",
+        "node_id": "U_kgDOCFPr1w",
+        "organizations_url": "https://api.github.com/users/hongnoul/orgs",
+        "received_events_url": "https://api.github.com/users/hongnoul/received_events",
+        "repos_url": "https://api.github.com/users/hongnoul/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/hongnoul/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hongnoul/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/hongnoul",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/hongnoul/mangap/commits/3a8e344c5cb6e877604c8918b9518f5f18429857/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T08:01:34Z",
+          "email": "namyang@mit.edu",
+          "name": "Justin Hong"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T08:01:34Z",
+          "email": "namyang@mit.edu",
+          "name": "Justin Hong"
+        },
+        "message": "docs: use PNG logo in README",
+        "tree": {
+          "sha": "60a2cd3e081bbc5c1057b393e19e08fd25958bda",
+          "url": "https://api.github.com/repos/hongnoul/mangap/git/trees/60a2cd3e081bbc5c1057b393e19e08fd25958bda"
+        },
+        "url": "https://api.github.com/repos/hongnoul/mangap/git/commits/3a8e344c5cb6e877604c8918b9518f5f18429857",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/139717591?v=4",
+        "events_url": "https://api.github.com/users/hongnoul/events{/privacy}",
+        "followers_url": "https://api.github.com/users/hongnoul/followers",
+        "following_url": "https://api.github.com/users/hongnoul/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hongnoul/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/hongnoul",
+        "id": 139717591,
+        "login": "hongnoul",
+        "node_id": "U_kgDOCFPr1w",
+        "organizations_url": "https://api.github.com/users/hongnoul/orgs",
+        "received_events_url": "https://api.github.com/users/hongnoul/received_events",
+        "repos_url": "https://api.github.com/users/hongnoul/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/hongnoul/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hongnoul/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/hongnoul",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/hongnoul/mangap/commit/3a8e344c5cb6e877604c8918b9518f5f18429857",
+      "node_id": "C_kwDOV2-339oAKDNhOGUzNDRjNWNiNmU4Nzc2MDRjODkxOGI5NTE4ZjVmMTg0Mjk4NTc",
+      "parents": [
+        {
+          "html_url": "https://github.com/hongnoul/mangap/commit/a5ea7203102b5187e729802fd6d89375946eb0e1",
+          "sha": "a5ea7203102b5187e729802fd6d89375946eb0e1",
+          "url": "https://api.github.com/repos/hongnoul/mangap/commits/a5ea7203102b5187e729802fd6d89375946eb0e1"
+        }
+      ],
+      "sha": "3a8e344c5cb6e877604c8918b9518f5f18429857",
+      "url": "https://api.github.com/repos/hongnoul/mangap/commits/3a8e344c5cb6e877604c8918b9518f5f18429857"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/139717591?v=4",
+        "events_url": "https://api.github.com/users/hongnoul/events{/privacy}",
+        "followers_url": "https://api.github.com/users/hongnoul/followers",
+        "following_url": "https://api.github.com/users/hongnoul/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hongnoul/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/hongnoul",
+        "id": 139717591,
+        "login": "hongnoul",
+        "node_id": "U_kgDOCFPr1w",
+        "organizations_url": "https://api.github.com/users/hongnoul/orgs",
+        "received_events_url": "https://api.github.com/users/hongnoul/received_events",
+        "repos_url": "https://api.github.com/users/hongnoul/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/hongnoul/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hongnoul/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/hongnoul",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/hongnoul/mangap/commits/a5ea7203102b5187e729802fd6d89375946eb0e1/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T08:00:45Z",
+          "email": "namyang@mit.edu",
+          "name": "Justin Hong"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T08:00:45Z",
+          "email": "namyang@mit.edu",
+          "name": "Justin Hong"
+        },
+        "message": "docs: rename logo to bust GitHub image cache",
+        "tree": {
+          "sha": "91eba07f25073561c741804524cdf6bab4d739cd",
+          "url": "https://api.github.com/repos/hongnoul/mangap/git/trees/91eba07f25073561c741804524cdf6bab4d739cd"
+        },
+        "url": "https://api.github.com/repos/hongnoul/mangap/git/commits/a5ea7203102b5187e729802fd6d89375946eb0e1",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/139717591?v=4",
+        "events_url": "https://api.github.com/users/hongnoul/events{/privacy}",
+        "followers_url": "https://api.github.com/users/hongnoul/followers",
+        "following_url": "https://api.github.com/users/hongnoul/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hongnoul/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/hongnoul",
+        "id": 139717591,
+        "login": "hongnoul",
+        "node_id": "U_kgDOCFPr1w",
+        "organizations_url": "https://api.github.com/users/hongnoul/orgs",
+        "received_events_url": "https://api.github.com/users/hongnoul/received_events",
+        "repos_url": "https://api.github.com/users/hongnoul/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/hongnoul/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hongnoul/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/hongnoul",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/hongnoul/mangap/commit/a5ea7203102b5187e729802fd6d89375946eb0e1",
+      "node_id": "C_kwDOV2-339oAKGE1ZWE3MjAzMTAyYjUxODdlNzI5ODAyZmQ2ZDg5Mzc1OTQ2ZWIwZTE",
+      "parents": [
+        {
+          "html_url": "https://github.com/hongnoul/mangap/commit/b9569e88ae30daf435ee20b09d550720dca5f037",
+          "sha": "b9569e88ae30daf435ee20b09d550720dca5f037",
+          "url": "https://api.github.com/repos/hongnoul/mangap/commits/b9569e88ae30daf435ee20b09d550720dca5f037"
+        }
+      ],
+      "sha": "a5ea7203102b5187e729802fd6d89375946eb0e1",
+      "url": "https://api.github.com/repos/hongnoul/mangap/commits/a5ea7203102b5187e729802fd6d89375946eb0e1"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/139717591?v=4",
+        "events_url": "https://api.github.com/users/hongnoul/events{/privacy}",
+        "followers_url": "https://api.github.com/users/hongnoul/followers",
+        "following_url": "https://api.github.com/users/hongnoul/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hongnoul/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/hongnoul",
+        "id": 139717591,
+        "login": "hongnoul",
+        "node_id": "U_kgDOCFPr1w",
+        "organizations_url": "https://api.github.com/users/hongnoul/orgs",
+        "received_events_url": "https://api.github.com/users/hongnoul/received_events",
+        "repos_url": "https://api.github.com/users/hongnoul/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/hongnoul/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hongnoul/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/hongnoul",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/hongnoul/mangap/commits/b9569e88ae30daf435ee20b09d550720dca5f037/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T07:58:01Z",
+          "email": "namyang@mit.edu",
+          "name": "Justin Hong"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T07:58:01Z",
+          "email": "namyang@mit.edu",
+          "name": "Justin Hong"
+        },
+        "message": "docs: enlarge README logo",
+        "tree": {
+          "sha": "c380976f40fa062825b7461b9168207357bc5ed2",
+          "url": "https://api.github.com/repos/hongnoul/mangap/git/trees/c380976f40fa062825b7461b9168207357bc5ed2"
+        },
+        "url": "https://api.github.com/repos/hongnoul/mangap/git/commits/b9569e88ae30daf435ee20b09d550720dca5f037",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/139717591?v=4",
+        "events_url": "https://api.github.com/users/hongnoul/events{/privacy}",
+        "followers_url": "https://api.github.com/users/hongnoul/followers",
+        "following_url": "https://api.github.com/users/hongnoul/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hongnoul/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/hongnoul",
+        "id": 139717591,
+        "login": "hongnoul",
+        "node_id": "U_kgDOCFPr1w",
+        "organizations_url": "https://api.github.com/users/hongnoul/orgs",
+        "received_events_url": "https://api.github.com/users/hongnoul/received_events",
+        "repos_url": "https://api.github.com/users/hongnoul/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/hongnoul/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hongnoul/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/hongnoul",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/hongnoul/mangap/commit/b9569e88ae30daf435ee20b09d550720dca5f037",
+      "node_id": "C_kwDOV2-339oAKGI5NTY5ZTg4YWUzMGRhZjQzNWVlMjBiMDlkNTUwNzIwZGNhNWYwMzc",
+      "parents": [
+        {
+          "html_url": "https://github.com/hongnoul/mangap/commit/bc6f79c83813029f0e407c1d9b6d899cca090f74",
+          "sha": "bc6f79c83813029f0e407c1d9b6d899cca090f74",
+          "url": "https://api.github.com/repos/hongnoul/mangap/commits/bc6f79c83813029f0e407c1d9b6d899cca090f74"
+        }
+      ],
+      "sha": "b9569e88ae30daf435ee20b09d550720dca5f037",
+      "url": "https://api.github.com/repos/hongnoul/mangap/commits/b9569e88ae30daf435ee20b09d550720dca5f037"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/139717591?v=4",
+        "events_url": "https://api.github.com/users/hongnoul/events{/privacy}",
+        "followers_url": "https://api.github.com/users/hongnoul/followers",
+        "following_url": "https://api.github.com/users/hongnoul/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hongnoul/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/hongnoul",
+        "id": 139717591,
+        "login": "hongnoul",
+        "node_id": "U_kgDOCFPr1w",
+        "organizations_url": "https://api.github.com/users/hongnoul/orgs",
+        "received_events_url": "https://api.github.com/users/hongnoul/received_events",
+        "repos_url": "https://api.github.com/users/hongnoul/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/hongnoul/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hongnoul/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/hongnoul",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/hongnoul/mangap/commits/bc6f79c83813029f0e407c1d9b6d899cca090f74/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T07:57:25Z",
+          "email": "namyang@mit.edu",
+          "name": "Justin Hong"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T07:57:25Z",
+          "email": "namyang@mit.edu",
+          "name": "Justin Hong"
+        },
+        "message": "docs: logo is just the red ring and P, no character art",
+        "tree": {
+          "sha": "bac8da5cbb25dee3b22593c8cef4ebb08ceaf9b3",
+          "url": "https://api.github.com/repos/hongnoul/mangap/git/trees/bac8da5cbb25dee3b22593c8cef4ebb08ceaf9b3"
+        },
+        "url": "https://api.github.com/repos/hongnoul/mangap/git/commits/bc6f79c83813029f0e407c1d9b6d899cca090f74",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/139717591?v=4",
+        "events_url": "https://api.github.com/users/hongnoul/events{/privacy}",
+        "followers_url": "https://api.github.com/users/hongnoul/followers",
+        "following_url": "https://api.github.com/users/hongnoul/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hongnoul/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/hongnoul",
+        "id": 139717591,
+        "login": "hongnoul",
+        "node_id": "U_kgDOCFPr1w",
+        "organizations_url": "https://api.github.com/users/hongnoul/orgs",
+        "received_events_url": "https://api.github.com/users/hongnoul/received_events",
+        "repos_url": "https://api.github.com/users/hongnoul/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/hongnoul/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hongnoul/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/hongnoul",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/hongnoul/mangap/commit/bc6f79c83813029f0e407c1d9b6d899cca090f74",
+      "node_id": "C_kwDOV2-339oAKGJjNmY3OWM4MzgxMzAyOWYwZTQwN2MxZDliNmQ4OTljY2EwOTBmNzQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/hongnoul/mangap/commit/bdb1d1fb076ee66ab45904d2f388140211fb77b5",
+          "sha": "bdb1d1fb076ee66ab45904d2f388140211fb77b5",
+          "url": "https://api.github.com/repos/hongnoul/mangap/commits/bdb1d1fb076ee66ab45904d2f388140211fb77b5"
+        }
+      ],
+      "sha": "bc6f79c83813029f0e407c1d9b6d899cca090f74",
+      "url": "https://api.github.com/repos/hongnoul/mangap/commits/bc6f79c83813029f0e407c1d9b6d899cca090f74"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/139717591?v=4",
+        "events_url": "https://api.github.com/users/hongnoul/events{/privacy}",
+        "followers_url": "https://api.github.com/users/hongnoul/followers",
+        "following_url": "https://api.github.com/users/hongnoul/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hongnoul/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/hongnoul",
+        "id": 139717591,
+        "login": "hongnoul",
+        "node_id": "U_kgDOCFPr1w",
+        "organizations_url": "https://api.github.com/users/hongnoul/orgs",
+        "received_events_url": "https://api.github.com/users/hongnoul/received_events",
+        "repos_url": "https://api.github.com/users/hongnoul/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/hongnoul/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hongnoul/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/hongnoul",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/hongnoul/mangap/commits/bdb1d1fb076ee66ab45904d2f388140211fb77b5/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T07:55:52Z",
+          "email": "namyang@mit.edu",
+          "name": "Justin Hong"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T07:55:52Z",
+          "email": "namyang@mit.edu",
+          "name": "Justin Hong"
+        },
+        "message": "docs: logo gets red ring and P overlay like the hero art",
+        "tree": {
+          "sha": "25a47e9b0b5d5a04d88234119fbffdb0a8fddbc7",
+          "url": "https://api.github.com/repos/hongnoul/mangap/git/trees/25a47e9b0b5d5a04d88234119fbffdb0a8fddbc7"
+        },
+        "url": "https://api.github.com/repos/hongnoul/mangap/git/commits/bdb1d1fb076ee66ab45904d2f388140211fb77b5",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/139717591?v=4",
+        "events_url": "https://api.github.com/users/hongnoul/events{/privacy}",
+        "followers_url": "https://api.github.com/users/hongnoul/followers",
+        "following_url": "https://api.github.com/users/hongnoul/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hongnoul/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/hongnoul",
+        "id": 139717591,
+        "login": "hongnoul",
+        "node_id": "U_kgDOCFPr1w",
+        "organizations_url": "https://api.github.com/users/hongnoul/orgs",
+        "received_events_url": "https://api.github.com/users/hongnoul/received_events",
+        "repos_url": "https://api.github.com/users/hongnoul/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/hongnoul/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hongnoul/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/hongnoul",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/hongnoul/mangap/commit/bdb1d1fb076ee66ab45904d2f388140211fb77b5",
+      "node_id": "C_kwDOV2-339oAKGJkYjFkMWZiMDc2ZWU2NmFiNDU5MDRkMmYzODgxNDAyMTFmYjc3YjU",
+      "parents": [
+        {
+          "html_url": "https://github.com/hongnoul/mangap/commit/e43b905e1f672eb56590ae6aface33bcfa0aa8cd",
+          "sha": "e43b905e1f672eb56590ae6aface33bcfa0aa8cd",
+          "url": "https://api.github.com/repos/hongnoul/mangap/commits/e43b905e1f672eb56590ae6aface33bcfa0aa8cd"
+        }
+      ],
+      "sha": "bdb1d1fb076ee66ab45904d2f388140211fb77b5",
+      "url": "https://api.github.com/repos/hongnoul/mangap/commits/bdb1d1fb076ee66ab45904d2f388140211fb77b5"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/139717591?v=4",
+        "events_url": "https://api.github.com/users/hongnoul/events{/privacy}",
+        "followers_url": "https://api.github.com/users/hongnoul/followers",
+        "following_url": "https://api.github.com/users/hongnoul/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hongnoul/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/hongnoul",
+        "id": 139717591,
+        "login": "hongnoul",
+        "node_id": "U_kgDOCFPr1w",
+        "organizations_url": "https://api.github.com/users/hongnoul/orgs",
+        "received_events_url": "https://api.github.com/users/hongnoul/received_events",
+        "repos_url": "https://api.github.com/users/hongnoul/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/hongnoul/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hongnoul/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/hongnoul",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/hongnoul/mangap/commits/e43b905e1f672eb56590ae6aface33bcfa0aa8cd/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T07:55:03Z",
+          "email": "namyang@mit.edu",
+          "name": "Justin Hong"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T07:55:03Z",
+          "email": "namyang@mit.edu",
+          "name": "Justin Hong"
+        },
+        "message": "docs: add braille hero logo to README",
+        "tree": {
+          "sha": "46e5188da3d98a65f28ac6be6a28ecdba0fae161",
+          "url": "https://api.github.com/repos/hongnoul/mangap/git/trees/46e5188da3d98a65f28ac6be6a28ecdba0fae161"
+        },
+        "url": "https://api.github.com/repos/hongnoul/mangap/git/commits/e43b905e1f672eb56590ae6aface33bcfa0aa8cd",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/139717591?v=4",
+        "events_url": "https://api.github.com/users/hongnoul/events{/privacy}",
+        "followers_url": "https://api.github.com/users/hongnoul/followers",
+        "following_url": "https://api.github.com/users/hongnoul/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hongnoul/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/hongnoul",
+        "id": 139717591,
+        "login": "hongnoul",
+        "node_id": "U_kgDOCFPr1w",
+        "organizations_url": "https://api.github.com/users/hongnoul/orgs",
+        "received_events_url": "https://api.github.com/users/hongnoul/received_events",
+        "repos_url": "https://api.github.com/users/hongnoul/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/hongnoul/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hongnoul/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/hongnoul",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/hongnoul/mangap/commit/e43b905e1f672eb56590ae6aface33bcfa0aa8cd",
+      "node_id": "C_kwDOV2-339oAKGU0M2I5MDVlMWY2NzJlYjU2NTkwYWU2YWZhY2UzM2JjZmEwYWE4Y2Q",
+      "parents": [
+        {
+          "html_url": "https://github.com/hongnoul/mangap/commit/51fad292ce075ed451b471998f0fc9d06a44ec8e",
+          "sha": "51fad292ce075ed451b471998f0fc9d06a44ec8e",
+          "url": "https://api.github.com/repos/hongnoul/mangap/commits/51fad292ce075ed451b471998f0fc9d06a44ec8e"
+        }
+      ],
+      "sha": "e43b905e1f672eb56590ae6aface33bcfa0aa8cd",
+      "url": "https://api.github.com/repos/hongnoul/mangap/commits/e43b905e1f672eb56590ae6aface33bcfa0aa8cd"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/139717591?v=4",
+        "events_url": "https://api.github.com/users/hongnoul/events{/privacy}",
+        "followers_url": "https://api.github.com/users/hongnoul/followers",
+        "following_url": "https://api.github.com/users/hongnoul/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hongnoul/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/hongnoul",
+        "id": 139717591,
+        "login": "hongnoul",
+        "node_id": "U_kgDOCFPr1w",
+        "organizations_url": "https://api.github.com/users/hongnoul/orgs",
+        "received_events_url": "https://api.github.com/users/hongnoul/received_events",
+        "repos_url": "https://api.github.com/users/hongnoul/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/hongnoul/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hongnoul/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/hongnoul",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/hongnoul/mangap/commits/51fad292ce075ed451b471998f0fc9d06a44ec8e/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T07:53:57Z",
+          "email": "namyang@mit.edu",
+          "name": "Justin Hong"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T07:54:09Z",
+          "email": "namyang@mit.edu",
+          "name": "Justin Hong"
+        },
+        "message": "docs: update demo gif with latest recording",
+        "tree": {
+          "sha": "c10f42998cce725c9a4b47e29555bf57d74fcf1c",
+          "url": "https://api.github.com/repos/hongnoul/mangap/git/trees/c10f42998cce725c9a4b47e29555bf57d74fcf1c"
+        },
+        "url": "https://api.github.com/repos/hongnoul/mangap/git/commits/51fad292ce075ed451b471998f0fc9d06a44ec8e",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/139717591?v=4",
+        "events_url": "https://api.github.com/users/hongnoul/events{/privacy}",
+        "followers_url": "https://api.github.com/users/hongnoul/followers",
+        "following_url": "https://api.github.com/users/hongnoul/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hongnoul/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/hongnoul",
+        "id": 139717591,
+        "login": "hongnoul",
+        "node_id": "U_kgDOCFPr1w",
+        "organizations_url": "https://api.github.com/users/hongnoul/orgs",
+        "received_events_url": "https://api.github.com/users/hongnoul/received_events",
+        "repos_url": "https://api.github.com/users/hongnoul/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/hongnoul/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hongnoul/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/hongnoul",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/hongnoul/mangap/commit/51fad292ce075ed451b471998f0fc9d06a44ec8e",
+      "node_id": "C_kwDOV2-339oAKDUxZmFkMjkyY2UwNzVlZDQ1MWI0NzE5OThmMGZjOWQwNmE0NGVjOGU",
+      "parents": [
+        {
+          "html_url": "https://github.com/hongnoul/mangap/commit/5d4ef152f038f0d65594d3f872669c1c80c82468",
+          "sha": "5d4ef152f038f0d65594d3f872669c1c80c82468",
+          "url": "https://api.github.com/repos/hongnoul/mangap/commits/5d4ef152f038f0d65594d3f872669c1c80c82468"
+        }
+      ],
+      "sha": "51fad292ce075ed451b471998f0fc9d06a44ec8e",
+      "url": "https://api.github.com/repos/hongnoul/mangap/commits/51fad292ce075ed451b471998f0fc9d06a44ec8e"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

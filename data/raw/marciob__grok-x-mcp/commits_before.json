@@ -1,0 +1,492 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/13090422?v=4",
+        "events_url": "https://api.github.com/users/marciob/events{/privacy}",
+        "followers_url": "https://api.github.com/users/marciob/followers",
+        "following_url": "https://api.github.com/users/marciob/following{/other_user}",
+        "gists_url": "https://api.github.com/users/marciob/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/marciob",
+        "id": 13090422,
+        "login": "marciob",
+        "node_id": "MDQ6VXNlcjEzMDkwNDIy",
+        "organizations_url": "https://api.github.com/users/marciob/orgs",
+        "received_events_url": "https://api.github.com/users/marciob/received_events",
+        "repos_url": "https://api.github.com/users/marciob/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/marciob/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/marciob/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/marciob",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/marciob/grok-x-mcp/commits/dc4b1a34ab84789eecb8a57f5a18a192fcd2b891/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T01:08:18Z",
+          "email": "13090422+marciob@users.noreply.github.com",
+          "name": "m"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T01:08:18Z",
+          "email": "13090422+marciob@users.noreply.github.com",
+          "name": "m"
+        },
+        "message": "Add optional x_video tool: read a post's video through Grok Bot's watchVideo\n\nOff by default. ENABLE_X_VIDEO=1 adds the x_video tool and the x_video skill\nto setup-prompt; the routine then takes both request types. The video is read\nby the built-in watchVideo subagent of Grok Bot, so nothing runs on the server\n(no ffmpeg, no speech-to-text, no extra disk). The setup text without the flag\nis unchanged, so existing routines need no update.\n\nAlso: test-video command, README section, version 0.2.0. Skill steps tested\nwith a real Grok Bot on a NASA post (103 s, 18 s video).\n\nClaude-Session: https://claude.ai/code/session_01ALnWQDgSH1DBFBx6xijXzM",
+        "tree": {
+          "sha": "cbd3766b91caaa23a8e6088c6870292e38bdeb8c",
+          "url": "https://api.github.com/repos/marciob/grok-x-mcp/git/trees/cbd3766b91caaa23a8e6088c6870292e38bdeb8c"
+        },
+        "url": "https://api.github.com/repos/marciob/grok-x-mcp/git/commits/dc4b1a34ab84789eecb8a57f5a18a192fcd2b891",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/13090422?v=4",
+        "events_url": "https://api.github.com/users/marciob/events{/privacy}",
+        "followers_url": "https://api.github.com/users/marciob/followers",
+        "following_url": "https://api.github.com/users/marciob/following{/other_user}",
+        "gists_url": "https://api.github.com/users/marciob/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/marciob",
+        "id": 13090422,
+        "login": "marciob",
+        "node_id": "MDQ6VXNlcjEzMDkwNDIy",
+        "organizations_url": "https://api.github.com/users/marciob/orgs",
+        "received_events_url": "https://api.github.com/users/marciob/received_events",
+        "repos_url": "https://api.github.com/users/marciob/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/marciob/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/marciob/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/marciob",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/marciob/grok-x-mcp/commit/dc4b1a34ab84789eecb8a57f5a18a192fcd2b891",
+      "node_id": "C_kwDOV8Zcs9oAKGRjNGIxYTM0YWI4NDc4OWVlY2I4YTU3ZjVhMThhMTkyZmNkMmI4OTE",
+      "parents": [
+        {
+          "html_url": "https://github.com/marciob/grok-x-mcp/commit/74198911b8e2c54802f23aa6dcb5672c674c6e6d",
+          "sha": "74198911b8e2c54802f23aa6dcb5672c674c6e6d",
+          "url": "https://api.github.com/repos/marciob/grok-x-mcp/commits/74198911b8e2c54802f23aa6dcb5672c674c6e6d"
+        }
+      ],
+      "sha": "dc4b1a34ab84789eecb8a57f5a18a192fcd2b891",
+      "url": "https://api.github.com/repos/marciob/grok-x-mcp/commits/dc4b1a34ab84789eecb8a57f5a18a192fcd2b891"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/13090422?v=4",
+        "events_url": "https://api.github.com/users/marciob/events{/privacy}",
+        "followers_url": "https://api.github.com/users/marciob/followers",
+        "following_url": "https://api.github.com/users/marciob/following{/other_user}",
+        "gists_url": "https://api.github.com/users/marciob/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/marciob",
+        "id": 13090422,
+        "login": "marciob",
+        "node_id": "MDQ6VXNlcjEzMDkwNDIy",
+        "organizations_url": "https://api.github.com/users/marciob/orgs",
+        "received_events_url": "https://api.github.com/users/marciob/received_events",
+        "repos_url": "https://api.github.com/users/marciob/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/marciob/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/marciob/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/marciob",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/marciob/grok-x-mcp/commits/74198911b8e2c54802f23aa6dcb5672c674c6e6d/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T03:22:59Z",
+          "email": "13090422+marciob@users.noreply.github.com",
+          "name": "m"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T03:22:59Z",
+          "email": "13090422+marciob@users.noreply.github.com",
+          "name": "m"
+        },
+        "message": "Setup text: search in one turn, no schema lookup, no code cell\n\nThe Grok Bot platform has no code cell that can call MCP connectors, so\n\"one code cell\" asked for something that does not exist. Ask for all\nsearches in the same turn instead. Name the tool as it shows\n(x/search_posts_all) and skip the schema lookup unless a call fails:\nthat lookup cost about 6 s per search in a live test on 2026-11-25.\n\nClaude-Session: https://claude.ai/code/session_01ALnWQDrUms86yceJziGEiv",
+        "tree": {
+          "sha": "3d870b657ae40a521f0b18f87c34e80262bb4b60",
+          "url": "https://api.github.com/repos/marciob/grok-x-mcp/git/trees/3d870b657ae40a521f0b18f87c34e80262bb4b60"
+        },
+        "url": "https://api.github.com/repos/marciob/grok-x-mcp/git/commits/74198911b8e2c54802f23aa6dcb5672c674c6e6d",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/13090422?v=4",
+        "events_url": "https://api.github.com/users/marciob/events{/privacy}",
+        "followers_url": "https://api.github.com/users/marciob/followers",
+        "following_url": "https://api.github.com/users/marciob/following{/other_user}",
+        "gists_url": "https://api.github.com/users/marciob/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/marciob",
+        "id": 13090422,
+        "login": "marciob",
+        "node_id": "MDQ6VXNlcjEzMDkwNDIy",
+        "organizations_url": "https://api.github.com/users/marciob/orgs",
+        "received_events_url": "https://api.github.com/users/marciob/received_events",
+        "repos_url": "https://api.github.com/users/marciob/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/marciob/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/marciob/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/marciob",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/marciob/grok-x-mcp/commit/74198911b8e2c54802f23aa6dcb5672c674c6e6d",
+      "node_id": "C_kwDOV8Zcs9oAKDc0MTk4OTExYjhlMmM1NDgwMmYyM2FhNmRjYjU2NzJjNjc0YzZlNmQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/marciob/grok-x-mcp/commit/2691823faf8c78333e1617438dc9dc7a71258cb5",
+          "sha": "2691823faf8c78333e1617438dc9dc7a71258cb5",
+          "url": "https://api.github.com/repos/marciob/grok-x-mcp/commits/2691823faf8c78333e1617438dc9dc7a71258cb5"
+        }
+      ],
+      "sha": "74198911b8e2c54802f23aa6dcb5672c674c6e6d",
+      "url": "https://api.github.com/repos/marciob/grok-x-mcp/commits/74198911b8e2c54802f23aa6dcb5672c674c6e6d"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/13090422?v=4",
+        "events_url": "https://api.github.com/users/marciob/events{/privacy}",
+        "followers_url": "https://api.github.com/users/marciob/followers",
+        "following_url": "https://api.github.com/users/marciob/following{/other_user}",
+        "gists_url": "https://api.github.com/users/marciob/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/marciob",
+        "id": 13090422,
+        "login": "marciob",
+        "node_id": "MDQ6VXNlcjEzMDkwNDIy",
+        "organizations_url": "https://api.github.com/users/marciob/orgs",
+        "received_events_url": "https://api.github.com/users/marciob/received_events",
+        "repos_url": "https://api.github.com/users/marciob/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/marciob/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/marciob/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/marciob",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/marciob/grok-x-mcp/commits/2691823faf8c78333e1617438dc9dc7a71258cb5/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T18:45:02Z",
+          "email": "13090422+marciob@users.noreply.github.com",
+          "name": "m"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T18:45:02Z",
+          "email": "13090422+marciob@users.noreply.github.com",
+          "name": "m"
+        },
+        "message": "Keep post media (type, URL, alt, size) and attach photos as images with images: true; ask Grok Bot for alt_text, size and variants",
+        "tree": {
+          "sha": "e47975cd37a1afe098f005b5817c3ba2ad750c15",
+          "url": "https://api.github.com/repos/marciob/grok-x-mcp/git/trees/e47975cd37a1afe098f005b5817c3ba2ad750c15"
+        },
+        "url": "https://api.github.com/repos/marciob/grok-x-mcp/git/commits/2691823faf8c78333e1617438dc9dc7a71258cb5",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/13090422?v=4",
+        "events_url": "https://api.github.com/users/marciob/events{/privacy}",
+        "followers_url": "https://api.github.com/users/marciob/followers",
+        "following_url": "https://api.github.com/users/marciob/following{/other_user}",
+        "gists_url": "https://api.github.com/users/marciob/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/marciob",
+        "id": 13090422,
+        "login": "marciob",
+        "node_id": "MDQ6VXNlcjEzMDkwNDIy",
+        "organizations_url": "https://api.github.com/users/marciob/orgs",
+        "received_events_url": "https://api.github.com/users/marciob/received_events",
+        "repos_url": "https://api.github.com/users/marciob/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/marciob/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/marciob/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/marciob",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/marciob/grok-x-mcp/commit/2691823faf8c78333e1617438dc9dc7a71258cb5",
+      "node_id": "C_kwDOV8Zcs9oAKDI2OTE4MjNmYWY4Yzc4MzMzZTE2MTc0MzhkYzlkYzdhNzEyNThjYjU",
+      "parents": [
+        {
+          "html_url": "https://github.com/marciob/grok-x-mcp/commit/592e4ace580177e9da9d1bf096123209e8cafc53",
+          "sha": "592e4ace580177e9da9d1bf096123209e8cafc53",
+          "url": "https://api.github.com/repos/marciob/grok-x-mcp/commits/592e4ace580177e9da9d1bf096123209e8cafc53"
+        }
+      ],
+      "sha": "2691823faf8c78333e1617438dc9dc7a71258cb5",
+      "url": "https://api.github.com/repos/marciob/grok-x-mcp/commits/2691823faf8c78333e1617438dc9dc7a71258cb5"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/13090422?v=4",
+        "events_url": "https://api.github.com/users/marciob/events{/privacy}",
+        "followers_url": "https://api.github.com/users/marciob/followers",
+        "following_url": "https://api.github.com/users/marciob/following{/other_user}",
+        "gists_url": "https://api.github.com/users/marciob/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/marciob",
+        "id": 13090422,
+        "login": "marciob",
+        "node_id": "MDQ6VXNlcjEzMDkwNDIy",
+        "organizations_url": "https://api.github.com/users/marciob/orgs",
+        "received_events_url": "https://api.github.com/users/marciob/received_events",
+        "repos_url": "https://api.github.com/users/marciob/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/marciob/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/marciob/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/marciob",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/marciob/grok-x-mcp/commits/592e4ace580177e9da9d1bf096123209e8cafc53/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T17:49:23Z",
+          "email": "13090422+marciob@users.noreply.github.com",
+          "name": "m"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T17:49:23Z",
+          "email": "13090422+marciob@users.noreply.github.com",
+          "name": "m"
+        },
+        "message": "Refuse a PUBLIC_URL on a port other than 443: Grok Bot routines reach only 443",
+        "tree": {
+          "sha": "ebb8d5a3deaadb0f9c59cf50b7ba19a7a81cf2e3",
+          "url": "https://api.github.com/repos/marciob/grok-x-mcp/git/trees/ebb8d5a3deaadb0f9c59cf50b7ba19a7a81cf2e3"
+        },
+        "url": "https://api.github.com/repos/marciob/grok-x-mcp/git/commits/592e4ace580177e9da9d1bf096123209e8cafc53",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/13090422?v=4",
+        "events_url": "https://api.github.com/users/marciob/events{/privacy}",
+        "followers_url": "https://api.github.com/users/marciob/followers",
+        "following_url": "https://api.github.com/users/marciob/following{/other_user}",
+        "gists_url": "https://api.github.com/users/marciob/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/marciob",
+        "id": 13090422,
+        "login": "marciob",
+        "node_id": "MDQ6VXNlcjEzMDkwNDIy",
+        "organizations_url": "https://api.github.com/users/marciob/orgs",
+        "received_events_url": "https://api.github.com/users/marciob/received_events",
+        "repos_url": "https://api.github.com/users/marciob/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/marciob/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/marciob/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/marciob",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/marciob/grok-x-mcp/commit/592e4ace580177e9da9d1bf096123209e8cafc53",
+      "node_id": "C_kwDOV8Zcs9oAKDU5MmU0YWNlNTgwMTc3ZTlkYTlkMWJmMDk2MTIzMjA5ZThjYWZjNTM",
+      "parents": [
+        {
+          "html_url": "https://github.com/marciob/grok-x-mcp/commit/49f2fbac364e1f5ab88b537ceabc0ff5ad5da8a9",
+          "sha": "49f2fbac364e1f5ab88b537ceabc0ff5ad5da8a9",
+          "url": "https://api.github.com/repos/marciob/grok-x-mcp/commits/49f2fbac364e1f5ab88b537ceabc0ff5ad5da8a9"
+        }
+      ],
+      "sha": "592e4ace580177e9da9d1bf096123209e8cafc53",
+      "url": "https://api.github.com/repos/marciob/grok-x-mcp/commits/592e4ace580177e9da9d1bf096123209e8cafc53"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/13090422?v=4",
+        "events_url": "https://api.github.com/users/marciob/events{/privacy}",
+        "followers_url": "https://api.github.com/users/marciob/followers",
+        "following_url": "https://api.github.com/users/marciob/following{/other_user}",
+        "gists_url": "https://api.github.com/users/marciob/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/marciob",
+        "id": 13090422,
+        "login": "marciob",
+        "node_id": "MDQ6VXNlcjEzMDkwNDIy",
+        "organizations_url": "https://api.github.com/users/marciob/orgs",
+        "received_events_url": "https://api.github.com/users/marciob/received_events",
+        "repos_url": "https://api.github.com/users/marciob/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/marciob/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/marciob/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/marciob",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/marciob/grok-x-mcp/commits/49f2fbac364e1f5ab88b537ceabc0ff5ad5da8a9/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T16:53:10Z",
+          "email": "13090422+marciob@users.noreply.github.com",
+          "name": "m"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T16:53:10Z",
+          "email": "13090422+marciob@users.noreply.github.com",
+          "name": "m"
+        },
+        "message": "README: the setup text must go into a normal Grok Bot chat",
+        "tree": {
+          "sha": "d2e39de637476bda677a3fcf13cdf23346519cb1",
+          "url": "https://api.github.com/repos/marciob/grok-x-mcp/git/trees/d2e39de637476bda677a3fcf13cdf23346519cb1"
+        },
+        "url": "https://api.github.com/repos/marciob/grok-x-mcp/git/commits/49f2fbac364e1f5ab88b537ceabc0ff5ad5da8a9",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/13090422?v=4",
+        "events_url": "https://api.github.com/users/marciob/events{/privacy}",
+        "followers_url": "https://api.github.com/users/marciob/followers",
+        "following_url": "https://api.github.com/users/marciob/following{/other_user}",
+        "gists_url": "https://api.github.com/users/marciob/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/marciob",
+        "id": 13090422,
+        "login": "marciob",
+        "node_id": "MDQ6VXNlcjEzMDkwNDIy",
+        "organizations_url": "https://api.github.com/users/marciob/orgs",
+        "received_events_url": "https://api.github.com/users/marciob/received_events",
+        "repos_url": "https://api.github.com/users/marciob/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/marciob/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/marciob/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/marciob",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/marciob/grok-x-mcp/commit/49f2fbac364e1f5ab88b537ceabc0ff5ad5da8a9",
+      "node_id": "C_kwDOV8Zcs9oAKDQ5ZjJmYmFjMzY0ZTFmNWFiODhiNTM3Y2VhYmMwZmY1YWQ1ZGE4YTk",
+      "parents": [
+        {
+          "html_url": "https://github.com/marciob/grok-x-mcp/commit/742bf42b32dc705ab500f61fe2fc2c3e54c9386b",
+          "sha": "742bf42b32dc705ab500f61fe2fc2c3e54c9386b",
+          "url": "https://api.github.com/repos/marciob/grok-x-mcp/commits/742bf42b32dc705ab500f61fe2fc2c3e54c9386b"
+        }
+      ],
+      "sha": "49f2fbac364e1f5ab88b537ceabc0ff5ad5da8a9",
+      "url": "https://api.github.com/repos/marciob/grok-x-mcp/commits/49f2fbac364e1f5ab88b537ceabc0ff5ad5da8a9"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/13090422?v=4",
+        "events_url": "https://api.github.com/users/marciob/events{/privacy}",
+        "followers_url": "https://api.github.com/users/marciob/followers",
+        "following_url": "https://api.github.com/users/marciob/following{/other_user}",
+        "gists_url": "https://api.github.com/users/marciob/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/marciob",
+        "id": 13090422,
+        "login": "marciob",
+        "node_id": "MDQ6VXNlcjEzMDkwNDIy",
+        "organizations_url": "https://api.github.com/users/marciob/orgs",
+        "received_events_url": "https://api.github.com/users/marciob/received_events",
+        "repos_url": "https://api.github.com/users/marciob/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/marciob/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/marciob/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/marciob",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/marciob/grok-x-mcp/commits/742bf42b32dc705ab500f61fe2fc2c3e54c9386b/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T16:47:57Z",
+          "email": "13090422+marciob@users.noreply.github.com",
+          "name": "m"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T16:47:57Z",
+          "email": "13090422+marciob@users.noreply.github.com",
+          "name": "m"
+        },
+        "message": "grok-x-mcp: search X from MCP clients through your own Grok Bot routine",
+        "tree": {
+          "sha": "7e0fce426f1a05a4d5142d5d303e1171852ff410",
+          "url": "https://api.github.com/repos/marciob/grok-x-mcp/git/trees/7e0fce426f1a05a4d5142d5d303e1171852ff410"
+        },
+        "url": "https://api.github.com/repos/marciob/grok-x-mcp/git/commits/742bf42b32dc705ab500f61fe2fc2c3e54c9386b",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/13090422?v=4",
+        "events_url": "https://api.github.com/users/marciob/events{/privacy}",
+        "followers_url": "https://api.github.com/users/marciob/followers",
+        "following_url": "https://api.github.com/users/marciob/following{/other_user}",
+        "gists_url": "https://api.github.com/users/marciob/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/marciob",
+        "id": 13090422,
+        "login": "marciob",
+        "node_id": "MDQ6VXNlcjEzMDkwNDIy",
+        "organizations_url": "https://api.github.com/users/marciob/orgs",
+        "received_events_url": "https://api.github.com/users/marciob/received_events",
+        "repos_url": "https://api.github.com/users/marciob/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/marciob/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/marciob/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/marciob",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/marciob/grok-x-mcp/commit/742bf42b32dc705ab500f61fe2fc2c3e54c9386b",
+      "node_id": "C_kwDOV8Zcs9oAKDc0MmJmNDJiMzJkYzcwNWFiNTAwZjYxZmUyZmMyYzNlNTRjOTM4NmI",
+      "parents": [],
+      "sha": "742bf42b32dc705ab500f61fe2fc2c3e54c9386b",
+      "url": "https://api.github.com/repos/marciob/grok-x-mcp/commits/742bf42b32dc705ab500f61fe2fc2c3e54c9386b"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

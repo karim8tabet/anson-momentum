@@ -1,0 +1,1562 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/197718739?v=4",
+        "events_url": "https://api.github.com/users/edan-ais/events{/privacy}",
+        "followers_url": "https://api.github.com/users/edan-ais/followers",
+        "following_url": "https://api.github.com/users/edan-ais/following{/other_user}",
+        "gists_url": "https://api.github.com/users/edan-ais/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/edan-ais",
+        "id": 197718739,
+        "login": "edan-ais",
+        "node_id": "U_kgDOC8jy0w",
+        "organizations_url": "https://api.github.com/users/edan-ais/orgs",
+        "received_events_url": "https://api.github.com/users/edan-ais/received_events",
+        "repos_url": "https://api.github.com/users/edan-ais/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/edan-ais/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/edan-ais/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/edan-ais",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/edan-ais/agentkey/commits/dfe27c6c3dc03e9d5785a23e2dfbcecdc4f671e1/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-25T02:20:11Z",
+          "email": "edan@analyticintelligencesolutions.com",
+          "name": "Edan Harr"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-25T02:20:11Z",
+          "email": "edan@analyticintelligencesolutions.com",
+          "name": "Edan Harr"
+        },
+        "message": "Polish existing-browser setup readiness and form-action check (0.6.1)",
+        "tree": {
+          "sha": "00be932022709d75d89fa86bda292c4d20755a2d",
+          "url": "https://api.github.com/repos/edan-ais/agentkey/git/trees/00be932022709d75d89fa86bda292c4d20755a2d"
+        },
+        "url": "https://api.github.com/repos/edan-ais/agentkey/git/commits/dfe27c6c3dc03e9d5785a23e2dfbcecdc4f671e1",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/197718739?v=4",
+        "events_url": "https://api.github.com/users/edan-ais/events{/privacy}",
+        "followers_url": "https://api.github.com/users/edan-ais/followers",
+        "following_url": "https://api.github.com/users/edan-ais/following{/other_user}",
+        "gists_url": "https://api.github.com/users/edan-ais/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/edan-ais",
+        "id": 197718739,
+        "login": "edan-ais",
+        "node_id": "U_kgDOC8jy0w",
+        "organizations_url": "https://api.github.com/users/edan-ais/orgs",
+        "received_events_url": "https://api.github.com/users/edan-ais/received_events",
+        "repos_url": "https://api.github.com/users/edan-ais/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/edan-ais/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/edan-ais/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/edan-ais",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/edan-ais/agentkey/commit/dfe27c6c3dc03e9d5785a23e2dfbcecdc4f671e1",
+      "node_id": "C_kwDOV47fkNoAKGRmZTI3YzZjM2RjMDNlOWQ1Nzg1YTIzZTJkZmJjZWNkYzRmNjcxZTE",
+      "parents": [
+        {
+          "html_url": "https://github.com/edan-ais/agentkey/commit/5137995915db84d1bd8674a10c790d155b121395",
+          "sha": "5137995915db84d1bd8674a10c790d155b121395",
+          "url": "https://api.github.com/repos/edan-ais/agentkey/commits/5137995915db84d1bd8674a10c790d155b121395"
+        }
+      ],
+      "sha": "dfe27c6c3dc03e9d5785a23e2dfbcecdc4f671e1",
+      "url": "https://api.github.com/repos/edan-ais/agentkey/commits/dfe27c6c3dc03e9d5785a23e2dfbcecdc4f671e1"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/197718739?v=4",
+        "events_url": "https://api.github.com/users/edan-ais/events{/privacy}",
+        "followers_url": "https://api.github.com/users/edan-ais/followers",
+        "following_url": "https://api.github.com/users/edan-ais/following{/other_user}",
+        "gists_url": "https://api.github.com/users/edan-ais/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/edan-ais",
+        "id": 197718739,
+        "login": "edan-ais",
+        "node_id": "U_kgDOC8jy0w",
+        "organizations_url": "https://api.github.com/users/edan-ais/orgs",
+        "received_events_url": "https://api.github.com/users/edan-ais/received_events",
+        "repos_url": "https://api.github.com/users/edan-ais/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/edan-ais/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/edan-ais/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/edan-ais",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/edan-ais/agentkey/commits/5137995915db84d1bd8674a10c790d155b121395/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-25T02:07:29Z",
+          "email": "edan@analyticintelligencesolutions.com",
+          "name": "Edan Harr"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-25T02:07:29Z",
+          "email": "edan@analyticintelligencesolutions.com",
+          "name": "Edan Harr"
+        },
+        "message": "Add owner-approved local login to existing Playwright MCP browser (0.6.0)",
+        "tree": {
+          "sha": "da2b61bcf79e1e1339edeb7bdf93ac4d8d22a5c5",
+          "url": "https://api.github.com/repos/edan-ais/agentkey/git/trees/da2b61bcf79e1e1339edeb7bdf93ac4d8d22a5c5"
+        },
+        "url": "https://api.github.com/repos/edan-ais/agentkey/git/commits/5137995915db84d1bd8674a10c790d155b121395",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/197718739?v=4",
+        "events_url": "https://api.github.com/users/edan-ais/events{/privacy}",
+        "followers_url": "https://api.github.com/users/edan-ais/followers",
+        "following_url": "https://api.github.com/users/edan-ais/following{/other_user}",
+        "gists_url": "https://api.github.com/users/edan-ais/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/edan-ais",
+        "id": 197718739,
+        "login": "edan-ais",
+        "node_id": "U_kgDOC8jy0w",
+        "organizations_url": "https://api.github.com/users/edan-ais/orgs",
+        "received_events_url": "https://api.github.com/users/edan-ais/received_events",
+        "repos_url": "https://api.github.com/users/edan-ais/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/edan-ais/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/edan-ais/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/edan-ais",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/edan-ais/agentkey/commit/5137995915db84d1bd8674a10c790d155b121395",
+      "node_id": "C_kwDOV47fkNoAKDUxMzc5OTU5MTVkYjg0ZDFiZDg2NzRhMTBjNzkwZDE1NWIxMjEzOTU",
+      "parents": [
+        {
+          "html_url": "https://github.com/edan-ais/agentkey/commit/4ed5988103e5dede1df108e4024316d2338c0a5d",
+          "sha": "4ed5988103e5dede1df108e4024316d2338c0a5d",
+          "url": "https://api.github.com/repos/edan-ais/agentkey/commits/4ed5988103e5dede1df108e4024316d2338c0a5d"
+        }
+      ],
+      "sha": "5137995915db84d1bd8674a10c790d155b121395",
+      "url": "https://api.github.com/repos/edan-ais/agentkey/commits/5137995915db84d1bd8674a10c790d155b121395"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/197718739?v=4",
+        "events_url": "https://api.github.com/users/edan-ais/events{/privacy}",
+        "followers_url": "https://api.github.com/users/edan-ais/followers",
+        "following_url": "https://api.github.com/users/edan-ais/following{/other_user}",
+        "gists_url": "https://api.github.com/users/edan-ais/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/edan-ais",
+        "id": 197718739,
+        "login": "edan-ais",
+        "node_id": "U_kgDOC8jy0w",
+        "organizations_url": "https://api.github.com/users/edan-ais/orgs",
+        "received_events_url": "https://api.github.com/users/edan-ais/received_events",
+        "repos_url": "https://api.github.com/users/edan-ais/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/edan-ais/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/edan-ais/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/edan-ais",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/edan-ais/agentkey/commits/4ed5988103e5dede1df108e4024316d2338c0a5d/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T22:08:30Z",
+          "email": "edan@analyticintelligencesolutions.com",
+          "name": "Edan Harr"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T22:08:30Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Revise README for clarity and additional details\n\nUpdated README to enhance clarity and organization, added installation instructions, and detailed local and cloud mode features.",
+        "tree": {
+          "sha": "2a0ec3fc5e622ad625649b828f8e82fe568284ed",
+          "url": "https://api.github.com/repos/edan-ais/agentkey/git/trees/2a0ec3fc5e622ad625649b828f8e82fe568284ed"
+        },
+        "url": "https://api.github.com/repos/edan-ais/agentkey/git/commits/4ed5988103e5dede1df108e4024316d2338c0a5d",
+        "verification": {
+          "payload": "tree 2a0ec3fc5e622ad625649b828f8e82fe568284ed\nparent 14c9b77f9034f3c9bbfcc31e4f29a3a8b335d49c\nauthor Edan Harr <edan@analyticintelligencesolutions.com> 1795558110 -0800\ncommitter GitHub <noreply@github.com> 1795558110 -0800\n\nRevise README for clarity and additional details\n\nUpdated README to enhance clarity and organization, added installation instructions, and detailed local and cloud mode features.",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBgreCRC1aQ7uu5UhlAAABPoQAKkP09Pxqt6vnfC3VH+Suh5m\n0TCBv0jXOecG7gh6Whwd2hgmDUJoknFAoo9N67J66hAGj/8hamd+TYVpjlfl3Z3R\ny2Yutjd55+U9QD4QT6MH9wqm3E+m3jH5G3x1RxFwQgyA+LSQLDG/JXH7DOr65VRn\nye1xHY7eh9WvzH6OxbYCgpwAfEjz5z7P4EIomiq6t91Nw8fMUq5fK1ViaOeQoo6/\nCcIHlLhIl66ZxV+E22HB8JAMsBQ9hvvNjIztVIWmzHHfV+u2x2QMDKWWhMA11ENk\n6dw4JX8BW+r4pFg9TmRwchwdp91huCnqAvemQ+NJpgNC3z75gHayo1s5cRK+G4iK\nydegyr+x8ve9czhtt+opkm/WVGKU7cr1RgHFmF9Q7i8FZNROK14fo7CD3w+qMFnn\n9cUAN3eRw9hC/5N8rHk6C+MhKyBEH3xpvErbnUDCWqDOHAzqEfJSrm5hHoh/fKJn\npmDeZsT7FLxDUcLd0S7Uf4NJWvO+FWhJOrygcfyalpG1dsgaslicaFDCI0ap3I89\n91Nd56Tg/Nz3iBTygb0ZiK88UlU5A1YoEhGnePtpcyyOq9caXVAqwLwzKzVwlIF0\ns6K16mMCd71EksKtyXZADIwX7HyIGclR1qpUMsC97bqBt4AGGiuqlm2C6L72xWM3\nSy010XKnS4++a5wtmbI+\n=G/8K\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-24T22:08:31Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/edan-ais/agentkey/commit/4ed5988103e5dede1df108e4024316d2338c0a5d",
+      "node_id": "C_kwDOV47fkNoAKDRlZDU5ODgxMDNlNWRlZGUxZGYxMDhlNDAyNDMxNmQyMzM4YzBhNWQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/edan-ais/agentkey/commit/14c9b77f9034f3c9bbfcc31e4f29a3a8b335d49c",
+          "sha": "14c9b77f9034f3c9bbfcc31e4f29a3a8b335d49c",
+          "url": "https://api.github.com/repos/edan-ais/agentkey/commits/14c9b77f9034f3c9bbfcc31e4f29a3a8b335d49c"
+        }
+      ],
+      "sha": "4ed5988103e5dede1df108e4024316d2338c0a5d",
+      "url": "https://api.github.com/repos/edan-ais/agentkey/commits/4ed5988103e5dede1df108e4024316d2338c0a5d"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/197718739?v=4",
+        "events_url": "https://api.github.com/users/edan-ais/events{/privacy}",
+        "followers_url": "https://api.github.com/users/edan-ais/followers",
+        "following_url": "https://api.github.com/users/edan-ais/following{/other_user}",
+        "gists_url": "https://api.github.com/users/edan-ais/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/edan-ais",
+        "id": 197718739,
+        "login": "edan-ais",
+        "node_id": "U_kgDOC8jy0w",
+        "organizations_url": "https://api.github.com/users/edan-ais/orgs",
+        "received_events_url": "https://api.github.com/users/edan-ais/received_events",
+        "repos_url": "https://api.github.com/users/edan-ais/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/edan-ais/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/edan-ais/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/edan-ais",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/edan-ais/agentkey/commits/14c9b77f9034f3c9bbfcc31e4f29a3a8b335d49c/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T22:08:11Z",
+          "email": "edan@analyticintelligencesolutions.com",
+          "name": "Edan Harr"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T22:08:11Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Add bug report issue template",
+        "tree": {
+          "sha": "3da9adc39f7c50fbf9d0a62c45533886e7c592f7",
+          "url": "https://api.github.com/repos/edan-ais/agentkey/git/trees/3da9adc39f7c50fbf9d0a62c45533886e7c592f7"
+        },
+        "url": "https://api.github.com/repos/edan-ais/agentkey/git/commits/14c9b77f9034f3c9bbfcc31e4f29a3a8b335d49c",
+        "verification": {
+          "payload": "tree 3da9adc39f7c50fbf9d0a62c45533886e7c592f7\nparent 3a02ae8f444f9f4cc2443a09f80ddb48782cca18\nauthor Edan Harr <edan@analyticintelligencesolutions.com> 1795558091 -0800\ncommitter GitHub <noreply@github.com> 1795558091 -0800\n\nAdd bug report issue template",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBgrLCRC1aQ7uu5UhlAAAb9UQADmydfAhQNFxWpgguSoeh4ad\n1V0n/6z+vYzFBiMEzt4Ai3LTnbzN6WXFXPkvzcNFrgKz5BoQ3g1GQ7ZRSrMFy764\nU2DoLAVRbwgz30k939BJdmZMZiFR2CzGnLsA86ONdjV5cKkQFzjBIIzAzFXZWDqR\nbG80CtLJdQk/EUVcAXL9GTDI9IMY8U8bNYbluVHdAk4tQHgOAQa74pt+cyLl/p01\nQKrPaxcYPV1JoldstlC76eJSKrmdJNy0lFoRCFFdLUHF5GLI2SMS1KFJZ342oeA+\nwEVUhKhjZomXG5bX940gUdXb6ZqYEO89TFtBIOZvVVPbAImt0yZOJ/rbdhjEQP0O\n9qYMxA19429l8Ug8M7fEcblmX6ZNCtBvIWwu9J5dQRaypPmOByrD2tE/Tv2MooO9\nrqrF3tbTw6ArRRsJOP13VAqQaMqdD2rzvyMmt7Mch+i9fOasiLVWSH/Q7CNHFb8h\nu5VDAhuYQR1P5fTNzioYStrueQJlAgKghNNs0bX4NafGKGB4jUJ9UeBW2Gyz+BkK\nvzqUbDW3xXp4y3cVehJ7LiGDcSdN8vhvHi6ps6kqqvpjjTjapU3J8gCLrkmm1Cvl\nJ6BKIAG9HS6Up+VVKkPPKZNMAKuoIc4VuWygt5E0wkZOKsoawC4TS4Y7OjLUnk0V\nxPEYW48K30hpD+TG/KSC\n=HMHw\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-24T22:08:11Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/edan-ais/agentkey/commit/14c9b77f9034f3c9bbfcc31e4f29a3a8b335d49c",
+      "node_id": "C_kwDOV47fkNoAKDE0YzliNzdmOTAzNGYzYzliYmZjYzMxZTRmMjlhM2E4YjMzNWQ0OWM",
+      "parents": [
+        {
+          "html_url": "https://github.com/edan-ais/agentkey/commit/3a02ae8f444f9f4cc2443a09f80ddb48782cca18",
+          "sha": "3a02ae8f444f9f4cc2443a09f80ddb48782cca18",
+          "url": "https://api.github.com/repos/edan-ais/agentkey/commits/3a02ae8f444f9f4cc2443a09f80ddb48782cca18"
+        }
+      ],
+      "sha": "14c9b77f9034f3c9bbfcc31e4f29a3a8b335d49c",
+      "url": "https://api.github.com/repos/edan-ais/agentkey/commits/14c9b77f9034f3c9bbfcc31e4f29a3a8b335d49c"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/197718739?v=4",
+        "events_url": "https://api.github.com/users/edan-ais/events{/privacy}",
+        "followers_url": "https://api.github.com/users/edan-ais/followers",
+        "following_url": "https://api.github.com/users/edan-ais/following{/other_user}",
+        "gists_url": "https://api.github.com/users/edan-ais/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/edan-ais",
+        "id": 197718739,
+        "login": "edan-ais",
+        "node_id": "U_kgDOC8jy0w",
+        "organizations_url": "https://api.github.com/users/edan-ais/orgs",
+        "received_events_url": "https://api.github.com/users/edan-ais/received_events",
+        "repos_url": "https://api.github.com/users/edan-ais/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/edan-ais/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/edan-ais/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/edan-ais",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/edan-ais/agentkey/commits/3a02ae8f444f9f4cc2443a09f80ddb48782cca18/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T22:07:56Z",
+          "email": "edan@analyticintelligencesolutions.com",
+          "name": "Edan Harr"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T22:07:56Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Add CI workflow for Node.js and Python",
+        "tree": {
+          "sha": "389639a14a260e2ae741b5f97df02a74ef7efdf2",
+          "url": "https://api.github.com/repos/edan-ais/agentkey/git/trees/389639a14a260e2ae741b5f97df02a74ef7efdf2"
+        },
+        "url": "https://api.github.com/repos/edan-ais/agentkey/git/commits/3a02ae8f444f9f4cc2443a09f80ddb48782cca18",
+        "verification": {
+          "payload": "tree 389639a14a260e2ae741b5f97df02a74ef7efdf2\nparent f96d0479dc6af17dfe500bb8c2e52fa1da00c023\nauthor Edan Harr <edan@analyticintelligencesolutions.com> 1795558076 -0800\ncommitter GitHub <noreply@github.com> 1795558076 -0800\n\nAdd CI workflow for Node.js and Python",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBgq8CRC1aQ7uu5UhlAAAEK0QAKaXvvr0pnhWgh28t3H+dhGv\nHC3cwEZ7/SsSGQx43zjkixOYDJdSeoWi742zRsigdOFtlTbnRHZfjaVkhmLkBEhn\nm8Iz6C43S+VCoMDARSB8ENES57QVkqgo5rxW/uacoh0kRJC8gZF8m78FEu9lyU4Q\navsI5BHjoTX6mUADslUiOYHV18tIn8i5eec7tyL1/Z8abGIlQJgEQueKZjNvL2+h\nYzoylofJFOM31evuwwUvyCmCl6r4PeAuWew6M+dfDXhi57XRtxSFePlkQGBv6UxI\nQLNWp1r7czFEANwYaTb/mqtovdDzjQSPRGE4LpfrLZ0FtHsn/7n1tG7/Lx9n3k8+\n/IfnVEae3UNsIta8pKL5i1Ge7FRAZT/IaxSDxO09JdlKzTM/+tIcGDzW48P8m/dh\n9Q3qST/jtztuXSWHYOxW9nv6Zju1+awP9Pr0h4ZHdMBY4HBRsCpXvzFkg6dMDsHh\nEHhC3cmZOXtIXKzjL2gDstVHq+oi/CXrrSteRsHq+XkSo8b1fPVGo50MoV3aJbWw\n+s5AGdOt2DKSpEnTrvUb0SLAR/X2UfCkTdjfMFBK4O4p0J+xW2qDjIi+aDvO9x/R\nehIU+mvq4TqocKw3D7LoRvzNZPw+DwNbKRV62cdSC1A1ytzQLjw+7G+ejNFMHFcQ\nUAl8uUrHiD5pmpXBdYrY\n=e2j6\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-24T22:07:57Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/edan-ais/agentkey/commit/3a02ae8f444f9f4cc2443a09f80ddb48782cca18",
+      "node_id": "C_kwDOV47fkNoAKDNhMDJhZThmNDQ0ZjlmNGNjMjQ0M2EwOWY4MGRkYjQ4NzgyY2NhMTg",
+      "parents": [
+        {
+          "html_url": "https://github.com/edan-ais/agentkey/commit/f96d0479dc6af17dfe500bb8c2e52fa1da00c023",
+          "sha": "f96d0479dc6af17dfe500bb8c2e52fa1da00c023",
+          "url": "https://api.github.com/repos/edan-ais/agentkey/commits/f96d0479dc6af17dfe500bb8c2e52fa1da00c023"
+        }
+      ],
+      "sha": "3a02ae8f444f9f4cc2443a09f80ddb48782cca18",
+      "url": "https://api.github.com/repos/edan-ais/agentkey/commits/3a02ae8f444f9f4cc2443a09f80ddb48782cca18"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/197718739?v=4",
+        "events_url": "https://api.github.com/users/edan-ais/events{/privacy}",
+        "followers_url": "https://api.github.com/users/edan-ais/followers",
+        "following_url": "https://api.github.com/users/edan-ais/following{/other_user}",
+        "gists_url": "https://api.github.com/users/edan-ais/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/edan-ais",
+        "id": 197718739,
+        "login": "edan-ais",
+        "node_id": "U_kgDOC8jy0w",
+        "organizations_url": "https://api.github.com/users/edan-ais/orgs",
+        "received_events_url": "https://api.github.com/users/edan-ais/received_events",
+        "repos_url": "https://api.github.com/users/edan-ais/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/edan-ais/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/edan-ais/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/edan-ais",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/edan-ais/agentkey/commits/f96d0479dc6af17dfe500bb8c2e52fa1da00c023/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T22:07:42Z",
+          "email": "edan@analyticintelligencesolutions.com",
+          "name": "Edan Harr"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T22:07:42Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Add Vercel AI agent script for GitHub login automation\n\nThis script uses Playwright and AI SDK to automate logging into GitHub.",
+        "tree": {
+          "sha": "f75e89c4e4f65275daf75b0c79b2452f4283ecd4",
+          "url": "https://api.github.com/repos/edan-ais/agentkey/git/trees/f75e89c4e4f65275daf75b0c79b2452f4283ecd4"
+        },
+        "url": "https://api.github.com/repos/edan-ais/agentkey/git/commits/f96d0479dc6af17dfe500bb8c2e52fa1da00c023",
+        "verification": {
+          "payload": "tree f75e89c4e4f65275daf75b0c79b2452f4283ecd4\nparent 4f0b3ec5af545f186d404cd90927aeacbaa43967\nauthor Edan Harr <edan@analyticintelligencesolutions.com> 1795558062 -0800\ncommitter GitHub <noreply@github.com> 1795558062 -0800\n\nAdd Vercel AI agent script for GitHub login automation\n\nThis script uses Playwright and AI SDK to automate logging into GitHub.",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBgquCRC1aQ7uu5UhlAAAepwQAFQ0ZAX/x4sFeMmTSqon73Wp\nJ/pvx70DWofR7LBq9Ihivk60KSfAvCR9eD29CQIpB/951wqxc8sEPuMaWd5u/Rz3\nMOmbb03mwgA4sZw10zqCeu+AX7HUjzPJLbjpV1Enoyfh15aoRjX1lIgyNG3BBvOT\nwAvINTFVgpz3XHQYGvBdLJaiStIhEti+BOueBODSK44vJSHs+bSSlUBjvBeyeXSh\n6UlfrGz4GCYebTyCQDWnD7CleGJLeNPK5NlmBSRtyh5rWVZMx38+vxdOmEKXwleZ\n843L4SgiuJc9vkJL/sPB3jN2k4gy/O5GLUENx/LyT91E/Jdy0yuTpROxsRj1mMpT\nR8IzJ/zUSPJSNlu0Mo6dHJGKVPuruA1iLZmt1/5keIiHFoY9HQMHleJk4a0AuHAU\nPeYP0F+SMkumkAxd3QL4Zi3wClU07nj6plZBt4YyL4RDxs/hAEmZNxd9FKHy5Sb4\ntwctztJJbL5h4pRkdYPi0Qyv+dgaXnf6N0va+CDqvHmyohcC0o4CyjVSndG+anjb\nVd0j54Ks4FfgmEWnSDx5Vcrww9CiMdeo8+TjlF7hbzLPFrO9uVN31ijB7xk3qh21\nBfqEpwfc7of4iC7nRhEC5PDxviMwC/exFZOBHLJ4Qf+kxPltzUkvHOc56m3bhMxa\nsDkXooTiDJYjGEp9XHSs\n=zro1\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-24T22:07:43Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/edan-ais/agentkey/commit/f96d0479dc6af17dfe500bb8c2e52fa1da00c023",
+      "node_id": "C_kwDOV47fkNoAKGY5NmQwNDc5ZGM2YWYxN2RmZTUwMGJiOGMyZTUyZmExZGEwMGMwMjM",
+      "parents": [
+        {
+          "html_url": "https://github.com/edan-ais/agentkey/commit/4f0b3ec5af545f186d404cd90927aeacbaa43967",
+          "sha": "4f0b3ec5af545f186d404cd90927aeacbaa43967",
+          "url": "https://api.github.com/repos/edan-ais/agentkey/commits/4f0b3ec5af545f186d404cd90927aeacbaa43967"
+        }
+      ],
+      "sha": "f96d0479dc6af17dfe500bb8c2e52fa1da00c023",
+      "url": "https://api.github.com/repos/edan-ais/agentkey/commits/f96d0479dc6af17dfe500bb8c2e52fa1da00c023"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/197718739?v=4",
+        "events_url": "https://api.github.com/users/edan-ais/events{/privacy}",
+        "followers_url": "https://api.github.com/users/edan-ais/followers",
+        "following_url": "https://api.github.com/users/edan-ais/following{/other_user}",
+        "gists_url": "https://api.github.com/users/edan-ais/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/edan-ais",
+        "id": 197718739,
+        "login": "edan-ais",
+        "node_id": "U_kgDOC8jy0w",
+        "organizations_url": "https://api.github.com/users/edan-ais/orgs",
+        "received_events_url": "https://api.github.com/users/edan-ais/received_events",
+        "repos_url": "https://api.github.com/users/edan-ais/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/edan-ais/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/edan-ais/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/edan-ais",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/edan-ais/agentkey/commits/4f0b3ec5af545f186d404cd90927aeacbaa43967/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T22:07:29Z",
+          "email": "edan@analyticintelligencesolutions.com",
+          "name": "Edan Harr"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T22:07:29Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Add Playwright login automation script\n\nThis script uses Playwright to automate login to GitHub using a local agent key.",
+        "tree": {
+          "sha": "b30176bb3098ac7f3f0b30fa913945c2fe491f73",
+          "url": "https://api.github.com/repos/edan-ais/agentkey/git/trees/b30176bb3098ac7f3f0b30fa913945c2fe491f73"
+        },
+        "url": "https://api.github.com/repos/edan-ais/agentkey/git/commits/4f0b3ec5af545f186d404cd90927aeacbaa43967",
+        "verification": {
+          "payload": "tree b30176bb3098ac7f3f0b30fa913945c2fe491f73\nparent 424b1e93ac6ace67fbe07dbd9ed4766cdecc17c1\nauthor Edan Harr <edan@analyticintelligencesolutions.com> 1795558049 -0800\ncommitter GitHub <noreply@github.com> 1795558049 -0800\n\nAdd Playwright login automation script\n\nThis script uses Playwright to automate login to GitHub using a local agent key.",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBgqhCRC1aQ7uu5UhlAAACgkQACdph/I7gl14jS21wVJv6ccZ\ns4LFZPApZbO3LeoHQReVNj/7qaNxarlESssZaqjSrSnO7DmrYvl73QvyokljkwNr\nhu1MZfOA0947fpWRVv2PvH/HeXEeFDsT1SDtrK1clZV30SZgCxHhj5GjNOlyupg7\n/ynkqbnIqiWOM2zXfUe+9xKJhVEZx3Jo4s2DjC6THkBlRz96HTuLo0oFKTcWLf2R\np8ULLNwEbidF6io4BH+9UDXHwHSkLhLORIPXTPbHhGAKPLhOKw30f//E+lOzRWMs\nY1oHOf443t8c4k9TzIXIVBnYWYlm1kNRfUgGXuxLag//0fGPVznKDjAweJ+hr0fy\nRnZcPzFYdO8ICDmI51r3sfaQ1nrQmQHmYCUooZU/j0Mn9i2mPgbIrmsSTdYux7Ra\n2RsOCyffNDmw+Gc3kw73SYGHs0ZW+xUxVmarp1dLt4sPSnvgVJKRir/W5gtwJDGS\nTKxkyfrBFf7moSB8L1RxFCchmD1tIFSZzVZYWR6Cm8F9nbvqqjII5flruWZKVtiG\nWzrelAMgNdtNXtX7/2sCrrjWpTQ/JTiqOZca0YzP+8JfqGgSSfWOKQcY968TBEbD\nSbmcvPWpiRUEskR+nvm/4Ijv2yePZEb+5CSAxm8kPnuTTvHPYB2T5SAxJhAgsCdi\nXST4yQjdRcLURAjanJYN\n=5oNo\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-24T22:07:29Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/edan-ais/agentkey/commit/4f0b3ec5af545f186d404cd90927aeacbaa43967",
+      "node_id": "C_kwDOV47fkNoAKDRmMGIzZWM1YWY1NDVmMTg2ZDQwNGNkOTA5MjdhZWFjYmFhNDM5Njc",
+      "parents": [
+        {
+          "html_url": "https://github.com/edan-ais/agentkey/commit/424b1e93ac6ace67fbe07dbd9ed4766cdecc17c1",
+          "sha": "424b1e93ac6ace67fbe07dbd9ed4766cdecc17c1",
+          "url": "https://api.github.com/repos/edan-ais/agentkey/commits/424b1e93ac6ace67fbe07dbd9ed4766cdecc17c1"
+        }
+      ],
+      "sha": "4f0b3ec5af545f186d404cd90927aeacbaa43967",
+      "url": "https://api.github.com/repos/edan-ais/agentkey/commits/4f0b3ec5af545f186d404cd90927aeacbaa43967"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/197718739?v=4",
+        "events_url": "https://api.github.com/users/edan-ais/events{/privacy}",
+        "followers_url": "https://api.github.com/users/edan-ais/followers",
+        "following_url": "https://api.github.com/users/edan-ais/following{/other_user}",
+        "gists_url": "https://api.github.com/users/edan-ais/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/edan-ais",
+        "id": 197718739,
+        "login": "edan-ais",
+        "node_id": "U_kgDOC8jy0w",
+        "organizations_url": "https://api.github.com/users/edan-ais/orgs",
+        "received_events_url": "https://api.github.com/users/edan-ais/received_events",
+        "repos_url": "https://api.github.com/users/edan-ais/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/edan-ais/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/edan-ais/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/edan-ais",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/edan-ais/agentkey/commits/424b1e93ac6ace67fbe07dbd9ed4766cdecc17c1/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T22:07:15Z",
+          "email": "edan@analyticintelligencesolutions.com",
+          "name": "Edan Harr"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T22:07:15Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Create README.md with examples and instructions\n\nAdded examples section with usage instructions and file descriptions.",
+        "tree": {
+          "sha": "e8f4836c88c4d1e48080989321cf16260be7054a",
+          "url": "https://api.github.com/repos/edan-ais/agentkey/git/trees/e8f4836c88c4d1e48080989321cf16260be7054a"
+        },
+        "url": "https://api.github.com/repos/edan-ais/agentkey/git/commits/424b1e93ac6ace67fbe07dbd9ed4766cdecc17c1",
+        "verification": {
+          "payload": "tree e8f4836c88c4d1e48080989321cf16260be7054a\nparent 94dbc15e1d20af5f2b8651c353cd07e525d7718e\nauthor Edan Harr <edan@analyticintelligencesolutions.com> 1795558035 -0800\ncommitter GitHub <noreply@github.com> 1795558035 -0800\n\nCreate README.md with examples and instructions\n\nAdded examples section with usage instructions and file descriptions.",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBgqTCRC1aQ7uu5UhlAAA5WYQAGiPJ77kqhwJtC740ylWNbvh\nA43N/omAc6nfYo7Oh9xQ4owZZ2aW7geSZE7LRB/7/cknGz4LDQ9pnR567vxBcYt6\neApfbK55xbDMGdoY37YiJNmblAcRZG5YxIsrF0B3hjI7AC24T+CWj5M8IpdRSPk6\nvvNEtqhpohcShUMMCcB/J7+nwGZa2fu69EWE8Q1JcTiBs3riKnYgvc+fUlvByonQ\nPKcU/4+DPKgvOo0MA2Kqh1DR/tIBtlm3mKipvhTZFW43Kvu3SKQBu+h+L0C8mByw\nEgfWqauE3Swh3kh6/RWy7+SrFix+x5GYXsoP4SgSl48lluVOXMSAeW1OA+InPPB9\n0/QsqEGwhftDhYyMQy1j+cwe2Eq6q4P85SYi4ywKfPoI0D/UVvofftStpZQ5oWSt\noBpKYvNA/vIxXuntwwGjpJ4EQ3mUzE0tIHCHDXTysKEO+IHQosMUpYJEd5lpWonD\nJHja87kM+XDu8OBHLFtIbeCCjERCkMZOkw867DYlxCWQ4mKXXYlduO5YssYdamM3\nDg61bx0uDFezSjy9rfOHHW/93vGceCdZ3uyknzzXDBJWng3syPdSbGcMv800BZYA\n3jipaNrZ5A6+UN9ONYGCZDIrFcOKXl3VwDBFWlpNZkIdabpl+VUS2d8Jt6WZRua3\nhvyruVgTWNL38OkxLB0m\n=XtwV\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-24T22:07:16Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/edan-ais/agentkey/commit/424b1e93ac6ace67fbe07dbd9ed4766cdecc17c1",
+      "node_id": "C_kwDOV47fkNoAKDQyNGIxZTkzYWM2YWNlNjdmYmUwN2RiZDllZDQ3NjZjZGVjYzE3YzE",
+      "parents": [
+        {
+          "html_url": "https://github.com/edan-ais/agentkey/commit/94dbc15e1d20af5f2b8651c353cd07e525d7718e",
+          "sha": "94dbc15e1d20af5f2b8651c353cd07e525d7718e",
+          "url": "https://api.github.com/repos/edan-ais/agentkey/commits/94dbc15e1d20af5f2b8651c353cd07e525d7718e"
+        }
+      ],
+      "sha": "424b1e93ac6ace67fbe07dbd9ed4766cdecc17c1",
+      "url": "https://api.github.com/repos/edan-ais/agentkey/commits/424b1e93ac6ace67fbe07dbd9ed4766cdecc17c1"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/197718739?v=4",
+        "events_url": "https://api.github.com/users/edan-ais/events{/privacy}",
+        "followers_url": "https://api.github.com/users/edan-ais/followers",
+        "following_url": "https://api.github.com/users/edan-ais/following{/other_user}",
+        "gists_url": "https://api.github.com/users/edan-ais/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/edan-ais",
+        "id": 197718739,
+        "login": "edan-ais",
+        "node_id": "U_kgDOC8jy0w",
+        "organizations_url": "https://api.github.com/users/edan-ais/orgs",
+        "received_events_url": "https://api.github.com/users/edan-ais/received_events",
+        "repos_url": "https://api.github.com/users/edan-ais/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/edan-ais/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/edan-ais/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/edan-ais",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/edan-ais/agentkey/commits/94dbc15e1d20af5f2b8651c353cd07e525d7718e/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T22:07:02Z",
+          "email": "edan@analyticintelligencesolutions.com",
+          "name": "Edan Harr"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T22:07:02Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Add troubleshooting and FAQ section to documentation",
+        "tree": {
+          "sha": "a654279873a3d4344352ec66aed9219d2c356344",
+          "url": "https://api.github.com/repos/edan-ais/agentkey/git/trees/a654279873a3d4344352ec66aed9219d2c356344"
+        },
+        "url": "https://api.github.com/repos/edan-ais/agentkey/git/commits/94dbc15e1d20af5f2b8651c353cd07e525d7718e",
+        "verification": {
+          "payload": "tree a654279873a3d4344352ec66aed9219d2c356344\nparent 3063d17e86ad61ae93899e0e72e41f16a9051886\nauthor Edan Harr <edan@analyticintelligencesolutions.com> 1795558022 -0800\ncommitter GitHub <noreply@github.com> 1795558022 -0800\n\nAdd troubleshooting and FAQ section to documentation",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBgqGCRC1aQ7uu5UhlAAA8PIQAB3BUP8eLW2JAlQpLOS7/vCZ\njp5L2ZFnW6ScMzQVWW8zAViGSYdpCtCHEyUAbLwhz627i4f0EAZYlg0bezQukPGi\ns9kqLWmWHl1TBRsnC7/8VzUAuOR+P91DpFxs+3qawqSSWpgEX0QEzba6RyYMDwO2\nSwjTC6DWYs63dVgvlYFyxyQH0H5eizrs0KaPzl2a2SYYQaDn8pl0axbSXpC7DWMq\nLMXmk3glScD3GnBmq0YDmlQzG1OrAxZLWoMoAh+TqQv0vshTry2FLVq8zOsVoYhN\nOOcKbnhNccjPwR4vDbAJJuN9yu96ZDde9odSg8GQ6YsOs4WZvIo05xklzmJC5ieX\n0TuzuNSJsXel33t11kDdCdSbZE6mE8XMHnoHpXcSOfpMqRYaZ1Ot4raDoLXMZxLu\nU1xemgXrLQBV5YbNmfGSyqIljUn9ip+BnG4eEhPHgGrrZRdpX2Lz9ot3iRCQfC4p\n3m0I1lsQ3ucZHNykteVXHdaZtpM/0df6XyRLY7CHMTuUkqdtnt45zEhm0qm6jl+N\nOfVcGJiI7U8oCl0a5cnRsUdh3QiF6x8qkLE2RQEfEencebQaIBMwVYgJxwCXK8mc\n6PLcd2/ylahOgJxarifRAC2I9PEqSuL2QKSfUcIuTAStklkFC02RcAISDyrjAHKI\naIoq22qF9NKiUgYkBvtf\n=Jyom\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-24T22:07:02Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/edan-ais/agentkey/commit/94dbc15e1d20af5f2b8651c353cd07e525d7718e",
+      "node_id": "C_kwDOV47fkNoAKDk0ZGJjMTVlMWQyMGFmNWYyYjg2NTFjMzUzY2QwN2U1MjVkNzcxOGU",
+      "parents": [
+        {
+          "html_url": "https://github.com/edan-ais/agentkey/commit/3063d17e86ad61ae93899e0e72e41f16a9051886",
+          "sha": "3063d17e86ad61ae93899e0e72e41f16a9051886",
+          "url": "https://api.github.com/repos/edan-ais/agentkey/commits/3063d17e86ad61ae93899e0e72e41f16a9051886"
+        }
+      ],
+      "sha": "94dbc15e1d20af5f2b8651c353cd07e525d7718e",
+      "url": "https://api.github.com/repos/edan-ais/agentkey/commits/94dbc15e1d20af5f2b8651c353cd07e525d7718e"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/197718739?v=4",
+        "events_url": "https://api.github.com/users/edan-ais/events{/privacy}",
+        "followers_url": "https://api.github.com/users/edan-ais/followers",
+        "following_url": "https://api.github.com/users/edan-ais/following{/other_user}",
+        "gists_url": "https://api.github.com/users/edan-ais/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/edan-ais",
+        "id": 197718739,
+        "login": "edan-ais",
+        "node_id": "U_kgDOC8jy0w",
+        "organizations_url": "https://api.github.com/users/edan-ais/orgs",
+        "received_events_url": "https://api.github.com/users/edan-ais/received_events",
+        "repos_url": "https://api.github.com/users/edan-ais/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/edan-ais/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/edan-ais/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/edan-ais",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/edan-ais/agentkey/commits/3063d17e86ad61ae93899e0e72e41f16a9051886/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T22:06:48Z",
+          "email": "edan@analyticintelligencesolutions.com",
+          "name": "Edan Harr"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T22:06:48Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Create CONTRIBUTING.md with contribution guidelines\n\nAdded guidelines for contributing to the project.",
+        "tree": {
+          "sha": "f5e0be0b56ce2d95c52b543c798c1de42bd0d795",
+          "url": "https://api.github.com/repos/edan-ais/agentkey/git/trees/f5e0be0b56ce2d95c52b543c798c1de42bd0d795"
+        },
+        "url": "https://api.github.com/repos/edan-ais/agentkey/git/commits/3063d17e86ad61ae93899e0e72e41f16a9051886",
+        "verification": {
+          "payload": "tree f5e0be0b56ce2d95c52b543c798c1de42bd0d795\nparent a49f407d594d1f7cdc1a4d891af5d64f447a7125\nauthor Edan Harr <edan@analyticintelligencesolutions.com> 1795558008 -0800\ncommitter GitHub <noreply@github.com> 1795558008 -0800\n\nCreate CONTRIBUTING.md with contribution guidelines\n\nAdded guidelines for contributing to the project.",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBgp4CRC1aQ7uu5UhlAAA4JMQAIGQaBPZLZkqdwdWlSLsF9dD\nTBl2EJ2rpfxNOnkL45C9Bb8fDiOYFB59A5rckimwRRPfK0HB4OQWtVVVuZWAJ9FI\n8wn5Nk/Q/ta4VcuE088ZwhrqrlFaGMk1VuhO3YYDNE2MXADpDHrW45eNRndeF7Qx\nNItT3gJ0Nul4Uhub4bx3kJk7RADD9g8GDrrz+X4ZwRg5R8BANXQIHT/EtBwoa9Cj\nHtFngOWy1gr94+Y9YhwKaJYXvUqGOAPKtRZ4MjA+CLG59y8aMx/uyOurPU660uTP\nV4DxfmMuyAVQeb7fq2JRpfKyACWZnJMfFczoXt7lnAREgvoXuW1LFmQw9esPq24R\nUiIVM8XB9Y/HyEUpxPncdWoBS7So3PI/q/9/+IoW/igfordMxoNulZvFXgFoQrGZ\n0QtA/XAcKY1fdVNE7SwQa63uyEz6XmB/gudjLJZNBKj79l7OEW18OATgQ8rq4QnR\ndf2pwfh/F23w68cwAiQoHL42EZ/HNHbmVI1OagnisfkEuk/Sp6ezEgf17Iwa3SBX\nwO/qt5YWWfso6L+3qgNhfGlRFXziT6DAQ9NnQd5B87GJ6idjzPqmWdFD+2ea12UW\n8ekBOMTulwijLC/nX02u9vhjQ0nHqRGuSqrw4X9hre5bh7Ct7r4bxDWrvob5oewP\nXg/NMHTEgmGTHutFMFTM\n=wMbv\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-24T22:06:48Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/edan-ais/agentkey/commit/3063d17e86ad61ae93899e0e72e41f16a9051886",
+      "node_id": "C_kwDOV47fkNoAKDMwNjNkMTdlODZhZDYxYWU5Mzg5OWUwZTcyZTQxZjE2YTkwNTE4ODY",
+      "parents": [
+        {
+          "html_url": "https://github.com/edan-ais/agentkey/commit/a49f407d594d1f7cdc1a4d891af5d64f447a7125",
+          "sha": "a49f407d594d1f7cdc1a4d891af5d64f447a7125",
+          "url": "https://api.github.com/repos/edan-ais/agentkey/commits/a49f407d594d1f7cdc1a4d891af5d64f447a7125"
+        }
+      ],
+      "sha": "3063d17e86ad61ae93899e0e72e41f16a9051886",
+      "url": "https://api.github.com/repos/edan-ais/agentkey/commits/3063d17e86ad61ae93899e0e72e41f16a9051886"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/197718739?v=4",
+        "events_url": "https://api.github.com/users/edan-ais/events{/privacy}",
+        "followers_url": "https://api.github.com/users/edan-ais/followers",
+        "following_url": "https://api.github.com/users/edan-ais/following{/other_user}",
+        "gists_url": "https://api.github.com/users/edan-ais/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/edan-ais",
+        "id": 197718739,
+        "login": "edan-ais",
+        "node_id": "U_kgDOC8jy0w",
+        "organizations_url": "https://api.github.com/users/edan-ais/orgs",
+        "received_events_url": "https://api.github.com/users/edan-ais/received_events",
+        "repos_url": "https://api.github.com/users/edan-ais/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/edan-ais/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/edan-ais/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/edan-ais",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/edan-ais/agentkey/commits/a49f407d594d1f7cdc1a4d891af5d64f447a7125/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T22:06:23Z",
+          "email": "edan@analyticintelligencesolutions.com",
+          "name": "Edan Harr"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T22:06:23Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Create SECURITY.md for vulnerability reporting and protections\n\nAdded security guidelines for reporting vulnerabilities and protections offered by AgentKey.",
+        "tree": {
+          "sha": "64434629dc2fe383bc8f6615e9d46173b1be0625",
+          "url": "https://api.github.com/repos/edan-ais/agentkey/git/trees/64434629dc2fe383bc8f6615e9d46173b1be0625"
+        },
+        "url": "https://api.github.com/repos/edan-ais/agentkey/git/commits/a49f407d594d1f7cdc1a4d891af5d64f447a7125",
+        "verification": {
+          "payload": "tree 64434629dc2fe383bc8f6615e9d46173b1be0625\nparent b0cebf7e2333cf6c7fc67d102606f355b68f66fb\nauthor Edan Harr <edan@analyticintelligencesolutions.com> 1795557983 -0800\ncommitter GitHub <noreply@github.com> 1795557983 -0800\n\nCreate SECURITY.md for vulnerability reporting and protections\n\nAdded security guidelines for reporting vulnerabilities and protections offered by AgentKey.",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBgpgCRC1aQ7uu5UhlAAAbhkQAIkZi0ACgJOHqRHeh2Ab0Uj5\nM7F0QY8vnK1BSIOxVsrCyifBk+xcBxtLH5GtFPyMS8r2/xFW5RJbayZdQzetV59p\nc3ECc+BgxnT+XitO468mIlMamvkA+eK1nuZPrKJxZ+JDXyCtIvWOvdQpILh3v4Kh\nTgiAegVjUVWKPVChPfOBxHy5iYyULnwvgV6gG+SvMtfyAyj8g+w8tHSb/YQA01DD\nW8yvYfvbMixCowPVsznJI031UO8K78min+4+6zqqORnsMgBf2FA9OalYAKL0L94D\ni3uUZalV739ZApSaeoCCIPoFrCFJhow8BuqjHyLL9cC9ApsLb6UL1ywY263uupTi\nPkTngzj3CiCqFCjRznjNzsZVBz7nOl2vzmknukdNvF6Ei9y0qlH/RIQGTDdfKhff\n5YA0wsRKN5IbI8tu7MgVWB2PlL//cQE2s66p7sZ08kJeXxGdTzB44hAwy9Q4Y/76\n/nLackUzvsk1DlcIdhEzvb7iZV4m4EuPjioJHcdKpg+aGiuzn/B7wT+gnRHO69VI\nLI0Efvf8Km919ALA6X9EM8ZAWb7ty7dWa9a/gPm7iDBUqhRZs9PI55sPU4MeKTaU\nS960uWCwdC5zUaDABPD7VlsUCT1ds4Lj+Sd5hMiRoQMIoETb5DQswCiCjDtLYmAM\nlu1VBzPEF/jgmljS6z2O\n=kClv\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-24T22:06:24Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/edan-ais/agentkey/commit/a49f407d594d1f7cdc1a4d891af5d64f447a7125",
+      "node_id": "C_kwDOV47fkNoAKGE0OWY0MDdkNTk0ZDFmN2NkYzFhNGQ4OTFhZjVkNjRmNDQ3YTcxMjU",
+      "parents": [
+        {
+          "html_url": "https://github.com/edan-ais/agentkey/commit/b0cebf7e2333cf6c7fc67d102606f355b68f66fb",
+          "sha": "b0cebf7e2333cf6c7fc67d102606f355b68f66fb",
+          "url": "https://api.github.com/repos/edan-ais/agentkey/commits/b0cebf7e2333cf6c7fc67d102606f355b68f66fb"
+        }
+      ],
+      "sha": "a49f407d594d1f7cdc1a4d891af5d64f447a7125",
+      "url": "https://api.github.com/repos/edan-ais/agentkey/commits/a49f407d594d1f7cdc1a4d891af5d64f447a7125"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/197718739?v=4",
+        "events_url": "https://api.github.com/users/edan-ais/events{/privacy}",
+        "followers_url": "https://api.github.com/users/edan-ais/followers",
+        "following_url": "https://api.github.com/users/edan-ais/following{/other_user}",
+        "gists_url": "https://api.github.com/users/edan-ais/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/edan-ais",
+        "id": 197718739,
+        "login": "edan-ais",
+        "node_id": "U_kgDOC8jy0w",
+        "organizations_url": "https://api.github.com/users/edan-ais/orgs",
+        "received_events_url": "https://api.github.com/users/edan-ais/received_events",
+        "repos_url": "https://api.github.com/users/edan-ais/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/edan-ais/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/edan-ais/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/edan-ais",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/edan-ais/agentkey/commits/b0cebf7e2333cf6c7fc67d102606f355b68f66fb/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T18:48:07Z",
+          "email": "edan@analyticintelligencesolutions.com",
+          "name": "Edan Harr"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T18:48:07Z",
+          "email": "edan@analyticintelligencesolutions.com",
+          "name": "Edan Harr"
+        },
+        "message": "Add one-command coding-agent instruction setup for local SDK 0.5.6",
+        "tree": {
+          "sha": "c1a78568c39aeb9003385aac091e2788b80ff479",
+          "url": "https://api.github.com/repos/edan-ais/agentkey/git/trees/c1a78568c39aeb9003385aac091e2788b80ff479"
+        },
+        "url": "https://api.github.com/repos/edan-ais/agentkey/git/commits/b0cebf7e2333cf6c7fc67d102606f355b68f66fb",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/197718739?v=4",
+        "events_url": "https://api.github.com/users/edan-ais/events{/privacy}",
+        "followers_url": "https://api.github.com/users/edan-ais/followers",
+        "following_url": "https://api.github.com/users/edan-ais/following{/other_user}",
+        "gists_url": "https://api.github.com/users/edan-ais/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/edan-ais",
+        "id": 197718739,
+        "login": "edan-ais",
+        "node_id": "U_kgDOC8jy0w",
+        "organizations_url": "https://api.github.com/users/edan-ais/orgs",
+        "received_events_url": "https://api.github.com/users/edan-ais/received_events",
+        "repos_url": "https://api.github.com/users/edan-ais/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/edan-ais/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/edan-ais/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/edan-ais",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/edan-ais/agentkey/commit/b0cebf7e2333cf6c7fc67d102606f355b68f66fb",
+      "node_id": "C_kwDOV47fkNoAKGIwY2ViZjdlMjMzM2NmNmM3ZmM2N2QxMDI2MDZmMzU1YjY4ZjY2ZmI",
+      "parents": [
+        {
+          "html_url": "https://github.com/edan-ais/agentkey/commit/ce234c15351a653961d946b71e8d2ec4e1a48dda",
+          "sha": "ce234c15351a653961d946b71e8d2ec4e1a48dda",
+          "url": "https://api.github.com/repos/edan-ais/agentkey/commits/ce234c15351a653961d946b71e8d2ec4e1a48dda"
+        }
+      ],
+      "sha": "b0cebf7e2333cf6c7fc67d102606f355b68f66fb",
+      "url": "https://api.github.com/repos/edan-ais/agentkey/commits/b0cebf7e2333cf6c7fc67d102606f355b68f66fb"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/197718739?v=4",
+        "events_url": "https://api.github.com/users/edan-ais/events{/privacy}",
+        "followers_url": "https://api.github.com/users/edan-ais/followers",
+        "following_url": "https://api.github.com/users/edan-ais/following{/other_user}",
+        "gists_url": "https://api.github.com/users/edan-ais/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/edan-ais",
+        "id": 197718739,
+        "login": "edan-ais",
+        "node_id": "U_kgDOC8jy0w",
+        "organizations_url": "https://api.github.com/users/edan-ais/orgs",
+        "received_events_url": "https://api.github.com/users/edan-ais/received_events",
+        "repos_url": "https://api.github.com/users/edan-ais/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/edan-ais/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/edan-ais/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/edan-ais",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/edan-ais/agentkey/commits/ce234c15351a653961d946b71e8d2ec4e1a48dda/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T16:41:25Z",
+          "email": "edan@analyticintelligencesolutions.com",
+          "name": "Edan Harr"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T16:41:25Z",
+          "email": "edan@analyticintelligencesolutions.com",
+          "name": "Edan Harr"
+        },
+        "message": "Release SDK 0.5.5 existing-browser adapters and guarded human-check handoff",
+        "tree": {
+          "sha": "2c03824c592d73c06825cbefab4814fe1957050f",
+          "url": "https://api.github.com/repos/edan-ais/agentkey/git/trees/2c03824c592d73c06825cbefab4814fe1957050f"
+        },
+        "url": "https://api.github.com/repos/edan-ais/agentkey/git/commits/ce234c15351a653961d946b71e8d2ec4e1a48dda",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/197718739?v=4",
+        "events_url": "https://api.github.com/users/edan-ais/events{/privacy}",
+        "followers_url": "https://api.github.com/users/edan-ais/followers",
+        "following_url": "https://api.github.com/users/edan-ais/following{/other_user}",
+        "gists_url": "https://api.github.com/users/edan-ais/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/edan-ais",
+        "id": 197718739,
+        "login": "edan-ais",
+        "node_id": "U_kgDOC8jy0w",
+        "organizations_url": "https://api.github.com/users/edan-ais/orgs",
+        "received_events_url": "https://api.github.com/users/edan-ais/received_events",
+        "repos_url": "https://api.github.com/users/edan-ais/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/edan-ais/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/edan-ais/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/edan-ais",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/edan-ais/agentkey/commit/ce234c15351a653961d946b71e8d2ec4e1a48dda",
+      "node_id": "C_kwDOV47fkNoAKGNlMjM0YzE1MzUxYTY1Mzk2MWQ5NDZiNzFlOGQyZWM0ZTFhNDhkZGE",
+      "parents": [
+        {
+          "html_url": "https://github.com/edan-ais/agentkey/commit/009e0322054e672c021405858e2397e97da68d99",
+          "sha": "009e0322054e672c021405858e2397e97da68d99",
+          "url": "https://api.github.com/repos/edan-ais/agentkey/commits/009e0322054e672c021405858e2397e97da68d99"
+        }
+      ],
+      "sha": "ce234c15351a653961d946b71e8d2ec4e1a48dda",
+      "url": "https://api.github.com/repos/edan-ais/agentkey/commits/ce234c15351a653961d946b71e8d2ec4e1a48dda"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/197718739?v=4",
+        "events_url": "https://api.github.com/users/edan-ais/events{/privacy}",
+        "followers_url": "https://api.github.com/users/edan-ais/followers",
+        "following_url": "https://api.github.com/users/edan-ais/following{/other_user}",
+        "gists_url": "https://api.github.com/users/edan-ais/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/edan-ais",
+        "id": 197718739,
+        "login": "edan-ais",
+        "node_id": "U_kgDOC8jy0w",
+        "organizations_url": "https://api.github.com/users/edan-ais/orgs",
+        "received_events_url": "https://api.github.com/users/edan-ais/received_events",
+        "repos_url": "https://api.github.com/users/edan-ais/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/edan-ais/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/edan-ais/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/edan-ais",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/edan-ais/agentkey/commits/009e0322054e672c021405858e2397e97da68d99/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T13:55:53Z",
+          "email": "edan@analyticintelligencesolutions.com",
+          "name": "Edan Harr"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T13:55:53Z",
+          "email": "edan@analyticintelligencesolutions.com",
+          "name": "Edan Harr"
+        },
+        "message": "Fix SDK options-only API key initialization, release 0.5.4",
+        "tree": {
+          "sha": "5dc996807aded3fed1d4b86dc29f4d127725f4ba",
+          "url": "https://api.github.com/repos/edan-ais/agentkey/git/trees/5dc996807aded3fed1d4b86dc29f4d127725f4ba"
+        },
+        "url": "https://api.github.com/repos/edan-ais/agentkey/git/commits/009e0322054e672c021405858e2397e97da68d99",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/197718739?v=4",
+        "events_url": "https://api.github.com/users/edan-ais/events{/privacy}",
+        "followers_url": "https://api.github.com/users/edan-ais/followers",
+        "following_url": "https://api.github.com/users/edan-ais/following{/other_user}",
+        "gists_url": "https://api.github.com/users/edan-ais/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/edan-ais",
+        "id": 197718739,
+        "login": "edan-ais",
+        "node_id": "U_kgDOC8jy0w",
+        "organizations_url": "https://api.github.com/users/edan-ais/orgs",
+        "received_events_url": "https://api.github.com/users/edan-ais/received_events",
+        "repos_url": "https://api.github.com/users/edan-ais/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/edan-ais/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/edan-ais/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/edan-ais",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/edan-ais/agentkey/commit/009e0322054e672c021405858e2397e97da68d99",
+      "node_id": "C_kwDOV47fkNoAKDAwOWUwMzIyMDU0ZTY3MmMwMjE0MDU4NThlMjM5N2U5N2RhNjhkOTk",
+      "parents": [
+        {
+          "html_url": "https://github.com/edan-ais/agentkey/commit/52913dc4b6648ab701ddb21c67af8acf00f1a336",
+          "sha": "52913dc4b6648ab701ddb21c67af8acf00f1a336",
+          "url": "https://api.github.com/repos/edan-ais/agentkey/commits/52913dc4b6648ab701ddb21c67af8acf00f1a336"
+        }
+      ],
+      "sha": "009e0322054e672c021405858e2397e97da68d99",
+      "url": "https://api.github.com/repos/edan-ais/agentkey/commits/009e0322054e672c021405858e2397e97da68d99"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/197718739?v=4",
+        "events_url": "https://api.github.com/users/edan-ais/events{/privacy}",
+        "followers_url": "https://api.github.com/users/edan-ais/followers",
+        "following_url": "https://api.github.com/users/edan-ais/following{/other_user}",
+        "gists_url": "https://api.github.com/users/edan-ais/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/edan-ais",
+        "id": 197718739,
+        "login": "edan-ais",
+        "node_id": "U_kgDOC8jy0w",
+        "organizations_url": "https://api.github.com/users/edan-ais/orgs",
+        "received_events_url": "https://api.github.com/users/edan-ais/received_events",
+        "repos_url": "https://api.github.com/users/edan-ais/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/edan-ais/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/edan-ais/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/edan-ais",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/edan-ais/agentkey/commits/52913dc4b6648ab701ddb21c67af8acf00f1a336/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T08:42:18Z",
+          "email": "edan@analyticintelligencesolutions.com",
+          "name": "Edan Harr"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T08:42:18Z",
+          "email": "edan@analyticintelligencesolutions.com",
+          "name": "Edan Harr"
+        },
+        "message": "Release SDK 0.5.3 exact website-permission denial guidance",
+        "tree": {
+          "sha": "85936bd439f2b3382314a42b682496b8ab11862d",
+          "url": "https://api.github.com/repos/edan-ais/agentkey/git/trees/85936bd439f2b3382314a42b682496b8ab11862d"
+        },
+        "url": "https://api.github.com/repos/edan-ais/agentkey/git/commits/52913dc4b6648ab701ddb21c67af8acf00f1a336",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/197718739?v=4",
+        "events_url": "https://api.github.com/users/edan-ais/events{/privacy}",
+        "followers_url": "https://api.github.com/users/edan-ais/followers",
+        "following_url": "https://api.github.com/users/edan-ais/following{/other_user}",
+        "gists_url": "https://api.github.com/users/edan-ais/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/edan-ais",
+        "id": 197718739,
+        "login": "edan-ais",
+        "node_id": "U_kgDOC8jy0w",
+        "organizations_url": "https://api.github.com/users/edan-ais/orgs",
+        "received_events_url": "https://api.github.com/users/edan-ais/received_events",
+        "repos_url": "https://api.github.com/users/edan-ais/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/edan-ais/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/edan-ais/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/edan-ais",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/edan-ais/agentkey/commit/52913dc4b6648ab701ddb21c67af8acf00f1a336",
+      "node_id": "C_kwDOV47fkNoAKDUyOTEzZGM0YjY2NDhhYjcwMWRkYjIxYzY3YWY4YWNmMDBmMWEzMzY",
+      "parents": [
+        {
+          "html_url": "https://github.com/edan-ais/agentkey/commit/f7950deae0a943b2e1c14324588987a7b7e12ed6",
+          "sha": "f7950deae0a943b2e1c14324588987a7b7e12ed6",
+          "url": "https://api.github.com/repos/edan-ais/agentkey/commits/f7950deae0a943b2e1c14324588987a7b7e12ed6"
+        }
+      ],
+      "sha": "52913dc4b6648ab701ddb21c67af8acf00f1a336",
+      "url": "https://api.github.com/repos/edan-ais/agentkey/commits/52913dc4b6648ab701ddb21c67af8acf00f1a336"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/edan-ais/agentkey/commits/f7950deae0a943b2e1c14324588987a7b7e12ed6/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T06:24:47Z",
+          "email": "agent@instinct.com",
+          "name": "Instinct Agent"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T06:24:47Z",
+          "email": "agent@instinct.com",
+          "name": "Instinct Agent"
+        },
+        "message": "Release runtime 0.1.1 owner-sealed login proposals",
+        "tree": {
+          "sha": "4090ddaf755c938798b3d45e989f25f0606a9532",
+          "url": "https://api.github.com/repos/edan-ais/agentkey/git/trees/4090ddaf755c938798b3d45e989f25f0606a9532"
+        },
+        "url": "https://api.github.com/repos/edan-ais/agentkey/git/commits/f7950deae0a943b2e1c14324588987a7b7e12ed6",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/edan-ais/agentkey/commit/f7950deae0a943b2e1c14324588987a7b7e12ed6",
+      "node_id": "C_kwDOV47fkNoAKGY3OTUwZGVhZTBhOTQzYjJlMWMxNDMyNDU4ODk4N2E3YjdlMTJlZDY",
+      "parents": [
+        {
+          "html_url": "https://github.com/edan-ais/agentkey/commit/de4bc6fe3c2a3177737e3c3916ed89fa9a2804a5",
+          "sha": "de4bc6fe3c2a3177737e3c3916ed89fa9a2804a5",
+          "url": "https://api.github.com/repos/edan-ais/agentkey/commits/de4bc6fe3c2a3177737e3c3916ed89fa9a2804a5"
+        }
+      ],
+      "sha": "f7950deae0a943b2e1c14324588987a7b7e12ed6",
+      "url": "https://api.github.com/repos/edan-ais/agentkey/commits/f7950deae0a943b2e1c14324588987a7b7e12ed6"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/197718739?v=4",
+        "events_url": "https://api.github.com/users/edan-ais/events{/privacy}",
+        "followers_url": "https://api.github.com/users/edan-ais/followers",
+        "following_url": "https://api.github.com/users/edan-ais/following{/other_user}",
+        "gists_url": "https://api.github.com/users/edan-ais/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/edan-ais",
+        "id": 197718739,
+        "login": "edan-ais",
+        "node_id": "U_kgDOC8jy0w",
+        "organizations_url": "https://api.github.com/users/edan-ais/orgs",
+        "received_events_url": "https://api.github.com/users/edan-ais/received_events",
+        "repos_url": "https://api.github.com/users/edan-ais/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/edan-ais/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/edan-ais/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/edan-ais",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/edan-ais/agentkey/commits/de4bc6fe3c2a3177737e3c3916ed89fa9a2804a5/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T19:43:26Z",
+          "email": "edan@analyticintelligencesolutions.com",
+          "name": "Edan Harr"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T19:43:26Z",
+          "email": "edan@analyticintelligencesolutions.com",
+          "name": "Edan Harr"
+        },
+        "message": "Release SDK 0.5.2 one-command setup and validated Mastra tools",
+        "tree": {
+          "sha": "68c2af78c3eeb47742a44aa64aca4fa99ea25af6",
+          "url": "https://api.github.com/repos/edan-ais/agentkey/git/trees/68c2af78c3eeb47742a44aa64aca4fa99ea25af6"
+        },
+        "url": "https://api.github.com/repos/edan-ais/agentkey/git/commits/de4bc6fe3c2a3177737e3c3916ed89fa9a2804a5",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/197718739?v=4",
+        "events_url": "https://api.github.com/users/edan-ais/events{/privacy}",
+        "followers_url": "https://api.github.com/users/edan-ais/followers",
+        "following_url": "https://api.github.com/users/edan-ais/following{/other_user}",
+        "gists_url": "https://api.github.com/users/edan-ais/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/edan-ais",
+        "id": 197718739,
+        "login": "edan-ais",
+        "node_id": "U_kgDOC8jy0w",
+        "organizations_url": "https://api.github.com/users/edan-ais/orgs",
+        "received_events_url": "https://api.github.com/users/edan-ais/received_events",
+        "repos_url": "https://api.github.com/users/edan-ais/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/edan-ais/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/edan-ais/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/edan-ais",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/edan-ais/agentkey/commit/de4bc6fe3c2a3177737e3c3916ed89fa9a2804a5",
+      "node_id": "C_kwDOV47fkNoAKGRlNGJjNmZlM2MyYTMxNzc3MzdlM2MzOTE2ZWQ4OWZhOWEyODA0YTU",
+      "parents": [
+        {
+          "html_url": "https://github.com/edan-ais/agentkey/commit/123ffc0ad1e3eb3495def990568969b139c3c679",
+          "sha": "123ffc0ad1e3eb3495def990568969b139c3c679",
+          "url": "https://api.github.com/repos/edan-ais/agentkey/commits/123ffc0ad1e3eb3495def990568969b139c3c679"
+        }
+      ],
+      "sha": "de4bc6fe3c2a3177737e3c3916ed89fa9a2804a5",
+      "url": "https://api.github.com/repos/edan-ais/agentkey/commits/de4bc6fe3c2a3177737e3c3916ed89fa9a2804a5"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/197718739?v=4",
+        "events_url": "https://api.github.com/users/edan-ais/events{/privacy}",
+        "followers_url": "https://api.github.com/users/edan-ais/followers",
+        "following_url": "https://api.github.com/users/edan-ais/following{/other_user}",
+        "gists_url": "https://api.github.com/users/edan-ais/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/edan-ais",
+        "id": 197718739,
+        "login": "edan-ais",
+        "node_id": "U_kgDOC8jy0w",
+        "organizations_url": "https://api.github.com/users/edan-ais/orgs",
+        "received_events_url": "https://api.github.com/users/edan-ais/received_events",
+        "repos_url": "https://api.github.com/users/edan-ais/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/edan-ais/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/edan-ais/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/edan-ais",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/edan-ais/agentkey/commits/123ffc0ad1e3eb3495def990568969b139c3c679/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T19:38:10Z",
+          "email": "edan@analyticintelligencesolutions.com",
+          "name": "Edan Harr"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T19:38:10Z",
+          "email": "edan@analyticintelligencesolutions.com",
+          "name": "Edan Harr"
+        },
+        "message": "Release SDK 0.5.1 rules API with ESM and CommonJS types",
+        "tree": {
+          "sha": "ee221537bd8ededa83cb4a0d36a20abd9490ca80",
+          "url": "https://api.github.com/repos/edan-ais/agentkey/git/trees/ee221537bd8ededa83cb4a0d36a20abd9490ca80"
+        },
+        "url": "https://api.github.com/repos/edan-ais/agentkey/git/commits/123ffc0ad1e3eb3495def990568969b139c3c679",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/197718739?v=4",
+        "events_url": "https://api.github.com/users/edan-ais/events{/privacy}",
+        "followers_url": "https://api.github.com/users/edan-ais/followers",
+        "following_url": "https://api.github.com/users/edan-ais/following{/other_user}",
+        "gists_url": "https://api.github.com/users/edan-ais/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/edan-ais",
+        "id": 197718739,
+        "login": "edan-ais",
+        "node_id": "U_kgDOC8jy0w",
+        "organizations_url": "https://api.github.com/users/edan-ais/orgs",
+        "received_events_url": "https://api.github.com/users/edan-ais/received_events",
+        "repos_url": "https://api.github.com/users/edan-ais/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/edan-ais/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/edan-ais/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/edan-ais",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/edan-ais/agentkey/commit/123ffc0ad1e3eb3495def990568969b139c3c679",
+      "node_id": "C_kwDOV47fkNoAKDEyM2ZmYzBhZDFlM2ViMzQ5NWRlZjk5MDU2ODk2OWIxMzljM2M2Nzk",
+      "parents": [
+        {
+          "html_url": "https://github.com/edan-ais/agentkey/commit/1c6b03fe5995df87539b16d53ec1faaecb458e15",
+          "sha": "1c6b03fe5995df87539b16d53ec1faaecb458e15",
+          "url": "https://api.github.com/repos/edan-ais/agentkey/commits/1c6b03fe5995df87539b16d53ec1faaecb458e15"
+        }
+      ],
+      "sha": "123ffc0ad1e3eb3495def990568969b139c3c679",
+      "url": "https://api.github.com/repos/edan-ais/agentkey/commits/123ffc0ad1e3eb3495def990568969b139c3c679"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/edan-ais/agentkey/commits/1c6b03fe5995df87539b16d53ec1faaecb458e15/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T16:36:35Z",
+          "email": "agent@instinct.com",
+          "name": "Instinct Agent"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T16:36:35Z",
+          "email": "agent@instinct.com",
+          "name": "Instinct Agent"
+        },
+        "message": "Publish Apache-2.0 Python SDK source and packaging",
+        "tree": {
+          "sha": "0a9d3121971baecda74a627cb03e055acc90e91a",
+          "url": "https://api.github.com/repos/edan-ais/agentkey/git/trees/0a9d3121971baecda74a627cb03e055acc90e91a"
+        },
+        "url": "https://api.github.com/repos/edan-ais/agentkey/git/commits/1c6b03fe5995df87539b16d53ec1faaecb458e15",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/edan-ais/agentkey/commit/1c6b03fe5995df87539b16d53ec1faaecb458e15",
+      "node_id": "C_kwDOV47fkNoAKDFjNmIwM2ZlNTk5NWRmODc1MzliMTZkNTNlYzFmYWFlY2I0NThlMTU",
+      "parents": [
+        {
+          "html_url": "https://github.com/edan-ais/agentkey/commit/e829b98117a8ce979377946cada43db9d21912bd",
+          "sha": "e829b98117a8ce979377946cada43db9d21912bd",
+          "url": "https://api.github.com/repos/edan-ais/agentkey/commits/e829b98117a8ce979377946cada43db9d21912bd"
+        }
+      ],
+      "sha": "1c6b03fe5995df87539b16d53ec1faaecb458e15",
+      "url": "https://api.github.com/repos/edan-ais/agentkey/commits/1c6b03fe5995df87539b16d53ec1faaecb458e15"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/edan-ais/agentkey/commits/e829b98117a8ce979377946cada43db9d21912bd/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T16:02:18Z",
+          "email": "edanharrofficial@gmail.com",
+          "name": "Edan Harr"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T16:02:18Z",
+          "email": "edanharrofficial@gmail.com",
+          "name": "Edan Harr"
+        },
+        "message": "Include license notices in npm package payloads",
+        "tree": {
+          "sha": "5193f64c26cb82191c4b1fd4a513c23b0a08bdaa",
+          "url": "https://api.github.com/repos/edan-ais/agentkey/git/trees/5193f64c26cb82191c4b1fd4a513c23b0a08bdaa"
+        },
+        "url": "https://api.github.com/repos/edan-ais/agentkey/git/commits/e829b98117a8ce979377946cada43db9d21912bd",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/edan-ais/agentkey/commit/e829b98117a8ce979377946cada43db9d21912bd",
+      "node_id": "C_kwDOV47fkNoAKGU4MjliOTgxMTdhOGNlOTc5Mzc3OTQ2Y2FkYTQzZGI5ZDIxOTEyYmQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/edan-ais/agentkey/commit/cac0b9c0326606317867493484e4b9d7cf7ba123",
+          "sha": "cac0b9c0326606317867493484e4b9d7cf7ba123",
+          "url": "https://api.github.com/repos/edan-ais/agentkey/commits/cac0b9c0326606317867493484e4b9d7cf7ba123"
+        }
+      ],
+      "sha": "e829b98117a8ce979377946cada43db9d21912bd",
+      "url": "https://api.github.com/repos/edan-ais/agentkey/commits/e829b98117a8ce979377946cada43db9d21912bd"
+    },
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/edan-ais/agentkey/commits/cac0b9c0326606317867493484e4b9d7cf7ba123/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T15:59:17Z",
+          "email": "edanharrofficial@gmail.com",
+          "name": "Edan Harr"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T15:59:17Z",
+          "email": "edanharrofficial@gmail.com",
+          "name": "Edan Harr"
+        },
+        "message": "Publish Apache-2.0 AgentKey developer packages",
+        "tree": {
+          "sha": "0b825c9eae711d33bf0b2774c1aeffdb94d8728d",
+          "url": "https://api.github.com/repos/edan-ais/agentkey/git/trees/0b825c9eae711d33bf0b2774c1aeffdb94d8728d"
+        },
+        "url": "https://api.github.com/repos/edan-ais/agentkey/git/commits/cac0b9c0326606317867493484e4b9d7cf7ba123",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/edan-ais/agentkey/commit/cac0b9c0326606317867493484e4b9d7cf7ba123",
+      "node_id": "C_kwDOV47fkNoAKGNhYzBiOWMwMzI2NjA2MzE3ODY3NDkzNDg0ZTRiOWQ3Y2Y3YmExMjM",
+      "parents": [],
+      "sha": "cac0b9c0326606317867493484e4b9d7cf7ba123",
+      "url": "https://api.github.com/repos/edan-ais/agentkey/commits/cac0b9c0326606317867493484e4b9d7cf7ba123"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

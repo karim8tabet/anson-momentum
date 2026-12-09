@@ -1,0 +1,590 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/226941778?v=4",
+        "events_url": "https://api.github.com/users/click6067-ship-it/events{/privacy}",
+        "followers_url": "https://api.github.com/users/click6067-ship-it/followers",
+        "following_url": "https://api.github.com/users/click6067-ship-it/following{/other_user}",
+        "gists_url": "https://api.github.com/users/click6067-ship-it/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/click6067-ship-it",
+        "id": 226941778,
+        "login": "click6067-ship-it",
+        "node_id": "U_kgDODYbbUg",
+        "organizations_url": "https://api.github.com/users/click6067-ship-it/orgs",
+        "received_events_url": "https://api.github.com/users/click6067-ship-it/received_events",
+        "repos_url": "https://api.github.com/users/click6067-ship-it/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/click6067-ship-it/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/click6067-ship-it/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/click6067-ship-it",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/click6067-ship-it/token-tv/commits/7c79d297c4b81da52414cda41690d79bd1811f92/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-08T06:41:08Z",
+          "email": "click6067@gmail.com",
+          "name": "Yo"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-08T06:41:08Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Mod tests: the one-pass guard allows 300 ms, for Claude Code 2.1.339's mods without a JIT (#19)\n\nClaude Code 2.1.339 runs a mod's own code without a JIT (\"heavy computation takes longer\"). The same one pass over a\nlong command takes two to seven times as long there: the one-pass guard's first shape (125 kB of `psql;`) took 106\nto 129 ms on 2.1.339 and 18 to 23 ms on 2.1.337 on one computer (fastest of three, three runs each), so\n`claude plugin test claude-plugin` failed this one test on 2.1.339 with nothing in the mod changed. Short commands\nare unchanged (80 bytes or a 4 kB here-document: 1 to 2 ms on both); 32 kB of mixed shell goes from 4-6 to 15-17 ms,\n128 kB from 11-13 to 59-67 ms.\n\nThe guard is there to catch a second pass over the command. 300 ms still catches it on both: a mutant that walks the\ncommand's head again for each part missed 300 ms on all three attempts on 2.1.337 (3.4 s for the three) and timed\nout on 2.1.339. 105 of 105 pass on 2.1.337 and on 2.1.339. Nothing in the mod itself changes.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "342400be7d7998f2fc6f1b4f3712b217501bd386",
+          "url": "https://api.github.com/repos/click6067-ship-it/token-tv/git/trees/342400be7d7998f2fc6f1b4f3712b217501bd386"
+        },
+        "url": "https://api.github.com/repos/click6067-ship-it/token-tv/git/commits/7c79d297c4b81da52414cda41690d79bd1811f92",
+        "verification": {
+          "payload": "tree 342400be7d7998f2fc6f1b4f3712b217501bd386\nparent 37091f82472dcdad62f6e1d3a840ee57872dc6ff\nauthor Yo <click6067@gmail.com> 1796712068 +0900\ncommitter GitHub <noreply@github.com> 1796712068 +0900\n\nMod tests: the one-pass guard allows 300 ms, for Claude Code 2.1.339's mods without a JIT (#19)\n\nClaude Code 2.1.339 runs a mod's own code without a JIT (\"heavy computation takes longer\"). The same one pass over a\nlong command takes two to seven times as long there: the one-pass guard's first shape (125 kB of `psql;`) took 106\nto 129 ms on 2.1.339 and 18 to 23 ms on 2.1.337 on one computer (fastest of three, three runs each), so\n`claude plugin test claude-plugin` failed this one test on 2.1.339 with nothing in the mod changed. Short commands\nare unchanged (80 bytes or a 4 kB here-document: 1 to 2 ms on both); 32 kB of mixed shell goes from 4-6 to 15-17 ms,\n128 kB from 11-13 to 59-67 ms.\n\nThe guard is there to catch a second pass over the command. 300 ms still catches it on both: a mutant that walks the\ncommand's head again for each part missed 300 ms on all three attempts on 2.1.337 (3.4 s for the three) and timed\nout on 2.1.339. 105 of 105 pass on 2.1.337 and on 2.1.339. Nothing in the mod itself changes.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrF6aECRC1aQ7uu5UhlAAAdvAQAKYr4U4KXCl5Lm/tXC/wjYC5\nlQfqA5ijjTIM110YwlU0FNGyLRYUYiQkl2jMJPKGGgT1dfWCx+r8/0+LXW0s4UEF\n5Xd4e2FOvE/1ME5xNaZ2rop7Lk7wPvQ3CKrW4qwdJH0nKrTX4g7MFA96jfjIV8qf\nSGGDazS5NNTA4KmUhGghFRXgelQyjPZGFBvNQylgqtYPPUc7bho8g/vcAlCLVvYk\nQ6jgW/aET4ac54xc0/tkon4xDpQnnTVilGCnzTLqWZNX3YMh3E/Wkoed5UVWvg4H\nFKDCyTuV/9Z1xau6tcuS4EkXbWpiKrmWcpAWYJ/7e2n5PY/XXBmupYVutHOOM8Xw\nVV9rCUiPmDnPAqS4FMgm2XKLvqGq0qGYhhzQVg7AG4vgQ4kOx4o705C1Hdn3UYOp\ntyJ0Q9xgHMSfeJScMNeOlb7JRko1JZGQKL3BcBmRoCYF7cliTBoXLpt6HprgFDCO\nfCq1dcaLsyDtkK06vOSyQknQll2smhG9VyDPbkcevicOg81yihmidJV9WmhoO58/\nXshaSsot1oRPrE3qcpX6TB6a5dN5r2EtP32ptBHLyET+1vMVK7BT+CPIa1DSdTFa\neEyiEll490XFSk2CFeq8PDgyf1DwZRqrq44diOnrHv5eMVAQrOU9Dsc4DjullY8M\nR5OFeYz22Ho/1blcr436\n=nlUX\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-12-08T06:41:08Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/click6067-ship-it/token-tv/commit/7c79d297c4b81da52414cda41690d79bd1811f92",
+      "node_id": "C_kwDOU4yhHNoAKDdjNzlkMjk3YzRiODFkYTUyNDE0Y2RhNDE2OTBkNzliZDE4MTFmOTI",
+      "parents": [
+        {
+          "html_url": "https://github.com/click6067-ship-it/token-tv/commit/37091f82472dcdad62f6e1d3a840ee57872dc6ff",
+          "sha": "37091f82472dcdad62f6e1d3a840ee57872dc6ff",
+          "url": "https://api.github.com/repos/click6067-ship-it/token-tv/commits/37091f82472dcdad62f6e1d3a840ee57872dc6ff"
+        }
+      ],
+      "sha": "7c79d297c4b81da52414cda41690d79bd1811f92",
+      "url": "https://api.github.com/repos/click6067-ship-it/token-tv/commits/7c79d297c4b81da52414cda41690d79bd1811f92"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/226941778?v=4",
+        "events_url": "https://api.github.com/users/click6067-ship-it/events{/privacy}",
+        "followers_url": "https://api.github.com/users/click6067-ship-it/followers",
+        "following_url": "https://api.github.com/users/click6067-ship-it/following{/other_user}",
+        "gists_url": "https://api.github.com/users/click6067-ship-it/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/click6067-ship-it",
+        "id": 226941778,
+        "login": "click6067-ship-it",
+        "node_id": "U_kgDODYbbUg",
+        "organizations_url": "https://api.github.com/users/click6067-ship-it/orgs",
+        "received_events_url": "https://api.github.com/users/click6067-ship-it/received_events",
+        "repos_url": "https://api.github.com/users/click6067-ship-it/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/click6067-ship-it/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/click6067-ship-it/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/click6067-ship-it",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/click6067-ship-it/token-tv/commits/37091f82472dcdad62f6e1d3a840ee57872dc6ff/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-01T08:25:55Z",
+          "email": "click6067@gmail.com",
+          "name": "click6067-ship-it"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-01T08:25:55Z",
+          "email": "click6067@gmail.com",
+          "name": "click6067-ship-it"
+        },
+        "message": "Release 0.6.3: the SmallTV-Ultra checks each picture it saves\n\n**SmallTV-Ultra: a picture is checked after it is saved** (#14, thanks @okalentiev). The Ultra writes each new image over the one it is playing, and a file cut short on the way could still be reported as delivered, leaving part of a picture on the clock. TokenTV now reads the saved JPEG or GIF back and compares it with what it sent before it shows it or reports delivery. If they differ it tries again at the next update, and a failed upload or read-back now says which of the two it was. One more request per changed picture.\n\n**Checked clocks:** SmallTV-Ultra on `Ultra-V9.0.51` (#13, thanks @sym0nd0) and on `Ultra-V9.0.40` (#16, thanks @yosser) are on the [hardware list](https://github.com/click6067-ship-it/token-tv/blob/main/docs/hardware-compatibility.md), so `token-tv start` no longer says those have no card.\n\n**Claude Code plugin:** nothing changes in what it does. Its source passes Claude Code's stricter type check again (`claude plugin validate --strict`, which had failed since Claude Code 2.1.326), and its tests pass on Claude Code 2.1.333.\n\nUpdate TokenTV: `token-tv update`. The plugin: `claude plugin update tokentv@token-tv` (or `/plugin update tokentv@token-tv` in a session).\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "f933e59671e2e86fac6963fed685dae6902e3103",
+          "url": "https://api.github.com/repos/click6067-ship-it/token-tv/git/trees/f933e59671e2e86fac6963fed685dae6902e3103"
+        },
+        "url": "https://api.github.com/repos/click6067-ship-it/token-tv/git/commits/37091f82472dcdad62f6e1d3a840ee57872dc6ff",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/226941778?v=4",
+        "events_url": "https://api.github.com/users/click6067-ship-it/events{/privacy}",
+        "followers_url": "https://api.github.com/users/click6067-ship-it/followers",
+        "following_url": "https://api.github.com/users/click6067-ship-it/following{/other_user}",
+        "gists_url": "https://api.github.com/users/click6067-ship-it/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/click6067-ship-it",
+        "id": 226941778,
+        "login": "click6067-ship-it",
+        "node_id": "U_kgDODYbbUg",
+        "organizations_url": "https://api.github.com/users/click6067-ship-it/orgs",
+        "received_events_url": "https://api.github.com/users/click6067-ship-it/received_events",
+        "repos_url": "https://api.github.com/users/click6067-ship-it/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/click6067-ship-it/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/click6067-ship-it/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/click6067-ship-it",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/click6067-ship-it/token-tv/commit/37091f82472dcdad62f6e1d3a840ee57872dc6ff",
+      "node_id": "C_kwDOU4yhHNoAKDM3MDkxZjgyNDcyZGNkYWQ2MmY2ZTFkM2E4NDBlZTU3ODcyZGM2ZmY",
+      "parents": [
+        {
+          "html_url": "https://github.com/click6067-ship-it/token-tv/commit/60f5f4da372c478da6540d467d66e9440886b9b5",
+          "sha": "60f5f4da372c478da6540d467d66e9440886b9b5",
+          "url": "https://api.github.com/repos/click6067-ship-it/token-tv/commits/60f5f4da372c478da6540d467d66e9440886b9b5"
+        }
+      ],
+      "sha": "37091f82472dcdad62f6e1d3a840ee57872dc6ff",
+      "url": "https://api.github.com/repos/click6067-ship-it/token-tv/commits/37091f82472dcdad62f6e1d3a840ee57872dc6ff"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/226941778?v=4",
+        "events_url": "https://api.github.com/users/click6067-ship-it/events{/privacy}",
+        "followers_url": "https://api.github.com/users/click6067-ship-it/followers",
+        "following_url": "https://api.github.com/users/click6067-ship-it/following{/other_user}",
+        "gists_url": "https://api.github.com/users/click6067-ship-it/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/click6067-ship-it",
+        "id": 226941778,
+        "login": "click6067-ship-it",
+        "node_id": "U_kgDODYbbUg",
+        "organizations_url": "https://api.github.com/users/click6067-ship-it/orgs",
+        "received_events_url": "https://api.github.com/users/click6067-ship-it/received_events",
+        "repos_url": "https://api.github.com/users/click6067-ship-it/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/click6067-ship-it/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/click6067-ship-it/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/click6067-ship-it",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/click6067-ship-it/token-tv/commits/60f5f4da372c478da6540d467d66e9440886b9b5/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-01T07:52:34Z",
+          "email": "click6067@gmail.com",
+          "name": "click6067-ship-it"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-01T08:25:37Z",
+          "email": "click6067@gmail.com",
+          "name": "click6067-ship-it"
+        },
+        "message": "Docs: SmallTV-Ultra on Ultra-V9.0.40 works (#16, @yosser)\n\nA card for the reported unit (the report says it works fine; no face, photo or receipt with it, and the card says\nso), and 9.0.40 counts as verified so `token-tv start` no longer says the pair has no card.\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "f3b4c32bd43a8f4851919e26c97be7beb7c24380",
+          "url": "https://api.github.com/repos/click6067-ship-it/token-tv/git/trees/f3b4c32bd43a8f4851919e26c97be7beb7c24380"
+        },
+        "url": "https://api.github.com/repos/click6067-ship-it/token-tv/git/commits/60f5f4da372c478da6540d467d66e9440886b9b5",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/226941778?v=4",
+        "events_url": "https://api.github.com/users/click6067-ship-it/events{/privacy}",
+        "followers_url": "https://api.github.com/users/click6067-ship-it/followers",
+        "following_url": "https://api.github.com/users/click6067-ship-it/following{/other_user}",
+        "gists_url": "https://api.github.com/users/click6067-ship-it/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/click6067-ship-it",
+        "id": 226941778,
+        "login": "click6067-ship-it",
+        "node_id": "U_kgDODYbbUg",
+        "organizations_url": "https://api.github.com/users/click6067-ship-it/orgs",
+        "received_events_url": "https://api.github.com/users/click6067-ship-it/received_events",
+        "repos_url": "https://api.github.com/users/click6067-ship-it/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/click6067-ship-it/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/click6067-ship-it/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/click6067-ship-it",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/click6067-ship-it/token-tv/commit/60f5f4da372c478da6540d467d66e9440886b9b5",
+      "node_id": "C_kwDOU4yhHNoAKDYwZjVmNGRhMzcyYzQ3OGRhNjU0MGQ0NjdkNjZlOTQ0MDg4NmI5YjU",
+      "parents": [
+        {
+          "html_url": "https://github.com/click6067-ship-it/token-tv/commit/f7cdf802c737e6d8c20d9094d2ef03ae0ce96944",
+          "sha": "f7cdf802c737e6d8c20d9094d2ef03ae0ce96944",
+          "url": "https://api.github.com/repos/click6067-ship-it/token-tv/commits/f7cdf802c737e6d8c20d9094d2ef03ae0ce96944"
+        }
+      ],
+      "sha": "60f5f4da372c478da6540d467d66e9440886b9b5",
+      "url": "https://api.github.com/repos/click6067-ship-it/token-tv/commits/60f5f4da372c478da6540d467d66e9440886b9b5"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/226941778?v=4",
+        "events_url": "https://api.github.com/users/click6067-ship-it/events{/privacy}",
+        "followers_url": "https://api.github.com/users/click6067-ship-it/followers",
+        "following_url": "https://api.github.com/users/click6067-ship-it/following{/other_user}",
+        "gists_url": "https://api.github.com/users/click6067-ship-it/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/click6067-ship-it",
+        "id": 226941778,
+        "login": "click6067-ship-it",
+        "node_id": "U_kgDODYbbUg",
+        "organizations_url": "https://api.github.com/users/click6067-ship-it/orgs",
+        "received_events_url": "https://api.github.com/users/click6067-ship-it/received_events",
+        "repos_url": "https://api.github.com/users/click6067-ship-it/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/click6067-ship-it/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/click6067-ship-it/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/click6067-ship-it",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/click6067-ship-it/token-tv/commits/f7cdf802c737e6d8c20d9094d2ef03ae0ce96944/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-01T07:21:36Z",
+          "email": "click6067@gmail.com",
+          "name": "Yo"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-01T07:21:36Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Merge pull request #17 from click6067-ship-it/fix/plugin-strict-check\n\nPlugin: the strict check passes again on Claude Code 2.1.326 and later",
+        "tree": {
+          "sha": "0bb85bc96e7836dba7b7341a53472a0bba9575df",
+          "url": "https://api.github.com/repos/click6067-ship-it/token-tv/git/trees/0bb85bc96e7836dba7b7341a53472a0bba9575df"
+        },
+        "url": "https://api.github.com/repos/click6067-ship-it/token-tv/git/commits/f7cdf802c737e6d8c20d9094d2ef03ae0ce96944",
+        "verification": {
+          "payload": "tree 0bb85bc96e7836dba7b7341a53472a0bba9575df\nparent 19b15cb985a6b4497be07b9bad9ddbae7f754b52\nparent c1b0df3d3d86cbbda6bc65725a930427b4523cee\nauthor Yo <click6067@gmail.com> 1796109696 +0900\ncommitter GitHub <noreply@github.com> 1796109696 +0900\n\nMerge pull request #17 from click6067-ship-it/fix/plugin-strict-check\n\nPlugin: the strict check passes again on Claude Code 2.1.326 and later",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDnWACRC1aQ7uu5UhlAAA7Q4QAAkeQCHfB4HS+rlpy/UmlPky\n6EOADlcfaY57pBa9bgIOwSf/Ffo00fbkTpLBWfS9qdeuV5Xda7IQ8lcHFJLgHDIx\nCyeFtuLuacIX4Zb4HPBmdOOefAsKPVKk+sAnow777kLSpZTv8/6UQxkl/cGQXsi7\nMc/IKDWqgx274TGZ0cwYuICpXdCZanPCrIMuLH3Pc3IwUoK0LeJyIdtFq5pqCh5w\nrnzgStngiHxXJe9pl2jPaLRsOOnJNuWPVF0oDCqR9ad7BcFr5yqJNJSIz2cNp9MB\nWFqH4znxqucs/flXF6Jpyb2RHyyTw9a1Z0WyyCE1/h+QfA3DS5RD6by/PdUOC4oq\nI37Ur2NMZ65nQJ5pWKebKNWBgxkk5znbyWRAwhTmjz8BEFw3ksEhFhMqKBolKwLI\n/XipucCTuUJupgKUGK45o1Ih6gGGNmP3VFPnYKmxnRmLkAQ/cmP1quTNyu+kyf6t\nma4a7yoYnsTlaMUyq9oSMxGzhLCCiJHq/+AQgZ/xLfcIYkDD3zGcKVVTdcjIJOKJ\nHrpkxW4Fjt810q3tyIIySmZT77U7G2RRAAq463npOfXrqTWsEFrRtkiV9qoTcHPS\n6Qqp8qAtyKnSbngGK3W31tNnKt3RwOs3IfWi1/m1BH5EZNy71DJZY0nv4ZcAEz8Y\nTAWdBH0Nv4sYTXSzDtEQ\n=xevo\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-12-01T07:21:36Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/click6067-ship-it/token-tv/commit/f7cdf802c737e6d8c20d9094d2ef03ae0ce96944",
+      "node_id": "C_kwDOU4yhHNoAKGY3Y2RmODAyYzczN2U2ZDhjMjBkOTA5NGQyZWYwM2FlMGNlOTY5NDQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/click6067-ship-it/token-tv/commit/19b15cb985a6b4497be07b9bad9ddbae7f754b52",
+          "sha": "19b15cb985a6b4497be07b9bad9ddbae7f754b52",
+          "url": "https://api.github.com/repos/click6067-ship-it/token-tv/commits/19b15cb985a6b4497be07b9bad9ddbae7f754b52"
+        },
+        {
+          "html_url": "https://github.com/click6067-ship-it/token-tv/commit/c1b0df3d3d86cbbda6bc65725a930427b4523cee",
+          "sha": "c1b0df3d3d86cbbda6bc65725a930427b4523cee",
+          "url": "https://api.github.com/repos/click6067-ship-it/token-tv/commits/c1b0df3d3d86cbbda6bc65725a930427b4523cee"
+        }
+      ],
+      "sha": "f7cdf802c737e6d8c20d9094d2ef03ae0ce96944",
+      "url": "https://api.github.com/repos/click6067-ship-it/token-tv/commits/f7cdf802c737e6d8c20d9094d2ef03ae0ce96944"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/226941778?v=4",
+        "events_url": "https://api.github.com/users/click6067-ship-it/events{/privacy}",
+        "followers_url": "https://api.github.com/users/click6067-ship-it/followers",
+        "following_url": "https://api.github.com/users/click6067-ship-it/following{/other_user}",
+        "gists_url": "https://api.github.com/users/click6067-ship-it/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/click6067-ship-it",
+        "id": 226941778,
+        "login": "click6067-ship-it",
+        "node_id": "U_kgDODYbbUg",
+        "organizations_url": "https://api.github.com/users/click6067-ship-it/orgs",
+        "received_events_url": "https://api.github.com/users/click6067-ship-it/received_events",
+        "repos_url": "https://api.github.com/users/click6067-ship-it/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/click6067-ship-it/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/click6067-ship-it/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/click6067-ship-it",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/click6067-ship-it/token-tv/commits/c1b0df3d3d86cbbda6bc65725a930427b4523cee/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-01T07:04:40Z",
+          "email": "click6067@gmail.com",
+          "name": "click6067-ship-it"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-01T07:04:40Z",
+          "email": "click6067@gmail.com",
+          "name": "click6067-ship-it"
+        },
+        "message": "Mod tests: a call that never reached Claude Code counts as no time, said in the code\n\nThe 100 ms guard read `pc.reached[at]` with a non-null assertion, though `until()` gives up after a second and\nthe entry may be missing. It is NaN then, as it was before the types said anything (undefined minus a number),\nand the check below it fails: now the code says so instead of asserting the entry is there.\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "0bb85bc96e7836dba7b7341a53472a0bba9575df",
+          "url": "https://api.github.com/repos/click6067-ship-it/token-tv/git/trees/0bb85bc96e7836dba7b7341a53472a0bba9575df"
+        },
+        "url": "https://api.github.com/repos/click6067-ship-it/token-tv/git/commits/c1b0df3d3d86cbbda6bc65725a930427b4523cee",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/226941778?v=4",
+        "events_url": "https://api.github.com/users/click6067-ship-it/events{/privacy}",
+        "followers_url": "https://api.github.com/users/click6067-ship-it/followers",
+        "following_url": "https://api.github.com/users/click6067-ship-it/following{/other_user}",
+        "gists_url": "https://api.github.com/users/click6067-ship-it/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/click6067-ship-it",
+        "id": 226941778,
+        "login": "click6067-ship-it",
+        "node_id": "U_kgDODYbbUg",
+        "organizations_url": "https://api.github.com/users/click6067-ship-it/orgs",
+        "received_events_url": "https://api.github.com/users/click6067-ship-it/received_events",
+        "repos_url": "https://api.github.com/users/click6067-ship-it/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/click6067-ship-it/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/click6067-ship-it/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/click6067-ship-it",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/click6067-ship-it/token-tv/commit/c1b0df3d3d86cbbda6bc65725a930427b4523cee",
+      "node_id": "C_kwDOU4yhHNoAKGMxYjBkZjNkM2Q4NmNiYmRhNmJjNjU3MjVhOTMwNDI3YjQ1MjNjZWU",
+      "parents": [
+        {
+          "html_url": "https://github.com/click6067-ship-it/token-tv/commit/2a2209b75524a7688b672743274cdf6513f04384",
+          "sha": "2a2209b75524a7688b672743274cdf6513f04384",
+          "url": "https://api.github.com/repos/click6067-ship-it/token-tv/commits/2a2209b75524a7688b672743274cdf6513f04384"
+        }
+      ],
+      "sha": "c1b0df3d3d86cbbda6bc65725a930427b4523cee",
+      "url": "https://api.github.com/repos/click6067-ship-it/token-tv/commits/c1b0df3d3d86cbbda6bc65725a930427b4523cee"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/226941778?v=4",
+        "events_url": "https://api.github.com/users/click6067-ship-it/events{/privacy}",
+        "followers_url": "https://api.github.com/users/click6067-ship-it/followers",
+        "following_url": "https://api.github.com/users/click6067-ship-it/following{/other_user}",
+        "gists_url": "https://api.github.com/users/click6067-ship-it/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/click6067-ship-it",
+        "id": 226941778,
+        "login": "click6067-ship-it",
+        "node_id": "U_kgDODYbbUg",
+        "organizations_url": "https://api.github.com/users/click6067-ship-it/orgs",
+        "received_events_url": "https://api.github.com/users/click6067-ship-it/received_events",
+        "repos_url": "https://api.github.com/users/click6067-ship-it/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/click6067-ship-it/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/click6067-ship-it/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/click6067-ship-it",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/click6067-ship-it/token-tv/commits/2a2209b75524a7688b672743274cdf6513f04384/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-01T06:56:53Z",
+          "email": "click6067@gmail.com",
+          "name": "click6067-ship-it"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-01T06:56:53Z",
+          "email": "click6067@gmail.com",
+          "name": "click6067-ship-it"
+        },
+        "message": "Plugin: the strict check passes again on Claude Code 2.1.326 and later\n\n`claude plugin validate --strict claude-plugin` has type-checked a mod with indexed reads counted as possibly\nmissing since Claude Code 2.1.326: 20 warnings in register.ts and 6 in its tests, so the check failed (it passed\non 2.1.321). Types only: the reads that a length or loop bound already guards say so, `absolute()` is a plain\ntest (a path that is not absolute is still a string), and the tests name the runner's timer. With the types\nstripped the JavaScript of register.ts is the same as before, character for character.\n\nChecked with Claude Code 2.1.333: validate --strict passes for the plugin and the marketplace, 105 mod tests pass.\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "d4ee04535dcf8ea83d1853e79845b23841548259",
+          "url": "https://api.github.com/repos/click6067-ship-it/token-tv/git/trees/d4ee04535dcf8ea83d1853e79845b23841548259"
+        },
+        "url": "https://api.github.com/repos/click6067-ship-it/token-tv/git/commits/2a2209b75524a7688b672743274cdf6513f04384",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/226941778?v=4",
+        "events_url": "https://api.github.com/users/click6067-ship-it/events{/privacy}",
+        "followers_url": "https://api.github.com/users/click6067-ship-it/followers",
+        "following_url": "https://api.github.com/users/click6067-ship-it/following{/other_user}",
+        "gists_url": "https://api.github.com/users/click6067-ship-it/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/click6067-ship-it",
+        "id": 226941778,
+        "login": "click6067-ship-it",
+        "node_id": "U_kgDODYbbUg",
+        "organizations_url": "https://api.github.com/users/click6067-ship-it/orgs",
+        "received_events_url": "https://api.github.com/users/click6067-ship-it/received_events",
+        "repos_url": "https://api.github.com/users/click6067-ship-it/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/click6067-ship-it/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/click6067-ship-it/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/click6067-ship-it",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/click6067-ship-it/token-tv/commit/2a2209b75524a7688b672743274cdf6513f04384",
+      "node_id": "C_kwDOU4yhHNoAKDJhMjIwOWI3NTUyNGE3Njg4YjY3Mjc0MzI3NGNkZjY1MTNmMDQzODQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/click6067-ship-it/token-tv/commit/19b15cb985a6b4497be07b9bad9ddbae7f754b52",
+          "sha": "19b15cb985a6b4497be07b9bad9ddbae7f754b52",
+          "url": "https://api.github.com/repos/click6067-ship-it/token-tv/commits/19b15cb985a6b4497be07b9bad9ddbae7f754b52"
+        }
+      ],
+      "sha": "2a2209b75524a7688b672743274cdf6513f04384",
+      "url": "https://api.github.com/repos/click6067-ship-it/token-tv/commits/2a2209b75524a7688b672743274cdf6513f04384"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/226941778?v=4",
+        "events_url": "https://api.github.com/users/click6067-ship-it/events{/privacy}",
+        "followers_url": "https://api.github.com/users/click6067-ship-it/followers",
+        "following_url": "https://api.github.com/users/click6067-ship-it/following{/other_user}",
+        "gists_url": "https://api.github.com/users/click6067-ship-it/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/click6067-ship-it",
+        "id": 226941778,
+        "login": "click6067-ship-it",
+        "node_id": "U_kgDODYbbUg",
+        "organizations_url": "https://api.github.com/users/click6067-ship-it/orgs",
+        "received_events_url": "https://api.github.com/users/click6067-ship-it/received_events",
+        "repos_url": "https://api.github.com/users/click6067-ship-it/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/click6067-ship-it/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/click6067-ship-it/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/click6067-ship-it",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/click6067-ship-it/token-tv/commits/19b15cb985a6b4497be07b9bad9ddbae7f754b52/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-01T06:29:22Z",
+          "email": "click6067@gmail.com",
+          "name": "Yo"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-01T06:29:22Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Merge pull request #14 from okalentiev/fix/ultra-upload-readback\n\nVerify SmallTV-Ultra images after upload",
+        "tree": {
+          "sha": "c587ddb7c88c1d998a586bfdb946087992fe8347",
+          "url": "https://api.github.com/repos/click6067-ship-it/token-tv/git/trees/c587ddb7c88c1d998a586bfdb946087992fe8347"
+        },
+        "url": "https://api.github.com/repos/click6067-ship-it/token-tv/git/commits/19b15cb985a6b4497be07b9bad9ddbae7f754b52",
+        "verification": {
+          "payload": "tree c587ddb7c88c1d998a586bfdb946087992fe8347\nparent da488dc9a9f07e73aa51de1f4457ccce3c53e56f\nparent c19b0c9893227a0afcd02eb84d31b632292a3e7a\nauthor Yo <click6067@gmail.com> 1796106562 +0900\ncommitter GitHub <noreply@github.com> 1796106562 +0900\n\nMerge pull request #14 from okalentiev/fix/ultra-upload-readback\n\nVerify SmallTV-Ultra images after upload",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDmlCCRC1aQ7uu5UhlAAAkesQAJnk/6hTsEtAzasuGdKlAB2M\nGAjxV67/mU6bgMlwhgkqPZgaW86T0yLlGHao0w2ApQ9Tet957eknA8BvU4xn7FMN\nrCub37s1VQcmfT0TG+dPlNlZ2hJKWnGAi6FUyGXUe3vau3005bUlAm4rafXqjO7I\nCKhsDnK/tTm2bSHXuluxxUHRHDN+Z1pKG21iPBfMQhmhLkPaxS9+7l1v3WDSrVaL\nmskdtg3frYu/zT/isClHsKqtG9pUF+fVrEh7G7owxdWfn5tp69tJLMa5WElnwr7C\ncgCFO6w89AnY0NhLj98Vk7Gs/6g9CikgoAD1qTA+L/pi093gZhNT5al8jlnCMaTg\nq33jZUi6b/6gikyaKrKfxFF9W3FfzO5Er81k3pq4LjzwpnS0LSD/gYDruirlhPr1\nXuOdLR7F9tn/I8xDxoysUzE5j5Bz9t4aiD67hOaioleqnImWEgKttfeNm3QMD+Cu\ninaiEIC/glExrZ2y29zMl1g8ljzhscvm4NrGtkHdqGggzvQH/tiWitrUEwK5xFbB\nCXQ6KokDbtBCYxtGeJnX4FFp1hu04a4LXqyFE8saiXqcwjra3iBbX7T3mlz/2CgB\nV75q3mNWVUj+e1L/7pdi/JdBEqhNOoL5ND7kZm1+rhBvjCQMYJh0h7jU7HMCVDwc\nqFNLVVvkSgu7GPsgN2OM\n=HpXC\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-12-01T06:29:22Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/click6067-ship-it/token-tv/commit/19b15cb985a6b4497be07b9bad9ddbae7f754b52",
+      "node_id": "C_kwDOU4yhHNoAKDE5YjE1Y2I5ODVhNmI0NDk3YmUwN2I5YmFkOWRkYmFlN2Y3NTRiNTI",
+      "parents": [
+        {
+          "html_url": "https://github.com/click6067-ship-it/token-tv/commit/da488dc9a9f07e73aa51de1f4457ccce3c53e56f",
+          "sha": "da488dc9a9f07e73aa51de1f4457ccce3c53e56f",
+          "url": "https://api.github.com/repos/click6067-ship-it/token-tv/commits/da488dc9a9f07e73aa51de1f4457ccce3c53e56f"
+        },
+        {
+          "html_url": "https://github.com/click6067-ship-it/token-tv/commit/c19b0c9893227a0afcd02eb84d31b632292a3e7a",
+          "sha": "c19b0c9893227a0afcd02eb84d31b632292a3e7a",
+          "url": "https://api.github.com/repos/click6067-ship-it/token-tv/commits/c19b0c9893227a0afcd02eb84d31b632292a3e7a"
+        }
+      ],
+      "sha": "19b15cb985a6b4497be07b9bad9ddbae7f754b52",
+      "url": "https://api.github.com/repos/click6067-ship-it/token-tv/commits/19b15cb985a6b4497be07b9bad9ddbae7f754b52"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

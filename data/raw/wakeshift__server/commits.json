@@ -1,0 +1,48 @@
+{
+  "body": [
+    {
+      "author": null,
+      "comments_url": "https://api.github.com/repos/wakeshift/server/commits/bacaa3ebef7bb4165201b7d04a2af16b62bc5b9a/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-04T23:32:46Z",
+          "email": "eric@clawvisor.com",
+          "name": "Eric Levine"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-04T23:32:46Z",
+          "email": "eric@clawvisor.com",
+          "name": "Eric Levine"
+        },
+        "message": "Publish from wakeshift/wakeshift@fb69155f31db",
+        "tree": {
+          "sha": "3009ec8944206d9116a40f5827bd03599346b220",
+          "url": "https://api.github.com/repos/wakeshift/server/git/trees/3009ec8944206d9116a40f5827bd03599346b220"
+        },
+        "url": "https://api.github.com/repos/wakeshift/server/git/commits/bacaa3ebef7bb4165201b7d04a2af16b62bc5b9a",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": null,
+      "html_url": "https://github.com/wakeshift/server/commit/bacaa3ebef7bb4165201b7d04a2af16b62bc5b9a",
+      "node_id": "C_kwDOV5J8i9oAKGJhY2FhM2ViZWY3YmI0MTY1MjAxYjdkMDRhMmFmMTZiNjJiYzViOWE",
+      "parents": [
+        {
+          "html_url": "https://github.com/wakeshift/server/commit/efa2025a44ea92fd57d228fd537a014f2dfa02d9",
+          "sha": "efa2025a44ea92fd57d228fd537a014f2dfa02d9",
+          "url": "https://api.github.com/repos/wakeshift/server/commits/efa2025a44ea92fd57d228fd537a014f2dfa02d9"
+        }
+      ],
+      "sha": "bacaa3ebef7bb4165201b7d04a2af16b62bc5b9a",
+      "url": "https://api.github.com/repos/wakeshift/server/commits/bacaa3ebef7bb4165201b7d04a2af16b62bc5b9a"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

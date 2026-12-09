@@ -1,0 +1,2214 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/218135448?v=4",
+        "events_url": "https://api.github.com/users/Shreyas123g/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Shreyas123g/followers",
+        "following_url": "https://api.github.com/users/Shreyas123g/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Shreyas123g/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Shreyas123g",
+        "id": 218135448,
+        "login": "Shreyas123g",
+        "node_id": "U_kgDODQB7mA",
+        "organizations_url": "https://api.github.com/users/Shreyas123g/orgs",
+        "received_events_url": "https://api.github.com/users/Shreyas123g/received_events",
+        "repos_url": "https://api.github.com/users/Shreyas123g/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Shreyas123g/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Shreyas123g/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Shreyas123g",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/67c7d13f514d2dfb3958ce6bdb43aeee6da46014/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T19:11:09Z",
+          "email": "sshreyas1967@gmail.com",
+          "name": "Shreyas123g"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T19:11:09Z",
+          "email": "sshreyas1967@gmail.com",
+          "name": "Shreyas123g"
+        },
+        "message": "v2.0.8: Fix dock WorkArea reset by Explorer broadcast and add drift self-heal",
+        "tree": {
+          "sha": "06fdccf9bbd65cac5c46e6aac404458893b21180",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/trees/06fdccf9bbd65cac5c46e6aac404458893b21180"
+        },
+        "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/commits/67c7d13f514d2dfb3958ce6bdb43aeee6da46014",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/218135448?v=4",
+        "events_url": "https://api.github.com/users/Shreyas123g/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Shreyas123g/followers",
+        "following_url": "https://api.github.com/users/Shreyas123g/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Shreyas123g/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Shreyas123g",
+        "id": 218135448,
+        "login": "Shreyas123g",
+        "node_id": "U_kgDODQB7mA",
+        "organizations_url": "https://api.github.com/users/Shreyas123g/orgs",
+        "received_events_url": "https://api.github.com/users/Shreyas123g/received_events",
+        "repos_url": "https://api.github.com/users/Shreyas123g/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Shreyas123g/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Shreyas123g/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Shreyas123g",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/67c7d13f514d2dfb3958ce6bdb43aeee6da46014",
+      "node_id": "C_kwDOV3niVtoAKDY3YzdkMTNmNTE0ZDJkZmIzOTU4Y2U2YmRiNDNhZWVlNmRhNDYwMTQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/ff91cc6f6907004b41570346e0ff4dbbd9921997",
+          "sha": "ff91cc6f6907004b41570346e0ff4dbbd9921997",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/ff91cc6f6907004b41570346e0ff4dbbd9921997"
+        }
+      ],
+      "sha": "67c7d13f514d2dfb3958ce6bdb43aeee6da46014",
+      "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/67c7d13f514d2dfb3958ce6bdb43aeee6da46014"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/218135448?v=4",
+        "events_url": "https://api.github.com/users/Shreyas123g/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Shreyas123g/followers",
+        "following_url": "https://api.github.com/users/Shreyas123g/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Shreyas123g/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Shreyas123g",
+        "id": 218135448,
+        "login": "Shreyas123g",
+        "node_id": "U_kgDODQB7mA",
+        "organizations_url": "https://api.github.com/users/Shreyas123g/orgs",
+        "received_events_url": "https://api.github.com/users/Shreyas123g/received_events",
+        "repos_url": "https://api.github.com/users/Shreyas123g/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Shreyas123g/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Shreyas123g/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Shreyas123g",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/ff91cc6f6907004b41570346e0ff4dbbd9921997/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T18:44:47Z",
+          "email": "sshreyas1967@gmail.com",
+          "name": "Shreyas123g"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T18:44:47Z",
+          "email": "sshreyas1967@gmail.com",
+          "name": "Shreyas123g"
+        },
+        "message": "v2.0.8: Clean & Minimal (20) MacBook Liquid Glass Top Bar, Sub-UI Popovers, and Pure Dock",
+        "tree": {
+          "sha": "1a3c338b213f363a968b6872887bc8666578a3d4",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/trees/1a3c338b213f363a968b6872887bc8666578a3d4"
+        },
+        "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/commits/ff91cc6f6907004b41570346e0ff4dbbd9921997",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/218135448?v=4",
+        "events_url": "https://api.github.com/users/Shreyas123g/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Shreyas123g/followers",
+        "following_url": "https://api.github.com/users/Shreyas123g/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Shreyas123g/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Shreyas123g",
+        "id": 218135448,
+        "login": "Shreyas123g",
+        "node_id": "U_kgDODQB7mA",
+        "organizations_url": "https://api.github.com/users/Shreyas123g/orgs",
+        "received_events_url": "https://api.github.com/users/Shreyas123g/received_events",
+        "repos_url": "https://api.github.com/users/Shreyas123g/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Shreyas123g/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Shreyas123g/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Shreyas123g",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/ff91cc6f6907004b41570346e0ff4dbbd9921997",
+      "node_id": "C_kwDOV3niVtoAKGZmOTFjYzZmNjkwNzAwNGI0MTU3MDM0NmUwZmY0ZGJiZDk5MjE5OTc",
+      "parents": [
+        {
+          "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/c680c0fc6b637322ffb25e0c507852231911647c",
+          "sha": "c680c0fc6b637322ffb25e0c507852231911647c",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/c680c0fc6b637322ffb25e0c507852231911647c"
+        }
+      ],
+      "sha": "ff91cc6f6907004b41570346e0ff4dbbd9921997",
+      "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/ff91cc6f6907004b41570346e0ff4dbbd9921997"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/218135448?v=4",
+        "events_url": "https://api.github.com/users/Shreyas123g/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Shreyas123g/followers",
+        "following_url": "https://api.github.com/users/Shreyas123g/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Shreyas123g/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Shreyas123g",
+        "id": 218135448,
+        "login": "Shreyas123g",
+        "node_id": "U_kgDODQB7mA",
+        "organizations_url": "https://api.github.com/users/Shreyas123g/orgs",
+        "received_events_url": "https://api.github.com/users/Shreyas123g/received_events",
+        "repos_url": "https://api.github.com/users/Shreyas123g/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Shreyas123g/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Shreyas123g/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Shreyas123g",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/c680c0fc6b637322ffb25e0c507852231911647c/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-25T17:18:03Z",
+          "email": "sshreyas1967@gmail.com",
+          "name": "Shreyas123g"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-25T17:18:03Z",
+          "email": "sshreyas1967@gmail.com",
+          "name": "Shreyas123g"
+        },
+        "message": "v2.0.7: replace separate AutumnGuard.exe with built-in --watchdog to avoid Defender false positives",
+        "tree": {
+          "sha": "8cb5ff9ce5b9544ca24526ea19dd7fcc06c202d0",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/trees/8cb5ff9ce5b9544ca24526ea19dd7fcc06c202d0"
+        },
+        "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/commits/c680c0fc6b637322ffb25e0c507852231911647c",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/218135448?v=4",
+        "events_url": "https://api.github.com/users/Shreyas123g/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Shreyas123g/followers",
+        "following_url": "https://api.github.com/users/Shreyas123g/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Shreyas123g/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Shreyas123g",
+        "id": 218135448,
+        "login": "Shreyas123g",
+        "node_id": "U_kgDODQB7mA",
+        "organizations_url": "https://api.github.com/users/Shreyas123g/orgs",
+        "received_events_url": "https://api.github.com/users/Shreyas123g/received_events",
+        "repos_url": "https://api.github.com/users/Shreyas123g/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Shreyas123g/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Shreyas123g/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Shreyas123g",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/c680c0fc6b637322ffb25e0c507852231911647c",
+      "node_id": "C_kwDOV3niVtoAKGM2ODBjMGZjNmI2MzczMjJmZmIyNWUwYzUwNzg1MjIzMTkxMTY0N2M",
+      "parents": [
+        {
+          "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/d5c0340b7205ced1a14653a7cc6515997397394a",
+          "sha": "d5c0340b7205ced1a14653a7cc6515997397394a",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/d5c0340b7205ced1a14653a7cc6515997397394a"
+        }
+      ],
+      "sha": "c680c0fc6b637322ffb25e0c507852231911647c",
+      "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/c680c0fc6b637322ffb25e0c507852231911647c"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/218135448?v=4",
+        "events_url": "https://api.github.com/users/Shreyas123g/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Shreyas123g/followers",
+        "following_url": "https://api.github.com/users/Shreyas123g/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Shreyas123g/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Shreyas123g",
+        "id": 218135448,
+        "login": "Shreyas123g",
+        "node_id": "U_kgDODQB7mA",
+        "organizations_url": "https://api.github.com/users/Shreyas123g/orgs",
+        "received_events_url": "https://api.github.com/users/Shreyas123g/received_events",
+        "repos_url": "https://api.github.com/users/Shreyas123g/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Shreyas123g/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Shreyas123g/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Shreyas123g",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/d5c0340b7205ced1a14653a7cc6515997397394a/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-25T16:22:24Z",
+          "email": "sshreyas1967@gmail.com",
+          "name": "Shreyas123g"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-25T16:22:24Z",
+          "email": "sshreyas1967@gmail.com",
+          "name": "Shreyas123g"
+        },
+        "message": "v2.0.6: fix editing hang/lag (debounce config saves, throttle slider/drag previews, cache icon pixels, PBR LRU) and update packaging",
+        "tree": {
+          "sha": "161d83bada002b58f526926adac6fc1e74f9ccb2",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/trees/161d83bada002b58f526926adac6fc1e74f9ccb2"
+        },
+        "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/commits/d5c0340b7205ced1a14653a7cc6515997397394a",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/218135448?v=4",
+        "events_url": "https://api.github.com/users/Shreyas123g/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Shreyas123g/followers",
+        "following_url": "https://api.github.com/users/Shreyas123g/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Shreyas123g/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Shreyas123g",
+        "id": 218135448,
+        "login": "Shreyas123g",
+        "node_id": "U_kgDODQB7mA",
+        "organizations_url": "https://api.github.com/users/Shreyas123g/orgs",
+        "received_events_url": "https://api.github.com/users/Shreyas123g/received_events",
+        "repos_url": "https://api.github.com/users/Shreyas123g/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Shreyas123g/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Shreyas123g/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Shreyas123g",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/d5c0340b7205ced1a14653a7cc6515997397394a",
+      "node_id": "C_kwDOV3niVtoAKGQ1YzAzNDBiNzIwNWNlZDFhMTQ2NTNhN2NjNjUxNTk5NzM5NzM5NGE",
+      "parents": [
+        {
+          "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/441b9696af987c26c6ca3e4b465040704cdf3be8",
+          "sha": "441b9696af987c26c6ca3e4b465040704cdf3be8",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/441b9696af987c26c6ca3e4b465040704cdf3be8"
+        }
+      ],
+      "sha": "d5c0340b7205ced1a14653a7cc6515997397394a",
+      "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/d5c0340b7205ced1a14653a7cc6515997397394a"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/218135448?v=4",
+        "events_url": "https://api.github.com/users/Shreyas123g/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Shreyas123g/followers",
+        "following_url": "https://api.github.com/users/Shreyas123g/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Shreyas123g/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Shreyas123g",
+        "id": 218135448,
+        "login": "Shreyas123g",
+        "node_id": "U_kgDODQB7mA",
+        "organizations_url": "https://api.github.com/users/Shreyas123g/orgs",
+        "received_events_url": "https://api.github.com/users/Shreyas123g/received_events",
+        "repos_url": "https://api.github.com/users/Shreyas123g/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Shreyas123g/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Shreyas123g/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Shreyas123g",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/441b9696af987c26c6ca3e4b465040704cdf3be8/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-25T12:12:25Z",
+          "email": "sshreyas1967@gmail.com",
+          "name": "Shreyas123g"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-25T12:12:25Z",
+          "email": "sshreyas1967@gmail.com",
+          "name": "Shreyas123g"
+        },
+        "message": "docs: add hero & showcase screenshots from desktop recordings, AlternativeTo badge, and clean up SmartScreen section",
+        "tree": {
+          "sha": "92b2ca1b74dcdec8572325bb3fd11e75aa8a0bfa",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/trees/92b2ca1b74dcdec8572325bb3fd11e75aa8a0bfa"
+        },
+        "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/commits/441b9696af987c26c6ca3e4b465040704cdf3be8",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/218135448?v=4",
+        "events_url": "https://api.github.com/users/Shreyas123g/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Shreyas123g/followers",
+        "following_url": "https://api.github.com/users/Shreyas123g/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Shreyas123g/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Shreyas123g",
+        "id": 218135448,
+        "login": "Shreyas123g",
+        "node_id": "U_kgDODQB7mA",
+        "organizations_url": "https://api.github.com/users/Shreyas123g/orgs",
+        "received_events_url": "https://api.github.com/users/Shreyas123g/received_events",
+        "repos_url": "https://api.github.com/users/Shreyas123g/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Shreyas123g/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Shreyas123g/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Shreyas123g",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/441b9696af987c26c6ca3e4b465040704cdf3be8",
+      "node_id": "C_kwDOV3niVtoAKDQ0MWI5Njk2YWY5ODdjMjZjNmNhM2U0YjQ2NTA0MDcwNGNkZjNiZTg",
+      "parents": [
+        {
+          "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/2ca13a9c0c0f731a221a5fb4afec98898b05c102",
+          "sha": "2ca13a9c0c0f731a221a5fb4afec98898b05c102",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/2ca13a9c0c0f731a221a5fb4afec98898b05c102"
+        }
+      ],
+      "sha": "441b9696af987c26c6ca3e4b465040704cdf3be8",
+      "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/441b9696af987c26c6ca3e4b465040704cdf3be8"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/218135448?v=4",
+        "events_url": "https://api.github.com/users/Shreyas123g/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Shreyas123g/followers",
+        "following_url": "https://api.github.com/users/Shreyas123g/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Shreyas123g/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Shreyas123g",
+        "id": 218135448,
+        "login": "Shreyas123g",
+        "node_id": "U_kgDODQB7mA",
+        "organizations_url": "https://api.github.com/users/Shreyas123g/orgs",
+        "received_events_url": "https://api.github.com/users/Shreyas123g/received_events",
+        "repos_url": "https://api.github.com/users/Shreyas123g/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Shreyas123g/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Shreyas123g/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Shreyas123g",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/2ca13a9c0c0f731a221a5fb4afec98898b05c102/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T13:50:25Z",
+          "email": "sshreyas1967@gmail.com",
+          "name": "Shreyas123g"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T13:50:25Z",
+          "email": "sshreyas1967@gmail.com",
+          "name": "Shreyas123g"
+        },
+        "message": "Fix audio switching, pomodoro hitboxes, daily quotes rollover, world clock city picker, drives/processes previews, vertical dock hover proximity, and bump MSIX to v2.0.5.0",
+        "tree": {
+          "sha": "4fe5849a19b8293210ed92234adad9594ac381c1",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/trees/4fe5849a19b8293210ed92234adad9594ac381c1"
+        },
+        "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/commits/2ca13a9c0c0f731a221a5fb4afec98898b05c102",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/218135448?v=4",
+        "events_url": "https://api.github.com/users/Shreyas123g/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Shreyas123g/followers",
+        "following_url": "https://api.github.com/users/Shreyas123g/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Shreyas123g/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Shreyas123g",
+        "id": 218135448,
+        "login": "Shreyas123g",
+        "node_id": "U_kgDODQB7mA",
+        "organizations_url": "https://api.github.com/users/Shreyas123g/orgs",
+        "received_events_url": "https://api.github.com/users/Shreyas123g/received_events",
+        "repos_url": "https://api.github.com/users/Shreyas123g/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Shreyas123g/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Shreyas123g/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Shreyas123g",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/2ca13a9c0c0f731a221a5fb4afec98898b05c102",
+      "node_id": "C_kwDOV3niVtoAKDJjYTEzYTljMGMwZjczMWEyMjFhNWZiNGFmZWM5ODg5OGIwNWMxMDI",
+      "parents": [
+        {
+          "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/bf4cfac05ceb39d3d7a55e55a25b55878700fd52",
+          "sha": "bf4cfac05ceb39d3d7a55e55a25b55878700fd52",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/bf4cfac05ceb39d3d7a55e55a25b55878700fd52"
+        }
+      ],
+      "sha": "2ca13a9c0c0f731a221a5fb4afec98898b05c102",
+      "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/2ca13a9c0c0f731a221a5fb4afec98898b05c102"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/218135448?v=4",
+        "events_url": "https://api.github.com/users/Shreyas123g/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Shreyas123g/followers",
+        "following_url": "https://api.github.com/users/Shreyas123g/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Shreyas123g/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Shreyas123g",
+        "id": 218135448,
+        "login": "Shreyas123g",
+        "node_id": "U_kgDODQB7mA",
+        "organizations_url": "https://api.github.com/users/Shreyas123g/orgs",
+        "received_events_url": "https://api.github.com/users/Shreyas123g/received_events",
+        "repos_url": "https://api.github.com/users/Shreyas123g/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Shreyas123g/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Shreyas123g/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Shreyas123g",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/bf4cfac05ceb39d3d7a55e55a25b55878700fd52/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T07:54:38Z",
+          "email": "sshreyas1967@gmail.com",
+          "name": "Shreyas123g"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T07:54:38Z",
+          "email": "sshreyas1967@gmail.com",
+          "name": "Shreyas123g"
+        },
+        "message": "Add in-app Ko-fi tip button in Settings, fix GitHub Sponsors username format in FUNDING.yml, and bump to v2.0.4.0",
+        "tree": {
+          "sha": "83e74240c7ae5ff58cc96f431d4f198a88082e8e",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/trees/83e74240c7ae5ff58cc96f431d4f198a88082e8e"
+        },
+        "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/commits/bf4cfac05ceb39d3d7a55e55a25b55878700fd52",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/218135448?v=4",
+        "events_url": "https://api.github.com/users/Shreyas123g/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Shreyas123g/followers",
+        "following_url": "https://api.github.com/users/Shreyas123g/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Shreyas123g/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Shreyas123g",
+        "id": 218135448,
+        "login": "Shreyas123g",
+        "node_id": "U_kgDODQB7mA",
+        "organizations_url": "https://api.github.com/users/Shreyas123g/orgs",
+        "received_events_url": "https://api.github.com/users/Shreyas123g/received_events",
+        "repos_url": "https://api.github.com/users/Shreyas123g/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Shreyas123g/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Shreyas123g/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Shreyas123g",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/bf4cfac05ceb39d3d7a55e55a25b55878700fd52",
+      "node_id": "C_kwDOV3niVtoAKGJmNGNmYWMwNWNlYjM5ZDNkN2E1NWU1NWEyNWI1NTg3ODcwMGZkNTI",
+      "parents": [
+        {
+          "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/2e8701d2cb3dab31de2f725a001e4315828b75ce",
+          "sha": "2e8701d2cb3dab31de2f725a001e4315828b75ce",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/2e8701d2cb3dab31de2f725a001e4315828b75ce"
+        }
+      ],
+      "sha": "bf4cfac05ceb39d3d7a55e55a25b55878700fd52",
+      "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/bf4cfac05ceb39d3d7a55e55a25b55878700fd52"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/218135448?v=4",
+        "events_url": "https://api.github.com/users/Shreyas123g/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Shreyas123g/followers",
+        "following_url": "https://api.github.com/users/Shreyas123g/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Shreyas123g/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Shreyas123g",
+        "id": 218135448,
+        "login": "Shreyas123g",
+        "node_id": "U_kgDODQB7mA",
+        "organizations_url": "https://api.github.com/users/Shreyas123g/orgs",
+        "received_events_url": "https://api.github.com/users/Shreyas123g/received_events",
+        "repos_url": "https://api.github.com/users/Shreyas123g/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Shreyas123g/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Shreyas123g/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Shreyas123g",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/2e8701d2cb3dab31de2f725a001e4315828b75ce/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T07:10:39Z",
+          "email": "sshreyas1967@gmail.com",
+          "name": "Shreyas123g"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T07:10:39Z",
+          "email": "sshreyas1967@gmail.com",
+          "name": "Shreyas123g"
+        },
+        "message": "Add Ko-fi tip badges to README and implement taskbar overlay fallback for v2.0.3.0",
+        "tree": {
+          "sha": "640776b90ca8c5dafaba8da6092f032b40d71a0f",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/trees/640776b90ca8c5dafaba8da6092f032b40d71a0f"
+        },
+        "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/commits/2e8701d2cb3dab31de2f725a001e4315828b75ce",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/218135448?v=4",
+        "events_url": "https://api.github.com/users/Shreyas123g/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Shreyas123g/followers",
+        "following_url": "https://api.github.com/users/Shreyas123g/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Shreyas123g/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Shreyas123g",
+        "id": 218135448,
+        "login": "Shreyas123g",
+        "node_id": "U_kgDODQB7mA",
+        "organizations_url": "https://api.github.com/users/Shreyas123g/orgs",
+        "received_events_url": "https://api.github.com/users/Shreyas123g/received_events",
+        "repos_url": "https://api.github.com/users/Shreyas123g/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Shreyas123g/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Shreyas123g/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Shreyas123g",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/2e8701d2cb3dab31de2f725a001e4315828b75ce",
+      "node_id": "C_kwDOV3niVtoAKDJlODcwMWQyY2IzZGFiMzFkZTJmNzI1YTAwMWU0MzE1ODI4Yjc1Y2U",
+      "parents": [
+        {
+          "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/bebf97e80ceb64685316243fdeaef5b1d20b1e5d",
+          "sha": "bebf97e80ceb64685316243fdeaef5b1d20b1e5d",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/bebf97e80ceb64685316243fdeaef5b1d20b1e5d"
+        }
+      ],
+      "sha": "2e8701d2cb3dab31de2f725a001e4315828b75ce",
+      "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/2e8701d2cb3dab31de2f725a001e4315828b75ce"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/218135448?v=4",
+        "events_url": "https://api.github.com/users/Shreyas123g/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Shreyas123g/followers",
+        "following_url": "https://api.github.com/users/Shreyas123g/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Shreyas123g/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Shreyas123g",
+        "id": 218135448,
+        "login": "Shreyas123g",
+        "node_id": "U_kgDODQB7mA",
+        "organizations_url": "https://api.github.com/users/Shreyas123g/orgs",
+        "received_events_url": "https://api.github.com/users/Shreyas123g/received_events",
+        "repos_url": "https://api.github.com/users/Shreyas123g/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Shreyas123g/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Shreyas123g/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Shreyas123g",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/bebf97e80ceb64685316243fdeaef5b1d20b1e5d/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T05:09:05Z",
+          "email": "sshreyas1967@gmail.com",
+          "name": "Shreyas123g"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T05:09:05Z",
+          "email": "sshreyas1967@gmail.com",
+          "name": "Shreyas123g"
+        },
+        "message": "docs: remove Smart App Control bullet from troubleshooting",
+        "tree": {
+          "sha": "a17dae91aae730baf1dea6a843c42f18f3a1526a",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/trees/a17dae91aae730baf1dea6a843c42f18f3a1526a"
+        },
+        "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/commits/bebf97e80ceb64685316243fdeaef5b1d20b1e5d",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/218135448?v=4",
+        "events_url": "https://api.github.com/users/Shreyas123g/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Shreyas123g/followers",
+        "following_url": "https://api.github.com/users/Shreyas123g/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Shreyas123g/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Shreyas123g",
+        "id": 218135448,
+        "login": "Shreyas123g",
+        "node_id": "U_kgDODQB7mA",
+        "organizations_url": "https://api.github.com/users/Shreyas123g/orgs",
+        "received_events_url": "https://api.github.com/users/Shreyas123g/received_events",
+        "repos_url": "https://api.github.com/users/Shreyas123g/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Shreyas123g/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Shreyas123g/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Shreyas123g",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/bebf97e80ceb64685316243fdeaef5b1d20b1e5d",
+      "node_id": "C_kwDOV3niVtoAKGJlYmY5N2U4MGNlYjY0Njg1MzE2MjQzZmRlYWVmNWIxZDIwYjFlNWQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/8e39aa7608744680d478e7bf6f37874fdb556563",
+          "sha": "8e39aa7608744680d478e7bf6f37874fdb556563",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/8e39aa7608744680d478e7bf6f37874fdb556563"
+        }
+      ],
+      "sha": "bebf97e80ceb64685316243fdeaef5b1d20b1e5d",
+      "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/bebf97e80ceb64685316243fdeaef5b1d20b1e5d"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/218135448?v=4",
+        "events_url": "https://api.github.com/users/Shreyas123g/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Shreyas123g/followers",
+        "following_url": "https://api.github.com/users/Shreyas123g/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Shreyas123g/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Shreyas123g",
+        "id": 218135448,
+        "login": "Shreyas123g",
+        "node_id": "U_kgDODQB7mA",
+        "organizations_url": "https://api.github.com/users/Shreyas123g/orgs",
+        "received_events_url": "https://api.github.com/users/Shreyas123g/received_events",
+        "repos_url": "https://api.github.com/users/Shreyas123g/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Shreyas123g/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Shreyas123g/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Shreyas123g",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/8e39aa7608744680d478e7bf6f37874fdb556563/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T05:07:00Z",
+          "email": "sshreyas1967@gmail.com",
+          "name": "Shreyas123g"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T05:07:00Z",
+          "email": "sshreyas1967@gmail.com",
+          "name": "Shreyas123g"
+        },
+        "message": "docs: clarify that Option 2 binaries are unsigned",
+        "tree": {
+          "sha": "beaa8937ab3ab4376b70d56d650336ced01495db",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/trees/beaa8937ab3ab4376b70d56d650336ced01495db"
+        },
+        "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/commits/8e39aa7608744680d478e7bf6f37874fdb556563",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/218135448?v=4",
+        "events_url": "https://api.github.com/users/Shreyas123g/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Shreyas123g/followers",
+        "following_url": "https://api.github.com/users/Shreyas123g/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Shreyas123g/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Shreyas123g",
+        "id": 218135448,
+        "login": "Shreyas123g",
+        "node_id": "U_kgDODQB7mA",
+        "organizations_url": "https://api.github.com/users/Shreyas123g/orgs",
+        "received_events_url": "https://api.github.com/users/Shreyas123g/received_events",
+        "repos_url": "https://api.github.com/users/Shreyas123g/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Shreyas123g/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Shreyas123g/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Shreyas123g",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/8e39aa7608744680d478e7bf6f37874fdb556563",
+      "node_id": "C_kwDOV3niVtoAKDhlMzlhYTc2MDg3NDQ2ODBkNDc4ZTdiZjZmMzc4NzRmZGI1NTY1NjM",
+      "parents": [
+        {
+          "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/fabd6b254df759225b64248abb9b068b8e188495",
+          "sha": "fabd6b254df759225b64248abb9b068b8e188495",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/fabd6b254df759225b64248abb9b068b8e188495"
+        }
+      ],
+      "sha": "8e39aa7608744680d478e7bf6f37874fdb556563",
+      "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/8e39aa7608744680d478e7bf6f37874fdb556563"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/218135448?v=4",
+        "events_url": "https://api.github.com/users/Shreyas123g/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Shreyas123g/followers",
+        "following_url": "https://api.github.com/users/Shreyas123g/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Shreyas123g/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Shreyas123g",
+        "id": 218135448,
+        "login": "Shreyas123g",
+        "node_id": "U_kgDODQB7mA",
+        "organizations_url": "https://api.github.com/users/Shreyas123g/orgs",
+        "received_events_url": "https://api.github.com/users/Shreyas123g/received_events",
+        "repos_url": "https://api.github.com/users/Shreyas123g/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Shreyas123g/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Shreyas123g/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Shreyas123g",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/fabd6b254df759225b64248abb9b068b8e188495/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T05:03:32Z",
+          "email": "sshreyas1967@gmail.com",
+          "name": "Shreyas123g"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T05:03:32Z",
+          "email": "sshreyas1967@gmail.com",
+          "name": "Shreyas123g"
+        },
+        "message": "docs: add Advanced Boot and signature troubleshooting to Option 2",
+        "tree": {
+          "sha": "cddbcdfbc2d8935c9cc4ec157ba75bce60ba1fec",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/trees/cddbcdfbc2d8935c9cc4ec157ba75bce60ba1fec"
+        },
+        "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/commits/fabd6b254df759225b64248abb9b068b8e188495",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/218135448?v=4",
+        "events_url": "https://api.github.com/users/Shreyas123g/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Shreyas123g/followers",
+        "following_url": "https://api.github.com/users/Shreyas123g/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Shreyas123g/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Shreyas123g",
+        "id": 218135448,
+        "login": "Shreyas123g",
+        "node_id": "U_kgDODQB7mA",
+        "organizations_url": "https://api.github.com/users/Shreyas123g/orgs",
+        "received_events_url": "https://api.github.com/users/Shreyas123g/received_events",
+        "repos_url": "https://api.github.com/users/Shreyas123g/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Shreyas123g/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Shreyas123g/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Shreyas123g",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/fabd6b254df759225b64248abb9b068b8e188495",
+      "node_id": "C_kwDOV3niVtoAKGZhYmQ2YjI1NGRmNzU5MjI1YjY0MjQ4YWJiOWIwNjhiOGUxODg0OTU",
+      "parents": [
+        {
+          "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/4c3e78d53941fb7e1deb37fb3179f6befc93f22e",
+          "sha": "4c3e78d53941fb7e1deb37fb3179f6befc93f22e",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/4c3e78d53941fb7e1deb37fb3179f6befc93f22e"
+        }
+      ],
+      "sha": "fabd6b254df759225b64248abb9b068b8e188495",
+      "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/fabd6b254df759225b64248abb9b068b8e188495"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/218135448?v=4",
+        "events_url": "https://api.github.com/users/Shreyas123g/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Shreyas123g/followers",
+        "following_url": "https://api.github.com/users/Shreyas123g/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Shreyas123g/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Shreyas123g",
+        "id": 218135448,
+        "login": "Shreyas123g",
+        "node_id": "U_kgDODQB7mA",
+        "organizations_url": "https://api.github.com/users/Shreyas123g/orgs",
+        "received_events_url": "https://api.github.com/users/Shreyas123g/received_events",
+        "repos_url": "https://api.github.com/users/Shreyas123g/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Shreyas123g/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Shreyas123g/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Shreyas123g",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/4c3e78d53941fb7e1deb37fb3179f6befc93f22e/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T04:23:52Z",
+          "email": "sshreyas1967@gmail.com",
+          "name": "Shreyas123g"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T04:23:52Z",
+          "email": "sshreyas1967@gmail.com",
+          "name": "Shreyas123g"
+        },
+        "message": "docs: add official Microsoft Store badge and installation guide",
+        "tree": {
+          "sha": "25303988f2074fe46a707788b37cce9e21c96154",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/trees/25303988f2074fe46a707788b37cce9e21c96154"
+        },
+        "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/commits/4c3e78d53941fb7e1deb37fb3179f6befc93f22e",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/218135448?v=4",
+        "events_url": "https://api.github.com/users/Shreyas123g/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Shreyas123g/followers",
+        "following_url": "https://api.github.com/users/Shreyas123g/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Shreyas123g/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Shreyas123g",
+        "id": 218135448,
+        "login": "Shreyas123g",
+        "node_id": "U_kgDODQB7mA",
+        "organizations_url": "https://api.github.com/users/Shreyas123g/orgs",
+        "received_events_url": "https://api.github.com/users/Shreyas123g/received_events",
+        "repos_url": "https://api.github.com/users/Shreyas123g/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Shreyas123g/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Shreyas123g/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Shreyas123g",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/4c3e78d53941fb7e1deb37fb3179f6befc93f22e",
+      "node_id": "C_kwDOV3niVtoAKDRjM2U3OGQ1Mzk0MWZiN2UxZGViMzdmYjMxNzlmNmJlZmM5M2YyMmU",
+      "parents": [
+        {
+          "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/20c1652e2f82b45e814ed164296334ce70808e10",
+          "sha": "20c1652e2f82b45e814ed164296334ce70808e10",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/20c1652e2f82b45e814ed164296334ce70808e10"
+        }
+      ],
+      "sha": "4c3e78d53941fb7e1deb37fb3179f6befc93f22e",
+      "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/4c3e78d53941fb7e1deb37fb3179f6befc93f22e"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/218135448?v=4",
+        "events_url": "https://api.github.com/users/Shreyas123g/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Shreyas123g/followers",
+        "following_url": "https://api.github.com/users/Shreyas123g/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Shreyas123g/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Shreyas123g",
+        "id": 218135448,
+        "login": "Shreyas123g",
+        "node_id": "U_kgDODQB7mA",
+        "organizations_url": "https://api.github.com/users/Shreyas123g/orgs",
+        "received_events_url": "https://api.github.com/users/Shreyas123g/received_events",
+        "repos_url": "https://api.github.com/users/Shreyas123g/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Shreyas123g/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Shreyas123g/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Shreyas123g",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/20c1652e2f82b45e814ed164296334ce70808e10/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T12:40:29Z",
+          "email": "sshreyas1967@gmail.com",
+          "name": "Shreyas123g"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T12:40:29Z",
+          "email": "sshreyas1967@gmail.com",
+          "name": "Shreyas123g"
+        },
+        "message": "docs: add Ko-fi sponsor link and update funding model",
+        "tree": {
+          "sha": "08e33450f07bd1045eff45f91a30dd6d67245313",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/trees/08e33450f07bd1045eff45f91a30dd6d67245313"
+        },
+        "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/commits/20c1652e2f82b45e814ed164296334ce70808e10",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/218135448?v=4",
+        "events_url": "https://api.github.com/users/Shreyas123g/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Shreyas123g/followers",
+        "following_url": "https://api.github.com/users/Shreyas123g/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Shreyas123g/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Shreyas123g",
+        "id": 218135448,
+        "login": "Shreyas123g",
+        "node_id": "U_kgDODQB7mA",
+        "organizations_url": "https://api.github.com/users/Shreyas123g/orgs",
+        "received_events_url": "https://api.github.com/users/Shreyas123g/received_events",
+        "repos_url": "https://api.github.com/users/Shreyas123g/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Shreyas123g/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Shreyas123g/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Shreyas123g",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/20c1652e2f82b45e814ed164296334ce70808e10",
+      "node_id": "C_kwDOV3niVtoAKDIwYzE2NTJlMmY4MmI0NWU4MTRlZDE2NDI5NjMzNGNlNzA4MDhlMTA",
+      "parents": [
+        {
+          "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/53c4448fa0a806a4e290c86c20cda7da6b107969",
+          "sha": "53c4448fa0a806a4e290c86c20cda7da6b107969",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/53c4448fa0a806a4e290c86c20cda7da6b107969"
+        }
+      ],
+      "sha": "20c1652e2f82b45e814ed164296334ce70808e10",
+      "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/20c1652e2f82b45e814ed164296334ce70808e10"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/218135448?v=4",
+        "events_url": "https://api.github.com/users/Shreyas123g/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Shreyas123g/followers",
+        "following_url": "https://api.github.com/users/Shreyas123g/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Shreyas123g/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Shreyas123g",
+        "id": 218135448,
+        "login": "Shreyas123g",
+        "node_id": "U_kgDODQB7mA",
+        "organizations_url": "https://api.github.com/users/Shreyas123g/orgs",
+        "received_events_url": "https://api.github.com/users/Shreyas123g/received_events",
+        "repos_url": "https://api.github.com/users/Shreyas123g/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Shreyas123g/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Shreyas123g/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Shreyas123g",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/53c4448fa0a806a4e290c86c20cda7da6b107969/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T09:56:20Z",
+          "email": "sshreyas1967@gmail.com",
+          "name": "Shreyas123g"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T09:56:59Z",
+          "email": "sshreyas1967@gmail.com",
+          "name": "Shreyas123g"
+        },
+        "message": "chore: remove self-signing artifacts in favor of clean portable builds and Microsoft submission",
+        "tree": {
+          "sha": "0b5f4205ac8870063f2a2045ec04c06f7d9c3a6f",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/trees/0b5f4205ac8870063f2a2045ec04c06f7d9c3a6f"
+        },
+        "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/commits/53c4448fa0a806a4e290c86c20cda7da6b107969",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/218135448?v=4",
+        "events_url": "https://api.github.com/users/Shreyas123g/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Shreyas123g/followers",
+        "following_url": "https://api.github.com/users/Shreyas123g/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Shreyas123g/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Shreyas123g",
+        "id": 218135448,
+        "login": "Shreyas123g",
+        "node_id": "U_kgDODQB7mA",
+        "organizations_url": "https://api.github.com/users/Shreyas123g/orgs",
+        "received_events_url": "https://api.github.com/users/Shreyas123g/received_events",
+        "repos_url": "https://api.github.com/users/Shreyas123g/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Shreyas123g/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Shreyas123g/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Shreyas123g",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/53c4448fa0a806a4e290c86c20cda7da6b107969",
+      "node_id": "C_kwDOV3niVtoAKDUzYzQ0NDhmYTBhODA2YTRlMjkwYzg2YzIwY2RhN2RhNmIxMDc5Njk",
+      "parents": [
+        {
+          "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/7c8049cb6e11d1d4957a92574dbe942865e44685",
+          "sha": "7c8049cb6e11d1d4957a92574dbe942865e44685",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/7c8049cb6e11d1d4957a92574dbe942865e44685"
+        }
+      ],
+      "sha": "53c4448fa0a806a4e290c86c20cda7da6b107969",
+      "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/53c4448fa0a806a4e290c86c20cda7da6b107969"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/218135448?v=4",
+        "events_url": "https://api.github.com/users/Shreyas123g/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Shreyas123g/followers",
+        "following_url": "https://api.github.com/users/Shreyas123g/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Shreyas123g/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Shreyas123g",
+        "id": 218135448,
+        "login": "Shreyas123g",
+        "node_id": "U_kgDODQB7mA",
+        "organizations_url": "https://api.github.com/users/Shreyas123g/orgs",
+        "received_events_url": "https://api.github.com/users/Shreyas123g/received_events",
+        "repos_url": "https://api.github.com/users/Shreyas123g/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Shreyas123g/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Shreyas123g/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Shreyas123g",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/7c8049cb6e11d1d4957a92574dbe942865e44685/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T09:41:25Z",
+          "email": "sshreyas1967@gmail.com",
+          "name": "Shreyas123g"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T09:41:25Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Update FUNDING.yml",
+        "tree": {
+          "sha": "5098b38638c8b75b30bc70a290bfae2efc94c5c0",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/trees/5098b38638c8b75b30bc70a290bfae2efc94c5c0"
+        },
+        "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/commits/7c8049cb6e11d1d4957a92574dbe942865e44685",
+        "verification": {
+          "payload": "tree 5098b38638c8b75b30bc70a290bfae2efc94c5c0\nparent 21417985068221aea75b4c06856deacb98c3778a\nauthor Shreyas123g <sshreyas1967@gmail.com> 1795426885 +0530\ncommitter GitHub <noreply@github.com> 1795426885 +0530\n\nUpdate FUNDING.yml",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBApFCRC1aQ7uu5UhlAAAiWUQAGOQPd1UBKUwQSm8sYVbP8aF\nMOrYQbC5g5+/cpxxyMOZ36MAAyQaBOUfgt5xjv4rKOOyPyizhHuhy0Ul++3sRedm\nyk7+3xC8kfBkzWtjrlet4nzI0Hdr+nb44jsC7FMRFu6gNOoIRt8N9F60rPuyW+w5\nyEV/Jywdt1b7QUH6xXsWjAYWaVWhX91ZbY/hL+FuNa1MXbMwanA5oBvlcFbbv0GL\nhoUIvFF0rfKCK6s0N9QoFBSwMhMNKNFWzlFnqjoYTUuYlTYsOu3MU4ohuf2URAJF\n9hgYWzTRx8IyDvpe+cnRqWjqYSyyJFZe8BT3tPxQZsMtCeBBH0LqxUL5ezlOZUdo\npH2jSFt/8ukv3nW3RxQRQXKcNm77ryWjh4PsSQ/umpDs+Sx/gpkGVLeHlSb0sb7S\nc1PnbPwEwL34fbF/Rvx+zTcZTAdfVY1XEgd6mgFuK3vZgc0YrFaiRxbtYcOFrvLC\nS0zFxRSf6vg1V2FRdeIVCcVjqu3NC+lJeA1vV++nwPqQZC7ZO4OoFhquw5F9W/FQ\nGqpXDeTqVjSi2dsasVuWxeSFCjvNjAq4/Q4qmDj4htP9LyFeUH3SmidqHM+zU5nn\nZTe+Ka2DjhkRcQBa2PFn/vuhx4ri3jupJe3h4M7N+U/O3hIuvrjXpEUhBWAlATVB\n0KJqg3sJzu5V9MNuyS/e\n=NT5i\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-23T09:41:26Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/7c8049cb6e11d1d4957a92574dbe942865e44685",
+      "node_id": "C_kwDOV3niVtoAKDdjODA0OWNiNmUxMWQxZDQ5NTdhOTI1NzRkYmU5NDI4NjVlNDQ2ODU",
+      "parents": [
+        {
+          "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/21417985068221aea75b4c06856deacb98c3778a",
+          "sha": "21417985068221aea75b4c06856deacb98c3778a",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/21417985068221aea75b4c06856deacb98c3778a"
+        }
+      ],
+      "sha": "7c8049cb6e11d1d4957a92574dbe942865e44685",
+      "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/7c8049cb6e11d1d4957a92574dbe942865e44685"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/218135448?v=4",
+        "events_url": "https://api.github.com/users/Shreyas123g/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Shreyas123g/followers",
+        "following_url": "https://api.github.com/users/Shreyas123g/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Shreyas123g/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Shreyas123g",
+        "id": 218135448,
+        "login": "Shreyas123g",
+        "node_id": "U_kgDODQB7mA",
+        "organizations_url": "https://api.github.com/users/Shreyas123g/orgs",
+        "received_events_url": "https://api.github.com/users/Shreyas123g/received_events",
+        "repos_url": "https://api.github.com/users/Shreyas123g/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Shreyas123g/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Shreyas123g/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Shreyas123g",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/21417985068221aea75b4c06856deacb98c3778a/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T09:27:14Z",
+          "email": "sshreyas1967@gmail.com",
+          "name": "Shreyas123g"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T09:27:14Z",
+          "email": "sshreyas1967@gmail.com",
+          "name": "Shreyas123g"
+        },
+        "message": "feat: add official self-signed Authenticode certificate, signing script, and 1-click certificate installer",
+        "tree": {
+          "sha": "f6f149541852e41fca736f52f7263d12c9c6862e",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/trees/f6f149541852e41fca736f52f7263d12c9c6862e"
+        },
+        "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/commits/21417985068221aea75b4c06856deacb98c3778a",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/218135448?v=4",
+        "events_url": "https://api.github.com/users/Shreyas123g/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Shreyas123g/followers",
+        "following_url": "https://api.github.com/users/Shreyas123g/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Shreyas123g/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Shreyas123g",
+        "id": 218135448,
+        "login": "Shreyas123g",
+        "node_id": "U_kgDODQB7mA",
+        "organizations_url": "https://api.github.com/users/Shreyas123g/orgs",
+        "received_events_url": "https://api.github.com/users/Shreyas123g/received_events",
+        "repos_url": "https://api.github.com/users/Shreyas123g/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Shreyas123g/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Shreyas123g/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Shreyas123g",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/21417985068221aea75b4c06856deacb98c3778a",
+      "node_id": "C_kwDOV3niVtoAKDIxNDE3OTg1MDY4MjIxYWVhNzViNGMwNjg1NmRlYWNiOThjMzc3OGE",
+      "parents": [
+        {
+          "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/140dfaca9c476e6fe533000ac6fde0b95d40f164",
+          "sha": "140dfaca9c476e6fe533000ac6fde0b95d40f164",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/140dfaca9c476e6fe533000ac6fde0b95d40f164"
+        }
+      ],
+      "sha": "21417985068221aea75b4c06856deacb98c3778a",
+      "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/21417985068221aea75b4c06856deacb98c3778a"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/218135448?v=4",
+        "events_url": "https://api.github.com/users/Shreyas123g/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Shreyas123g/followers",
+        "following_url": "https://api.github.com/users/Shreyas123g/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Shreyas123g/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Shreyas123g",
+        "id": 218135448,
+        "login": "Shreyas123g",
+        "node_id": "U_kgDODQB7mA",
+        "organizations_url": "https://api.github.com/users/Shreyas123g/orgs",
+        "received_events_url": "https://api.github.com/users/Shreyas123g/received_events",
+        "repos_url": "https://api.github.com/users/Shreyas123g/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Shreyas123g/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Shreyas123g/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Shreyas123g",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/140dfaca9c476e6fe533000ac6fde0b95d40f164/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T09:02:51Z",
+          "email": "sshreyas1967@gmail.com",
+          "name": "Shreyas123g"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T09:02:51Z",
+          "email": "sshreyas1967@gmail.com",
+          "name": "Shreyas123g"
+        },
+        "message": "fix(funding): clean up FUNDING.yml with GitHub Sponsors and Patreon",
+        "tree": {
+          "sha": "5d350b31100f973a0e4d25c7a8e8a777b538ce90",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/trees/5d350b31100f973a0e4d25c7a8e8a777b538ce90"
+        },
+        "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/commits/140dfaca9c476e6fe533000ac6fde0b95d40f164",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/218135448?v=4",
+        "events_url": "https://api.github.com/users/Shreyas123g/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Shreyas123g/followers",
+        "following_url": "https://api.github.com/users/Shreyas123g/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Shreyas123g/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Shreyas123g",
+        "id": 218135448,
+        "login": "Shreyas123g",
+        "node_id": "U_kgDODQB7mA",
+        "organizations_url": "https://api.github.com/users/Shreyas123g/orgs",
+        "received_events_url": "https://api.github.com/users/Shreyas123g/received_events",
+        "repos_url": "https://api.github.com/users/Shreyas123g/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Shreyas123g/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Shreyas123g/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Shreyas123g",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/140dfaca9c476e6fe533000ac6fde0b95d40f164",
+      "node_id": "C_kwDOV3niVtoAKDE0MGRmYWNhOWM0NzZlNmZlNTMzMDAwYWM2ZmRlMGI5NWQ0MGYxNjQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/253c2797ad17ae59ebbf9904fab8fc7313feb3b1",
+          "sha": "253c2797ad17ae59ebbf9904fab8fc7313feb3b1",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/253c2797ad17ae59ebbf9904fab8fc7313feb3b1"
+        }
+      ],
+      "sha": "140dfaca9c476e6fe533000ac6fde0b95d40f164",
+      "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/140dfaca9c476e6fe533000ac6fde0b95d40f164"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/218135448?v=4",
+        "events_url": "https://api.github.com/users/Shreyas123g/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Shreyas123g/followers",
+        "following_url": "https://api.github.com/users/Shreyas123g/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Shreyas123g/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Shreyas123g",
+        "id": 218135448,
+        "login": "Shreyas123g",
+        "node_id": "U_kgDODQB7mA",
+        "organizations_url": "https://api.github.com/users/Shreyas123g/orgs",
+        "received_events_url": "https://api.github.com/users/Shreyas123g/received_events",
+        "repos_url": "https://api.github.com/users/Shreyas123g/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Shreyas123g/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Shreyas123g/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Shreyas123g",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/253c2797ad17ae59ebbf9904fab8fc7313feb3b1/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T09:00:41Z",
+          "email": "sshreyas1967@gmail.com",
+          "name": "Shreyas123g"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T09:00:41Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Fix Patreon link format in FUNDING.yml\n\nUpdated Patreon link format in FUNDING.yml",
+        "tree": {
+          "sha": "075fcf6daa99fd42476b6a343999dac62c0ae8b4",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/trees/075fcf6daa99fd42476b6a343999dac62c0ae8b4"
+        },
+        "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/commits/253c2797ad17ae59ebbf9904fab8fc7313feb3b1",
+        "verification": {
+          "payload": "tree 075fcf6daa99fd42476b6a343999dac62c0ae8b4\nparent 07d7ab3b26d1f75db4c76e834d6c48d11e05105f\nauthor Shreyas123g <sshreyas1967@gmail.com> 1795424441 +0530\ncommitter GitHub <noreply@github.com> 1795424441 +0530\n\nFix Patreon link format in FUNDING.yml\n\nUpdated Patreon link format in FUNDING.yml",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBAC6CRC1aQ7uu5UhlAAAtkAQAIE9yZm/sRYCE0DYb5I1QMJp\nFL89AsTEOA9cepTOvmFLRKq474Szu2aGcO77NUh1ydfh9l28jXuvlMJ/rHAdj08K\nyq2ywps/Kk7PPNbXXqWJ5wlDRRueda//+5Dl3cEvZUvUk7+1zerBhW3fmDHDIzpY\nU/HVHRsgVThj10K5ZT1jNOHasQy8dGLcPUNUhkUSQ6E7TkS1/J05B96ZkOfY+NBL\nAXXX/EhlINL84lEaC7NgIZ/qZ1isFWIJXTEvhTTEyKpOU0n4mMqCmekIKCDvT9Tm\nM/SbhaYmGZXePi/BRv43qGag/5tvnOY2PQBR5WAiTYN6uf/et3J+b4zYOqU7H0A+\nLu7HWlf7AlUNaXpCEv0K/eRhXOLj0klSyGEn7wTEy+qBvBtOOLNNxx6/hE1zoOJu\ngLuYLSRsLaMVBCroj13EB8fPehHL+lU6YD3fLQa8zXsU3metc/9mGhLiRae7tC3F\nEPzyOEELaz9xPsZVXuQzRgZIRhRl2hNSp7xf17zmdrTHsJ630ivBQDIox9DEqqy5\nl5PywjmpXiI3A9aDVpNq+noXy4khGVPx7T+xXM6Iq54hwfoZzucjvMdyoDwgShwB\nmujZZ9vmY7KFHOu0SuNilaPSf0AvzvbWP1fUXmTSztcpRWp+Vtl0qe78G0R18bBd\nxPCTmR2uV79nDmxIuAvK\n=3Qfe\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-23T09:00:42Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/253c2797ad17ae59ebbf9904fab8fc7313feb3b1",
+      "node_id": "C_kwDOV3niVtoAKDI1M2MyNzk3YWQxN2FlNTllYmJmOTkwNGZhYjhmYzczMTNmZWIzYjE",
+      "parents": [
+        {
+          "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/07d7ab3b26d1f75db4c76e834d6c48d11e05105f",
+          "sha": "07d7ab3b26d1f75db4c76e834d6c48d11e05105f",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/07d7ab3b26d1f75db4c76e834d6c48d11e05105f"
+        }
+      ],
+      "sha": "253c2797ad17ae59ebbf9904fab8fc7313feb3b1",
+      "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/253c2797ad17ae59ebbf9904fab8fc7313feb3b1"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/218135448?v=4",
+        "events_url": "https://api.github.com/users/Shreyas123g/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Shreyas123g/followers",
+        "following_url": "https://api.github.com/users/Shreyas123g/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Shreyas123g/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Shreyas123g",
+        "id": 218135448,
+        "login": "Shreyas123g",
+        "node_id": "U_kgDODQB7mA",
+        "organizations_url": "https://api.github.com/users/Shreyas123g/orgs",
+        "received_events_url": "https://api.github.com/users/Shreyas123g/received_events",
+        "repos_url": "https://api.github.com/users/Shreyas123g/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Shreyas123g/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Shreyas123g/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Shreyas123g",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/07d7ab3b26d1f75db4c76e834d6c48d11e05105f/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T08:41:17Z",
+          "email": "sshreyas1967@gmail.com",
+          "name": "Shreyas123g"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T08:41:17Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Update FUNDING.yml with Patreon URL\n\nAdded Patreon link for funding support.",
+        "tree": {
+          "sha": "e11ccbe05c08e7b52ea22dd388af0c14b7ab05fa",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/trees/e11ccbe05c08e7b52ea22dd388af0c14b7ab05fa"
+        },
+        "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/commits/07d7ab3b26d1f75db4c76e834d6c48d11e05105f",
+        "verification": {
+          "payload": "tree e11ccbe05c08e7b52ea22dd388af0c14b7ab05fa\nparent 862430ceaa247e578dc76e2c6f200dc636c899a0\nauthor Shreyas123g <sshreyas1967@gmail.com> 1795423277 +0530\ncommitter GitHub <noreply@github.com> 1795423277 +0530\n\nUpdate FUNDING.yml with Patreon URL\n\nAdded Patreon link for funding support.",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrA/wuCRC1aQ7uu5UhlAAAuCMQABC59coWGxualiCw9rqDFJCW\nUey7k9hx7gywIbq4IkBb1aNhwj19dvY+hcATgKEpANKglsrWZEYC0qieZscIFL2l\nSQM/miaIlw+X+F7uaV2S3eZuQiAR4bb9/qUNGG9dZRBeuzdRUxYF0NqNLzLLEzAK\nNdXCI2ofotHSScE5c+6IBDxMqoS6rufsAe2yKR09PnrmCEWi5c2aXTliyGDI41Yu\n0cwBkBhjDjIENCNbpD5E6aPwfHVl6udhSTISYXbLZ1pwHwQo1ukRLLAoWMD8HYUj\nDVaClvu2mcVBuispjC9DlptCX1zQaCR0FO2ueTR0NH07FwumV3MOmFKMvngJFTwi\nBjPWv3ehtmq/vK5UG3+cdL+tAupucHbZRLdcxl3ufKkVNMpj7gs2Kltu2gBx0eMx\nxVBSc4NV8F5Z49CE1raunMv07GTj+FjKAd7H7EboDXNlAKwds6Q4kFt8RE6dSvM+\naQg5kbV4/+8DLJasI19nHuq3bECJxUa/NFEKYCe66rDvt/A1oS+1FVxpjaXlU3Nz\nj8TZ99G0a9RNjh7GCvEAehz8olYaAAePNV+OE4JAAUI35MDILdFEbZmHw2qgtGOP\nvujNZ6bB+SpQ90d279K3G2ORqaFVsuoQJkGJKSYtYQSLf9dC2yZRnOZNd7MvGGtY\nh4Ky2px0L8klHrgFVuhS\n=WWE8\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-23T08:41:18Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/07d7ab3b26d1f75db4c76e834d6c48d11e05105f",
+      "node_id": "C_kwDOV3niVtoAKDA3ZDdhYjNiMjZkMWY3NWRiNGM3NmU4MzRkNmM0OGQxMWUwNTEwNWY",
+      "parents": [
+        {
+          "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/862430ceaa247e578dc76e2c6f200dc636c899a0",
+          "sha": "862430ceaa247e578dc76e2c6f200dc636c899a0",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/862430ceaa247e578dc76e2c6f200dc636c899a0"
+        }
+      ],
+      "sha": "07d7ab3b26d1f75db4c76e834d6c48d11e05105f",
+      "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/07d7ab3b26d1f75db4c76e834d6c48d11e05105f"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/218135448?v=4",
+        "events_url": "https://api.github.com/users/Shreyas123g/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Shreyas123g/followers",
+        "following_url": "https://api.github.com/users/Shreyas123g/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Shreyas123g/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Shreyas123g",
+        "id": 218135448,
+        "login": "Shreyas123g",
+        "node_id": "U_kgDODQB7mA",
+        "organizations_url": "https://api.github.com/users/Shreyas123g/orgs",
+        "received_events_url": "https://api.github.com/users/Shreyas123g/received_events",
+        "repos_url": "https://api.github.com/users/Shreyas123g/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Shreyas123g/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Shreyas123g/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Shreyas123g",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/862430ceaa247e578dc76e2c6f200dc636c899a0/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T06:29:22Z",
+          "email": "sshreyas1967@gmail.com",
+          "name": "Shreyas123g"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T06:29:22Z",
+          "email": "sshreyas1967@gmail.com",
+          "name": "Shreyas123g"
+        },
+        "message": "docs: add detailed pre-release testing steps for Windows 11 Smart App Control to README",
+        "tree": {
+          "sha": "7e9b93ad401c2f8e8304255785601ffa0c6fc29d",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/trees/7e9b93ad401c2f8e8304255785601ffa0c6fc29d"
+        },
+        "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/commits/862430ceaa247e578dc76e2c6f200dc636c899a0",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/218135448?v=4",
+        "events_url": "https://api.github.com/users/Shreyas123g/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Shreyas123g/followers",
+        "following_url": "https://api.github.com/users/Shreyas123g/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Shreyas123g/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Shreyas123g",
+        "id": 218135448,
+        "login": "Shreyas123g",
+        "node_id": "U_kgDODQB7mA",
+        "organizations_url": "https://api.github.com/users/Shreyas123g/orgs",
+        "received_events_url": "https://api.github.com/users/Shreyas123g/received_events",
+        "repos_url": "https://api.github.com/users/Shreyas123g/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Shreyas123g/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Shreyas123g/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Shreyas123g",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/862430ceaa247e578dc76e2c6f200dc636c899a0",
+      "node_id": "C_kwDOV3niVtoAKDg2MjQzMGNlYWEyNDdlNTc4ZGM3NmUyYzZmMjAwZGM2MzZjODk5YTA",
+      "parents": [
+        {
+          "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/502087578d01221254a15bbac9076aff6f689731",
+          "sha": "502087578d01221254a15bbac9076aff6f689731",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/502087578d01221254a15bbac9076aff6f689731"
+        }
+      ],
+      "sha": "862430ceaa247e578dc76e2c6f200dc636c899a0",
+      "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/862430ceaa247e578dc76e2c6f200dc636c899a0"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/218135448?v=4",
+        "events_url": "https://api.github.com/users/Shreyas123g/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Shreyas123g/followers",
+        "following_url": "https://api.github.com/users/Shreyas123g/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Shreyas123g/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Shreyas123g",
+        "id": 218135448,
+        "login": "Shreyas123g",
+        "node_id": "U_kgDODQB7mA",
+        "organizations_url": "https://api.github.com/users/Shreyas123g/orgs",
+        "received_events_url": "https://api.github.com/users/Shreyas123g/received_events",
+        "repos_url": "https://api.github.com/users/Shreyas123g/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Shreyas123g/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Shreyas123g/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Shreyas123g",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/502087578d01221254a15bbac9076aff6f689731/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T06:26:43Z",
+          "email": "sshreyas1967@gmail.com",
+          "name": "Shreyas123g"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T06:26:43Z",
+          "email": "sshreyas1967@gmail.com",
+          "name": "Shreyas123g"
+        },
+        "message": "docs: add Windows 11 Smart App Control and code signing notice to README",
+        "tree": {
+          "sha": "2366b145d61dd2aeebbe8653345fc58de7fc488d",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/trees/2366b145d61dd2aeebbe8653345fc58de7fc488d"
+        },
+        "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/commits/502087578d01221254a15bbac9076aff6f689731",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/218135448?v=4",
+        "events_url": "https://api.github.com/users/Shreyas123g/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Shreyas123g/followers",
+        "following_url": "https://api.github.com/users/Shreyas123g/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Shreyas123g/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Shreyas123g",
+        "id": 218135448,
+        "login": "Shreyas123g",
+        "node_id": "U_kgDODQB7mA",
+        "organizations_url": "https://api.github.com/users/Shreyas123g/orgs",
+        "received_events_url": "https://api.github.com/users/Shreyas123g/received_events",
+        "repos_url": "https://api.github.com/users/Shreyas123g/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Shreyas123g/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Shreyas123g/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Shreyas123g",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/502087578d01221254a15bbac9076aff6f689731",
+      "node_id": "C_kwDOV3niVtoAKDUwMjA4NzU3OGQwMTIyMTI1NGExNWJiYWM5MDc2YWZmNmY2ODk3MzE",
+      "parents": [
+        {
+          "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/da48cb76fa03f541afcd1c03c4ca56037f0578c5",
+          "sha": "da48cb76fa03f541afcd1c03c4ca56037f0578c5",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/da48cb76fa03f541afcd1c03c4ca56037f0578c5"
+        }
+      ],
+      "sha": "502087578d01221254a15bbac9076aff6f689731",
+      "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/502087578d01221254a15bbac9076aff6f689731"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/218135448?v=4",
+        "events_url": "https://api.github.com/users/Shreyas123g/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Shreyas123g/followers",
+        "following_url": "https://api.github.com/users/Shreyas123g/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Shreyas123g/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Shreyas123g",
+        "id": 218135448,
+        "login": "Shreyas123g",
+        "node_id": "U_kgDODQB7mA",
+        "organizations_url": "https://api.github.com/users/Shreyas123g/orgs",
+        "received_events_url": "https://api.github.com/users/Shreyas123g/received_events",
+        "repos_url": "https://api.github.com/users/Shreyas123g/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Shreyas123g/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Shreyas123g/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Shreyas123g",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/da48cb76fa03f541afcd1c03c4ca56037f0578c5/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T05:57:47Z",
+          "email": "sshreyas1967@gmail.com",
+          "name": "Shreyas123g"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T05:57:47Z",
+          "email": "sshreyas1967@gmail.com",
+          "name": "Shreyas123g"
+        },
+        "message": "fix(tap): prevent taskbar style revert on explorer restart with NULL DACL and message-driven state",
+        "tree": {
+          "sha": "24aa7835a751c50a41db2e6ada3e1ad42189002f",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/trees/24aa7835a751c50a41db2e6ada3e1ad42189002f"
+        },
+        "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/commits/da48cb76fa03f541afcd1c03c4ca56037f0578c5",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/218135448?v=4",
+        "events_url": "https://api.github.com/users/Shreyas123g/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Shreyas123g/followers",
+        "following_url": "https://api.github.com/users/Shreyas123g/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Shreyas123g/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Shreyas123g",
+        "id": 218135448,
+        "login": "Shreyas123g",
+        "node_id": "U_kgDODQB7mA",
+        "organizations_url": "https://api.github.com/users/Shreyas123g/orgs",
+        "received_events_url": "https://api.github.com/users/Shreyas123g/received_events",
+        "repos_url": "https://api.github.com/users/Shreyas123g/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Shreyas123g/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Shreyas123g/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Shreyas123g",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/da48cb76fa03f541afcd1c03c4ca56037f0578c5",
+      "node_id": "C_kwDOV3niVtoAKGRhNDhjYjc2ZmEwM2Y1NDFhZmNkMWMwM2M0Y2E1NjAzN2YwNTc4YzU",
+      "parents": [
+        {
+          "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/6019cb2909b885eb0c5e9f8de3baa7856974e29b",
+          "sha": "6019cb2909b885eb0c5e9f8de3baa7856974e29b",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/6019cb2909b885eb0c5e9f8de3baa7856974e29b"
+        }
+      ],
+      "sha": "da48cb76fa03f541afcd1c03c4ca56037f0578c5",
+      "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/da48cb76fa03f541afcd1c03c4ca56037f0578c5"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/218135448?v=4",
+        "events_url": "https://api.github.com/users/Shreyas123g/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Shreyas123g/followers",
+        "following_url": "https://api.github.com/users/Shreyas123g/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Shreyas123g/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Shreyas123g",
+        "id": 218135448,
+        "login": "Shreyas123g",
+        "node_id": "U_kgDODQB7mA",
+        "organizations_url": "https://api.github.com/users/Shreyas123g/orgs",
+        "received_events_url": "https://api.github.com/users/Shreyas123g/received_events",
+        "repos_url": "https://api.github.com/users/Shreyas123g/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Shreyas123g/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Shreyas123g/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Shreyas123g",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/6019cb2909b885eb0c5e9f8de3baa7856974e29b/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T05:01:13Z",
+          "email": "sshreyas1967@gmail.com",
+          "name": "Shreyas123g"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T05:01:13Z",
+          "email": "sshreyas1967@gmail.com",
+          "name": "Shreyas123g"
+        },
+        "message": "Statically link C runtime (crt-static) to eliminate VCRUNTIME140.dll dependency",
+        "tree": {
+          "sha": "85579186d6c177b7bedac69a47e5554288e81969",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/trees/85579186d6c177b7bedac69a47e5554288e81969"
+        },
+        "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/commits/6019cb2909b885eb0c5e9f8de3baa7856974e29b",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/218135448?v=4",
+        "events_url": "https://api.github.com/users/Shreyas123g/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Shreyas123g/followers",
+        "following_url": "https://api.github.com/users/Shreyas123g/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Shreyas123g/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Shreyas123g",
+        "id": 218135448,
+        "login": "Shreyas123g",
+        "node_id": "U_kgDODQB7mA",
+        "organizations_url": "https://api.github.com/users/Shreyas123g/orgs",
+        "received_events_url": "https://api.github.com/users/Shreyas123g/received_events",
+        "repos_url": "https://api.github.com/users/Shreyas123g/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Shreyas123g/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Shreyas123g/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Shreyas123g",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/6019cb2909b885eb0c5e9f8de3baa7856974e29b",
+      "node_id": "C_kwDOV3niVtoAKDYwMTljYjI5MDliODg1ZWIwYzVlOWY4ZGUzYmFhNzg1Njk3NGUyOWI",
+      "parents": [
+        {
+          "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/caf89b59ac43bb519d19d72a89e380ce206adada",
+          "sha": "caf89b59ac43bb519d19d72a89e380ce206adada",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/caf89b59ac43bb519d19d72a89e380ce206adada"
+        }
+      ],
+      "sha": "6019cb2909b885eb0c5e9f8de3baa7856974e29b",
+      "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/6019cb2909b885eb0c5e9f8de3baa7856974e29b"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/218135448?v=4",
+        "events_url": "https://api.github.com/users/Shreyas123g/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Shreyas123g/followers",
+        "following_url": "https://api.github.com/users/Shreyas123g/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Shreyas123g/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Shreyas123g",
+        "id": 218135448,
+        "login": "Shreyas123g",
+        "node_id": "U_kgDODQB7mA",
+        "organizations_url": "https://api.github.com/users/Shreyas123g/orgs",
+        "received_events_url": "https://api.github.com/users/Shreyas123g/received_events",
+        "repos_url": "https://api.github.com/users/Shreyas123g/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Shreyas123g/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Shreyas123g/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Shreyas123g",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/caf89b59ac43bb519d19d72a89e380ce206adada/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T04:33:07Z",
+          "email": "sshreyas1967@gmail.com",
+          "name": "Shreyas123g"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T04:33:07Z",
+          "email": "sshreyas1967@gmail.com",
+          "name": "Shreyas123g"
+        },
+        "message": "Add Code Signing Policy and Privacy Policy for SignPath Foundation verification",
+        "tree": {
+          "sha": "2cb59090bebc92a413f17a9bc225aee5c36cf2e2",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/trees/2cb59090bebc92a413f17a9bc225aee5c36cf2e2"
+        },
+        "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/commits/caf89b59ac43bb519d19d72a89e380ce206adada",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/218135448?v=4",
+        "events_url": "https://api.github.com/users/Shreyas123g/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Shreyas123g/followers",
+        "following_url": "https://api.github.com/users/Shreyas123g/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Shreyas123g/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Shreyas123g",
+        "id": 218135448,
+        "login": "Shreyas123g",
+        "node_id": "U_kgDODQB7mA",
+        "organizations_url": "https://api.github.com/users/Shreyas123g/orgs",
+        "received_events_url": "https://api.github.com/users/Shreyas123g/received_events",
+        "repos_url": "https://api.github.com/users/Shreyas123g/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Shreyas123g/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Shreyas123g/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Shreyas123g",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/caf89b59ac43bb519d19d72a89e380ce206adada",
+      "node_id": "C_kwDOV3niVtoAKGNhZjg5YjU5YWM0M2JiNTE5ZDE5ZDcyYTg5ZTM4MGNlMjA2YWRhZGE",
+      "parents": [
+        {
+          "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/8c94c2d6c490bc2c1d8b2804fe0cc8fe7c30bb64",
+          "sha": "8c94c2d6c490bc2c1d8b2804fe0cc8fe7c30bb64",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/8c94c2d6c490bc2c1d8b2804fe0cc8fe7c30bb64"
+        }
+      ],
+      "sha": "caf89b59ac43bb519d19d72a89e380ce206adada",
+      "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/caf89b59ac43bb519d19d72a89e380ce206adada"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/218135448?v=4",
+        "events_url": "https://api.github.com/users/Shreyas123g/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Shreyas123g/followers",
+        "following_url": "https://api.github.com/users/Shreyas123g/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Shreyas123g/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Shreyas123g",
+        "id": 218135448,
+        "login": "Shreyas123g",
+        "node_id": "U_kgDODQB7mA",
+        "organizations_url": "https://api.github.com/users/Shreyas123g/orgs",
+        "received_events_url": "https://api.github.com/users/Shreyas123g/received_events",
+        "repos_url": "https://api.github.com/users/Shreyas123g/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Shreyas123g/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Shreyas123g/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Shreyas123g",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/8c94c2d6c490bc2c1d8b2804fe0cc8fe7c30bb64/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T04:07:49Z",
+          "email": "sshreyas1967@gmail.com",
+          "name": "Shreyas123g"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T04:07:49Z",
+          "email": "sshreyas1967@gmail.com",
+          "name": "Shreyas123g"
+        },
+        "message": "Remove SmartScreen note and source build instructions from README",
+        "tree": {
+          "sha": "84cfd09696e7aae4cfe068ee3bef56cce4251dbb",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/trees/84cfd09696e7aae4cfe068ee3bef56cce4251dbb"
+        },
+        "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/commits/8c94c2d6c490bc2c1d8b2804fe0cc8fe7c30bb64",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/218135448?v=4",
+        "events_url": "https://api.github.com/users/Shreyas123g/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Shreyas123g/followers",
+        "following_url": "https://api.github.com/users/Shreyas123g/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Shreyas123g/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Shreyas123g",
+        "id": 218135448,
+        "login": "Shreyas123g",
+        "node_id": "U_kgDODQB7mA",
+        "organizations_url": "https://api.github.com/users/Shreyas123g/orgs",
+        "received_events_url": "https://api.github.com/users/Shreyas123g/received_events",
+        "repos_url": "https://api.github.com/users/Shreyas123g/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Shreyas123g/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Shreyas123g/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Shreyas123g",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/8c94c2d6c490bc2c1d8b2804fe0cc8fe7c30bb64",
+      "node_id": "C_kwDOV3niVtoAKDhjOTRjMmQ2YzQ5MGJjMmMxZDhiMjgwNGZlMGNjOGZlN2MzMGJiNjQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/5ec71b72395a96b69c104c94cb099f709726c025",
+          "sha": "5ec71b72395a96b69c104c94cb099f709726c025",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/5ec71b72395a96b69c104c94cb099f709726c025"
+        }
+      ],
+      "sha": "8c94c2d6c490bc2c1d8b2804fe0cc8fe7c30bb64",
+      "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/8c94c2d6c490bc2c1d8b2804fe0cc8fe7c30bb64"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/218135448?v=4",
+        "events_url": "https://api.github.com/users/Shreyas123g/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Shreyas123g/followers",
+        "following_url": "https://api.github.com/users/Shreyas123g/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Shreyas123g/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Shreyas123g",
+        "id": 218135448,
+        "login": "Shreyas123g",
+        "node_id": "U_kgDODQB7mA",
+        "organizations_url": "https://api.github.com/users/Shreyas123g/orgs",
+        "received_events_url": "https://api.github.com/users/Shreyas123g/received_events",
+        "repos_url": "https://api.github.com/users/Shreyas123g/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Shreyas123g/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Shreyas123g/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Shreyas123g",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/5ec71b72395a96b69c104c94cb099f709726c025/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T03:50:08Z",
+          "email": "sshreyas1967@gmail.com",
+          "name": "Shreyas123g"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T03:50:08Z",
+          "email": "sshreyas1967@gmail.com",
+          "name": "Shreyas123g"
+        },
+        "message": "Add AutumnDeck v2.0.0 source, Studio, widgets & Inno Setup packaging",
+        "tree": {
+          "sha": "200a0ddc6dfae5e63cc77010dddc79bbe96653a6",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/trees/200a0ddc6dfae5e63cc77010dddc79bbe96653a6"
+        },
+        "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/commits/5ec71b72395a96b69c104c94cb099f709726c025",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/218135448?v=4",
+        "events_url": "https://api.github.com/users/Shreyas123g/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Shreyas123g/followers",
+        "following_url": "https://api.github.com/users/Shreyas123g/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Shreyas123g/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Shreyas123g",
+        "id": 218135448,
+        "login": "Shreyas123g",
+        "node_id": "U_kgDODQB7mA",
+        "organizations_url": "https://api.github.com/users/Shreyas123g/orgs",
+        "received_events_url": "https://api.github.com/users/Shreyas123g/received_events",
+        "repos_url": "https://api.github.com/users/Shreyas123g/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Shreyas123g/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Shreyas123g/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Shreyas123g",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/5ec71b72395a96b69c104c94cb099f709726c025",
+      "node_id": "C_kwDOV3niVtoAKDVlYzcxYjcyMzk1YTk2YjY5YzEwNGM5NGNiMDk5ZjcwOTcyNmMwMjU",
+      "parents": [
+        {
+          "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/aff87bf5e9d83aabdd6c65f828c53f989a12c632",
+          "sha": "aff87bf5e9d83aabdd6c65f828c53f989a12c632",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/aff87bf5e9d83aabdd6c65f828c53f989a12c632"
+        }
+      ],
+      "sha": "5ec71b72395a96b69c104c94cb099f709726c025",
+      "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/5ec71b72395a96b69c104c94cb099f709726c025"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/218135448?v=4",
+        "events_url": "https://api.github.com/users/Shreyas123g/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Shreyas123g/followers",
+        "following_url": "https://api.github.com/users/Shreyas123g/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Shreyas123g/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Shreyas123g",
+        "id": 218135448,
+        "login": "Shreyas123g",
+        "node_id": "U_kgDODQB7mA",
+        "organizations_url": "https://api.github.com/users/Shreyas123g/orgs",
+        "received_events_url": "https://api.github.com/users/Shreyas123g/received_events",
+        "repos_url": "https://api.github.com/users/Shreyas123g/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Shreyas123g/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Shreyas123g/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Shreyas123g",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/aff87bf5e9d83aabdd6c65f828c53f989a12c632/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-22T13:48:17Z",
+          "email": "sshreyas1967@gmail.com",
+          "name": "Shreyas123g"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-22T13:48:17Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Initial commit",
+        "tree": {
+          "sha": "bf3f59f47f185149a7133ba08b9b38b9a67c5426",
+          "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/trees/bf3f59f47f185149a7133ba08b9b38b9a67c5426"
+        },
+        "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/git/commits/aff87bf5e9d83aabdd6c65f828c53f989a12c632",
+        "verification": {
+          "payload": "tree bf3f59f47f185149a7133ba08b9b38b9a67c5426\nauthor Shreyas123g <sshreyas1967@gmail.com> 1795355297 +0530\ncommitter GitHub <noreply@github.com> 1795355297 +0530\n\nInitial commit",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrAvKhCRC1aQ7uu5UhlAAAOtQQACqV4DfutbGdJ259PZRyvJER\nZo0HnzLupaqCTu8RmJZWelJ/Ux4z8FFouNRmXsOZOtEGpDQlazL44bQCrSKxgdBy\ne6VCGaIJD8s6rSqun4fd014x2E5tmlM1x2MfnGa1dEhd2hu0taGHvpucjDxOxdvu\nEMCSf7ATXFc9SnbkLNvl6jsR6ucoTxG4t2dAijj+T9tQ17zCFdogWILJHfj2ttYA\nuht75Wb7S/UnarpA1sTS1GEQcrDxDe0a4YdEBHtXYrQn5q4N0m/kinSC5pWx+5Jk\n122MHvem93Q/BcWPSVWjsk5shHfpEB20upnhEuB81ywL2AZh+KvNxOY8Y9wnzq82\nUn/7hRVrxTQZ0UA8EzJXGVKGy/FmSE5QZKqIqbeR017Rbn2cvphBSFdwLxT22Wd2\nEc2Rf1cMr2918zi3seKM1NfJdZldp+Q9WHW4TkvDvwcWxP7JMlOlEWBXz3HBSjur\n8UEkUD2HwiXjVo761hPKTVDwMTd8J196uTbvVDutaBbZ9ApglAGf0wtVHTi+0Sjd\nWLjY/AXL9jTwCb5dnkmcCfDUsSz28jMtBgvz9tlO1WFwuTE2o9XOJSY2gLGfBhUl\nH4VHeM2AmNkJkOirF5+Orb8XF5jVNMn+vd+aqQR8Mr9l6+BLMV6CWyL0gB7J9TWH\nC8i9nSNmxAt2byCqAwCw\n=pxpB\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-22T13:48:18Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Shreyas123g/AutumnDeck/commit/aff87bf5e9d83aabdd6c65f828c53f989a12c632",
+      "node_id": "C_kwDOV3niVtoAKGFmZjg3YmY1ZTlkODNhYWJkZDZjNjVmODI4YzUzZjk4OWExMmM2MzI",
+      "parents": [],
+      "sha": "aff87bf5e9d83aabdd6c65f828c53f989a12c632",
+      "url": "https://api.github.com/repos/Shreyas123g/AutumnDeck/commits/aff87bf5e9d83aabdd6c65f828c53f989a12c632"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

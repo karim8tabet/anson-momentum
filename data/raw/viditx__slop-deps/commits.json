@@ -1,0 +1,1482 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/228885106?v=4",
+        "events_url": "https://api.github.com/users/viditx/events{/privacy}",
+        "followers_url": "https://api.github.com/users/viditx/followers",
+        "following_url": "https://api.github.com/users/viditx/following{/other_user}",
+        "gists_url": "https://api.github.com/users/viditx/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/viditx",
+        "id": 228885106,
+        "login": "viditx",
+        "node_id": "U_kgDODaSCcg",
+        "organizations_url": "https://api.github.com/users/viditx/orgs",
+        "received_events_url": "https://api.github.com/users/viditx/received_events",
+        "repos_url": "https://api.github.com/users/viditx/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/viditx/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/viditx/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/viditx",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/viditx/slop-deps/commits/84882045a8b5641e57e440eee18f0eccf14b722c/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-08T21:44:44Z",
+          "email": "patilvidit39@gmail.com",
+          "name": "Vidit Patil"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-08T21:44:44Z",
+          "email": "patilvidit39@gmail.com",
+          "name": "Vidit Patil"
+        },
+        "message": "release: v0.0.7 — wire VERSION into CLI banner and registry User-Agents",
+        "tree": {
+          "sha": "abac8cb653cc395c7eeecaf41fb429bc22acb7f0",
+          "url": "https://api.github.com/repos/viditx/slop-deps/git/trees/abac8cb653cc395c7eeecaf41fb429bc22acb7f0"
+        },
+        "url": "https://api.github.com/repos/viditx/slop-deps/git/commits/84882045a8b5641e57e440eee18f0eccf14b722c",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/228885106?v=4",
+        "events_url": "https://api.github.com/users/viditx/events{/privacy}",
+        "followers_url": "https://api.github.com/users/viditx/followers",
+        "following_url": "https://api.github.com/users/viditx/following{/other_user}",
+        "gists_url": "https://api.github.com/users/viditx/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/viditx",
+        "id": 228885106,
+        "login": "viditx",
+        "node_id": "U_kgDODaSCcg",
+        "organizations_url": "https://api.github.com/users/viditx/orgs",
+        "received_events_url": "https://api.github.com/users/viditx/received_events",
+        "repos_url": "https://api.github.com/users/viditx/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/viditx/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/viditx/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/viditx",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/viditx/slop-deps/commit/84882045a8b5641e57e440eee18f0eccf14b722c",
+      "node_id": "C_kwDOVYU-CtoAKDg0ODgyMDQ1YThiNTY0MWU1N2U0NDBlZWUxOGYwZWNjZjE0YjcyMmM",
+      "parents": [
+        {
+          "html_url": "https://github.com/viditx/slop-deps/commit/78b05370a243d2b068f55d07e8d22d93f27f3341",
+          "sha": "78b05370a243d2b068f55d07e8d22d93f27f3341",
+          "url": "https://api.github.com/repos/viditx/slop-deps/commits/78b05370a243d2b068f55d07e8d22d93f27f3341"
+        }
+      ],
+      "sha": "84882045a8b5641e57e440eee18f0eccf14b722c",
+      "url": "https://api.github.com/repos/viditx/slop-deps/commits/84882045a8b5641e57e440eee18f0eccf14b722c"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/228885106?v=4",
+        "events_url": "https://api.github.com/users/viditx/events{/privacy}",
+        "followers_url": "https://api.github.com/users/viditx/followers",
+        "following_url": "https://api.github.com/users/viditx/following{/other_user}",
+        "gists_url": "https://api.github.com/users/viditx/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/viditx",
+        "id": 228885106,
+        "login": "viditx",
+        "node_id": "U_kgDODaSCcg",
+        "organizations_url": "https://api.github.com/users/viditx/orgs",
+        "received_events_url": "https://api.github.com/users/viditx/received_events",
+        "repos_url": "https://api.github.com/users/viditx/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/viditx/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/viditx/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/viditx",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/viditx/slop-deps/commits/78b05370a243d2b068f55d07e8d22d93f27f3341/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-08T18:28:41Z",
+          "email": "patilvidit39@gmail.com",
+          "name": "Vidit Patil"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-08T18:28:41Z",
+          "email": "patilvidit39@gmail.com",
+          "name": "Vidit Patil"
+        },
+        "message": "release: v0.0.6 — harden JS/TS, Cargo, npm/Maven, CLI gates, and suppression",
+        "tree": {
+          "sha": "fef614e173b533a0241e3eb51f87752c7db7b767",
+          "url": "https://api.github.com/repos/viditx/slop-deps/git/trees/fef614e173b533a0241e3eb51f87752c7db7b767"
+        },
+        "url": "https://api.github.com/repos/viditx/slop-deps/git/commits/78b05370a243d2b068f55d07e8d22d93f27f3341",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/228885106?v=4",
+        "events_url": "https://api.github.com/users/viditx/events{/privacy}",
+        "followers_url": "https://api.github.com/users/viditx/followers",
+        "following_url": "https://api.github.com/users/viditx/following{/other_user}",
+        "gists_url": "https://api.github.com/users/viditx/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/viditx",
+        "id": 228885106,
+        "login": "viditx",
+        "node_id": "U_kgDODaSCcg",
+        "organizations_url": "https://api.github.com/users/viditx/orgs",
+        "received_events_url": "https://api.github.com/users/viditx/received_events",
+        "repos_url": "https://api.github.com/users/viditx/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/viditx/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/viditx/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/viditx",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/viditx/slop-deps/commit/78b05370a243d2b068f55d07e8d22d93f27f3341",
+      "node_id": "C_kwDOVYU-CtoAKDc4YjA1MzcwYTI0M2QyYjA2OGY1NWQwN2U4ZDIyZDkzZjI3ZjMzNDE",
+      "parents": [
+        {
+          "html_url": "https://github.com/viditx/slop-deps/commit/c64e57dc4c6e89ac8aff903c7722879bf88aec87",
+          "sha": "c64e57dc4c6e89ac8aff903c7722879bf88aec87",
+          "url": "https://api.github.com/repos/viditx/slop-deps/commits/c64e57dc4c6e89ac8aff903c7722879bf88aec87"
+        }
+      ],
+      "sha": "78b05370a243d2b068f55d07e8d22d93f27f3341",
+      "url": "https://api.github.com/repos/viditx/slop-deps/commits/78b05370a243d2b068f55d07e8d22d93f27f3341"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/228885106?v=4",
+        "events_url": "https://api.github.com/users/viditx/events{/privacy}",
+        "followers_url": "https://api.github.com/users/viditx/followers",
+        "following_url": "https://api.github.com/users/viditx/following{/other_user}",
+        "gists_url": "https://api.github.com/users/viditx/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/viditx",
+        "id": 228885106,
+        "login": "viditx",
+        "node_id": "U_kgDODaSCcg",
+        "organizations_url": "https://api.github.com/users/viditx/orgs",
+        "received_events_url": "https://api.github.com/users/viditx/received_events",
+        "repos_url": "https://api.github.com/users/viditx/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/viditx/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/viditx/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/viditx",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/viditx/slop-deps/commits/c64e57dc4c6e89ac8aff903c7722879bf88aec87/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-29T07:01:05Z",
+          "email": "patilvidit39@gmail.com",
+          "name": "Vidit Patil"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-29T07:01:05Z",
+          "email": "patilvidit39@gmail.com",
+          "name": "Vidit Patil"
+        },
+        "message": "chore: de-slop scan profile labels and docs",
+        "tree": {
+          "sha": "7dcd5d699193da44db2f6b53ef626daf5143318b",
+          "url": "https://api.github.com/repos/viditx/slop-deps/git/trees/7dcd5d699193da44db2f6b53ef626daf5143318b"
+        },
+        "url": "https://api.github.com/repos/viditx/slop-deps/git/commits/c64e57dc4c6e89ac8aff903c7722879bf88aec87",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/228885106?v=4",
+        "events_url": "https://api.github.com/users/viditx/events{/privacy}",
+        "followers_url": "https://api.github.com/users/viditx/followers",
+        "following_url": "https://api.github.com/users/viditx/following{/other_user}",
+        "gists_url": "https://api.github.com/users/viditx/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/viditx",
+        "id": 228885106,
+        "login": "viditx",
+        "node_id": "U_kgDODaSCcg",
+        "organizations_url": "https://api.github.com/users/viditx/orgs",
+        "received_events_url": "https://api.github.com/users/viditx/received_events",
+        "repos_url": "https://api.github.com/users/viditx/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/viditx/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/viditx/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/viditx",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/viditx/slop-deps/commit/c64e57dc4c6e89ac8aff903c7722879bf88aec87",
+      "node_id": "C_kwDOVYU-CtoAKGM2NGU1N2RjNGM2ZTg5YWM4YWZmOTAzYzc3MjI4NzliZjg4YWVjODc",
+      "parents": [
+        {
+          "html_url": "https://github.com/viditx/slop-deps/commit/8f7b669f943702e808b6056082340fe54a0d8fe3",
+          "sha": "8f7b669f943702e808b6056082340fe54a0d8fe3",
+          "url": "https://api.github.com/repos/viditx/slop-deps/commits/8f7b669f943702e808b6056082340fe54a0d8fe3"
+        }
+      ],
+      "sha": "c64e57dc4c6e89ac8aff903c7722879bf88aec87",
+      "url": "https://api.github.com/repos/viditx/slop-deps/commits/c64e57dc4c6e89ac8aff903c7722879bf88aec87"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/228885106?v=4",
+        "events_url": "https://api.github.com/users/viditx/events{/privacy}",
+        "followers_url": "https://api.github.com/users/viditx/followers",
+        "following_url": "https://api.github.com/users/viditx/following{/other_user}",
+        "gists_url": "https://api.github.com/users/viditx/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/viditx",
+        "id": 228885106,
+        "login": "viditx",
+        "node_id": "U_kgDODaSCcg",
+        "organizations_url": "https://api.github.com/users/viditx/orgs",
+        "received_events_url": "https://api.github.com/users/viditx/received_events",
+        "repos_url": "https://api.github.com/users/viditx/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/viditx/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/viditx/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/viditx",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/viditx/slop-deps/commits/8f7b669f943702e808b6056082340fe54a0d8fe3/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T17:00:33Z",
+          "email": "patilvidit39@gmail.com",
+          "name": "Vidit Patil"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T17:00:33Z",
+          "email": "patilvidit39@gmail.com",
+          "name": "Vidit Patil"
+        },
+        "message": "chore(site): bump website version to v0.0.5 and test count to 103",
+        "tree": {
+          "sha": "81b32c382a4affea0a324e5e04a222a45455fb87",
+          "url": "https://api.github.com/repos/viditx/slop-deps/git/trees/81b32c382a4affea0a324e5e04a222a45455fb87"
+        },
+        "url": "https://api.github.com/repos/viditx/slop-deps/git/commits/8f7b669f943702e808b6056082340fe54a0d8fe3",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/228885106?v=4",
+        "events_url": "https://api.github.com/users/viditx/events{/privacy}",
+        "followers_url": "https://api.github.com/users/viditx/followers",
+        "following_url": "https://api.github.com/users/viditx/following{/other_user}",
+        "gists_url": "https://api.github.com/users/viditx/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/viditx",
+        "id": 228885106,
+        "login": "viditx",
+        "node_id": "U_kgDODaSCcg",
+        "organizations_url": "https://api.github.com/users/viditx/orgs",
+        "received_events_url": "https://api.github.com/users/viditx/received_events",
+        "repos_url": "https://api.github.com/users/viditx/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/viditx/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/viditx/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/viditx",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/viditx/slop-deps/commit/8f7b669f943702e808b6056082340fe54a0d8fe3",
+      "node_id": "C_kwDOVYU-CtoAKDhmN2I2NjlmOTQzNzAyZTgwOGI2MDU2MDgyMzQwZmU1NGEwZDhmZTM",
+      "parents": [
+        {
+          "html_url": "https://github.com/viditx/slop-deps/commit/cd3f1448848460864628ce93f56e2e9d4d60f182",
+          "sha": "cd3f1448848460864628ce93f56e2e9d4d60f182",
+          "url": "https://api.github.com/repos/viditx/slop-deps/commits/cd3f1448848460864628ce93f56e2e9d4d60f182"
+        }
+      ],
+      "sha": "8f7b669f943702e808b6056082340fe54a0d8fe3",
+      "url": "https://api.github.com/repos/viditx/slop-deps/commits/8f7b669f943702e808b6056082340fe54a0d8fe3"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/228885106?v=4",
+        "events_url": "https://api.github.com/users/viditx/events{/privacy}",
+        "followers_url": "https://api.github.com/users/viditx/followers",
+        "following_url": "https://api.github.com/users/viditx/following{/other_user}",
+        "gists_url": "https://api.github.com/users/viditx/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/viditx",
+        "id": 228885106,
+        "login": "viditx",
+        "node_id": "U_kgDODaSCcg",
+        "organizations_url": "https://api.github.com/users/viditx/orgs",
+        "received_events_url": "https://api.github.com/users/viditx/received_events",
+        "repos_url": "https://api.github.com/users/viditx/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/viditx/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/viditx/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/viditx",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/viditx/slop-deps/commits/cd3f1448848460864628ce93f56e2e9d4d60f182/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T12:39:02Z",
+          "email": "patilvidit39@gmail.com",
+          "name": "Vidit Patil"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T12:39:02Z",
+          "email": "patilvidit39@gmail.com",
+          "name": "Vidit Patil"
+        },
+        "message": "docs: de-slop changelog notes for v0.0.3 - v0.0.5",
+        "tree": {
+          "sha": "fe146097f7f60f4d50481f2c5d3e376c4a07ca51",
+          "url": "https://api.github.com/repos/viditx/slop-deps/git/trees/fe146097f7f60f4d50481f2c5d3e376c4a07ca51"
+        },
+        "url": "https://api.github.com/repos/viditx/slop-deps/git/commits/cd3f1448848460864628ce93f56e2e9d4d60f182",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/228885106?v=4",
+        "events_url": "https://api.github.com/users/viditx/events{/privacy}",
+        "followers_url": "https://api.github.com/users/viditx/followers",
+        "following_url": "https://api.github.com/users/viditx/following{/other_user}",
+        "gists_url": "https://api.github.com/users/viditx/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/viditx",
+        "id": 228885106,
+        "login": "viditx",
+        "node_id": "U_kgDODaSCcg",
+        "organizations_url": "https://api.github.com/users/viditx/orgs",
+        "received_events_url": "https://api.github.com/users/viditx/received_events",
+        "repos_url": "https://api.github.com/users/viditx/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/viditx/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/viditx/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/viditx",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/viditx/slop-deps/commit/cd3f1448848460864628ce93f56e2e9d4d60f182",
+      "node_id": "C_kwDOVYU-CtoAKGNkM2YxNDQ4ODQ4NDYwODY0NjI4Y2U5M2Y1NmUyZTlkNGQ2MGYxODI",
+      "parents": [
+        {
+          "html_url": "https://github.com/viditx/slop-deps/commit/fe14d5ce7b04b23c47b02ee1517774a9835e4d60",
+          "sha": "fe14d5ce7b04b23c47b02ee1517774a9835e4d60",
+          "url": "https://api.github.com/repos/viditx/slop-deps/commits/fe14d5ce7b04b23c47b02ee1517774a9835e4d60"
+        }
+      ],
+      "sha": "cd3f1448848460864628ce93f56e2e9d4d60f182",
+      "url": "https://api.github.com/repos/viditx/slop-deps/commits/cd3f1448848460864628ce93f56e2e9d4d60f182"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/228885106?v=4",
+        "events_url": "https://api.github.com/users/viditx/events{/privacy}",
+        "followers_url": "https://api.github.com/users/viditx/followers",
+        "following_url": "https://api.github.com/users/viditx/following{/other_user}",
+        "gists_url": "https://api.github.com/users/viditx/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/viditx",
+        "id": 228885106,
+        "login": "viditx",
+        "node_id": "U_kgDODaSCcg",
+        "organizations_url": "https://api.github.com/users/viditx/orgs",
+        "received_events_url": "https://api.github.com/users/viditx/received_events",
+        "repos_url": "https://api.github.com/users/viditx/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/viditx/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/viditx/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/viditx",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/viditx/slop-deps/commits/fe14d5ce7b04b23c47b02ee1517774a9835e4d60/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T12:33:42Z",
+          "email": "patilvidit39@gmail.com",
+          "name": "Vidit Patil"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T12:33:42Z",
+          "email": "patilvidit39@gmail.com",
+          "name": "Vidit Patil"
+        },
+        "message": "chore(site): update bundled installer to v0.0.5",
+        "tree": {
+          "sha": "5b7cd3baeb571100d792cf4ae93a3bc1cf28177b",
+          "url": "https://api.github.com/repos/viditx/slop-deps/git/trees/5b7cd3baeb571100d792cf4ae93a3bc1cf28177b"
+        },
+        "url": "https://api.github.com/repos/viditx/slop-deps/git/commits/fe14d5ce7b04b23c47b02ee1517774a9835e4d60",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/228885106?v=4",
+        "events_url": "https://api.github.com/users/viditx/events{/privacy}",
+        "followers_url": "https://api.github.com/users/viditx/followers",
+        "following_url": "https://api.github.com/users/viditx/following{/other_user}",
+        "gists_url": "https://api.github.com/users/viditx/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/viditx",
+        "id": 228885106,
+        "login": "viditx",
+        "node_id": "U_kgDODaSCcg",
+        "organizations_url": "https://api.github.com/users/viditx/orgs",
+        "received_events_url": "https://api.github.com/users/viditx/received_events",
+        "repos_url": "https://api.github.com/users/viditx/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/viditx/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/viditx/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/viditx",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/viditx/slop-deps/commit/fe14d5ce7b04b23c47b02ee1517774a9835e4d60",
+      "node_id": "C_kwDOVYU-CtoAKGZlMTRkNWNlN2IwNGIyM2M0N2IwMmVlMTUxNzc3NGE5ODM1ZTRkNjA",
+      "parents": [
+        {
+          "html_url": "https://github.com/viditx/slop-deps/commit/78f0b5484419eba2e32ef0b91bc4eb90162c743b",
+          "sha": "78f0b5484419eba2e32ef0b91bc4eb90162c743b",
+          "url": "https://api.github.com/repos/viditx/slop-deps/commits/78f0b5484419eba2e32ef0b91bc4eb90162c743b"
+        }
+      ],
+      "sha": "fe14d5ce7b04b23c47b02ee1517774a9835e4d60",
+      "url": "https://api.github.com/repos/viditx/slop-deps/commits/fe14d5ce7b04b23c47b02ee1517774a9835e4d60"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/228885106?v=4",
+        "events_url": "https://api.github.com/users/viditx/events{/privacy}",
+        "followers_url": "https://api.github.com/users/viditx/followers",
+        "following_url": "https://api.github.com/users/viditx/following{/other_user}",
+        "gists_url": "https://api.github.com/users/viditx/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/viditx",
+        "id": 228885106,
+        "login": "viditx",
+        "node_id": "U_kgDODaSCcg",
+        "organizations_url": "https://api.github.com/users/viditx/orgs",
+        "received_events_url": "https://api.github.com/users/viditx/received_events",
+        "repos_url": "https://api.github.com/users/viditx/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/viditx/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/viditx/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/viditx",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/viditx/slop-deps/commits/78f0b5484419eba2e32ef0b91bc4eb90162c743b/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T12:33:25Z",
+          "email": "patilvidit39@gmail.com",
+          "name": "Vidit Patil"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T12:33:25Z",
+          "email": "patilvidit39@gmail.com",
+          "name": "Vidit Patil"
+        },
+        "message": "chore: bump installer version to 0.0.5",
+        "tree": {
+          "sha": "3ba9d6068ab213c1eadbc534c2bd704c18ec5755",
+          "url": "https://api.github.com/repos/viditx/slop-deps/git/trees/3ba9d6068ab213c1eadbc534c2bd704c18ec5755"
+        },
+        "url": "https://api.github.com/repos/viditx/slop-deps/git/commits/78f0b5484419eba2e32ef0b91bc4eb90162c743b",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/228885106?v=4",
+        "events_url": "https://api.github.com/users/viditx/events{/privacy}",
+        "followers_url": "https://api.github.com/users/viditx/followers",
+        "following_url": "https://api.github.com/users/viditx/following{/other_user}",
+        "gists_url": "https://api.github.com/users/viditx/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/viditx",
+        "id": 228885106,
+        "login": "viditx",
+        "node_id": "U_kgDODaSCcg",
+        "organizations_url": "https://api.github.com/users/viditx/orgs",
+        "received_events_url": "https://api.github.com/users/viditx/received_events",
+        "repos_url": "https://api.github.com/users/viditx/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/viditx/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/viditx/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/viditx",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/viditx/slop-deps/commit/78f0b5484419eba2e32ef0b91bc4eb90162c743b",
+      "node_id": "C_kwDOVYU-CtoAKDc4ZjBiNTQ4NDQxOWViYTJlMzJlZjBiOTFiYzRlYjkwMTYyYzc0M2I",
+      "parents": [
+        {
+          "html_url": "https://github.com/viditx/slop-deps/commit/6ca80ff2f5d087f67a16b650bfb9ae6f8a3b9612",
+          "sha": "6ca80ff2f5d087f67a16b650bfb9ae6f8a3b9612",
+          "url": "https://api.github.com/repos/viditx/slop-deps/commits/6ca80ff2f5d087f67a16b650bfb9ae6f8a3b9612"
+        }
+      ],
+      "sha": "78f0b5484419eba2e32ef0b91bc4eb90162c743b",
+      "url": "https://api.github.com/repos/viditx/slop-deps/commits/78f0b5484419eba2e32ef0b91bc4eb90162c743b"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/228885106?v=4",
+        "events_url": "https://api.github.com/users/viditx/events{/privacy}",
+        "followers_url": "https://api.github.com/users/viditx/followers",
+        "following_url": "https://api.github.com/users/viditx/following{/other_user}",
+        "gists_url": "https://api.github.com/users/viditx/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/viditx",
+        "id": 228885106,
+        "login": "viditx",
+        "node_id": "U_kgDODaSCcg",
+        "organizations_url": "https://api.github.com/users/viditx/orgs",
+        "received_events_url": "https://api.github.com/users/viditx/received_events",
+        "repos_url": "https://api.github.com/users/viditx/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/viditx/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/viditx/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/viditx",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/viditx/slop-deps/commits/6ca80ff2f5d087f67a16b650bfb9ae6f8a3b9612/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T11:46:58Z",
+          "email": "patilvidit39@gmail.com",
+          "name": "Vidit Patil"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T11:46:58Z",
+          "email": "patilvidit39@gmail.com",
+          "name": "Vidit Patil"
+        },
+        "message": "feat(v0.0.5): sentinel suite with interactive wizard, code-slop lexer, secrets scanner, and 103 tests",
+        "tree": {
+          "sha": "283f8bda2732a847f68e7c6bf31500df355a40da",
+          "url": "https://api.github.com/repos/viditx/slop-deps/git/trees/283f8bda2732a847f68e7c6bf31500df355a40da"
+        },
+        "url": "https://api.github.com/repos/viditx/slop-deps/git/commits/6ca80ff2f5d087f67a16b650bfb9ae6f8a3b9612",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/228885106?v=4",
+        "events_url": "https://api.github.com/users/viditx/events{/privacy}",
+        "followers_url": "https://api.github.com/users/viditx/followers",
+        "following_url": "https://api.github.com/users/viditx/following{/other_user}",
+        "gists_url": "https://api.github.com/users/viditx/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/viditx",
+        "id": 228885106,
+        "login": "viditx",
+        "node_id": "U_kgDODaSCcg",
+        "organizations_url": "https://api.github.com/users/viditx/orgs",
+        "received_events_url": "https://api.github.com/users/viditx/received_events",
+        "repos_url": "https://api.github.com/users/viditx/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/viditx/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/viditx/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/viditx",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/viditx/slop-deps/commit/6ca80ff2f5d087f67a16b650bfb9ae6f8a3b9612",
+      "node_id": "C_kwDOVYU-CtoAKDZjYTgwZmYyZjVkMDg3ZjY3YTE2YjY1MGJmYjlhZTZmOGEzYjk2MTI",
+      "parents": [
+        {
+          "html_url": "https://github.com/viditx/slop-deps/commit/02efdeed88d2429f1512c8596af03e7bbcf69cff",
+          "sha": "02efdeed88d2429f1512c8596af03e7bbcf69cff",
+          "url": "https://api.github.com/repos/viditx/slop-deps/commits/02efdeed88d2429f1512c8596af03e7bbcf69cff"
+        }
+      ],
+      "sha": "6ca80ff2f5d087f67a16b650bfb9ae6f8a3b9612",
+      "url": "https://api.github.com/repos/viditx/slop-deps/commits/6ca80ff2f5d087f67a16b650bfb9ae6f8a3b9612"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/228885106?v=4",
+        "events_url": "https://api.github.com/users/viditx/events{/privacy}",
+        "followers_url": "https://api.github.com/users/viditx/followers",
+        "following_url": "https://api.github.com/users/viditx/following{/other_user}",
+        "gists_url": "https://api.github.com/users/viditx/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/viditx",
+        "id": 228885106,
+        "login": "viditx",
+        "node_id": "U_kgDODaSCcg",
+        "organizations_url": "https://api.github.com/users/viditx/orgs",
+        "received_events_url": "https://api.github.com/users/viditx/received_events",
+        "repos_url": "https://api.github.com/users/viditx/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/viditx/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/viditx/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/viditx",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/viditx/slop-deps/commits/02efdeed88d2429f1512c8596af03e7bbcf69cff/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T13:23:16Z",
+          "email": "patilvidit39@gmail.com",
+          "name": "Vidit Patil"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T13:23:16Z",
+          "email": "patilvidit39@gmail.com",
+          "name": "Vidit Patil"
+        },
+        "message": "feat(site): scroll-driven hero disintegration with clamped alpha and zero jank",
+        "tree": {
+          "sha": "04d5d4f129edd34fff77f4d7fa10865ee27e90f6",
+          "url": "https://api.github.com/repos/viditx/slop-deps/git/trees/04d5d4f129edd34fff77f4d7fa10865ee27e90f6"
+        },
+        "url": "https://api.github.com/repos/viditx/slop-deps/git/commits/02efdeed88d2429f1512c8596af03e7bbcf69cff",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/228885106?v=4",
+        "events_url": "https://api.github.com/users/viditx/events{/privacy}",
+        "followers_url": "https://api.github.com/users/viditx/followers",
+        "following_url": "https://api.github.com/users/viditx/following{/other_user}",
+        "gists_url": "https://api.github.com/users/viditx/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/viditx",
+        "id": 228885106,
+        "login": "viditx",
+        "node_id": "U_kgDODaSCcg",
+        "organizations_url": "https://api.github.com/users/viditx/orgs",
+        "received_events_url": "https://api.github.com/users/viditx/received_events",
+        "repos_url": "https://api.github.com/users/viditx/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/viditx/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/viditx/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/viditx",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/viditx/slop-deps/commit/02efdeed88d2429f1512c8596af03e7bbcf69cff",
+      "node_id": "C_kwDOVYU-CtoAKDAyZWZkZWVkODhkMjQyOWYxNTEyYzg1OTZhZjAzZTdiYmNmNjljZmY",
+      "parents": [
+        {
+          "html_url": "https://github.com/viditx/slop-deps/commit/7c99e9666d349f327859fa7569b1a470393f02f6",
+          "sha": "7c99e9666d349f327859fa7569b1a470393f02f6",
+          "url": "https://api.github.com/repos/viditx/slop-deps/commits/7c99e9666d349f327859fa7569b1a470393f02f6"
+        }
+      ],
+      "sha": "02efdeed88d2429f1512c8596af03e7bbcf69cff",
+      "url": "https://api.github.com/repos/viditx/slop-deps/commits/02efdeed88d2429f1512c8596af03e7bbcf69cff"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/228885106?v=4",
+        "events_url": "https://api.github.com/users/viditx/events{/privacy}",
+        "followers_url": "https://api.github.com/users/viditx/followers",
+        "following_url": "https://api.github.com/users/viditx/following{/other_user}",
+        "gists_url": "https://api.github.com/users/viditx/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/viditx",
+        "id": 228885106,
+        "login": "viditx",
+        "node_id": "U_kgDODaSCcg",
+        "organizations_url": "https://api.github.com/users/viditx/orgs",
+        "received_events_url": "https://api.github.com/users/viditx/received_events",
+        "repos_url": "https://api.github.com/users/viditx/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/viditx/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/viditx/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/viditx",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/viditx/slop-deps/commits/7c99e9666d349f327859fa7569b1a470393f02f6/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T08:07:17Z",
+          "email": "patilvidit39@gmail.com",
+          "name": "Vidit Patil"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T08:07:17Z",
+          "email": "patilvidit39@gmail.com",
+          "name": "Vidit Patil"
+        },
+        "message": "feat(v0.0.4): auto-sync AI agent SYSTEM.md instructions, user hallucination warning, and 99 tests",
+        "tree": {
+          "sha": "e2f6cc44727335e68eb51fc41add88da7b5f7a4e",
+          "url": "https://api.github.com/repos/viditx/slop-deps/git/trees/e2f6cc44727335e68eb51fc41add88da7b5f7a4e"
+        },
+        "url": "https://api.github.com/repos/viditx/slop-deps/git/commits/7c99e9666d349f327859fa7569b1a470393f02f6",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/228885106?v=4",
+        "events_url": "https://api.github.com/users/viditx/events{/privacy}",
+        "followers_url": "https://api.github.com/users/viditx/followers",
+        "following_url": "https://api.github.com/users/viditx/following{/other_user}",
+        "gists_url": "https://api.github.com/users/viditx/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/viditx",
+        "id": 228885106,
+        "login": "viditx",
+        "node_id": "U_kgDODaSCcg",
+        "organizations_url": "https://api.github.com/users/viditx/orgs",
+        "received_events_url": "https://api.github.com/users/viditx/received_events",
+        "repos_url": "https://api.github.com/users/viditx/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/viditx/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/viditx/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/viditx",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/viditx/slop-deps/commit/7c99e9666d349f327859fa7569b1a470393f02f6",
+      "node_id": "C_kwDOVYU-CtoAKDdjOTllOTY2NmQzNDlmMzI3ODU5ZmE3NTY5YjFhNDcwMzkzZjAyZjY",
+      "parents": [
+        {
+          "html_url": "https://github.com/viditx/slop-deps/commit/d94db27d693554993dbfb5cae7f0d18f8a47a371",
+          "sha": "d94db27d693554993dbfb5cae7f0d18f8a47a371",
+          "url": "https://api.github.com/repos/viditx/slop-deps/commits/d94db27d693554993dbfb5cae7f0d18f8a47a371"
+        }
+      ],
+      "sha": "7c99e9666d349f327859fa7569b1a470393f02f6",
+      "url": "https://api.github.com/repos/viditx/slop-deps/commits/7c99e9666d349f327859fa7569b1a470393f02f6"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/228885106?v=4",
+        "events_url": "https://api.github.com/users/viditx/events{/privacy}",
+        "followers_url": "https://api.github.com/users/viditx/followers",
+        "following_url": "https://api.github.com/users/viditx/following{/other_user}",
+        "gists_url": "https://api.github.com/users/viditx/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/viditx",
+        "id": 228885106,
+        "login": "viditx",
+        "node_id": "U_kgDODaSCcg",
+        "organizations_url": "https://api.github.com/users/viditx/orgs",
+        "received_events_url": "https://api.github.com/users/viditx/received_events",
+        "repos_url": "https://api.github.com/users/viditx/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/viditx/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/viditx/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/viditx",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/viditx/slop-deps/commits/d94db27d693554993dbfb5cae7f0d18f8a47a371/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T07:50:34Z",
+          "email": "patilvidit39@gmail.com",
+          "name": "Vidit Patil"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T07:50:34Z",
+          "email": "patilvidit39@gmail.com",
+          "name": "Vidit Patil"
+        },
+        "message": "feat(v0.0.3): add 'check' package verifier, 'init' git hook, agent guardrails, and bump tests to 98",
+        "tree": {
+          "sha": "58d46aa2db9a9e747e8e086c52e0d715709d6d4b",
+          "url": "https://api.github.com/repos/viditx/slop-deps/git/trees/58d46aa2db9a9e747e8e086c52e0d715709d6d4b"
+        },
+        "url": "https://api.github.com/repos/viditx/slop-deps/git/commits/d94db27d693554993dbfb5cae7f0d18f8a47a371",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/228885106?v=4",
+        "events_url": "https://api.github.com/users/viditx/events{/privacy}",
+        "followers_url": "https://api.github.com/users/viditx/followers",
+        "following_url": "https://api.github.com/users/viditx/following{/other_user}",
+        "gists_url": "https://api.github.com/users/viditx/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/viditx",
+        "id": 228885106,
+        "login": "viditx",
+        "node_id": "U_kgDODaSCcg",
+        "organizations_url": "https://api.github.com/users/viditx/orgs",
+        "received_events_url": "https://api.github.com/users/viditx/received_events",
+        "repos_url": "https://api.github.com/users/viditx/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/viditx/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/viditx/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/viditx",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/viditx/slop-deps/commit/d94db27d693554993dbfb5cae7f0d18f8a47a371",
+      "node_id": "C_kwDOVYU-CtoAKGQ5NGRiMjdkNjkzNTU0OTkzZGJmYjVjYWU3ZjBkMThmOGE0N2EzNzE",
+      "parents": [
+        {
+          "html_url": "https://github.com/viditx/slop-deps/commit/1b18daeb9dcc6e0ce4c5f8893f307984056f713e",
+          "sha": "1b18daeb9dcc6e0ce4c5f8893f307984056f713e",
+          "url": "https://api.github.com/repos/viditx/slop-deps/commits/1b18daeb9dcc6e0ce4c5f8893f307984056f713e"
+        }
+      ],
+      "sha": "d94db27d693554993dbfb5cae7f0d18f8a47a371",
+      "url": "https://api.github.com/repos/viditx/slop-deps/commits/d94db27d693554993dbfb5cae7f0d18f8a47a371"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/228885106?v=4",
+        "events_url": "https://api.github.com/users/viditx/events{/privacy}",
+        "followers_url": "https://api.github.com/users/viditx/followers",
+        "following_url": "https://api.github.com/users/viditx/following{/other_user}",
+        "gists_url": "https://api.github.com/users/viditx/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/viditx",
+        "id": 228885106,
+        "login": "viditx",
+        "node_id": "U_kgDODaSCcg",
+        "organizations_url": "https://api.github.com/users/viditx/orgs",
+        "received_events_url": "https://api.github.com/users/viditx/received_events",
+        "repos_url": "https://api.github.com/users/viditx/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/viditx/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/viditx/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/viditx",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/viditx/slop-deps/commits/1b18daeb9dcc6e0ce4c5f8893f307984056f713e/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T06:55:12Z",
+          "email": "patilvidit39@gmail.com",
+          "name": "Vidit Patil"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T06:55:12Z",
+          "email": "patilvidit39@gmail.com",
+          "name": "Vidit Patil"
+        },
+        "message": "release: v0.0.3 - Deno/Bun support, Sonnet 5.5, CI recipe, deterministic FAQ",
+        "tree": {
+          "sha": "a2efb3e08a88ad42600d994f7fcc03e8d2371604",
+          "url": "https://api.github.com/repos/viditx/slop-deps/git/trees/a2efb3e08a88ad42600d994f7fcc03e8d2371604"
+        },
+        "url": "https://api.github.com/repos/viditx/slop-deps/git/commits/1b18daeb9dcc6e0ce4c5f8893f307984056f713e",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/228885106?v=4",
+        "events_url": "https://api.github.com/users/viditx/events{/privacy}",
+        "followers_url": "https://api.github.com/users/viditx/followers",
+        "following_url": "https://api.github.com/users/viditx/following{/other_user}",
+        "gists_url": "https://api.github.com/users/viditx/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/viditx",
+        "id": 228885106,
+        "login": "viditx",
+        "node_id": "U_kgDODaSCcg",
+        "organizations_url": "https://api.github.com/users/viditx/orgs",
+        "received_events_url": "https://api.github.com/users/viditx/received_events",
+        "repos_url": "https://api.github.com/users/viditx/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/viditx/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/viditx/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/viditx",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/viditx/slop-deps/commit/1b18daeb9dcc6e0ce4c5f8893f307984056f713e",
+      "node_id": "C_kwDOVYU-CtoAKDFiMThkYWViOWRjYzZlMGNlNGM1Zjg4OTNmMzA3OTg0MDU2ZjcxM2U",
+      "parents": [
+        {
+          "html_url": "https://github.com/viditx/slop-deps/commit/f215535286900bfa525d818bc6a73555b04cedc2",
+          "sha": "f215535286900bfa525d818bc6a73555b04cedc2",
+          "url": "https://api.github.com/repos/viditx/slop-deps/commits/f215535286900bfa525d818bc6a73555b04cedc2"
+        }
+      ],
+      "sha": "1b18daeb9dcc6e0ce4c5f8893f307984056f713e",
+      "url": "https://api.github.com/repos/viditx/slop-deps/commits/1b18daeb9dcc6e0ce4c5f8893f307984056f713e"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/228885106?v=4",
+        "events_url": "https://api.github.com/users/viditx/events{/privacy}",
+        "followers_url": "https://api.github.com/users/viditx/followers",
+        "following_url": "https://api.github.com/users/viditx/following{/other_user}",
+        "gists_url": "https://api.github.com/users/viditx/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/viditx",
+        "id": 228885106,
+        "login": "viditx",
+        "node_id": "U_kgDODaSCcg",
+        "organizations_url": "https://api.github.com/users/viditx/orgs",
+        "received_events_url": "https://api.github.com/users/viditx/received_events",
+        "repos_url": "https://api.github.com/users/viditx/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/viditx/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/viditx/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/viditx",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/viditx/slop-deps/commits/f215535286900bfa525d818bc6a73555b04cedc2/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T11:06:21Z",
+          "email": "patilvidit39@gmail.com",
+          "name": "Vidit Patil"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T11:06:21Z",
+          "email": "patilvidit39@gmail.com",
+          "name": "Vidit Patil"
+        },
+        "message": "fix(ai): update default Anthropic model to claude-sonnet-5-5 (#3)",
+        "tree": {
+          "sha": "80e76ce68496b57dc676173f02ab272cfa20a3b6",
+          "url": "https://api.github.com/repos/viditx/slop-deps/git/trees/80e76ce68496b57dc676173f02ab272cfa20a3b6"
+        },
+        "url": "https://api.github.com/repos/viditx/slop-deps/git/commits/f215535286900bfa525d818bc6a73555b04cedc2",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/228885106?v=4",
+        "events_url": "https://api.github.com/users/viditx/events{/privacy}",
+        "followers_url": "https://api.github.com/users/viditx/followers",
+        "following_url": "https://api.github.com/users/viditx/following{/other_user}",
+        "gists_url": "https://api.github.com/users/viditx/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/viditx",
+        "id": 228885106,
+        "login": "viditx",
+        "node_id": "U_kgDODaSCcg",
+        "organizations_url": "https://api.github.com/users/viditx/orgs",
+        "received_events_url": "https://api.github.com/users/viditx/received_events",
+        "repos_url": "https://api.github.com/users/viditx/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/viditx/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/viditx/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/viditx",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/viditx/slop-deps/commit/f215535286900bfa525d818bc6a73555b04cedc2",
+      "node_id": "C_kwDOVYU-CtoAKGYyMTU1MzUyODY5MDBiZmE1MjVkODE4YmM2YTczNTU1YjA0Y2VkYzI",
+      "parents": [
+        {
+          "html_url": "https://github.com/viditx/slop-deps/commit/b8e0615b7e8d944c78f8c3054f04fde8de112965",
+          "sha": "b8e0615b7e8d944c78f8c3054f04fde8de112965",
+          "url": "https://api.github.com/repos/viditx/slop-deps/commits/b8e0615b7e8d944c78f8c3054f04fde8de112965"
+        }
+      ],
+      "sha": "f215535286900bfa525d818bc6a73555b04cedc2",
+      "url": "https://api.github.com/repos/viditx/slop-deps/commits/f215535286900bfa525d818bc6a73555b04cedc2"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/228885106?v=4",
+        "events_url": "https://api.github.com/users/viditx/events{/privacy}",
+        "followers_url": "https://api.github.com/users/viditx/followers",
+        "following_url": "https://api.github.com/users/viditx/following{/other_user}",
+        "gists_url": "https://api.github.com/users/viditx/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/viditx",
+        "id": 228885106,
+        "login": "viditx",
+        "node_id": "U_kgDODaSCcg",
+        "organizations_url": "https://api.github.com/users/viditx/orgs",
+        "received_events_url": "https://api.github.com/users/viditx/received_events",
+        "repos_url": "https://api.github.com/users/viditx/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/viditx/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/viditx/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/viditx",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/viditx/slop-deps/commits/b8e0615b7e8d944c78f8c3054f04fde8de112965/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-25T19:07:59Z",
+          "email": "patilvidit39@gmail.com",
+          "name": "Vidit Patil"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-25T19:07:59Z",
+          "email": "patilvidit39@gmail.com",
+          "name": "Vidit Patil"
+        },
+        "message": "fix(site): update Windows installer binary to genuine v0.0.2 release",
+        "tree": {
+          "sha": "28ef6e0910eefa17f401a9c7cb10d752726324ca",
+          "url": "https://api.github.com/repos/viditx/slop-deps/git/trees/28ef6e0910eefa17f401a9c7cb10d752726324ca"
+        },
+        "url": "https://api.github.com/repos/viditx/slop-deps/git/commits/b8e0615b7e8d944c78f8c3054f04fde8de112965",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/228885106?v=4",
+        "events_url": "https://api.github.com/users/viditx/events{/privacy}",
+        "followers_url": "https://api.github.com/users/viditx/followers",
+        "following_url": "https://api.github.com/users/viditx/following{/other_user}",
+        "gists_url": "https://api.github.com/users/viditx/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/viditx",
+        "id": 228885106,
+        "login": "viditx",
+        "node_id": "U_kgDODaSCcg",
+        "organizations_url": "https://api.github.com/users/viditx/orgs",
+        "received_events_url": "https://api.github.com/users/viditx/received_events",
+        "repos_url": "https://api.github.com/users/viditx/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/viditx/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/viditx/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/viditx",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/viditx/slop-deps/commit/b8e0615b7e8d944c78f8c3054f04fde8de112965",
+      "node_id": "C_kwDOVYU-CtoAKGI4ZTA2MTViN2U4ZDk0NGM3OGY4YzMwNTRmMDRmZGU4ZGUxMTI5NjU",
+      "parents": [
+        {
+          "html_url": "https://github.com/viditx/slop-deps/commit/d7097ff4dec247967093faa27deafdd9ebd34363",
+          "sha": "d7097ff4dec247967093faa27deafdd9ebd34363",
+          "url": "https://api.github.com/repos/viditx/slop-deps/commits/d7097ff4dec247967093faa27deafdd9ebd34363"
+        }
+      ],
+      "sha": "b8e0615b7e8d944c78f8c3054f04fde8de112965",
+      "url": "https://api.github.com/repos/viditx/slop-deps/commits/b8e0615b7e8d944c78f8c3054f04fde8de112965"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/228885106?v=4",
+        "events_url": "https://api.github.com/users/viditx/events{/privacy}",
+        "followers_url": "https://api.github.com/users/viditx/followers",
+        "following_url": "https://api.github.com/users/viditx/following{/other_user}",
+        "gists_url": "https://api.github.com/users/viditx/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/viditx",
+        "id": 228885106,
+        "login": "viditx",
+        "node_id": "U_kgDODaSCcg",
+        "organizations_url": "https://api.github.com/users/viditx/orgs",
+        "received_events_url": "https://api.github.com/users/viditx/received_events",
+        "repos_url": "https://api.github.com/users/viditx/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/viditx/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/viditx/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/viditx",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/viditx/slop-deps/commits/d7097ff4dec247967093faa27deafdd9ebd34363/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T12:19:45Z",
+          "email": "patilvidit39@gmail.com",
+          "name": "Vidit Patil"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T12:19:45Z",
+          "email": "patilvidit39@gmail.com",
+          "name": "Vidit Patil"
+        },
+        "message": "fix(site): link active Formspree endpoint and harden feedback submission",
+        "tree": {
+          "sha": "f9c3abe16234f338698743556370aa13ef5971bf",
+          "url": "https://api.github.com/repos/viditx/slop-deps/git/trees/f9c3abe16234f338698743556370aa13ef5971bf"
+        },
+        "url": "https://api.github.com/repos/viditx/slop-deps/git/commits/d7097ff4dec247967093faa27deafdd9ebd34363",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/228885106?v=4",
+        "events_url": "https://api.github.com/users/viditx/events{/privacy}",
+        "followers_url": "https://api.github.com/users/viditx/followers",
+        "following_url": "https://api.github.com/users/viditx/following{/other_user}",
+        "gists_url": "https://api.github.com/users/viditx/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/viditx",
+        "id": 228885106,
+        "login": "viditx",
+        "node_id": "U_kgDODaSCcg",
+        "organizations_url": "https://api.github.com/users/viditx/orgs",
+        "received_events_url": "https://api.github.com/users/viditx/received_events",
+        "repos_url": "https://api.github.com/users/viditx/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/viditx/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/viditx/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/viditx",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/viditx/slop-deps/commit/d7097ff4dec247967093faa27deafdd9ebd34363",
+      "node_id": "C_kwDOVYU-CtoAKGQ3MDk3ZmY0ZGVjMjQ3OTY3MDkzZmFhMjdkZWFmZGQ5ZWJkMzQzNjM",
+      "parents": [
+        {
+          "html_url": "https://github.com/viditx/slop-deps/commit/0417602fc61e53010c8d9b6b6330efd1d2880767",
+          "sha": "0417602fc61e53010c8d9b6b6330efd1d2880767",
+          "url": "https://api.github.com/repos/viditx/slop-deps/commits/0417602fc61e53010c8d9b6b6330efd1d2880767"
+        }
+      ],
+      "sha": "d7097ff4dec247967093faa27deafdd9ebd34363",
+      "url": "https://api.github.com/repos/viditx/slop-deps/commits/d7097ff4dec247967093faa27deafdd9ebd34363"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/228885106?v=4",
+        "events_url": "https://api.github.com/users/viditx/events{/privacy}",
+        "followers_url": "https://api.github.com/users/viditx/followers",
+        "following_url": "https://api.github.com/users/viditx/following{/other_user}",
+        "gists_url": "https://api.github.com/users/viditx/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/viditx",
+        "id": 228885106,
+        "login": "viditx",
+        "node_id": "U_kgDODaSCcg",
+        "organizations_url": "https://api.github.com/users/viditx/orgs",
+        "received_events_url": "https://api.github.com/users/viditx/received_events",
+        "repos_url": "https://api.github.com/users/viditx/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/viditx/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/viditx/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/viditx",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/viditx/slop-deps/commits/0417602fc61e53010c8d9b6b6330efd1d2880767/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T21:41:27Z",
+          "email": "patilvidit39@gmail.com",
+          "name": "Vidit Patil"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T21:41:27Z",
+          "email": "patilvidit39@gmail.com",
+          "name": "Vidit Patil"
+        },
+        "message": "chore: remove github pages workflow in favor of cloudflare pages",
+        "tree": {
+          "sha": "41a58d4931b743e19daf5db5a3e090552f03b2fa",
+          "url": "https://api.github.com/repos/viditx/slop-deps/git/trees/41a58d4931b743e19daf5db5a3e090552f03b2fa"
+        },
+        "url": "https://api.github.com/repos/viditx/slop-deps/git/commits/0417602fc61e53010c8d9b6b6330efd1d2880767",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/228885106?v=4",
+        "events_url": "https://api.github.com/users/viditx/events{/privacy}",
+        "followers_url": "https://api.github.com/users/viditx/followers",
+        "following_url": "https://api.github.com/users/viditx/following{/other_user}",
+        "gists_url": "https://api.github.com/users/viditx/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/viditx",
+        "id": 228885106,
+        "login": "viditx",
+        "node_id": "U_kgDODaSCcg",
+        "organizations_url": "https://api.github.com/users/viditx/orgs",
+        "received_events_url": "https://api.github.com/users/viditx/received_events",
+        "repos_url": "https://api.github.com/users/viditx/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/viditx/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/viditx/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/viditx",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/viditx/slop-deps/commit/0417602fc61e53010c8d9b6b6330efd1d2880767",
+      "node_id": "C_kwDOVYU-CtoAKDA0MTc2MDJmYzYxZTUzMDEwYzhkOWI2YjYzMzBlZmQxZDI4ODA3Njc",
+      "parents": [
+        {
+          "html_url": "https://github.com/viditx/slop-deps/commit/e81379c5b832078924c79cbba6798c1ea09f2286",
+          "sha": "e81379c5b832078924c79cbba6798c1ea09f2286",
+          "url": "https://api.github.com/repos/viditx/slop-deps/commits/e81379c5b832078924c79cbba6798c1ea09f2286"
+        }
+      ],
+      "sha": "0417602fc61e53010c8d9b6b6330efd1d2880767",
+      "url": "https://api.github.com/repos/viditx/slop-deps/commits/0417602fc61e53010c8d9b6b6330efd1d2880767"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/228885106?v=4",
+        "events_url": "https://api.github.com/users/viditx/events{/privacy}",
+        "followers_url": "https://api.github.com/users/viditx/followers",
+        "following_url": "https://api.github.com/users/viditx/following{/other_user}",
+        "gists_url": "https://api.github.com/users/viditx/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/viditx",
+        "id": 228885106,
+        "login": "viditx",
+        "node_id": "U_kgDODaSCcg",
+        "organizations_url": "https://api.github.com/users/viditx/orgs",
+        "received_events_url": "https://api.github.com/users/viditx/received_events",
+        "repos_url": "https://api.github.com/users/viditx/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/viditx/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/viditx/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/viditx",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/viditx/slop-deps/commits/e81379c5b832078924c79cbba6798c1ea09f2286/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T14:47:20Z",
+          "email": "patilvidit39@gmail.com",
+          "name": "Vidit Patil"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T14:47:20Z",
+          "email": "patilvidit39@gmail.com",
+          "name": "Vidit Patil"
+        },
+        "message": "fix(site): use absolute URL with cachebuster for og:image",
+        "tree": {
+          "sha": "ab5e57b23c88f61064711af5fd4c2471f9cb48a4",
+          "url": "https://api.github.com/repos/viditx/slop-deps/git/trees/ab5e57b23c88f61064711af5fd4c2471f9cb48a4"
+        },
+        "url": "https://api.github.com/repos/viditx/slop-deps/git/commits/e81379c5b832078924c79cbba6798c1ea09f2286",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/228885106?v=4",
+        "events_url": "https://api.github.com/users/viditx/events{/privacy}",
+        "followers_url": "https://api.github.com/users/viditx/followers",
+        "following_url": "https://api.github.com/users/viditx/following{/other_user}",
+        "gists_url": "https://api.github.com/users/viditx/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/viditx",
+        "id": 228885106,
+        "login": "viditx",
+        "node_id": "U_kgDODaSCcg",
+        "organizations_url": "https://api.github.com/users/viditx/orgs",
+        "received_events_url": "https://api.github.com/users/viditx/received_events",
+        "repos_url": "https://api.github.com/users/viditx/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/viditx/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/viditx/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/viditx",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/viditx/slop-deps/commit/e81379c5b832078924c79cbba6798c1ea09f2286",
+      "node_id": "C_kwDOVYU-CtoAKGU4MTM3OWM1YjgzMjA3ODkyNGM3OWNiYmE2Nzk4YzFlYTA5ZjIyODY",
+      "parents": [
+        {
+          "html_url": "https://github.com/viditx/slop-deps/commit/a1b0491bcbc966180f9eecd82ccc7f57affad60e",
+          "sha": "a1b0491bcbc966180f9eecd82ccc7f57affad60e",
+          "url": "https://api.github.com/repos/viditx/slop-deps/commits/a1b0491bcbc966180f9eecd82ccc7f57affad60e"
+        }
+      ],
+      "sha": "e81379c5b832078924c79cbba6798c1ea09f2286",
+      "url": "https://api.github.com/repos/viditx/slop-deps/commits/e81379c5b832078924c79cbba6798c1ea09f2286"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/228885106?v=4",
+        "events_url": "https://api.github.com/users/viditx/events{/privacy}",
+        "followers_url": "https://api.github.com/users/viditx/followers",
+        "following_url": "https://api.github.com/users/viditx/following{/other_user}",
+        "gists_url": "https://api.github.com/users/viditx/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/viditx",
+        "id": 228885106,
+        "login": "viditx",
+        "node_id": "U_kgDODaSCcg",
+        "organizations_url": "https://api.github.com/users/viditx/orgs",
+        "received_events_url": "https://api.github.com/users/viditx/received_events",
+        "repos_url": "https://api.github.com/users/viditx/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/viditx/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/viditx/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/viditx",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/viditx/slop-deps/commits/a1b0491bcbc966180f9eecd82ccc7f57affad60e/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T14:36:41Z",
+          "email": "patilvidit39@gmail.com",
+          "name": "Vidit Patil"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T14:36:41Z",
+          "email": "patilvidit39@gmail.com",
+          "name": "Vidit Patil"
+        },
+        "message": "chore(site): update og-image to v0.0.2 and 96/96 tests passing",
+        "tree": {
+          "sha": "1353f29816bb7ffa1d11e8698d70c47852ff0971",
+          "url": "https://api.github.com/repos/viditx/slop-deps/git/trees/1353f29816bb7ffa1d11e8698d70c47852ff0971"
+        },
+        "url": "https://api.github.com/repos/viditx/slop-deps/git/commits/a1b0491bcbc966180f9eecd82ccc7f57affad60e",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/228885106?v=4",
+        "events_url": "https://api.github.com/users/viditx/events{/privacy}",
+        "followers_url": "https://api.github.com/users/viditx/followers",
+        "following_url": "https://api.github.com/users/viditx/following{/other_user}",
+        "gists_url": "https://api.github.com/users/viditx/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/viditx",
+        "id": 228885106,
+        "login": "viditx",
+        "node_id": "U_kgDODaSCcg",
+        "organizations_url": "https://api.github.com/users/viditx/orgs",
+        "received_events_url": "https://api.github.com/users/viditx/received_events",
+        "repos_url": "https://api.github.com/users/viditx/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/viditx/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/viditx/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/viditx",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/viditx/slop-deps/commit/a1b0491bcbc966180f9eecd82ccc7f57affad60e",
+      "node_id": "C_kwDOVYU-CtoAKGExYjA0OTFiY2JjOTY2MTgwZjllZWNkODJjY2M3ZjU3YWZmYWQ2MGU",
+      "parents": [
+        {
+          "html_url": "https://github.com/viditx/slop-deps/commit/6515db87f101f0b34c039240040fb51dde424f5c",
+          "sha": "6515db87f101f0b34c039240040fb51dde424f5c",
+          "url": "https://api.github.com/repos/viditx/slop-deps/commits/6515db87f101f0b34c039240040fb51dde424f5c"
+        }
+      ],
+      "sha": "a1b0491bcbc966180f9eecd82ccc7f57affad60e",
+      "url": "https://api.github.com/repos/viditx/slop-deps/commits/a1b0491bcbc966180f9eecd82ccc7f57affad60e"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

@@ -1,0 +1,1010 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/3008683?v=4",
+        "events_url": "https://api.github.com/users/ameesme/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ameesme/followers",
+        "following_url": "https://api.github.com/users/ameesme/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ameesme/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ameesme",
+        "id": 3008683,
+        "login": "ameesme",
+        "node_id": "MDQ6VXNlcjMwMDg2ODM=",
+        "organizations_url": "https://api.github.com/users/ameesme/orgs",
+        "received_events_url": "https://api.github.com/users/ameesme/received_events",
+        "repos_url": "https://api.github.com/users/ameesme/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ameesme/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ameesme/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ameesme",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ameesme/shoebox/commits/bf903ac56b2e8fab5eabe5b7b39c212483f9ee42/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-29T15:34:32Z",
+          "email": "mees@amees.me",
+          "name": "Mees Boe"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-29T15:34:32Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Merge pull request #12 from ameesme/chore/releasing-0.7.0\n\nchore: releasing 0.7.0",
+        "tree": {
+          "sha": "b0aafa86ca14152e0146959f6a1e85e514416e18",
+          "url": "https://api.github.com/repos/ameesme/shoebox/git/trees/b0aafa86ca14152e0146959f6a1e85e514416e18"
+        },
+        "url": "https://api.github.com/repos/ameesme/shoebox/git/commits/bf903ac56b2e8fab5eabe5b7b39c212483f9ee42",
+        "verification": {
+          "payload": "tree b0aafa86ca14152e0146959f6a1e85e514416e18\nparent e144f99dabdc140bcfbdc07eba150e6c5454acbe\nparent 6e7a414d60d0b5f57f6206933edd79bd56f486bd\nauthor Mees Boe <mees@amees.me> 1795966472 +0100\ncommitter GitHub <noreply@github.com> 1795966472 +0100\n\nMerge pull request #12 from ameesme/chore/releasing-0.7.0\n\nchore: releasing 0.7.0",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDEYICRC1aQ7uu5UhlAAAnBgQAEUbC6WwUYRl4KWYRdG75YGA\nka6vfOajlrDVZOPrnh4eNxY8wFUa3celYB+kHpsOzojD0jtsS/EBt0AQnc5pHNVq\n/CEp5xtpIzPlV5Dh8HdOuU19sMKBb0aSuMtL+eYL+/Z0Aj3ZcedxAa5+ct/j/yRY\nLNGhuAiW1vcyEMrQFQvH4SvUdj8yI/iP+U8QW2wbvOTrYAoF2RV5Utq6ldoEIn4p\n32bzDTuHxbPvzVEIFB6eDftKuX2H7i/Eb96W/+qy2Q2g5USkTrrLHNTxSmRRUUto\nS8dcgkXdBNGwad2aSD0ZUhJk4rsPqc7A1fLQSMEnDV+6X9afErGnesFNUwTjeKf+\nj3hApIhkTkY5ZoOrunxD6FZUIV1Io26Yfmxfcfx/Wk1IM6ZkzWBbbUd6DEQpTiQw\nfVLSyddaqULYV0CWT/E1vRdoi5oIl5LGEtE6F5MDEzf9Nn8cW+h6mRWhmP7Ur9rv\nb5I4esVDL2QQiCyC9owtCH/P6cekL7wFWWbRxuOK5VFjUtoV8imKXuENpo6UpbKa\n5KXEKrrNx26q1x9Bsvqe8wb8jBq/zot158lR7MBVjBRoonkl76Lo5J4JAGc+JWFV\nqSBFGjdRFoPey95RV6Vy6ZHFn2yXwtC7eRpgTejPgtLneZCbGIwore1Wfbvui/Vp\nVVWLwBgoxfnTEMiIicD+\n=Fzsl\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-29T15:34:32Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ameesme/shoebox/commit/bf903ac56b2e8fab5eabe5b7b39c212483f9ee42",
+      "node_id": "C_kwDOVelZGtoAKGJmOTAzYWM1NmIyZThmYWI1ZWFiZTViN2IzOWMyMTI0ODNmOWVlNDI",
+      "parents": [
+        {
+          "html_url": "https://github.com/ameesme/shoebox/commit/e144f99dabdc140bcfbdc07eba150e6c5454acbe",
+          "sha": "e144f99dabdc140bcfbdc07eba150e6c5454acbe",
+          "url": "https://api.github.com/repos/ameesme/shoebox/commits/e144f99dabdc140bcfbdc07eba150e6c5454acbe"
+        },
+        {
+          "html_url": "https://github.com/ameesme/shoebox/commit/6e7a414d60d0b5f57f6206933edd79bd56f486bd",
+          "sha": "6e7a414d60d0b5f57f6206933edd79bd56f486bd",
+          "url": "https://api.github.com/repos/ameesme/shoebox/commits/6e7a414d60d0b5f57f6206933edd79bd56f486bd"
+        }
+      ],
+      "sha": "bf903ac56b2e8fab5eabe5b7b39c212483f9ee42",
+      "url": "https://api.github.com/repos/ameesme/shoebox/commits/bf903ac56b2e8fab5eabe5b7b39c212483f9ee42"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/3008683?v=4",
+        "events_url": "https://api.github.com/users/ameesme/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ameesme/followers",
+        "following_url": "https://api.github.com/users/ameesme/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ameesme/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ameesme",
+        "id": 3008683,
+        "login": "ameesme",
+        "node_id": "MDQ6VXNlcjMwMDg2ODM=",
+        "organizations_url": "https://api.github.com/users/ameesme/orgs",
+        "received_events_url": "https://api.github.com/users/ameesme/received_events",
+        "repos_url": "https://api.github.com/users/ameesme/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ameesme/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ameesme/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ameesme",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ameesme/shoebox/commits/6e7a414d60d0b5f57f6206933edd79bd56f486bd/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-29T15:34:21Z",
+          "email": "git@amees.me",
+          "name": "Mees"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-29T15:34:21Z",
+          "email": "git@amees.me",
+          "name": "Mees"
+        },
+        "message": "chore: releasing 0.7.0",
+        "tree": {
+          "sha": "b0aafa86ca14152e0146959f6a1e85e514416e18",
+          "url": "https://api.github.com/repos/ameesme/shoebox/git/trees/b0aafa86ca14152e0146959f6a1e85e514416e18"
+        },
+        "url": "https://api.github.com/repos/ameesme/shoebox/git/commits/6e7a414d60d0b5f57f6206933edd79bd56f486bd",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/3008683?v=4",
+        "events_url": "https://api.github.com/users/ameesme/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ameesme/followers",
+        "following_url": "https://api.github.com/users/ameesme/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ameesme/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ameesme",
+        "id": 3008683,
+        "login": "ameesme",
+        "node_id": "MDQ6VXNlcjMwMDg2ODM=",
+        "organizations_url": "https://api.github.com/users/ameesme/orgs",
+        "received_events_url": "https://api.github.com/users/ameesme/received_events",
+        "repos_url": "https://api.github.com/users/ameesme/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ameesme/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ameesme/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ameesme",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ameesme/shoebox/commit/6e7a414d60d0b5f57f6206933edd79bd56f486bd",
+      "node_id": "C_kwDOVelZGtoAKDZlN2E0MTRkNjBkMGI1ZjU3ZjYyMDY5MzNlZGQ3OWJkNTZmNDg2YmQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/ameesme/shoebox/commit/e144f99dabdc140bcfbdc07eba150e6c5454acbe",
+          "sha": "e144f99dabdc140bcfbdc07eba150e6c5454acbe",
+          "url": "https://api.github.com/repos/ameesme/shoebox/commits/e144f99dabdc140bcfbdc07eba150e6c5454acbe"
+        }
+      ],
+      "sha": "6e7a414d60d0b5f57f6206933edd79bd56f486bd",
+      "url": "https://api.github.com/repos/ameesme/shoebox/commits/6e7a414d60d0b5f57f6206933edd79bd56f486bd"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/3008683?v=4",
+        "events_url": "https://api.github.com/users/ameesme/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ameesme/followers",
+        "following_url": "https://api.github.com/users/ameesme/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ameesme/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ameesme",
+        "id": 3008683,
+        "login": "ameesme",
+        "node_id": "MDQ6VXNlcjMwMDg2ODM=",
+        "organizations_url": "https://api.github.com/users/ameesme/orgs",
+        "received_events_url": "https://api.github.com/users/ameesme/received_events",
+        "repos_url": "https://api.github.com/users/ameesme/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ameesme/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ameesme/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ameesme",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ameesme/shoebox/commits/e144f99dabdc140bcfbdc07eba150e6c5454acbe/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-29T15:34:04Z",
+          "email": "mees@amees.me",
+          "name": "Mees Boe"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-29T15:34:04Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Merge pull request #11 from ameesme/feat/telegram-files\n\nfeat: sending and receiving files in the telegram channel",
+        "tree": {
+          "sha": "14ed24be31ba39dd664789200b078b133e281153",
+          "url": "https://api.github.com/repos/ameesme/shoebox/git/trees/14ed24be31ba39dd664789200b078b133e281153"
+        },
+        "url": "https://api.github.com/repos/ameesme/shoebox/git/commits/e144f99dabdc140bcfbdc07eba150e6c5454acbe",
+        "verification": {
+          "payload": "tree 14ed24be31ba39dd664789200b078b133e281153\nparent b216a9bdad0f6d6fdcc9d2e34bb023d80ca1e224\nparent 03c6ed87dc9f1c3aea4127ee4d90c65e7296e927\nauthor Mees Boe <mees@amees.me> 1795966444 +0100\ncommitter GitHub <noreply@github.com> 1795966444 +0100\n\nMerge pull request #11 from ameesme/feat/telegram-files\n\nfeat: sending and receiving files in the telegram channel",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDEXsCRC1aQ7uu5UhlAAAczIQAIpiYAilM5cC+fsEw+0dFRsz\n8I0VHI4CMOkmF2G4em4RRPcu8cWrN/qCNuST+NN5GgZzTPkjwCBjJ0qubyR8nL/f\nuhC5Lvtfq+6RYuryMfLyN1LR/eE9RBw88wNSsmeeqqS3ScsljNzQFq6uMIegzjcb\nOZIHxJAiQuZG3LAN+YxTTQoEDvea6k6K1JVY46I8qFerw6X0mEcoZOb7WYVYDs1k\nCdrGuBTZAoDppZRnnXWoMiwcPZlwcMFr6bMlGjsV1xKzWF0Do3DjUwWNEAWT/Cih\nEvxeJxo8fOAIzmTFTI16LItRnJ0tmEmqzEDb02qsH+bT3tbXx93IEdvcTMeBmnyu\nXc18xpuFx7tGVIVwRC4AvfdIJ+ShoW9OE+ido9Bc60eP5s1ogGDQb375/m/r4i2g\n70zHDy6mP4CwxnpGeXsdDZx0mIyXwZQR3ZFY8AVB2Ah6b1qaLjqA0656Yyan0w1d\nWhkBPm7Sx44J5kgEkFE/QFoYaWZpQCrK9BwxA7+PZpV5GDCxGK5oYEeAAdfkHNqB\nCc7zY8us09ZcVEDEg4dOQ2qKnIckbBbdGp7DTR7I1M0R1FkXarMp6thQyPVF+xMa\nxmx20Mdz1UsHFTB8agEUbAdE+60g385RqQh0XzBXKBfvZEgnzOGKb7QVgfQ2LKGf\nCzYXWsW/iM0rInSrXgeu\n=0R9d\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-29T15:34:04Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ameesme/shoebox/commit/e144f99dabdc140bcfbdc07eba150e6c5454acbe",
+      "node_id": "C_kwDOVelZGtoAKGUxNDRmOTlkYWJkYzE0MGJjZmJkYzA3ZWJhMTUwZTZjNTQ1NGFjYmU",
+      "parents": [
+        {
+          "html_url": "https://github.com/ameesme/shoebox/commit/b216a9bdad0f6d6fdcc9d2e34bb023d80ca1e224",
+          "sha": "b216a9bdad0f6d6fdcc9d2e34bb023d80ca1e224",
+          "url": "https://api.github.com/repos/ameesme/shoebox/commits/b216a9bdad0f6d6fdcc9d2e34bb023d80ca1e224"
+        },
+        {
+          "html_url": "https://github.com/ameesme/shoebox/commit/03c6ed87dc9f1c3aea4127ee4d90c65e7296e927",
+          "sha": "03c6ed87dc9f1c3aea4127ee4d90c65e7296e927",
+          "url": "https://api.github.com/repos/ameesme/shoebox/commits/03c6ed87dc9f1c3aea4127ee4d90c65e7296e927"
+        }
+      ],
+      "sha": "e144f99dabdc140bcfbdc07eba150e6c5454acbe",
+      "url": "https://api.github.com/repos/ameesme/shoebox/commits/e144f99dabdc140bcfbdc07eba150e6c5454acbe"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/3008683?v=4",
+        "events_url": "https://api.github.com/users/ameesme/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ameesme/followers",
+        "following_url": "https://api.github.com/users/ameesme/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ameesme/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ameesme",
+        "id": 3008683,
+        "login": "ameesme",
+        "node_id": "MDQ6VXNlcjMwMDg2ODM=",
+        "organizations_url": "https://api.github.com/users/ameesme/orgs",
+        "received_events_url": "https://api.github.com/users/ameesme/received_events",
+        "repos_url": "https://api.github.com/users/ameesme/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ameesme/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ameesme/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ameesme",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ameesme/shoebox/commits/03c6ed87dc9f1c3aea4127ee4d90c65e7296e927/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-29T15:33:17Z",
+          "email": "git@amees.me",
+          "name": "Mees"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-29T15:33:17Z",
+          "email": "git@amees.me",
+          "name": "Mees"
+        },
+        "message": "feat: sending and receiving files in the telegram channel",
+        "tree": {
+          "sha": "14ed24be31ba39dd664789200b078b133e281153",
+          "url": "https://api.github.com/repos/ameesme/shoebox/git/trees/14ed24be31ba39dd664789200b078b133e281153"
+        },
+        "url": "https://api.github.com/repos/ameesme/shoebox/git/commits/03c6ed87dc9f1c3aea4127ee4d90c65e7296e927",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/3008683?v=4",
+        "events_url": "https://api.github.com/users/ameesme/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ameesme/followers",
+        "following_url": "https://api.github.com/users/ameesme/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ameesme/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ameesme",
+        "id": 3008683,
+        "login": "ameesme",
+        "node_id": "MDQ6VXNlcjMwMDg2ODM=",
+        "organizations_url": "https://api.github.com/users/ameesme/orgs",
+        "received_events_url": "https://api.github.com/users/ameesme/received_events",
+        "repos_url": "https://api.github.com/users/ameesme/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ameesme/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ameesme/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ameesme",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ameesme/shoebox/commit/03c6ed87dc9f1c3aea4127ee4d90c65e7296e927",
+      "node_id": "C_kwDOVelZGtoAKDAzYzZlZDg3ZGM5ZjFjM2FlYTQxMjdlZTRkOTBjNjVlNzI5NmU5Mjc",
+      "parents": [
+        {
+          "html_url": "https://github.com/ameesme/shoebox/commit/b216a9bdad0f6d6fdcc9d2e34bb023d80ca1e224",
+          "sha": "b216a9bdad0f6d6fdcc9d2e34bb023d80ca1e224",
+          "url": "https://api.github.com/repos/ameesme/shoebox/commits/b216a9bdad0f6d6fdcc9d2e34bb023d80ca1e224"
+        }
+      ],
+      "sha": "03c6ed87dc9f1c3aea4127ee4d90c65e7296e927",
+      "url": "https://api.github.com/repos/ameesme/shoebox/commits/03c6ed87dc9f1c3aea4127ee4d90c65e7296e927"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/3008683?v=4",
+        "events_url": "https://api.github.com/users/ameesme/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ameesme/followers",
+        "following_url": "https://api.github.com/users/ameesme/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ameesme/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ameesme",
+        "id": 3008683,
+        "login": "ameesme",
+        "node_id": "MDQ6VXNlcjMwMDg2ODM=",
+        "organizations_url": "https://api.github.com/users/ameesme/orgs",
+        "received_events_url": "https://api.github.com/users/ameesme/received_events",
+        "repos_url": "https://api.github.com/users/ameesme/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ameesme/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ameesme/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ameesme",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ameesme/shoebox/commits/b216a9bdad0f6d6fdcc9d2e34bb023d80ca1e224/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T19:02:55Z",
+          "email": "mees@amees.me",
+          "name": "Mees Boe"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T19:02:55Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Merge pull request #10 from ameesme/chore/releasing-0.6.0\n\nchore: releasing 0.6.0",
+        "tree": {
+          "sha": "60ab399de1be1490c96dd68c4558b78d762942dc",
+          "url": "https://api.github.com/repos/ameesme/shoebox/git/trees/60ab399de1be1490c96dd68c4558b78d762942dc"
+        },
+        "url": "https://api.github.com/repos/ameesme/shoebox/git/commits/b216a9bdad0f6d6fdcc9d2e34bb023d80ca1e224",
+        "verification": {
+          "payload": "tree 60ab399de1be1490c96dd68c4558b78d762942dc\nparent 67205698783b332d90ab0b015f80bce20413135c\nparent 86f45297afc304f97345a9e26112ae15d64544e7\nauthor Mees Boe <mees@amees.me> 1795546975 +0100\ncommitter GitHub <noreply@github.com> 1795546975 +0100\n\nMerge pull request #10 from ameesme/chore/releasing-0.6.0\n\nchore: releasing 0.6.0",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBd9fCRC1aQ7uu5UhlAAAPE8QAGm4jJpqH2OtIQP6BunEuCh1\nytEumaVGf4JUBNoT/TL7s1yTocvYdAvZQdRbwBMexYEeSLJ99B9GdDShauXhD/U0\nwseJQ+soNfEZ8fsTxtiTYM/yHuea5FaC0SvFNqIOHliCFuGpCDeWrEvhDi3kvFJh\nKrFCjuYZ51oZ+TFE73Q+hFykemBDOPnRIqydRbbWCYC1bXxhwZmG7kPU2h0yiIxq\nCHDExRODKCk2jURR1PbzJvz2vroKIKKe+y4PZGcjN6G7V2qIIcsNU5gEC5v6BbDi\n6zrCcKdagLbeDI+wBq3dOLoTkSAlmw8jtaXn8fbZzUqN6t+d4AWl71ADOagDBAmG\nIg7poA9wK1K4X1vtH4a6w4BsiEqyi5Hnu+AUrctm6QKqf2CmP5K04XC6PrJ2Mi3U\nat4p6h2maIeKOMJ6L4KvhSLFPYm4GBStQalb2x+ASq4txWTH+HfBREYXS0reGzhz\n4KW+ZvaHyTu6Pk/bYsSB9IovdPz3+l0rhh+ehoBgEa9KMCXsBap1mr0MOITvnz0z\nmxuGdJf1LttECBr39QElS8SnqC1kWvLMenqa7M3g6XzVj/U5IyCz+Bmru8534W8Z\ntJPkawqZDUVXZ+KyTBmQzS6YgngtAzD730SAkzWflzTk5aM4uLWrDv8eOUFdZNu5\nlgTO3Ekx1wPcBPTsvP5n\n=rgCv\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-24T19:02:56Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ameesme/shoebox/commit/b216a9bdad0f6d6fdcc9d2e34bb023d80ca1e224",
+      "node_id": "C_kwDOVelZGtoAKGIyMTZhOWJkYWQwZjZkNmZkY2M5ZDJlMzRiYjAyM2Q4MGNhMWUyMjQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/ameesme/shoebox/commit/67205698783b332d90ab0b015f80bce20413135c",
+          "sha": "67205698783b332d90ab0b015f80bce20413135c",
+          "url": "https://api.github.com/repos/ameesme/shoebox/commits/67205698783b332d90ab0b015f80bce20413135c"
+        },
+        {
+          "html_url": "https://github.com/ameesme/shoebox/commit/86f45297afc304f97345a9e26112ae15d64544e7",
+          "sha": "86f45297afc304f97345a9e26112ae15d64544e7",
+          "url": "https://api.github.com/repos/ameesme/shoebox/commits/86f45297afc304f97345a9e26112ae15d64544e7"
+        }
+      ],
+      "sha": "b216a9bdad0f6d6fdcc9d2e34bb023d80ca1e224",
+      "url": "https://api.github.com/repos/ameesme/shoebox/commits/b216a9bdad0f6d6fdcc9d2e34bb023d80ca1e224"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/3008683?v=4",
+        "events_url": "https://api.github.com/users/ameesme/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ameesme/followers",
+        "following_url": "https://api.github.com/users/ameesme/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ameesme/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ameesme",
+        "id": 3008683,
+        "login": "ameesme",
+        "node_id": "MDQ6VXNlcjMwMDg2ODM=",
+        "organizations_url": "https://api.github.com/users/ameesme/orgs",
+        "received_events_url": "https://api.github.com/users/ameesme/received_events",
+        "repos_url": "https://api.github.com/users/ameesme/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ameesme/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ameesme/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ameesme",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ameesme/shoebox/commits/86f45297afc304f97345a9e26112ae15d64544e7/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T19:02:43Z",
+          "email": "git@amees.me",
+          "name": "Mees"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T19:02:43Z",
+          "email": "git@amees.me",
+          "name": "Mees"
+        },
+        "message": "chore: releasing 0.6.0",
+        "tree": {
+          "sha": "60ab399de1be1490c96dd68c4558b78d762942dc",
+          "url": "https://api.github.com/repos/ameesme/shoebox/git/trees/60ab399de1be1490c96dd68c4558b78d762942dc"
+        },
+        "url": "https://api.github.com/repos/ameesme/shoebox/git/commits/86f45297afc304f97345a9e26112ae15d64544e7",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/3008683?v=4",
+        "events_url": "https://api.github.com/users/ameesme/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ameesme/followers",
+        "following_url": "https://api.github.com/users/ameesme/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ameesme/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ameesme",
+        "id": 3008683,
+        "login": "ameesme",
+        "node_id": "MDQ6VXNlcjMwMDg2ODM=",
+        "organizations_url": "https://api.github.com/users/ameesme/orgs",
+        "received_events_url": "https://api.github.com/users/ameesme/received_events",
+        "repos_url": "https://api.github.com/users/ameesme/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ameesme/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ameesme/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ameesme",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ameesme/shoebox/commit/86f45297afc304f97345a9e26112ae15d64544e7",
+      "node_id": "C_kwDOVelZGtoAKDg2ZjQ1Mjk3YWZjMzA0Zjk3MzQ1YTllMjYxMTJhZTE1ZDY0NTQ0ZTc",
+      "parents": [
+        {
+          "html_url": "https://github.com/ameesme/shoebox/commit/f1699f0598f8c71aaaf97feb770f047b8421532c",
+          "sha": "f1699f0598f8c71aaaf97feb770f047b8421532c",
+          "url": "https://api.github.com/repos/ameesme/shoebox/commits/f1699f0598f8c71aaaf97feb770f047b8421532c"
+        }
+      ],
+      "sha": "86f45297afc304f97345a9e26112ae15d64544e7",
+      "url": "https://api.github.com/repos/ameesme/shoebox/commits/86f45297afc304f97345a9e26112ae15d64544e7"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/3008683?v=4",
+        "events_url": "https://api.github.com/users/ameesme/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ameesme/followers",
+        "following_url": "https://api.github.com/users/ameesme/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ameesme/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ameesme",
+        "id": 3008683,
+        "login": "ameesme",
+        "node_id": "MDQ6VXNlcjMwMDg2ODM=",
+        "organizations_url": "https://api.github.com/users/ameesme/orgs",
+        "received_events_url": "https://api.github.com/users/ameesme/received_events",
+        "repos_url": "https://api.github.com/users/ameesme/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ameesme/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ameesme/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ameesme",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ameesme/shoebox/commits/f1699f0598f8c71aaaf97feb770f047b8421532c/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T19:02:43Z",
+          "email": "git@amees.me",
+          "name": "Mees"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T19:02:43Z",
+          "email": "git@amees.me",
+          "name": "Mees"
+        },
+        "message": "feat: accepting m4a uploads and ignoring the global httpd.conf in the audio webhook",
+        "tree": {
+          "sha": "ac7068a4f3eed1e9b864940b498d054b447afea0",
+          "url": "https://api.github.com/repos/ameesme/shoebox/git/trees/ac7068a4f3eed1e9b864940b498d054b447afea0"
+        },
+        "url": "https://api.github.com/repos/ameesme/shoebox/git/commits/f1699f0598f8c71aaaf97feb770f047b8421532c",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/3008683?v=4",
+        "events_url": "https://api.github.com/users/ameesme/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ameesme/followers",
+        "following_url": "https://api.github.com/users/ameesme/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ameesme/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ameesme",
+        "id": 3008683,
+        "login": "ameesme",
+        "node_id": "MDQ6VXNlcjMwMDg2ODM=",
+        "organizations_url": "https://api.github.com/users/ameesme/orgs",
+        "received_events_url": "https://api.github.com/users/ameesme/received_events",
+        "repos_url": "https://api.github.com/users/ameesme/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ameesme/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ameesme/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ameesme",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ameesme/shoebox/commit/f1699f0598f8c71aaaf97feb770f047b8421532c",
+      "node_id": "C_kwDOVelZGtoAKGYxNjk5ZjA1OThmOGM3MWFhYWY5N2ZlYjc3MGYwNDdiODQyMTUzMmM",
+      "parents": [
+        {
+          "html_url": "https://github.com/ameesme/shoebox/commit/67205698783b332d90ab0b015f80bce20413135c",
+          "sha": "67205698783b332d90ab0b015f80bce20413135c",
+          "url": "https://api.github.com/repos/ameesme/shoebox/commits/67205698783b332d90ab0b015f80bce20413135c"
+        }
+      ],
+      "sha": "f1699f0598f8c71aaaf97feb770f047b8421532c",
+      "url": "https://api.github.com/repos/ameesme/shoebox/commits/f1699f0598f8c71aaaf97feb770f047b8421532c"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/3008683?v=4",
+        "events_url": "https://api.github.com/users/ameesme/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ameesme/followers",
+        "following_url": "https://api.github.com/users/ameesme/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ameesme/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ameesme",
+        "id": 3008683,
+        "login": "ameesme",
+        "node_id": "MDQ6VXNlcjMwMDg2ODM=",
+        "organizations_url": "https://api.github.com/users/ameesme/orgs",
+        "received_events_url": "https://api.github.com/users/ameesme/received_events",
+        "repos_url": "https://api.github.com/users/ameesme/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ameesme/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ameesme/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ameesme",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ameesme/shoebox/commits/67205698783b332d90ab0b015f80bce20413135c/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T18:52:56Z",
+          "email": "git@amees.me",
+          "name": "Mees Boe"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T18:52:56Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Merge pull request #9 from ameesme/audio-upload-webhook\n\nfeat: adding an authenticated audio-upload webhook",
+        "tree": {
+          "sha": "9ea7d6f088ea900fc3ae38fbb694b5ad18cd24bb",
+          "url": "https://api.github.com/repos/ameesme/shoebox/git/trees/9ea7d6f088ea900fc3ae38fbb694b5ad18cd24bb"
+        },
+        "url": "https://api.github.com/repos/ameesme/shoebox/git/commits/67205698783b332d90ab0b015f80bce20413135c",
+        "verification": {
+          "payload": "tree 9ea7d6f088ea900fc3ae38fbb694b5ad18cd24bb\nparent 29782f7f7050b03b04105780511e1d5227891de6\nparent 789edf5b0fc6cc9f0a254eaa30a70ef201d4d364\nauthor Mees Boe <git@amees.me> 1795546376 +0100\ncommitter GitHub <noreply@github.com> 1795546376 +0100\n\nMerge pull request #9 from ameesme/audio-upload-webhook\n\nfeat: adding an authenticated audio-upload webhook",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBd0ICRC1aQ7uu5UhlAAABeYQAD+obwuEjaQWRa6OYRlaybVq\nGSnh9Menyr2+lEPHVupo9CQnreHzArKqOjvdzvEQ+z4uk8x8M40BtpHsmv5I+rFD\nMHNcCchDjPd1oGUi46nI6MGHpUyEYEl8sGarZIo9LM1T+KdyygDLWDf4UaFMDP/j\nf9MyAx2qclsDHXHB7r5TBQ2fmbnwcloe67EN2Eaagysq9OuAEbB2JrmF00/qRRUM\n6trlH/peW8y2xzxf1Rs+KQqA7Aq38yrpXQVqno5S/UfGjB7MTgOx40JfI1Uxn7qj\nbAlZceAzb9Nl2OF+8u66DD0XVsFJZkQSHAV4JSTLV9k7VmPGE0Ub+GJtYHamT8/m\ndoOoKKK2P7gpCqczFbgsGp6L0QylyUeg6rLT4HSODzRmoUR0qXqYSEuRYPs8zHwx\nPW2GXaSXwON9yDGG68ScXgw2wb25e+bU1BJ/Xc0T46uiSrgdMSNNSPxmacN5wBsT\nCI9DT/CmsuvSyClEuS/xWCZ7OzR/1zN53CHt8HOh4N0dOcdSw/TIESa5wrn5iBrt\n7peFIu1KQe1Yoi4vD7nZAk+jezHSVDOJ7q3Aw0AzJ11Z5ILnh4OsIDXAxti6hNeO\nWvtxOjhdwwv0KJNhHQR3J6/2Rega0Pm44v0oBTzMuldvuykJG7nE5AseIeOYOH3h\nP1r0l0yODDPe29+lQSss\n=2xLt\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-24T18:52:57Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ameesme/shoebox/commit/67205698783b332d90ab0b015f80bce20413135c",
+      "node_id": "C_kwDOVelZGtoAKDY3MjA1Njk4NzgzYjMzMmQ5MGFiMGIwMTVmODBiY2UyMDQxMzEzNWM",
+      "parents": [
+        {
+          "html_url": "https://github.com/ameesme/shoebox/commit/29782f7f7050b03b04105780511e1d5227891de6",
+          "sha": "29782f7f7050b03b04105780511e1d5227891de6",
+          "url": "https://api.github.com/repos/ameesme/shoebox/commits/29782f7f7050b03b04105780511e1d5227891de6"
+        },
+        {
+          "html_url": "https://github.com/ameesme/shoebox/commit/789edf5b0fc6cc9f0a254eaa30a70ef201d4d364",
+          "sha": "789edf5b0fc6cc9f0a254eaa30a70ef201d4d364",
+          "url": "https://api.github.com/repos/ameesme/shoebox/commits/789edf5b0fc6cc9f0a254eaa30a70ef201d4d364"
+        }
+      ],
+      "sha": "67205698783b332d90ab0b015f80bce20413135c",
+      "url": "https://api.github.com/repos/ameesme/shoebox/commits/67205698783b332d90ab0b015f80bce20413135c"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/3008683?v=4",
+        "events_url": "https://api.github.com/users/ameesme/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ameesme/followers",
+        "following_url": "https://api.github.com/users/ameesme/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ameesme/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ameesme",
+        "id": 3008683,
+        "login": "ameesme",
+        "node_id": "MDQ6VXNlcjMwMDg2ODM=",
+        "organizations_url": "https://api.github.com/users/ameesme/orgs",
+        "received_events_url": "https://api.github.com/users/ameesme/received_events",
+        "repos_url": "https://api.github.com/users/ameesme/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ameesme/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ameesme/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ameesme",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ameesme/shoebox/commits/789edf5b0fc6cc9f0a254eaa30a70ef201d4d364/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T18:50:57Z",
+          "email": "git@amees.me",
+          "name": "Mees"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T18:50:57Z",
+          "email": "git@amees.me",
+          "name": "Mees"
+        },
+        "message": "feat: reporting audio webhook transcripts and replies to telegram",
+        "tree": {
+          "sha": "9ea7d6f088ea900fc3ae38fbb694b5ad18cd24bb",
+          "url": "https://api.github.com/repos/ameesme/shoebox/git/trees/9ea7d6f088ea900fc3ae38fbb694b5ad18cd24bb"
+        },
+        "url": "https://api.github.com/repos/ameesme/shoebox/git/commits/789edf5b0fc6cc9f0a254eaa30a70ef201d4d364",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/3008683?v=4",
+        "events_url": "https://api.github.com/users/ameesme/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ameesme/followers",
+        "following_url": "https://api.github.com/users/ameesme/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ameesme/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ameesme",
+        "id": 3008683,
+        "login": "ameesme",
+        "node_id": "MDQ6VXNlcjMwMDg2ODM=",
+        "organizations_url": "https://api.github.com/users/ameesme/orgs",
+        "received_events_url": "https://api.github.com/users/ameesme/received_events",
+        "repos_url": "https://api.github.com/users/ameesme/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ameesme/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ameesme/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ameesme",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ameesme/shoebox/commit/789edf5b0fc6cc9f0a254eaa30a70ef201d4d364",
+      "node_id": "C_kwDOVelZGtoAKDc4OWVkZjViMGZjNmNjOWYwYTI1NGVhYTMwYTcwZWYyMDFkNGQzNjQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/ameesme/shoebox/commit/836d96a1c12908039bd7e5cbadd156570e259735",
+          "sha": "836d96a1c12908039bd7e5cbadd156570e259735",
+          "url": "https://api.github.com/repos/ameesme/shoebox/commits/836d96a1c12908039bd7e5cbadd156570e259735"
+        }
+      ],
+      "sha": "789edf5b0fc6cc9f0a254eaa30a70ef201d4d364",
+      "url": "https://api.github.com/repos/ameesme/shoebox/commits/789edf5b0fc6cc9f0a254eaa30a70ef201d4d364"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/3008683?v=4",
+        "events_url": "https://api.github.com/users/ameesme/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ameesme/followers",
+        "following_url": "https://api.github.com/users/ameesme/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ameesme/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ameesme",
+        "id": 3008683,
+        "login": "ameesme",
+        "node_id": "MDQ6VXNlcjMwMDg2ODM=",
+        "organizations_url": "https://api.github.com/users/ameesme/orgs",
+        "received_events_url": "https://api.github.com/users/ameesme/received_events",
+        "repos_url": "https://api.github.com/users/ameesme/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ameesme/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ameesme/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ameesme",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ameesme/shoebox/commits/836d96a1c12908039bd7e5cbadd156570e259735/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T18:48:17Z",
+          "email": "git@amees.me",
+          "name": "Mees"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T18:48:17Z",
+          "email": "git@amees.me",
+          "name": "Mees"
+        },
+        "message": "refactor: rewriting the audio webhook as a busybox CGI shell channel",
+        "tree": {
+          "sha": "94040c24a6cb00bfe6d46046f0102ea0f97bee1a",
+          "url": "https://api.github.com/repos/ameesme/shoebox/git/trees/94040c24a6cb00bfe6d46046f0102ea0f97bee1a"
+        },
+        "url": "https://api.github.com/repos/ameesme/shoebox/git/commits/836d96a1c12908039bd7e5cbadd156570e259735",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/3008683?v=4",
+        "events_url": "https://api.github.com/users/ameesme/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ameesme/followers",
+        "following_url": "https://api.github.com/users/ameesme/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ameesme/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ameesme",
+        "id": 3008683,
+        "login": "ameesme",
+        "node_id": "MDQ6VXNlcjMwMDg2ODM=",
+        "organizations_url": "https://api.github.com/users/ameesme/orgs",
+        "received_events_url": "https://api.github.com/users/ameesme/received_events",
+        "repos_url": "https://api.github.com/users/ameesme/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ameesme/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ameesme/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ameesme",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ameesme/shoebox/commit/836d96a1c12908039bd7e5cbadd156570e259735",
+      "node_id": "C_kwDOVelZGtoAKDgzNmQ5NmExYzEyOTA4MDM5YmQ3ZTVjYmFkZDE1NjU3MGUyNTk3MzU",
+      "parents": [
+        {
+          "html_url": "https://github.com/ameesme/shoebox/commit/adcb7def7f7779f20a8b558fe6333e2e49a2733e",
+          "sha": "adcb7def7f7779f20a8b558fe6333e2e49a2733e",
+          "url": "https://api.github.com/repos/ameesme/shoebox/commits/adcb7def7f7779f20a8b558fe6333e2e49a2733e"
+        }
+      ],
+      "sha": "836d96a1c12908039bd7e5cbadd156570e259735",
+      "url": "https://api.github.com/repos/ameesme/shoebox/commits/836d96a1c12908039bd7e5cbadd156570e259735"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/3008683?v=4",
+        "events_url": "https://api.github.com/users/ameesme/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ameesme/followers",
+        "following_url": "https://api.github.com/users/ameesme/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ameesme/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ameesme",
+        "id": 3008683,
+        "login": "ameesme",
+        "node_id": "MDQ6VXNlcjMwMDg2ODM=",
+        "organizations_url": "https://api.github.com/users/ameesme/orgs",
+        "received_events_url": "https://api.github.com/users/ameesme/received_events",
+        "repos_url": "https://api.github.com/users/ameesme/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ameesme/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ameesme/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ameesme",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ameesme/shoebox/commits/adcb7def7f7779f20a8b558fe6333e2e49a2733e/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T18:42:09Z",
+          "email": "git@amees.me",
+          "name": "Mees"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T18:42:09Z",
+          "email": "git@amees.me",
+          "name": "Mees"
+        },
+        "message": "chore: removing audio webhook tests",
+        "tree": {
+          "sha": "eb3303ea0898ccbde12dafa62ec4993193bcfb80",
+          "url": "https://api.github.com/repos/ameesme/shoebox/git/trees/eb3303ea0898ccbde12dafa62ec4993193bcfb80"
+        },
+        "url": "https://api.github.com/repos/ameesme/shoebox/git/commits/adcb7def7f7779f20a8b558fe6333e2e49a2733e",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/3008683?v=4",
+        "events_url": "https://api.github.com/users/ameesme/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ameesme/followers",
+        "following_url": "https://api.github.com/users/ameesme/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ameesme/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ameesme",
+        "id": 3008683,
+        "login": "ameesme",
+        "node_id": "MDQ6VXNlcjMwMDg2ODM=",
+        "organizations_url": "https://api.github.com/users/ameesme/orgs",
+        "received_events_url": "https://api.github.com/users/ameesme/received_events",
+        "repos_url": "https://api.github.com/users/ameesme/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ameesme/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ameesme/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ameesme",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ameesme/shoebox/commit/adcb7def7f7779f20a8b558fe6333e2e49a2733e",
+      "node_id": "C_kwDOVelZGtoAKGFkY2I3ZGVmN2Y3Nzc5ZjIwYThiNTU4ZmU2MzMzZTJlNDlhMjczM2U",
+      "parents": [
+        {
+          "html_url": "https://github.com/ameesme/shoebox/commit/ec885013c4af83c554baaac7e8984712b9a031df",
+          "sha": "ec885013c4af83c554baaac7e8984712b9a031df",
+          "url": "https://api.github.com/repos/ameesme/shoebox/commits/ec885013c4af83c554baaac7e8984712b9a031df"
+        }
+      ],
+      "sha": "adcb7def7f7779f20a8b558fe6333e2e49a2733e",
+      "url": "https://api.github.com/repos/ameesme/shoebox/commits/adcb7def7f7779f20a8b558fe6333e2e49a2733e"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/3008683?v=4",
+        "events_url": "https://api.github.com/users/ameesme/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ameesme/followers",
+        "following_url": "https://api.github.com/users/ameesme/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ameesme/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ameesme",
+        "id": 3008683,
+        "login": "ameesme",
+        "node_id": "MDQ6VXNlcjMwMDg2ODM=",
+        "organizations_url": "https://api.github.com/users/ameesme/orgs",
+        "received_events_url": "https://api.github.com/users/ameesme/received_events",
+        "repos_url": "https://api.github.com/users/ameesme/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ameesme/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ameesme/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ameesme",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/ameesme/shoebox/commits/ec885013c4af83c554baaac7e8984712b9a031df/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T16:44:22Z",
+          "email": "git@amees.me",
+          "name": "Mees"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T16:44:22Z",
+          "email": "git@amees.me",
+          "name": "Mees"
+        },
+        "message": "refactor: keeping the audio webhook channel in a single file",
+        "tree": {
+          "sha": "d681f730189963d4852160666c91b3a6d4b19045",
+          "url": "https://api.github.com/repos/ameesme/shoebox/git/trees/d681f730189963d4852160666c91b3a6d4b19045"
+        },
+        "url": "https://api.github.com/repos/ameesme/shoebox/git/commits/ec885013c4af83c554baaac7e8984712b9a031df",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/3008683?v=4",
+        "events_url": "https://api.github.com/users/ameesme/events{/privacy}",
+        "followers_url": "https://api.github.com/users/ameesme/followers",
+        "following_url": "https://api.github.com/users/ameesme/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ameesme/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/ameesme",
+        "id": 3008683,
+        "login": "ameesme",
+        "node_id": "MDQ6VXNlcjMwMDg2ODM=",
+        "organizations_url": "https://api.github.com/users/ameesme/orgs",
+        "received_events_url": "https://api.github.com/users/ameesme/received_events",
+        "repos_url": "https://api.github.com/users/ameesme/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/ameesme/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ameesme/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/ameesme",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/ameesme/shoebox/commit/ec885013c4af83c554baaac7e8984712b9a031df",
+      "node_id": "C_kwDOVelZGtoAKGVjODg1MDEzYzRhZjgzYzU1NGJhYWFjN2U4OTg0NzEyYjlhMDMxZGY",
+      "parents": [
+        {
+          "html_url": "https://github.com/ameesme/shoebox/commit/92efe28981a71cf33998042d782a35e2b5427561",
+          "sha": "92efe28981a71cf33998042d782a35e2b5427561",
+          "url": "https://api.github.com/repos/ameesme/shoebox/commits/92efe28981a71cf33998042d782a35e2b5427561"
+        }
+      ],
+      "sha": "ec885013c4af83c554baaac7e8984712b9a031df",
+      "url": "https://api.github.com/repos/ameesme/shoebox/commits/ec885013c4af83c554baaac7e8984712b9a031df"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

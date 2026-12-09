@@ -1,0 +1,908 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/28719845?v=4",
+        "events_url": "https://api.github.com/users/sanikolaev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/sanikolaev/followers",
+        "following_url": "https://api.github.com/users/sanikolaev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sanikolaev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/sanikolaev",
+        "id": 28719845,
+        "login": "sanikolaev",
+        "node_id": "MDQ6VXNlcjI4NzE5ODQ1",
+        "organizations_url": "https://api.github.com/users/sanikolaev/orgs",
+        "received_events_url": "https://api.github.com/users/sanikolaev/received_events",
+        "repos_url": "https://api.github.com/users/sanikolaev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/sanikolaev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sanikolaev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/sanikolaev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Clockoli/clockoli/commits/52d3d93d5cc240bf65f652968d837976f58b29fa/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-01T13:35:50Z",
+          "email": "prostuda@academ.org",
+          "name": "Sergey Nikolaev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-01T13:35:50Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "fix(settings): release local data transition after restore and reset (#116)",
+        "tree": {
+          "sha": "c86e7be682e2018cbcbf1d1a5e70560f9a40fc82",
+          "url": "https://api.github.com/repos/Clockoli/clockoli/git/trees/c86e7be682e2018cbcbf1d1a5e70560f9a40fc82"
+        },
+        "url": "https://api.github.com/repos/Clockoli/clockoli/git/commits/52d3d93d5cc240bf65f652968d837976f58b29fa",
+        "verification": {
+          "payload": "tree c86e7be682e2018cbcbf1d1a5e70560f9a40fc82\nparent 91f24d55638e24eaa049e9bbe36c6fbd60446b3f\nauthor Sergey Nikolaev <prostuda@academ.org> 1796132150 +0700\ncommitter GitHub <noreply@github.com> 1796132150 +0700\n\nfix(settings): release local data transition after restore and reset (#116)",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDs02CRC1aQ7uu5UhlAAAI14QAA4K+E5rpCXEikl5/nRAr2Mu\naUITecEyVDnrqDXmV+Putpnsz2off1EGwPG+1ugOhqmjHpbYynEKbU87ftw90a0G\nd8s0TEG9IIdfOA9RKBGSSCtmAfDbQSJdBuE0XHRxdzQMDen89cvtU8LZwuhBCkGr\nmC3t3ECo6imLr6Ddkq8U7FCl5jEC1FY4gBW3q29UC5uBwnMhL7Ynvg42+vHCK/3q\nfEs09fa5IQPRgXaOnrfaoKv0LQpaeT7QBBZ1X/J9jOeIl68ImFev0AIMySFsPPX+\niPmOSP+MFI6URxXV6p406OWuWwYpYnlLFV04JWlwY/yT9qkJNPPfrXHD4CBvycpI\n/qPcpwuILndSWODTnfN4/D9gzsZSih9Vp2Su7KCP7Gtntw5GgqhnB7vGr3xs+mzX\nb7DSzzxvA5QXouM4nqQQf3zwVElINNJ3qMlG73WMGFD/PIw1jhijocymzvL+Jwf6\n3XPmMySzFM54IT4yYu0LOI5QjFYe658UGDDltpvYJfwyLSqtAVnnFP/9IXtgBO2f\nQC655O4yr/BMAjLBcEKpH3tWEnkxt3osprEQNa2MNDLJfcb8CmgifQv02Gh/0xdT\n9pj4EpH8Z76iIqb2n8rJ+jzvYOdn5J0DHA8dheNutuyUSJNP634WvrZZ7MhlORym\nhGQabimq7tBM8E0mjvjB\n=n319\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-12-01T13:35:50Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Clockoli/clockoli/commit/52d3d93d5cc240bf65f652968d837976f58b29fa",
+      "node_id": "C_kwDOT8RETtoAKDUyZDNkOTNkNWNjMjQwYmY2NWY2NTI5NjhkODM3OTc2ZjU4YjI5ZmE",
+      "parents": [
+        {
+          "html_url": "https://github.com/Clockoli/clockoli/commit/91f24d55638e24eaa049e9bbe36c6fbd60446b3f",
+          "sha": "91f24d55638e24eaa049e9bbe36c6fbd60446b3f",
+          "url": "https://api.github.com/repos/Clockoli/clockoli/commits/91f24d55638e24eaa049e9bbe36c6fbd60446b3f"
+        }
+      ],
+      "sha": "52d3d93d5cc240bf65f652968d837976f58b29fa",
+      "url": "https://api.github.com/repos/Clockoli/clockoli/commits/52d3d93d5cc240bf65f652968d837976f58b29fa"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/28719845?v=4",
+        "events_url": "https://api.github.com/users/sanikolaev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/sanikolaev/followers",
+        "following_url": "https://api.github.com/users/sanikolaev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sanikolaev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/sanikolaev",
+        "id": 28719845,
+        "login": "sanikolaev",
+        "node_id": "MDQ6VXNlcjI4NzE5ODQ1",
+        "organizations_url": "https://api.github.com/users/sanikolaev/orgs",
+        "received_events_url": "https://api.github.com/users/sanikolaev/received_events",
+        "repos_url": "https://api.github.com/users/sanikolaev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/sanikolaev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sanikolaev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/sanikolaev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Clockoli/clockoli/commits/91f24d55638e24eaa049e9bbe36c6fbd60446b3f/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-01T08:59:53Z",
+          "email": "prostuda@academ.org",
+          "name": "Sergey Nikolaev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-01T08:59:53Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "fix(sync): reconcile already saved timer lifecycles (#115)",
+        "tree": {
+          "sha": "c3a7e8a3987acde5e1dbb712e99c4a783ac5be20",
+          "url": "https://api.github.com/repos/Clockoli/clockoli/git/trees/c3a7e8a3987acde5e1dbb712e99c4a783ac5be20"
+        },
+        "url": "https://api.github.com/repos/Clockoli/clockoli/git/commits/91f24d55638e24eaa049e9bbe36c6fbd60446b3f",
+        "verification": {
+          "payload": "tree c3a7e8a3987acde5e1dbb712e99c4a783ac5be20\nparent 47bd98805765009ba4c56d51de5abbb8c7e168fc\nauthor Sergey Nikolaev <prostuda@academ.org> 1796115593 +0700\ncommitter GitHub <noreply@github.com> 1796115593 +0700\n\nfix(sync): reconcile already saved timer lifecycles (#115)",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDoyKCRC1aQ7uu5UhlAAA4XMQADhwe4m62DqZknuKaBSq3JvZ\nWZwlnncW89VTC6IM14QbY3hE4pnViACVtaeSJ8j+SLMi5tRreaKXhtX2bStmGUUl\nvNv2H6qTKweY0QBezHwOrKK+eH+7PdyxbuY7dIzLLUpd3rAVProWHVjCkh+bWLUR\nwnkb8TsLihYf1HMxBW8L5hydwpIUNIcAKv87cgePvef6SrsO+cPn9awbp96t2Wy9\nV5cXCEbiODps/4txfhOwLOBxQDzYn6NiN1+R5lrx4LuWHzRdN5eG5Fi2UXkgVx7b\nopCzc7ETiZMc3GGTd/AENwZRl2LjuXffK3s16gB1c8b3yNt1mh3IRok3RbMNJ/GX\nclp7NTeoXVYqGU8ecsBtVmD/bV8sYJflaRwwwO6IoOTBEWhEdxUluUs09Mon5nIK\nd2Xs01iU2yCVHdS1cbs/6ufPTqYPQ9sN+stnoXh/NfHGAOGi8bVCMKNWOEmtwByx\nz0Gjg8R8lnXy1mjQ0J2BWF9uHtbZ2fZUtTkgb1uwBEbqQzAPds4S12r/i86DJTBs\nSVuOvFfbfTZnJLQ08jbYSUeEEPHGO2WFbES6v51ll2wzT3h32vy0uvty4KAz5hyJ\nGP98UeCKj8+1iC/tqxChGH+adF3EWn14eFWj6al4zonR6MbQcSqqvD7vO2hCkUZj\nTfSOv1+s9GLA0eHVSywN\n=OUs8\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-12-01T08:59:54Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Clockoli/clockoli/commit/91f24d55638e24eaa049e9bbe36c6fbd60446b3f",
+      "node_id": "C_kwDOT8RETtoAKDkxZjI0ZDU1NjM4ZTI0ZWFhMDQ5ZTliYmUzNmM2ZmJkNjA0NDZiM2Y",
+      "parents": [
+        {
+          "html_url": "https://github.com/Clockoli/clockoli/commit/47bd98805765009ba4c56d51de5abbb8c7e168fc",
+          "sha": "47bd98805765009ba4c56d51de5abbb8c7e168fc",
+          "url": "https://api.github.com/repos/Clockoli/clockoli/commits/47bd98805765009ba4c56d51de5abbb8c7e168fc"
+        }
+      ],
+      "sha": "91f24d55638e24eaa049e9bbe36c6fbd60446b3f",
+      "url": "https://api.github.com/repos/Clockoli/clockoli/commits/91f24d55638e24eaa049e9bbe36c6fbd60446b3f"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/28719845?v=4",
+        "events_url": "https://api.github.com/users/sanikolaev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/sanikolaev/followers",
+        "following_url": "https://api.github.com/users/sanikolaev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sanikolaev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/sanikolaev",
+        "id": 28719845,
+        "login": "sanikolaev",
+        "node_id": "MDQ6VXNlcjI4NzE5ODQ1",
+        "organizations_url": "https://api.github.com/users/sanikolaev/orgs",
+        "received_events_url": "https://api.github.com/users/sanikolaev/received_events",
+        "repos_url": "https://api.github.com/users/sanikolaev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/sanikolaev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sanikolaev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/sanikolaev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Clockoli/clockoli/commits/47bd98805765009ba4c56d51de5abbb8c7e168fc/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-30T10:27:08Z",
+          "email": "prostuda@academ.org",
+          "name": "Sergey Nikolaev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-30T10:27:08Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "docs: restore descriptive sync recovery links (#114)",
+        "tree": {
+          "sha": "f54de6984e13b33579018da2fafe444aed22e5fb",
+          "url": "https://api.github.com/repos/Clockoli/clockoli/git/trees/f54de6984e13b33579018da2fafe444aed22e5fb"
+        },
+        "url": "https://api.github.com/repos/Clockoli/clockoli/git/commits/47bd98805765009ba4c56d51de5abbb8c7e168fc",
+        "verification": {
+          "payload": "tree f54de6984e13b33579018da2fafe444aed22e5fb\nparent 6c6e9d84097fcecfcbcdcb92ce3b0129ab3ea34c\nauthor Sergey Nikolaev <prostuda@academ.org> 1796034428 +0700\ncommitter GitHub <noreply@github.com> 1796034428 +0700\n\ndocs: restore descriptive sync recovery links (#114)",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDU98CRC1aQ7uu5UhlAAAE/4QAKwe94EYM04E7nLwY6elp1uu\nN7XtmEnmne4/oSlM7X9Rlf0uVXZjoaKRmu1mtlZaLz6giOkMKeTliK+agvAEzhOv\napJW/0RFUup0b2YfReFOeYPcnrdXgscCWu6eCbev5nl+uLhKWBapwMdlQTEsUz6a\n4RzY/Wz1PCbfR7dFX7811R5YztCPwpb1V6dn0CS6z9HDbNTL7AMCCO09axmiAwZl\nBuxB/HCpFOx9eM1E46qzKF3HeRUdmlwGO2vO2eT5afWkETnZNYAgppuDUwZRGwvF\nP6LcmmZ6wbSOb2EcRELU/Wv0GY4W/ivCNz7e9BFwmqapUi1gangKMVm+KqMn7RoM\n/Zym2iWZGoMI84TpAZJph12VKESqceib7V2XnXcEKztOilrjAeY3kdlfFg3ZVvG2\nBHqEv6vfhJ5cenjNXCWoD8VC5JKlrCOZCzUz8FI2bX70FEZG9k/mbl9sTgmYXS3X\noNfav6vXGICMRfTmpFKnFHknj0nBkDOLVRuaupZVh1GFCo4Kzfp1ix6uRQ89JolS\n2NOkoW2vZ9fVBuiXqfBxWuhZQpPNhTKcKknipqJrwaj5Gsylx2F5Pjk/OeTwLR71\nMsgYE6Sv25E8MXb3Tb6VjKOWiMsh/2Rko3ryi/cLb+wF8gAOPvAnrn0buafa3sIJ\njNt9h8FOgH3qU87VLdDE\n=GmHg\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-30T10:27:08Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Clockoli/clockoli/commit/47bd98805765009ba4c56d51de5abbb8c7e168fc",
+      "node_id": "C_kwDOT8RETtoAKDQ3YmQ5ODgwNTc2NTAwOWJhNGM1NmQ1MWRlNWFiYmI4YzdlMTY4ZmM",
+      "parents": [
+        {
+          "html_url": "https://github.com/Clockoli/clockoli/commit/6c6e9d84097fcecfcbcdcb92ce3b0129ab3ea34c",
+          "sha": "6c6e9d84097fcecfcbcdcb92ce3b0129ab3ea34c",
+          "url": "https://api.github.com/repos/Clockoli/clockoli/commits/6c6e9d84097fcecfcbcdcb92ce3b0129ab3ea34c"
+        }
+      ],
+      "sha": "47bd98805765009ba4c56d51de5abbb8c7e168fc",
+      "url": "https://api.github.com/repos/Clockoli/clockoli/commits/47bd98805765009ba4c56d51de5abbb8c7e168fc"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/28719845?v=4",
+        "events_url": "https://api.github.com/users/sanikolaev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/sanikolaev/followers",
+        "following_url": "https://api.github.com/users/sanikolaev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sanikolaev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/sanikolaev",
+        "id": 28719845,
+        "login": "sanikolaev",
+        "node_id": "MDQ6VXNlcjI4NzE5ODQ1",
+        "organizations_url": "https://api.github.com/users/sanikolaev/orgs",
+        "received_events_url": "https://api.github.com/users/sanikolaev/received_events",
+        "repos_url": "https://api.github.com/users/sanikolaev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/sanikolaev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sanikolaev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/sanikolaev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Clockoli/clockoli/commits/6c6e9d84097fcecfcbcdcb92ce3b0129ab3ea34c/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T16:39:04Z",
+          "email": "prostuda@academ.org",
+          "name": "Sergey Nikolaev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T16:39:04Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "fix(sync): acknowledge already saved Start and Stop pairs (#113)",
+        "tree": {
+          "sha": "d815cabfab4d4cc40bb637ec578728049ae4a4b4",
+          "url": "https://api.github.com/repos/Clockoli/clockoli/git/trees/d815cabfab4d4cc40bb637ec578728049ae4a4b4"
+        },
+        "url": "https://api.github.com/repos/Clockoli/clockoli/git/commits/6c6e9d84097fcecfcbcdcb92ce3b0129ab3ea34c",
+        "verification": {
+          "payload": "tree d815cabfab4d4cc40bb637ec578728049ae4a4b4\nparent 73174d79bf9d4d414ee7244689ad2147ce81cc5e\nauthor Sergey Nikolaev <prostuda@academ.org> 1795883944 +0700\ncommitter GitHub <noreply@github.com> 1795883944 +0700\n\nfix(sync): acknowledge already saved Start and Stop pairs (#113)",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCwOoCRC1aQ7uu5UhlAAA4R8QAFxgfVqN+OzDNCSeg4mm04HP\nUsrJDqJqowxaCqOgZ0KWLRf/lsUJFPPzuQCZpDE7QdWj1TYsMaEPlZ+4vg2Yr7pi\nd6WdB0nb7J9+KnYppJJ/jAOVllOMUqaC518ghUz8E/njW/mwY7h42WEANb1kwaOo\n2dNYXZRjj6VqJ28XNZky6aFimi9+uRc5YuOEOOrqqcVgIxEB/HWqKam5YVlD7qCD\nvOOkMC0y9Grmzm3ALBZYvZdfnNwnlW7p+lUfVFtzRFzfRKvYpU4QiFbTxzMacj3/\nv8Wc3Huh+aen6gzvfXLJNeWph4dH+pd0Q74BKisWBNSS5JeyV72ltYf+zqQZ1Mpc\nmcNje+cSOy6ZgXf1VwI38panYF+/e6BAMAo61faDVMTQGXqNkC6YDisJn6SYNHhc\neXhJt5Uqt4GK75282zeF3LM0k/KHT7YGlXnmxEHZ4zRqI0lyK1gg8QBnNeqOnApW\nKHnJg8l72vKLPHsije1U3X2fYJO8vvOvA+tS9BnVeHn4P8GNXyXM1puMCJV+N7vm\nkH0omBAZt1NRSfIQ4wRZLPUSdlpaph/t3OoeDNTFmqTjdRej2Mw9SKz976TLCd86\n4d5GD5fIg++0bjMAPT/zdHjBL1+KaOzae6h7CKGBE5U/JryrumrOXmB3MyU0ksWU\nOeShUAumuzGozshVKuep\n=aKQ4\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-28T16:39:05Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Clockoli/clockoli/commit/6c6e9d84097fcecfcbcdcb92ce3b0129ab3ea34c",
+      "node_id": "C_kwDOT8RETtoAKDZjNmU5ZDg0MDk3ZmNlY2ZjYmNkY2I5MmNlM2IwMTI5YWIzZWEzNGM",
+      "parents": [
+        {
+          "html_url": "https://github.com/Clockoli/clockoli/commit/73174d79bf9d4d414ee7244689ad2147ce81cc5e",
+          "sha": "73174d79bf9d4d414ee7244689ad2147ce81cc5e",
+          "url": "https://api.github.com/repos/Clockoli/clockoli/commits/73174d79bf9d4d414ee7244689ad2147ce81cc5e"
+        }
+      ],
+      "sha": "6c6e9d84097fcecfcbcdcb92ce3b0129ab3ea34c",
+      "url": "https://api.github.com/repos/Clockoli/clockoli/commits/6c6e9d84097fcecfcbcdcb92ce3b0129ab3ea34c"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/28719845?v=4",
+        "events_url": "https://api.github.com/users/sanikolaev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/sanikolaev/followers",
+        "following_url": "https://api.github.com/users/sanikolaev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sanikolaev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/sanikolaev",
+        "id": 28719845,
+        "login": "sanikolaev",
+        "node_id": "MDQ6VXNlcjI4NzE5ODQ1",
+        "organizations_url": "https://api.github.com/users/sanikolaev/orgs",
+        "received_events_url": "https://api.github.com/users/sanikolaev/received_events",
+        "repos_url": "https://api.github.com/users/sanikolaev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/sanikolaev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sanikolaev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/sanikolaev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Clockoli/clockoli/commits/73174d79bf9d4d414ee7244689ad2147ce81cc5e/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T06:41:53Z",
+          "email": "prostuda@academ.org",
+          "name": "Sergey Nikolaev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T06:41:53Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "fix(sync): retry a conflicted stop for the matching timer (#112)",
+        "tree": {
+          "sha": "f7acee629630c2dd402fa6af3c3ed10896f383cf",
+          "url": "https://api.github.com/repos/Clockoli/clockoli/git/trees/f7acee629630c2dd402fa6af3c3ed10896f383cf"
+        },
+        "url": "https://api.github.com/repos/Clockoli/clockoli/git/commits/73174d79bf9d4d414ee7244689ad2147ce81cc5e",
+        "verification": {
+          "payload": "tree f7acee629630c2dd402fa6af3c3ed10896f383cf\nparent 0f2c8dad76a16363431f9bf684e2a683b7028464\nauthor Sergey Nikolaev <prostuda@academ.org> 1795761713 +0700\ncommitter GitHub <noreply@github.com> 1795761713 +0700\n\nfix(sync): retry a conflicted stop for the matching timer (#112)",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCSYxCRC1aQ7uu5UhlAAAZH8QAHsrXCMRFytKxsHjbuctLTKN\n9iRXuz1CSMunpkP8baddW9SQ8IFf2Sp2r6da5Sg/y3mXG9VzaUfQ8O+V0D79OFKY\nkR6qd0bI0wjCUTDGv1bVm0Q5ft216IkNPqdmxuS2FWp+jmb7eTIX2ltD7WDyBgKN\n5ZQe9Ua+qlDPpMvoK9RVKDrAZNJo6rs4MdsFizaeV428oOBR+KMX62/fP7+o4NtY\ng1UhImmT85u9d5ze1hyGil1zxs32n2q1TFldTOz4lfIp6lxYO9OYEfEXn0CO09Zz\nvhMg3YS1zNr73uurKkdjh8u0ohz1tAz/M2fh4Img5ADK/FP4S3Rs9hJiw2L6c5Lm\nQbAbchdqObZ1MDwWNUbONVXaXZPqlZ85EBUWgq7naD28E8gwSsDiiposBikvAUkM\nZkh0ktBcTkL70ZM7s6N4wCo7lFMrgfGxfYLY4V6EpDvMoBXplIk8NcDDE/IJsRhS\nBOi7+0GAtPFD+lPfCk195Xu8aHta4gTSQq9UFYiG+aw5/0Wsp3sL2NO5DT64WcUC\nf7nGK+8KGNcF0EWvDPSD2vOm5SAv6zXZLxKAr8dJ4kARxGSlg5AFGyQwHuFYbvUf\nCnUzezMZ35xn9nE0SZ2hV2a2M048vygpfy/fEFhistQO7eKsg4EKO3y2/CF32kyL\nhiD6+y1u7dyOLdRly0ng\n=R8Nb\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-27T06:41:54Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Clockoli/clockoli/commit/73174d79bf9d4d414ee7244689ad2147ce81cc5e",
+      "node_id": "C_kwDOT8RETtoAKDczMTc0ZDc5YmY5ZDRkNDE0ZWU3MjQ0Njg5YWQyMTQ3Y2U4MWNjNWU",
+      "parents": [
+        {
+          "html_url": "https://github.com/Clockoli/clockoli/commit/0f2c8dad76a16363431f9bf684e2a683b7028464",
+          "sha": "0f2c8dad76a16363431f9bf684e2a683b7028464",
+          "url": "https://api.github.com/repos/Clockoli/clockoli/commits/0f2c8dad76a16363431f9bf684e2a683b7028464"
+        }
+      ],
+      "sha": "73174d79bf9d4d414ee7244689ad2147ce81cc5e",
+      "url": "https://api.github.com/repos/Clockoli/clockoli/commits/73174d79bf9d4d414ee7244689ad2147ce81cc5e"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/28719845?v=4",
+        "events_url": "https://api.github.com/users/sanikolaev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/sanikolaev/followers",
+        "following_url": "https://api.github.com/users/sanikolaev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sanikolaev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/sanikolaev",
+        "id": 28719845,
+        "login": "sanikolaev",
+        "node_id": "MDQ6VXNlcjI4NzE5ODQ1",
+        "organizations_url": "https://api.github.com/users/sanikolaev/orgs",
+        "received_events_url": "https://api.github.com/users/sanikolaev/received_events",
+        "repos_url": "https://api.github.com/users/sanikolaev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/sanikolaev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sanikolaev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/sanikolaev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Clockoli/clockoli/commits/0f2c8dad76a16363431f9bf684e2a683b7028464/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T06:56:29Z",
+          "email": "prostuda@academ.org",
+          "name": "Sergey Nikolaev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T06:56:29Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "feat(activity): resolve time sync conflicts safely (#99)",
+        "tree": {
+          "sha": "b92d759c0af1382beac4fe3b14fd71a11845dd17",
+          "url": "https://api.github.com/repos/Clockoli/clockoli/git/trees/b92d759c0af1382beac4fe3b14fd71a11845dd17"
+        },
+        "url": "https://api.github.com/repos/Clockoli/clockoli/git/commits/0f2c8dad76a16363431f9bf684e2a683b7028464",
+        "verification": {
+          "payload": "tree b92d759c0af1382beac4fe3b14fd71a11845dd17\nparent 7a0d92628138fc4effa407ef59f32ce5b0f7813f\nauthor Sergey Nikolaev <prostuda@academ.org> 1795676189 +0700\ncommitter GitHub <noreply@github.com> 1795676189 +0700\n\nfeat(activity): resolve time sync conflicts safely (#99)",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrB9gdCRC1aQ7uu5UhlAAAFg8QABFs6fyZSXR9KMv0F0aFUhMK\nnS9tyv7MYDMFpxZF1zyLqg/RTnCL/6KNSsTi7lUE0LItN4YQ2DSiiqkGY/b4ZJLo\nF5Cy3S3+yBaVqfCo9dJqhhnRuNxnlGhY+2F1hWqGXoEpnHBSU6KYa6om53R8k77M\nE8JFBW1/MZGfCCeNNi47cyYG1b4/05Br3IFtakSBNMhVqtmgMKyWewBqt2WPNTcK\nnccYrwLsnvow6N/bEv1IHJKxQw7sWMvscAxh/Bvk/J9Gh6sxHHC3Lxlkbj4lKpvV\nOeRnYJpM7blafKD43vZAyJenzXgBMuJLUFQm3vCdLh0+AzpXd5aHspDrwmNkIy1L\nORoqFXC1G2G71vHndToubZeybvWB+6twAoejYUpmKmlbWmlZOzMOduhCW3OiXdnW\nFD/dMmwibEdFpG132+R1rabPTQUij7SCDRD8nKjheOR8sKcat+bZPNsqpfyKrPrV\nUqVs9eHtLLcLYY7FhqH6lTGaa0m4VjRDlf/KG63o4FkbJ3NZsSClN/HovI3sQcUz\nTUIJjAlrWeo6ZNcK62+Y6NCLy4VFRPtWkPjQ214KF4I7PWGBR+y6CMZa3v5Wrvq9\nBamisnnjrartUTiLmtbUJzEKWz6+Wlg91KJopsn06pTuOWmxUlQiLDcqja1Mme7m\nmGZLHVlF9y8ct3q7H9TE\n=8Bc+\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-26T06:56:29Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Clockoli/clockoli/commit/0f2c8dad76a16363431f9bf684e2a683b7028464",
+      "node_id": "C_kwDOT8RETtoAKDBmMmM4ZGFkNzZhMTYzNjM0MzFmOWJmNjg0ZTJhNjgzYjcwMjg0NjQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/Clockoli/clockoli/commit/7a0d92628138fc4effa407ef59f32ce5b0f7813f",
+          "sha": "7a0d92628138fc4effa407ef59f32ce5b0f7813f",
+          "url": "https://api.github.com/repos/Clockoli/clockoli/commits/7a0d92628138fc4effa407ef59f32ce5b0f7813f"
+        }
+      ],
+      "sha": "0f2c8dad76a16363431f9bf684e2a683b7028464",
+      "url": "https://api.github.com/repos/Clockoli/clockoli/commits/0f2c8dad76a16363431f9bf684e2a683b7028464"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/28719845?v=4",
+        "events_url": "https://api.github.com/users/sanikolaev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/sanikolaev/followers",
+        "following_url": "https://api.github.com/users/sanikolaev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sanikolaev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/sanikolaev",
+        "id": 28719845,
+        "login": "sanikolaev",
+        "node_id": "MDQ6VXNlcjI4NzE5ODQ1",
+        "organizations_url": "https://api.github.com/users/sanikolaev/orgs",
+        "received_events_url": "https://api.github.com/users/sanikolaev/received_events",
+        "repos_url": "https://api.github.com/users/sanikolaev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/sanikolaev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sanikolaev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/sanikolaev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Clockoli/clockoli/commits/7a0d92628138fc4effa407ef59f32ce5b0f7813f/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-25T09:51:16Z",
+          "email": "prostuda@academ.org",
+          "name": "Sergey Nikolaev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-25T09:51:16Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "feat(backup): restore another user's storage with current GitHub sign-in (#109)",
+        "tree": {
+          "sha": "bb9f3a1135d25c0aa2c34f83b0225affcb75356a",
+          "url": "https://api.github.com/repos/Clockoli/clockoli/git/trees/bb9f3a1135d25c0aa2c34f83b0225affcb75356a"
+        },
+        "url": "https://api.github.com/repos/Clockoli/clockoli/git/commits/7a0d92628138fc4effa407ef59f32ce5b0f7813f",
+        "verification": {
+          "payload": "tree bb9f3a1135d25c0aa2c34f83b0225affcb75356a\nparent 16e724c48c8392eeaaeec8ccb3e7e9552c9d6d56\nauthor Sergey Nikolaev <prostuda@academ.org> 1795600276 +0700\ncommitter GitHub <noreply@github.com> 1795600276 +0700\n\nfeat(backup): restore another user's storage with current GitHub sign-in (#109)",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBq+UCRC1aQ7uu5UhlAAAR4UQAHSecslPaPyYEy1LrWzNs+jr\nnKIs9IwAiD1KlkLmfB8Vwbd+RSqGHbWSzVHe1iTRXWJFAQSg4yd1fUPMpGOlSxJI\n4VZvsEdKFhduvD4hOZRYuNBVZsxeRzDpVCdJg5YiG1lkCX9TO8kFFNXFHlad+ejA\ncYRmAT3WszAHSYtZen/1/ZWldjaooKHKjXnApEwwNnznIY8WGd1pK4mr1+R5q3QG\nd/dFPCeZk6AaBYcitjSmyGgD/UXKEnRGO+wubBBCn+3H+d8HBvzUDhZSHnC4ld2I\nmRaquarALsruFKAS4AzLkJE0bb76QMzjWxMAkCZHtry+VUv1Apk3ru8xXX7f2l+V\nhLaTCxw8vLCUr4kemzoX7/lLtmE/UMn3dsWLiWIpRWnY2Dayasndn/njvCcPMnl1\nBXXHUr+UDF3DNTV7LeIwdfNQEWCmHka66OgerVCn0BxuuBREJqnnb+ZcjSCkXANi\nOv13stfOBZXeiHcDIvynC7AAw+NNImUh+6AtB4K1fY8Y4miujF48k1VmiwPL9E0p\n1giHdBKUxXPTy6hPqFVoLwBMhgJSz6rLyKC1fAygqlLWx9xLJXrNXVhc2ySygJXq\n6DR2RsAZuaXWql0C4fomP0UUr4GYpNDAJf3UWD6AENEl16NXwPwil6JKPKG/vT9d\n4BO63DJyAOdhdxDEzBAO\n=381C\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-25T09:51:17Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Clockoli/clockoli/commit/7a0d92628138fc4effa407ef59f32ce5b0f7813f",
+      "node_id": "C_kwDOT8RETtoAKDdhMGQ5MjYyODEzOGZjNGVmZmE0MDdlZjU5ZjMyY2U1YjBmNzgxM2Y",
+      "parents": [
+        {
+          "html_url": "https://github.com/Clockoli/clockoli/commit/16e724c48c8392eeaaeec8ccb3e7e9552c9d6d56",
+          "sha": "16e724c48c8392eeaaeec8ccb3e7e9552c9d6d56",
+          "url": "https://api.github.com/repos/Clockoli/clockoli/commits/16e724c48c8392eeaaeec8ccb3e7e9552c9d6d56"
+        }
+      ],
+      "sha": "7a0d92628138fc4effa407ef59f32ce5b0f7813f",
+      "url": "https://api.github.com/repos/Clockoli/clockoli/commits/7a0d92628138fc4effa407ef59f32ce5b0f7813f"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/28719845?v=4",
+        "events_url": "https://api.github.com/users/sanikolaev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/sanikolaev/followers",
+        "following_url": "https://api.github.com/users/sanikolaev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sanikolaev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/sanikolaev",
+        "id": 28719845,
+        "login": "sanikolaev",
+        "node_id": "MDQ6VXNlcjI4NzE5ODQ1",
+        "organizations_url": "https://api.github.com/users/sanikolaev/orgs",
+        "received_events_url": "https://api.github.com/users/sanikolaev/received_events",
+        "repos_url": "https://api.github.com/users/sanikolaev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/sanikolaev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sanikolaev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/sanikolaev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Clockoli/clockoli/commits/16e724c48c8392eeaaeec8ccb3e7e9552c9d6d56/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-25T08:13:14Z",
+          "email": "prostuda@academ.org",
+          "name": "Sergey Nikolaev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-25T08:13:14Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "fix(backup): preserve current GitHub credentials on restore (#108)",
+        "tree": {
+          "sha": "d5cc8b4be26281e9074e5556bc3f6ff2ee95c6eb",
+          "url": "https://api.github.com/repos/Clockoli/clockoli/git/trees/d5cc8b4be26281e9074e5556bc3f6ff2ee95c6eb"
+        },
+        "url": "https://api.github.com/repos/Clockoli/clockoli/git/commits/16e724c48c8392eeaaeec8ccb3e7e9552c9d6d56",
+        "verification": {
+          "payload": "tree d5cc8b4be26281e9074e5556bc3f6ff2ee95c6eb\nparent d57c721f811febec0fc16e6ab1b355b33ee06b55\nauthor Sergey Nikolaev <prostuda@academ.org> 1795594394 +0700\ncommitter GitHub <noreply@github.com> 1795594394 +0700\n\nfix(backup): preserve current GitHub credentials on restore (#108)",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBpiaCRC1aQ7uu5UhlAAATWoQADj09UbKpVKjcjUDU+W54E8b\nBLkehUnWT+u90dr+pXeSRlNrYpbe2+KvGlf9ci8+fNsrIEa4KXkeZseH+NYHUj6o\nVUzWfhSJDBnOGRQyEmtmZxE18W/sYd6Q+iMFreN93jiTYSSUzAGkjfvlbJt67Sgj\nxOw9HFm9eADw/nl3T1tCn0nQzS1n7Lkrg7+rJwHIPbiU9h3kqnu53pakvoEIgnfu\nDUgQNYtNJdhbjSn+yxGw2aEvaBInHnnuy9P+uvLxGVjivBKHaMkE0WVlbs5FYV5k\nzVjfx+a02je13FmARHBxD/SMxuZjvccFX4/4+1pky6dfU5XcwfkkHzYPlVX1/fAt\npp41/eI8aMa0NGwhqK0J0gp9YDZPBybeE4sM4LvpvjmqCY3rqFroPaz9f3PKg8uN\nbJO//VdWL4Wsyl7FyhA1MyVWWcwUIPfvcBYejhg43mNqVPnZHnFY5eOBPjhh0DjD\nxUd7+nAIVfyXA49NkiCSfYsCOTwifA/0eSHWeiBVM3eJSlnigh+qBAiFePnMeGxJ\nEdEdvbY/K0fiz2CArRo/J0xioEd7LBTYwYKvYkXuZK0RZ2IJUQ9VzT6PeE8VH2SH\ng2TK4EC+iRPBAHP45tmeZMActKsUIr6I0zLeayohPSu18gBPaeeOk9ua/AmqjRYa\nLlN/vmh2NuJ7useOAQGH\n=O82u\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-25T08:13:14Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Clockoli/clockoli/commit/16e724c48c8392eeaaeec8ccb3e7e9552c9d6d56",
+      "node_id": "C_kwDOT8RETtoAKDE2ZTcyNGM0OGM4MzkyZWVhYWVlYzhjY2IzZTdlOTU1MmM5ZDZkNTY",
+      "parents": [
+        {
+          "html_url": "https://github.com/Clockoli/clockoli/commit/d57c721f811febec0fc16e6ab1b355b33ee06b55",
+          "sha": "d57c721f811febec0fc16e6ab1b355b33ee06b55",
+          "url": "https://api.github.com/repos/Clockoli/clockoli/commits/d57c721f811febec0fc16e6ab1b355b33ee06b55"
+        }
+      ],
+      "sha": "16e724c48c8392eeaaeec8ccb3e7e9552c9d6d56",
+      "url": "https://api.github.com/repos/Clockoli/clockoli/commits/16e724c48c8392eeaaeec8ccb3e7e9552c9d6d56"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/28719845?v=4",
+        "events_url": "https://api.github.com/users/sanikolaev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/sanikolaev/followers",
+        "following_url": "https://api.github.com/users/sanikolaev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sanikolaev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/sanikolaev",
+        "id": 28719845,
+        "login": "sanikolaev",
+        "node_id": "MDQ6VXNlcjI4NzE5ODQ1",
+        "organizations_url": "https://api.github.com/users/sanikolaev/orgs",
+        "received_events_url": "https://api.github.com/users/sanikolaev/received_events",
+        "repos_url": "https://api.github.com/users/sanikolaev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/sanikolaev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sanikolaev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/sanikolaev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Clockoli/clockoli/commits/d57c721f811febec0fc16e6ab1b355b33ee06b55/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-25T07:18:23Z",
+          "email": "prostuda@academ.org",
+          "name": "Sergey Nikolaev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-25T07:18:23Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "fix: optimize all-time task loading and merging\n\nLoad task previews for selected users, reuse cached task indexes, show progress, and merge existing monthly records atomically against a pinned branch snapshot.",
+        "tree": {
+          "sha": "fe6795cc034be6c69306e1851f2dc78292eeb32c",
+          "url": "https://api.github.com/repos/Clockoli/clockoli/git/trees/fe6795cc034be6c69306e1851f2dc78292eeb32c"
+        },
+        "url": "https://api.github.com/repos/Clockoli/clockoli/git/commits/d57c721f811febec0fc16e6ab1b355b33ee06b55",
+        "verification": {
+          "payload": "tree fe6795cc034be6c69306e1851f2dc78292eeb32c\nparent 642fd686c7606052304ad5c6a53448d8991ed3a0\nauthor Sergey Nikolaev <prostuda@academ.org> 1795591103 +0700\ncommitter GitHub <noreply@github.com> 1795591103 +0700\n\nfix: optimize all-time task loading and merging\n\nLoad task previews for selected users, reuse cached task indexes, show progress, and merge existing monthly records atomically against a pinned branch snapshot.",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBou/CRC1aQ7uu5UhlAAALP4QADF0C5FB9m9GlY+G86IaaAcK\nOCO0vL/3pQWRjqrcmazMNn0d41ULDKKpEh4QrPO2j+LgQcRRRB+wkD+X3X2PlB6g\np38HH1AjHNeEYgoFGktuuuU8/siAZsLy5MxkWiKry7hkD/flZo8lzRu1k7s4K0Q6\ntdT3+U7si8wsSCit0vKEzkfktizOkuONgys+uSxF8um7NXVXEvXWGUEXT86hyurJ\nOklc0o6tPEDaTq+n5PeRGE4w4381wdX3xBvYG6Q68HGXRJwryesoDTeUyJmAw7Q6\nbtsB55sKpeCnhHc2S4i2+IvezUIUB9NKDMiLvzLgu2URzTkak4xFb5FiOaLTGNzx\nxZsXPOVK6RTpintEDxgdYOFySEJRDHwcWrFrJGuiGa46UmMPCSjXO7Qr9PwMRuAB\nlGXAvfqz1/uePtgxa/FNsTmBJ/4FnrobGMhai/q3SF2OUB61C0fMTJ4u1d6i9YYL\n5FEjM8ULrw1oPaaUzp3ax+OtpVcHLGrbMywSztgDMP+qIh9VBMkNS4IiJsg+gsAp\nmNnZvkLNk41aYrIExw4erKR6QoGshfHu48GnnHadSBmNv9h3N0xN7EUMPQV8DlCV\nlxUgkz4GXLfY2h6zedaHvLO2wCLHNdZx+z+MnlCQYZCvB9TvQrqncqis5F12I+6H\nJAScSNWLXibuIQqs2ICV\n=ydEo\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-25T07:18:24Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Clockoli/clockoli/commit/d57c721f811febec0fc16e6ab1b355b33ee06b55",
+      "node_id": "C_kwDOT8RETtoAKGQ1N2M3MjFmODExZmViZWMwZmMxNmU2YWIxYjM1NWIzM2VlMDZiNTU",
+      "parents": [
+        {
+          "html_url": "https://github.com/Clockoli/clockoli/commit/642fd686c7606052304ad5c6a53448d8991ed3a0",
+          "sha": "642fd686c7606052304ad5c6a53448d8991ed3a0",
+          "url": "https://api.github.com/repos/Clockoli/clockoli/commits/642fd686c7606052304ad5c6a53448d8991ed3a0"
+        }
+      ],
+      "sha": "d57c721f811febec0fc16e6ab1b355b33ee06b55",
+      "url": "https://api.github.com/repos/Clockoli/clockoli/commits/d57c721f811febec0fc16e6ab1b355b33ee06b55"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/28719845?v=4",
+        "events_url": "https://api.github.com/users/sanikolaev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/sanikolaev/followers",
+        "following_url": "https://api.github.com/users/sanikolaev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sanikolaev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/sanikolaev",
+        "id": 28719845,
+        "login": "sanikolaev",
+        "node_id": "MDQ6VXNlcjI4NzE5ODQ1",
+        "organizations_url": "https://api.github.com/users/sanikolaev/orgs",
+        "received_events_url": "https://api.github.com/users/sanikolaev/received_events",
+        "repos_url": "https://api.github.com/users/sanikolaev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/sanikolaev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sanikolaev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/sanikolaev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Clockoli/clockoli/commits/642fd686c7606052304ad5c6a53448d8991ed3a0/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-25T05:57:23Z",
+          "email": "prostuda@academ.org",
+          "name": "Sergey Nikolaev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-25T05:57:23Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "feat: add non-destructive Clear cache action\n\nInvalidate downloaded history and report caches without resetting authentication, settings, active timers, or pending changes. Preserve local tracking state and prevent stale cache writes.",
+        "tree": {
+          "sha": "e83bf854c0eb888da39984402f1029c8fd63af2e",
+          "url": "https://api.github.com/repos/Clockoli/clockoli/git/trees/e83bf854c0eb888da39984402f1029c8fd63af2e"
+        },
+        "url": "https://api.github.com/repos/Clockoli/clockoli/git/commits/642fd686c7606052304ad5c6a53448d8991ed3a0",
+        "verification": {
+          "payload": "tree e83bf854c0eb888da39984402f1029c8fd63af2e\nparent 88249bc67bcc1742c68648fb620d7b5fe19fc210\nauthor Sergey Nikolaev <prostuda@academ.org> 1795586243 +0700\ncommitter GitHub <noreply@github.com> 1795586243 +0700\n\nfeat: add non-destructive Clear cache action\n\nInvalidate downloaded history and report caches without resetting authentication, settings, active timers, or pending changes. Preserve local tracking state and prevent stale cache writes.",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBnjDCRC1aQ7uu5UhlAAAlvUQAB9S4HQJeR11g3f+OB+Cd4td\nFEz5ogXvWz75uLUzaN2ETYQ8HESLx1jgOxG38GWOO0gL6HFifBx7AH1egXlAn94o\njoSObbxXiwRVYEi+wXw2FdNSPXs3K/6YpTHPQXvyTEOP93FxOTmgXCOolWvnTTFH\nNtYu7uGpQC19fvadgW18bBVdMpB7yJBBlBA+q7pjFyjULSYGhxXAAAx8i26B2v/O\nu6/44Ibr9G2kTsUOIsGJR5/xrE4oYZ/eeaxTZBY9EVR4xpF/bsGB/U8+fqmYFa8e\nd8HvmgoUzOvkY8F5D6BUzeQtqK+lNa42C5a10Uny8QCHwa6zo4Ydm2TZodMo9lrc\n2JOx+IjdIUt6N3Z7ypKq3oQvvff1/cBZngj3VegxRGia9d07sMOjYlNMjnp07BEi\n4imD4tCl4+Kk688Q6QYNb320xdpjiDG86Qi2jQErpnmiffSoiKdAUY3WrU+GezaI\n0LOMeczW8o1yRPTrzsHWEu+hJrptwCwrSo26/10wljeuGXwDH6lO/283FbyoOm8b\ncezyumcvWidV3aPxlYLmuSAUrjH82WKjVqAu+mZjKbuOEbv5x2Rv9oHAckelcjAn\nxMABI5ahnBYUxkZ2IVAYL1CAgz4PH5sk3f8kBkyR98pSHCbXY7We28tTqWdr92lS\nLgCLhgJDugHVe+WtUGpU\n=VDyR\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-25T05:57:23Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Clockoli/clockoli/commit/642fd686c7606052304ad5c6a53448d8991ed3a0",
+      "node_id": "C_kwDOT8RETtoAKDY0MmZkNjg2Yzc2MDYwNTIzMDRhZDVjNmE1MzQ0OGQ4OTkxZWQzYTA",
+      "parents": [
+        {
+          "html_url": "https://github.com/Clockoli/clockoli/commit/88249bc67bcc1742c68648fb620d7b5fe19fc210",
+          "sha": "88249bc67bcc1742c68648fb620d7b5fe19fc210",
+          "url": "https://api.github.com/repos/Clockoli/clockoli/commits/88249bc67bcc1742c68648fb620d7b5fe19fc210"
+        }
+      ],
+      "sha": "642fd686c7606052304ad5c6a53448d8991ed3a0",
+      "url": "https://api.github.com/repos/Clockoli/clockoli/commits/642fd686c7606052304ad5c6a53448d8991ed3a0"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/28719845?v=4",
+        "events_url": "https://api.github.com/users/sanikolaev/events{/privacy}",
+        "followers_url": "https://api.github.com/users/sanikolaev/followers",
+        "following_url": "https://api.github.com/users/sanikolaev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/sanikolaev/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/sanikolaev",
+        "id": 28719845,
+        "login": "sanikolaev",
+        "node_id": "MDQ6VXNlcjI4NzE5ODQ1",
+        "organizations_url": "https://api.github.com/users/sanikolaev/orgs",
+        "received_events_url": "https://api.github.com/users/sanikolaev/received_events",
+        "repos_url": "https://api.github.com/users/sanikolaev/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/sanikolaev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/sanikolaev/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/sanikolaev",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Clockoli/clockoli/commits/88249bc67bcc1742c68648fb620d7b5fe19fc210/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-25T04:41:30Z",
+          "email": "prostuda@academ.org",
+          "name": "Sergey Nikolaev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-25T04:41:30Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "fix(activity): prevent false overlap errors when resizing a running timer",
+        "tree": {
+          "sha": "29946b4b3763c603cbaa20e12d3f4c121501eb1a",
+          "url": "https://api.github.com/repos/Clockoli/clockoli/git/trees/29946b4b3763c603cbaa20e12d3f4c121501eb1a"
+        },
+        "url": "https://api.github.com/repos/Clockoli/clockoli/git/commits/88249bc67bcc1742c68648fb620d7b5fe19fc210",
+        "verification": {
+          "payload": "tree 29946b4b3763c603cbaa20e12d3f4c121501eb1a\nparent c1afcaa71b045f15aaa56fb2a0510e3af6704b9d\nauthor Sergey Nikolaev <prostuda@academ.org> 1795581690 +0700\ncommitter GitHub <noreply@github.com> 1795581690 +0700\n\nfix(activity): prevent false overlap errors when resizing a running timer",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBmb6CRC1aQ7uu5UhlAAAIrIQAKTr3MaWQl3dUSEuad9ubQjD\nE6yz6SqZnHp9kHl6tOwd9XRtVK+yJ5DNDWIuyvaLDsjAQuO5w6P4dCeJ6eOTh45b\nGe44RI6+Jwd8b03BRL561m3Bs7Vw8EgDyPT/HCIUduu6fMZliCZvcDofpWcgoI3R\ndI0XoTnyOFrr1AMc9oPTTpjMg1PXk6ypBbvY966b4PfgHTp8PC/HP+2+E9Z3EPLe\nQxHkK3105TqltoH7U6jYhToefW9qzYpMvX4Chs8sdv+Blt1iHAda/9uoBpHvRKg1\nCwuKpBgr30Ebce52m85eTBhnrMdOlYGibkbG5JnJrAms7mmVWoQJswjv+lQAfPK/\nn+emZri5KTZZ5EO11h1CR8GSVwfDHw+aqrCEkx+p4aG6QxCEwEp6Tgqzj3IrHAkF\nvSCNdXtptRsIzuWl/AN+0C7HnLzDG/r5DV5nWDSxicOIy5xSOHH4WL6JBCtzkw9/\nUgGf9rmghBHNz0o3q/fYwIJOI8V5a6op9G5Sgc0piqBg1BLqKpRblBYhqDHXI4wf\nzEhSDPf0SQOKidd8vXgcItXzj8kmOs6cyDbC/K22FA+ine6bClPHSaJOkQr6bTI7\nvpQlX67cceCMuahzJ0WTUB+WhgXQwXO7HrsPDADal9PvFVCFq6N8SPg/NGwEZOwd\nDtxI9EphWD02qfEfuNjF\n=i8mv\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-25T04:41:30Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Clockoli/clockoli/commit/88249bc67bcc1742c68648fb620d7b5fe19fc210",
+      "node_id": "C_kwDOT8RETtoAKDg4MjQ5YmM2N2JjYzE3NDJjNjg2NDhmYjYyMGQ3YjVmZTE5ZmMyMTA",
+      "parents": [
+        {
+          "html_url": "https://github.com/Clockoli/clockoli/commit/c1afcaa71b045f15aaa56fb2a0510e3af6704b9d",
+          "sha": "c1afcaa71b045f15aaa56fb2a0510e3af6704b9d",
+          "url": "https://api.github.com/repos/Clockoli/clockoli/commits/c1afcaa71b045f15aaa56fb2a0510e3af6704b9d"
+        }
+      ],
+      "sha": "88249bc67bcc1742c68648fb620d7b5fe19fc210",
+      "url": "https://api.github.com/repos/Clockoli/clockoli/commits/88249bc67bcc1742c68648fb620d7b5fe19fc210"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

@@ -1,0 +1,656 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/159052290?v=4",
+        "events_url": "https://api.github.com/users/estrindavid/events{/privacy}",
+        "followers_url": "https://api.github.com/users/estrindavid/followers",
+        "following_url": "https://api.github.com/users/estrindavid/following{/other_user}",
+        "gists_url": "https://api.github.com/users/estrindavid/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/estrindavid",
+        "id": 159052290,
+        "login": "estrindavid",
+        "node_id": "U_kgDOCXryAg",
+        "organizations_url": "https://api.github.com/users/estrindavid/orgs",
+        "received_events_url": "https://api.github.com/users/estrindavid/received_events",
+        "repos_url": "https://api.github.com/users/estrindavid/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/estrindavid/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/estrindavid/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/estrindavid",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/estrindavid/breakpoint/commits/f21359f7a2a3ee8211e1b2624c9df7bbbb31a72f/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T16:10:38Z",
+          "email": "159052290+estrindavid@users.noreply.github.com",
+          "name": "estrindavid"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T16:10:38Z",
+          "email": "159052290+estrindavid@users.noreply.github.com",
+          "name": "estrindavid"
+        },
+        "message": "Release 0.3.1\n\nThe menu closes when you click away, and Settings scrolls cleanly.",
+        "tree": {
+          "sha": "a469cb380f8d3efc92da30e9453ac24c12b501e3",
+          "url": "https://api.github.com/repos/estrindavid/breakpoint/git/trees/a469cb380f8d3efc92da30e9453ac24c12b501e3"
+        },
+        "url": "https://api.github.com/repos/estrindavid/breakpoint/git/commits/f21359f7a2a3ee8211e1b2624c9df7bbbb31a72f",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/159052290?v=4",
+        "events_url": "https://api.github.com/users/estrindavid/events{/privacy}",
+        "followers_url": "https://api.github.com/users/estrindavid/followers",
+        "following_url": "https://api.github.com/users/estrindavid/following{/other_user}",
+        "gists_url": "https://api.github.com/users/estrindavid/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/estrindavid",
+        "id": 159052290,
+        "login": "estrindavid",
+        "node_id": "U_kgDOCXryAg",
+        "organizations_url": "https://api.github.com/users/estrindavid/orgs",
+        "received_events_url": "https://api.github.com/users/estrindavid/received_events",
+        "repos_url": "https://api.github.com/users/estrindavid/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/estrindavid/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/estrindavid/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/estrindavid",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/estrindavid/breakpoint/commit/f21359f7a2a3ee8211e1b2624c9df7bbbb31a72f",
+      "node_id": "C_kwDOV-QdiNoAKGYyMTM1OWY3YTJhM2VlODIxMWUxYjI2MjRjOWRmN2JiYmIzMWE3MmY",
+      "parents": [
+        {
+          "html_url": "https://github.com/estrindavid/breakpoint/commit/88c2b3bbe2e3218284a49b0b9af690cb06a81e12",
+          "sha": "88c2b3bbe2e3218284a49b0b9af690cb06a81e12",
+          "url": "https://api.github.com/repos/estrindavid/breakpoint/commits/88c2b3bbe2e3218284a49b0b9af690cb06a81e12"
+        }
+      ],
+      "sha": "f21359f7a2a3ee8211e1b2624c9df7bbbb31a72f",
+      "url": "https://api.github.com/repos/estrindavid/breakpoint/commits/f21359f7a2a3ee8211e1b2624c9df7bbbb31a72f"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/159052290?v=4",
+        "events_url": "https://api.github.com/users/estrindavid/events{/privacy}",
+        "followers_url": "https://api.github.com/users/estrindavid/followers",
+        "following_url": "https://api.github.com/users/estrindavid/following{/other_user}",
+        "gists_url": "https://api.github.com/users/estrindavid/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/estrindavid",
+        "id": 159052290,
+        "login": "estrindavid",
+        "node_id": "U_kgDOCXryAg",
+        "organizations_url": "https://api.github.com/users/estrindavid/orgs",
+        "received_events_url": "https://api.github.com/users/estrindavid/received_events",
+        "repos_url": "https://api.github.com/users/estrindavid/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/estrindavid/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/estrindavid/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/estrindavid",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/estrindavid/breakpoint/commits/88c2b3bbe2e3218284a49b0b9af690cb06a81e12/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T16:08:59Z",
+          "email": "159052290+estrindavid@users.noreply.github.com",
+          "name": "David Estrine"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T16:08:59Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Settings: scrolled rows no longer run through the pane title (#3)\n\nOn macOS 26 the settings window's title bar is taller than the pane header,\nso the pane's scroll view started inside it and SwiftUI stretched it up to\nthe top of the window. The header had no backing, so scrolled rows were\ndrawn through the pane title and its hairline (General, Privacy, About).\n\nThe header is now pinned over the scroll view (safeAreaInset) on the\nwindow's own opaque colour with its hairline, stronger under Increase\nContrast. Nothing changes at rest.\n\nSnapshots: the window renderer can scroll a pane before capture, the\nsettings window snapshots stand in for the real title bar's height, and\nevery pane is rendered scrolled (General also in Reduce Transparency and\nIncrease Contrast).\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "bf0ce56dd98c4561ce9a49c4d3e9e47516d16a4a",
+          "url": "https://api.github.com/repos/estrindavid/breakpoint/git/trees/bf0ce56dd98c4561ce9a49c4d3e9e47516d16a4a"
+        },
+        "url": "https://api.github.com/repos/estrindavid/breakpoint/git/commits/88c2b3bbe2e3218284a49b0b9af690cb06a81e12",
+        "verification": {
+          "payload": "tree bf0ce56dd98c4561ce9a49c4d3e9e47516d16a4a\nparent 1437adb4cb650bfdf8db526036c2c19131f70f67\nauthor David Estrine <159052290+estrindavid@users.noreply.github.com> 1795795739 -0500\ncommitter GitHub <noreply@github.com> 1795795739 -0500\n\nSettings: scrolled rows no longer run through the pane title (#3)\n\nOn macOS 26 the settings window's title bar is taller than the pane header,\nso the pane's scroll view started inside it and SwiftUI stretched it up to\nthe top of the window. The header had no backing, so scrolled rows were\ndrawn through the pane title and its hairline (General, Privacy, About).\n\nThe header is now pinned over the scroll view (safeAreaInset) on the\nwindow's own opaque colour with its hairline, stronger under Increase\nContrast. Nothing changes at rest.\n\nSnapshots: the window renderer can scroll a pane before capture, the\nsettings window snapshots stand in for the real title bar's height, and\nevery pane is rendered scrolled (General also in Reduce Transparency and\nIncrease Contrast).\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCasbCRC1aQ7uu5UhlAAA+bUQAAWWs+TGqYX8QbrBNcOHW/P9\nELKD48ylFJYFFxq+iRaYKFMsZGLRM2bScVdXxqXjn3Eo+6bPj1mBpsHR3KmEhmwe\nXjZeBm5irUT/g2RnYerXmdbYNcPnAlZqIhZSJgHad+Vv9CAEjwBcq4S3VByLFYIb\nutMPmc/YOlOr66ku/t1ym/EpbJiBWLtFtWpeI4b8W92upzXRRCaBPWmQTx/5igg1\nTUbp79II2BBiJcTVqdSDVsl5p8i6hkASIO8e2dHhxHZcFB7ktDGCOHUCJjvlakZ2\ncA62sW39VDUbHNI6qCmjd0eeq5F8qXm9SpP60847hqtmOoGBXRVVjOKRerDy6dpe\nxE6QFkYHlHxPF9yxG+/xkTD+dw+45BI5eLd7iHIPcvevOIKNeyqQlqrarW7+rn13\n+3F07u5ficjfUxAWaEiBLw4W3pmWwEusvR2pcnJsDRa5hSSjrWdcy1C/4+N7yXnQ\nI78dmRkyz5jlf12O0cQYaCNznHu7mVhAOUFPEO+j/VrA2uGjlZexl+kcPqmwctPv\nMz2wAuMuMbtaRT4wc5JyEQ/3iAon6tXePTyskRVBjJmci7wzhqplibJTR8JN37nW\nUN1EdyXgyOJXeNWWmNxu5aP3m8jbYzMpqZGRZ7Xi11Hrn4UITGVp0MiN+zvRLkeO\n49kHPkqpCyPCV+vSWFT5\n=THpN\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-27T16:08:59Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/estrindavid/breakpoint/commit/88c2b3bbe2e3218284a49b0b9af690cb06a81e12",
+      "node_id": "C_kwDOV-QdiNoAKDg4YzJiM2JiZTJlMzIxODI4NGE0OWIwYjlhZjY5MGNiMDZhODFlMTI",
+      "parents": [
+        {
+          "html_url": "https://github.com/estrindavid/breakpoint/commit/1437adb4cb650bfdf8db526036c2c19131f70f67",
+          "sha": "1437adb4cb650bfdf8db526036c2c19131f70f67",
+          "url": "https://api.github.com/repos/estrindavid/breakpoint/commits/1437adb4cb650bfdf8db526036c2c19131f70f67"
+        }
+      ],
+      "sha": "88c2b3bbe2e3218284a49b0b9af690cb06a81e12",
+      "url": "https://api.github.com/repos/estrindavid/breakpoint/commits/88c2b3bbe2e3218284a49b0b9af690cb06a81e12"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/159052290?v=4",
+        "events_url": "https://api.github.com/users/estrindavid/events{/privacy}",
+        "followers_url": "https://api.github.com/users/estrindavid/followers",
+        "following_url": "https://api.github.com/users/estrindavid/following{/other_user}",
+        "gists_url": "https://api.github.com/users/estrindavid/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/estrindavid",
+        "id": 159052290,
+        "login": "estrindavid",
+        "node_id": "U_kgDOCXryAg",
+        "organizations_url": "https://api.github.com/users/estrindavid/orgs",
+        "received_events_url": "https://api.github.com/users/estrindavid/received_events",
+        "repos_url": "https://api.github.com/users/estrindavid/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/estrindavid/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/estrindavid/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/estrindavid",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/estrindavid/breakpoint/commits/1437adb4cb650bfdf8db526036c2c19131f70f67/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T15:53:46Z",
+          "email": "159052290+estrindavid@users.noreply.github.com",
+          "name": "David Estrine"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T15:53:46Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "The popover closes when you click away, and stays still while open (#2)\n\nIn 0.3.0 the menu-bar popover relied only on AppKit's transient behaviour, whose\nclosing is unspecified and does not fire for an accessory app that activate() did\nnot make active, so a click in another app left it open. It was anchored to the\nstatus item's button, which moves with a menu bar that slides away in a\nfull-screen Space, so it jumped while open.\n\nNow it hangs from a fixed anchor where the mark was when it opened, and the status\nitem reports a click outside it (a global mouse-down monitor, which needs no\npermission), Esc, another app becoming active, a Space or display change and the\nmenu bar sliding away. PopoverPolicy (Core) decides: the first four always close\nit; the menu bar sliding away closes it unless the pointer is on it, it carries its\nfirst-use hint, or the tour is naming its parts. debug state shows what closed it\n(.popover.closedBy) and a new e2e flow checks each cause.\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "cab90a783c6e2015a1a67508b0a70d6692208859",
+          "url": "https://api.github.com/repos/estrindavid/breakpoint/git/trees/cab90a783c6e2015a1a67508b0a70d6692208859"
+        },
+        "url": "https://api.github.com/repos/estrindavid/breakpoint/git/commits/1437adb4cb650bfdf8db526036c2c19131f70f67",
+        "verification": {
+          "payload": "tree cab90a783c6e2015a1a67508b0a70d6692208859\nparent 389d5e41b513ab7f6290e72f51e329b880fef579\nauthor David Estrine <159052290+estrindavid@users.noreply.github.com> 1795794826 -0500\ncommitter GitHub <noreply@github.com> 1795794826 -0500\n\nThe popover closes when you click away, and stays still while open (#2)\n\nIn 0.3.0 the menu-bar popover relied only on AppKit's transient behaviour, whose\nclosing is unspecified and does not fire for an accessory app that activate() did\nnot make active, so a click in another app left it open. It was anchored to the\nstatus item's button, which moves with a menu bar that slides away in a\nfull-screen Space, so it jumped while open.\n\nNow it hangs from a fixed anchor where the mark was when it opened, and the status\nitem reports a click outside it (a global mouse-down monitor, which needs no\npermission), Esc, another app becoming active, a Space or display change and the\nmenu bar sliding away. PopoverPolicy (Core) decides: the first four always close\nit; the menu bar sliding away closes it unless the pointer is on it, it carries its\nfirst-use hint, or the tour is naming its parts. debug state shows what closed it\n(.popover.closedBy) and a new e2e flow checks each cause.\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCaeKCRC1aQ7uu5UhlAAAM6QQABaFIeMD/n/QVE57ewIfEcJF\ntCFNayfxWTCfkClTS+SD5rjxWTONb9LEZ6Y0DqKZa6k19NXve5+6jMmKHv/W1Sq0\njlDZZKaZfhhO36A7H2niMq8sRVO9vKDwqdA68p2kDKKPb5LOw5qyeyHEDC/twL2G\nUiK7NBEfwjWjj0tiQ+6RZoZg13c0/YVSP7vLsSqrwqma9hnTYZ+gyAjZT/89GuW7\nCvRkOnH/ltK+sQonHlfNnCRM6PylZOmWDXAE6TM/NirKum8QMC+PjGYEfufmNpai\niXQiCPayZ7FjuSmYDqB76nrxpCyfOwrElkHun0drYmbdln1AZ6NrTfuezkf+K845\nNa3bq9M67vUc+lc82F3ANbUUOjpNgfGrqG2GLh7rN+OI3qEMxEmogHqddo4wO2Oe\nxVC2CY0raQk/TqfN/+JS7K0LDpqUtnrUM4o8S1QYK2KA+7Ss8gvYVJeJf44dVKig\n1jI6xoZiaMMUJuuPLlLINhNZPbinbqy6wDVay6p+NKJxW6Bzuu8Q8xQEM6p4sz8z\nYps5XNF+5yakv2ZrOKaAp9Qcf9BjxtjBUheUVOM1hyeuIMqYO6QsAEF3iwL4ptAB\nGDuLOCs2d7oDwG+DsC0jurD1fXNjzuw54o6Mzu96jjcRTGv5y/CUqe1AGieww/WO\nlF3auVuPbuNAH5GltqDQ\n=G0OY\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-27T15:53:46Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/estrindavid/breakpoint/commit/1437adb4cb650bfdf8db526036c2c19131f70f67",
+      "node_id": "C_kwDOV-QdiNoAKDE0MzdhZGI0Y2I2NTBiZmRmOGRiNTI2MDM2YzJjMTkxMzFmNzBmNjc",
+      "parents": [
+        {
+          "html_url": "https://github.com/estrindavid/breakpoint/commit/389d5e41b513ab7f6290e72f51e329b880fef579",
+          "sha": "389d5e41b513ab7f6290e72f51e329b880fef579",
+          "url": "https://api.github.com/repos/estrindavid/breakpoint/commits/389d5e41b513ab7f6290e72f51e329b880fef579"
+        }
+      ],
+      "sha": "1437adb4cb650bfdf8db526036c2c19131f70f67",
+      "url": "https://api.github.com/repos/estrindavid/breakpoint/commits/1437adb4cb650bfdf8db526036c2c19131f70f67"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/159052290?v=4",
+        "events_url": "https://api.github.com/users/estrindavid/events{/privacy}",
+        "followers_url": "https://api.github.com/users/estrindavid/followers",
+        "following_url": "https://api.github.com/users/estrindavid/following{/other_user}",
+        "gists_url": "https://api.github.com/users/estrindavid/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/estrindavid",
+        "id": 159052290,
+        "login": "estrindavid",
+        "node_id": "U_kgDOCXryAg",
+        "organizations_url": "https://api.github.com/users/estrindavid/orgs",
+        "received_events_url": "https://api.github.com/users/estrindavid/received_events",
+        "repos_url": "https://api.github.com/users/estrindavid/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/estrindavid/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/estrindavid/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/estrindavid",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/estrindavid/breakpoint/commits/389d5e41b513ab7f6290e72f51e329b880fef579/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T15:36:19Z",
+          "email": "159052290+estrindavid@users.noreply.github.com",
+          "name": "David Estrine"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T15:36:19Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "README: remove the Swift badge (#1)\n\nCo-authored-by: Claude Fable 5.2 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "d25f21df46eaada6c82e1420715b4c9f91d53331",
+          "url": "https://api.github.com/repos/estrindavid/breakpoint/git/trees/d25f21df46eaada6c82e1420715b4c9f91d53331"
+        },
+        "url": "https://api.github.com/repos/estrindavid/breakpoint/git/commits/389d5e41b513ab7f6290e72f51e329b880fef579",
+        "verification": {
+          "payload": "tree d25f21df46eaada6c82e1420715b4c9f91d53331\nparent 0b6e760d428dead77a8b68b143b3fec067dab728\nauthor David Estrine <159052290+estrindavid@users.noreply.github.com> 1795793779 -0500\ncommitter GitHub <noreply@github.com> 1795793779 -0500\n\nREADME: remove the Swift badge (#1)\n\nCo-authored-by: Claude Fable 5.2 <noreply@anthropic.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCaNzCRC1aQ7uu5UhlAAAy8UQABQE6SSeT32zX5M4F1KpZsrl\ndqNGzzQF5IS8kh1Xt+5oUViJ51m7WZTc89ej4ArohzYgxE47vBIdrg5Y6koM9mkT\nWDEN7p1JL0/ZtRG+fg4gM3zfz4JcoWtELVD4g6oq9paaPkzJaEKwgnMOhBpOWqj9\nBO8LOwAZOYTbYVeKXE4WUojowE4CPck/SpTti+o16HtdVbgCzgT13FrLpBD+ziPh\n1ZoVnycatLgfRKmHUBnhN+rZBIyPbJAK2YjxcfeodRqXHNyeiC4bMd1eadUTZ1vT\ncyXxB2cHBI+Oi2XNqVnGPbND3H9kr5Js0JZsi5e7tlE1Oac84IMT7CP+ZTQeaRok\nHeRdBGLWEwRLuKkhLwF7xCRAvXLhMAt/s5/xuEkHPc/zkUB6066Gqz1ZuJMvyDNO\nLGzN5wEAsXVhZF1B8pgSAJUauf+tXz1kCXxvydMfPr0l01NHVm0y4HbmluEm1djo\nMaetvv8jHXefALYIEzB6qeKkbJiooOV4af0RSt3A2WyrYWHITUkHbxPszF6WdDA+\nLUJ2CUoTKChj+UBH+a+lWM8xjalXhAukVR2lmLZsen8+ud+weabXA8rB6Ez5lwK1\nGQI/NZ5fMFhLKzWFsD40MxPJ8iUPAyMFowWVAiExNkrues1skPwHPWJfpti54JuI\nEBYTSM4BKvb6MNMIbntu\n=ZOEt\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-27T15:36:19Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/estrindavid/breakpoint/commit/389d5e41b513ab7f6290e72f51e329b880fef579",
+      "node_id": "C_kwDOV-QdiNoAKDM4OWQ1ZTQxYjUxM2FiN2Y2MjkwZTcyZjUxZTMyOWI4ODBmZWY1Nzk",
+      "parents": [
+        {
+          "html_url": "https://github.com/estrindavid/breakpoint/commit/0b6e760d428dead77a8b68b143b3fec067dab728",
+          "sha": "0b6e760d428dead77a8b68b143b3fec067dab728",
+          "url": "https://api.github.com/repos/estrindavid/breakpoint/commits/0b6e760d428dead77a8b68b143b3fec067dab728"
+        }
+      ],
+      "sha": "389d5e41b513ab7f6290e72f51e329b880fef579",
+      "url": "https://api.github.com/repos/estrindavid/breakpoint/commits/389d5e41b513ab7f6290e72f51e329b880fef579"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/159052290?v=4",
+        "events_url": "https://api.github.com/users/estrindavid/events{/privacy}",
+        "followers_url": "https://api.github.com/users/estrindavid/followers",
+        "following_url": "https://api.github.com/users/estrindavid/following{/other_user}",
+        "gists_url": "https://api.github.com/users/estrindavid/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/estrindavid",
+        "id": 159052290,
+        "login": "estrindavid",
+        "node_id": "U_kgDOCXryAg",
+        "organizations_url": "https://api.github.com/users/estrindavid/orgs",
+        "received_events_url": "https://api.github.com/users/estrindavid/received_events",
+        "repos_url": "https://api.github.com/users/estrindavid/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/estrindavid/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/estrindavid/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/estrindavid",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/estrindavid/breakpoint/commits/0b6e760d428dead77a8b68b143b3fec067dab728/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T15:16:55Z",
+          "email": "159052290+estrindavid@users.noreply.github.com",
+          "name": "estrindavid"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T15:16:55Z",
+          "email": "159052290+estrindavid@users.noreply.github.com",
+          "name": "estrindavid"
+        },
+        "message": "Release 0.3.0\n\nA one-minute tour, rotating stretch routines and quieter break timing.",
+        "tree": {
+          "sha": "0e641b2b2dce5fe46f1ec8bf6114d1916c377b30",
+          "url": "https://api.github.com/repos/estrindavid/breakpoint/git/trees/0e641b2b2dce5fe46f1ec8bf6114d1916c377b30"
+        },
+        "url": "https://api.github.com/repos/estrindavid/breakpoint/git/commits/0b6e760d428dead77a8b68b143b3fec067dab728",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/159052290?v=4",
+        "events_url": "https://api.github.com/users/estrindavid/events{/privacy}",
+        "followers_url": "https://api.github.com/users/estrindavid/followers",
+        "following_url": "https://api.github.com/users/estrindavid/following{/other_user}",
+        "gists_url": "https://api.github.com/users/estrindavid/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/estrindavid",
+        "id": 159052290,
+        "login": "estrindavid",
+        "node_id": "U_kgDOCXryAg",
+        "organizations_url": "https://api.github.com/users/estrindavid/orgs",
+        "received_events_url": "https://api.github.com/users/estrindavid/received_events",
+        "repos_url": "https://api.github.com/users/estrindavid/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/estrindavid/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/estrindavid/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/estrindavid",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/estrindavid/breakpoint/commit/0b6e760d428dead77a8b68b143b3fec067dab728",
+      "node_id": "C_kwDOV-QdiNoAKDBiNmU3NjBkNDI4ZGVhZDc3YThiNjhiMTQzYjNmZWMwNjdkYWI3Mjg",
+      "parents": [
+        {
+          "html_url": "https://github.com/estrindavid/breakpoint/commit/36e360519c7d752065dde928a0c8258ec925e6ff",
+          "sha": "36e360519c7d752065dde928a0c8258ec925e6ff",
+          "url": "https://api.github.com/repos/estrindavid/breakpoint/commits/36e360519c7d752065dde928a0c8258ec925e6ff"
+        }
+      ],
+      "sha": "0b6e760d428dead77a8b68b143b3fec067dab728",
+      "url": "https://api.github.com/repos/estrindavid/breakpoint/commits/0b6e760d428dead77a8b68b143b3fec067dab728"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/159052290?v=4",
+        "events_url": "https://api.github.com/users/estrindavid/events{/privacy}",
+        "followers_url": "https://api.github.com/users/estrindavid/followers",
+        "following_url": "https://api.github.com/users/estrindavid/following{/other_user}",
+        "gists_url": "https://api.github.com/users/estrindavid/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/estrindavid",
+        "id": 159052290,
+        "login": "estrindavid",
+        "node_id": "U_kgDOCXryAg",
+        "organizations_url": "https://api.github.com/users/estrindavid/orgs",
+        "received_events_url": "https://api.github.com/users/estrindavid/received_events",
+        "repos_url": "https://api.github.com/users/estrindavid/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/estrindavid/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/estrindavid/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/estrindavid",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/estrindavid/breakpoint/commits/36e360519c7d752065dde928a0c8258ec925e6ff/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T15:04:13Z",
+          "email": "159052290+estrindavid@users.noreply.github.com",
+          "name": "estrindavid"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T15:04:35Z",
+          "email": "159052290+estrindavid@users.noreply.github.com",
+          "name": "estrindavid"
+        },
+        "message": "Release key: the public half that every update is checked against\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "c74e52cd98732a921e814cffb663215bdf10b1eb",
+          "url": "https://api.github.com/repos/estrindavid/breakpoint/git/trees/c74e52cd98732a921e814cffb663215bdf10b1eb"
+        },
+        "url": "https://api.github.com/repos/estrindavid/breakpoint/git/commits/36e360519c7d752065dde928a0c8258ec925e6ff",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/159052290?v=4",
+        "events_url": "https://api.github.com/users/estrindavid/events{/privacy}",
+        "followers_url": "https://api.github.com/users/estrindavid/followers",
+        "following_url": "https://api.github.com/users/estrindavid/following{/other_user}",
+        "gists_url": "https://api.github.com/users/estrindavid/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/estrindavid",
+        "id": 159052290,
+        "login": "estrindavid",
+        "node_id": "U_kgDOCXryAg",
+        "organizations_url": "https://api.github.com/users/estrindavid/orgs",
+        "received_events_url": "https://api.github.com/users/estrindavid/received_events",
+        "repos_url": "https://api.github.com/users/estrindavid/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/estrindavid/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/estrindavid/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/estrindavid",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/estrindavid/breakpoint/commit/36e360519c7d752065dde928a0c8258ec925e6ff",
+      "node_id": "C_kwDOV-QdiNoAKDM2ZTM2MDUxOWM3ZDc1MjA2NWRkZTkyOGEwYzgyNThlYzkyNWU2ZmY",
+      "parents": [
+        {
+          "html_url": "https://github.com/estrindavid/breakpoint/commit/82ad7c8b088a4b5e3377c03e93b36321df28d890",
+          "sha": "82ad7c8b088a4b5e3377c03e93b36321df28d890",
+          "url": "https://api.github.com/repos/estrindavid/breakpoint/commits/82ad7c8b088a4b5e3377c03e93b36321df28d890"
+        }
+      ],
+      "sha": "36e360519c7d752065dde928a0c8258ec925e6ff",
+      "url": "https://api.github.com/repos/estrindavid/breakpoint/commits/36e360519c7d752065dde928a0c8258ec925e6ff"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/159052290?v=4",
+        "events_url": "https://api.github.com/users/estrindavid/events{/privacy}",
+        "followers_url": "https://api.github.com/users/estrindavid/followers",
+        "following_url": "https://api.github.com/users/estrindavid/following{/other_user}",
+        "gists_url": "https://api.github.com/users/estrindavid/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/estrindavid",
+        "id": 159052290,
+        "login": "estrindavid",
+        "node_id": "U_kgDOCXryAg",
+        "organizations_url": "https://api.github.com/users/estrindavid/orgs",
+        "received_events_url": "https://api.github.com/users/estrindavid/received_events",
+        "repos_url": "https://api.github.com/users/estrindavid/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/estrindavid/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/estrindavid/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/estrindavid",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/estrindavid/breakpoint/commits/82ad7c8b088a4b5e3377c03e93b36321df28d890/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T15:00:32Z",
+          "email": "159052290+estrindavid@users.noreply.github.com",
+          "name": "David Estrine"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T15:00:32Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Update README.md",
+        "tree": {
+          "sha": "4b30738a3034fc1803ad7548ecd97b6148cc9fa0",
+          "url": "https://api.github.com/repos/estrindavid/breakpoint/git/trees/4b30738a3034fc1803ad7548ecd97b6148cc9fa0"
+        },
+        "url": "https://api.github.com/repos/estrindavid/breakpoint/git/commits/82ad7c8b088a4b5e3377c03e93b36321df28d890",
+        "verification": {
+          "payload": "tree 4b30738a3034fc1803ad7548ecd97b6148cc9fa0\nparent c767922ff7cbfd26c183607285896c8cd92b0748\nauthor David Estrine <159052290+estrindavid@users.noreply.github.com> 1795791632 -0500\ncommitter GitHub <noreply@github.com> 1795791632 -0500\n\nUpdate README.md",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCZsQCRC1aQ7uu5UhlAAA3MEQAEJfsDIAd1+Nf9ghq1fKjgpo\nfOc9HFlOM1fnrN2Yb2BGlUJIwoRby/bTUB2O3la0uMYqSoUZqP+wU90cy5fU4j9w\nsjfXXt5nML/twkRP6RSe5KfQ/r5IxqmQq7GAO0pGr2nhkTdYwZsYV1jgsDCcGB9H\nYTFigsjiY8KszGoyyInK7/vZDQZzfqPgSUsGCqG1Ou3yu/5vqSbL5MHrDR2v+c6O\n3TfKtocANwApKo7aZ7yw2jLz/Lm0mB8YKC0GEEgZgMWdFJIINoTLzBfLXjc56jvY\nRLUByFl2AEpWZH7nUPudjuViEymwNx++bQPlBzzFEwOvdbYmDCfd+2UxzcQXVq5h\nD3tXkaU/XCOFhgfHPVQMwqqhVjCgt3wDxy/4E+DndWNtnd+kBWFSpFPFl9ACN/cs\nWDi42ef6qo5oy1KYTHFJltKDAcwOWYLHSH+sTkbv2FZe6nFch1HUOr/1Bh9ASMLd\noXUHc/EZ5wVFrxxAxKd1XHw9+uE6pHfKFpvPEObi/b0hg3raio6OfsHxGoyqTtEs\nOCwxO9PA7Xwc8ktCVa1TxJVLS8XTUZ73DPWpcdvCPpwm0c5u/jJhDXrgCxwb8zoh\npTyw7ISRDClr0x4pijtTMEOwHPefv5ddL42g9C4NEKzQrhcXo1YoHeK+mph/lXK+\nygWsHtHS8iF7ArGpWqpw\n=yCCa\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-27T15:00:32Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/estrindavid/breakpoint/commit/82ad7c8b088a4b5e3377c03e93b36321df28d890",
+      "node_id": "C_kwDOV-QdiNoAKDgyYWQ3YzhiMDg4YTRiNWUzMzc3YzAzZTkzYjM2MzIxZGYyOGQ4OTA",
+      "parents": [
+        {
+          "html_url": "https://github.com/estrindavid/breakpoint/commit/c767922ff7cbfd26c183607285896c8cd92b0748",
+          "sha": "c767922ff7cbfd26c183607285896c8cd92b0748",
+          "url": "https://api.github.com/repos/estrindavid/breakpoint/commits/c767922ff7cbfd26c183607285896c8cd92b0748"
+        }
+      ],
+      "sha": "82ad7c8b088a4b5e3377c03e93b36321df28d890",
+      "url": "https://api.github.com/repos/estrindavid/breakpoint/commits/82ad7c8b088a4b5e3377c03e93b36321df28d890"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/159052290?v=4",
+        "events_url": "https://api.github.com/users/estrindavid/events{/privacy}",
+        "followers_url": "https://api.github.com/users/estrindavid/followers",
+        "following_url": "https://api.github.com/users/estrindavid/following{/other_user}",
+        "gists_url": "https://api.github.com/users/estrindavid/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/estrindavid",
+        "id": 159052290,
+        "login": "estrindavid",
+        "node_id": "U_kgDOCXryAg",
+        "organizations_url": "https://api.github.com/users/estrindavid/orgs",
+        "received_events_url": "https://api.github.com/users/estrindavid/received_events",
+        "repos_url": "https://api.github.com/users/estrindavid/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/estrindavid/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/estrindavid/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/estrindavid",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/estrindavid/breakpoint/commits/c767922ff7cbfd26c183607285896c8cd92b0748/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T14:58:31Z",
+          "email": "159052290+estrindavid@users.noreply.github.com",
+          "name": "estrindavid"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T14:58:31Z",
+          "email": "159052290+estrindavid@users.noreply.github.com",
+          "name": "estrindavid"
+        },
+        "message": "Breakpoint: break reminders for Mac that wait for your coding agent\n\nA native macOS menu-bar app. It offers a short break while your coding agent\nworks, and calls you back when the agent needs you.\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "c5863e1010ed3f8affe4276c945049ab0b1f3e7c",
+          "url": "https://api.github.com/repos/estrindavid/breakpoint/git/trees/c5863e1010ed3f8affe4276c945049ab0b1f3e7c"
+        },
+        "url": "https://api.github.com/repos/estrindavid/breakpoint/git/commits/c767922ff7cbfd26c183607285896c8cd92b0748",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/159052290?v=4",
+        "events_url": "https://api.github.com/users/estrindavid/events{/privacy}",
+        "followers_url": "https://api.github.com/users/estrindavid/followers",
+        "following_url": "https://api.github.com/users/estrindavid/following{/other_user}",
+        "gists_url": "https://api.github.com/users/estrindavid/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/estrindavid",
+        "id": 159052290,
+        "login": "estrindavid",
+        "node_id": "U_kgDOCXryAg",
+        "organizations_url": "https://api.github.com/users/estrindavid/orgs",
+        "received_events_url": "https://api.github.com/users/estrindavid/received_events",
+        "repos_url": "https://api.github.com/users/estrindavid/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/estrindavid/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/estrindavid/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/estrindavid",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/estrindavid/breakpoint/commit/c767922ff7cbfd26c183607285896c8cd92b0748",
+      "node_id": "C_kwDOV-QdiNoAKGM3Njc5MjJmZjdjYmZkMjZjMTgzNjA3Mjg1ODk2YzhjZDkyYjA3NDg",
+      "parents": [],
+      "sha": "c767922ff7cbfd26c183607285896c8cd92b0748",
+      "url": "https://api.github.com/repos/estrindavid/breakpoint/commits/c767922ff7cbfd26c183607285896c8cd92b0748"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

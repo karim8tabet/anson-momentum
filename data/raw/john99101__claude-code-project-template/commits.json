@@ -1,0 +1,175 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/147693719?v=4",
+        "events_url": "https://api.github.com/users/John99101/events{/privacy}",
+        "followers_url": "https://api.github.com/users/John99101/followers",
+        "following_url": "https://api.github.com/users/John99101/following{/other_user}",
+        "gists_url": "https://api.github.com/users/John99101/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/John99101",
+        "id": 147693719,
+        "login": "John99101",
+        "node_id": "U_kgDOCM2glw",
+        "organizations_url": "https://api.github.com/users/John99101/orgs",
+        "received_events_url": "https://api.github.com/users/John99101/received_events",
+        "repos_url": "https://api.github.com/users/John99101/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/John99101/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/John99101/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/John99101",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/John99101/claude-code-project-template/commits/c2403db9a42c0276af34476bffcaddf247ac77a1/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T16:13:11Z",
+          "email": "147693719+John99101@users.noreply.github.com",
+          "name": "Jonathan Bonetti"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T16:13:11Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Merge pull request #17 from John99101/fix/review-findings\n\nHooks: fix the Python review findings",
+        "tree": {
+          "sha": "bc174772661b853851bd05c8670b0e1d7140f869",
+          "url": "https://api.github.com/repos/John99101/claude-code-project-template/git/trees/bc174772661b853851bd05c8670b0e1d7140f869"
+        },
+        "url": "https://api.github.com/repos/John99101/claude-code-project-template/git/commits/c2403db9a42c0276af34476bffcaddf247ac77a1",
+        "verification": {
+          "payload": "tree bc174772661b853851bd05c8670b0e1d7140f869\nparent 8fe497029e635a70d41707b1ebb2340fdc4abb70\nparent d14cfbbadc6bb0a80b4a8697a4baf1f39b61c1ab\nauthor Jonathan Bonetti <147693719+John99101@users.noreply.github.com> 1795882391 +0100\ncommitter GitHub <noreply@github.com> 1795882391 +0100\n\nMerge pull request #17 from John99101/fix/review-findings\n\nHooks: fix the Python review findings",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCv2XCRC1aQ7uu5UhlAAA3EcQADZk8qIe6EBvYrXP54s/T+7/\nAM+Tvg/J72mOGXhu3icl3jyEDKluhgVTkAlSlQC9hjRexDsXdB5ijTDezjfDundu\n58zr5U95jWJ8DVTHVYoG9x7RYdcr/6aNiW0CzksSbAqz+wfwqdjupqNp053l0/8W\nBLQnOSf6TYsx2k5v6zQ2z6aYRdsgM0hZglaL19hY/VANW4vxGY6YWx6RJd83a1Oa\njOBBJgNZbZfXvvs/wjXYigh6PEpLe2X2g20MSlVRuzdLvQYAvC58zF1HhRUQVgnD\nI74Zh1XcYmT6tBdCT7BJi+OaKMkKm05IOXmxIsyQeCMfdOOdjxhLmoJ1XMSxXr/Q\njaJExh8KbZTHDXuxyP8GoOnEGTfMKwyU4/9AMIxOMN/TzD5X0onkLttESWpRWdjL\noqVW/5wb/9ZxnBH7dauzN2fHKCuqnOUMC/JBPJeuCNKqIHMfGlcP/LTR4zpGLujz\nNn44psdqrmPDl4Wb1bZ4ROTPY4kNtYEypYclgYXCeeskrOaN4720cG+R2Wd0W0Vc\nsetGo4yKk5VjPNgi/GJGMGHjXk1MiRZEAbe1Jbjj26C3hvZnsh3xuRsKWFPf5ttc\nKPoJ6sFCfUnIG6l9NLKYuSJB2KviRshsNsFBUO8KOeU4swB8/aH1X62k7xj05kDY\nY1iYLvRN239DaUf7q/HZ\n=fbzN\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-28T16:13:11Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/John99101/claude-code-project-template/commit/c2403db9a42c0276af34476bffcaddf247ac77a1",
+      "node_id": "C_kwDOVmbTotoAKGMyNDAzZGI5YTQyYzAyNzZhZjM0NDc2YmZmY2FkZGYyNDdhYzc3YTE",
+      "parents": [
+        {
+          "html_url": "https://github.com/John99101/claude-code-project-template/commit/8fe497029e635a70d41707b1ebb2340fdc4abb70",
+          "sha": "8fe497029e635a70d41707b1ebb2340fdc4abb70",
+          "url": "https://api.github.com/repos/John99101/claude-code-project-template/commits/8fe497029e635a70d41707b1ebb2340fdc4abb70"
+        },
+        {
+          "html_url": "https://github.com/John99101/claude-code-project-template/commit/d14cfbbadc6bb0a80b4a8697a4baf1f39b61c1ab",
+          "sha": "d14cfbbadc6bb0a80b4a8697a4baf1f39b61c1ab",
+          "url": "https://api.github.com/repos/John99101/claude-code-project-template/commits/d14cfbbadc6bb0a80b4a8697a4baf1f39b61c1ab"
+        }
+      ],
+      "sha": "c2403db9a42c0276af34476bffcaddf247ac77a1",
+      "url": "https://api.github.com/repos/John99101/claude-code-project-template/commits/c2403db9a42c0276af34476bffcaddf247ac77a1"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/147693719?v=4",
+        "events_url": "https://api.github.com/users/John99101/events{/privacy}",
+        "followers_url": "https://api.github.com/users/John99101/followers",
+        "following_url": "https://api.github.com/users/John99101/following{/other_user}",
+        "gists_url": "https://api.github.com/users/John99101/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/John99101",
+        "id": 147693719,
+        "login": "John99101",
+        "node_id": "U_kgDOCM2glw",
+        "organizations_url": "https://api.github.com/users/John99101/orgs",
+        "received_events_url": "https://api.github.com/users/John99101/received_events",
+        "repos_url": "https://api.github.com/users/John99101/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/John99101/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/John99101/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/John99101",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/John99101/claude-code-project-template/commits/d14cfbbadc6bb0a80b4a8697a4baf1f39b61c1ab/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-28T16:10:20Z",
+          "email": "jonathan.bonetti@proton.me",
+          "name": "Jonathan_Laptop2"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-28T16:10:20Z",
+          "email": "jonathan.bonetti@proton.me",
+          "name": "Jonathan_Laptop2"
+        },
+        "message": "Hooks: fix the Python review findings\n\nThe splitter behind the dependency, test, trifecta and claim checks now\ntokenises like a shell: ; && | without spaces and redirects (> log, 2>&1)\nare their own tokens, and wrappers like sudo, env and timeout are\nstripped. Before, `pip install requests; python run.py` looked up\n\"run-py\" (and could block a valid command), and `npm i fooslop;ls`\nnever checked fooslop.\n\n- trifecta: catches curl -d \"$(cat .env)\", -sd, -XPOST, --data=,\n  curl.exe, wget --method=POST, gh api -X POST; C:\\ isn't an scp host.\n- read_input: non-object payloads and tool_input become {}, so no hook\n  crashes on odd input and the guards can't fail open.\n- deps_guard: per-tool flags (-w, -f), python3.11 -m pip, pip3.12;\n  catches http.client errors; corrupt cache is a miss; 18 s budget.\n- guard_bash: rm -rf tests / git rm -r tests count as deleting tests.\n- claim_check: only real check commands count; a Write is compared\n  with the committed file, so an old skip isn't a new one.\n- drift: spec paths need a code extension and must have existed in git;\n  @ imports are contained with commonpath.\n- pins: 4 KB cap; a committed .claude-pins.md is ignored, with a notice.\n- code_hints/format_file: at most 10 duplicate searches, bounded regex,\n  hint errors can't stop formatting and linting.\n- batch_check, portability, protect_files: bad state, option-like base,\n  src/build, escape backslashes, pins outside the project.\n\nRegression tests for every reproduced case (165 tests).\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "bc174772661b853851bd05c8670b0e1d7140f869",
+          "url": "https://api.github.com/repos/John99101/claude-code-project-template/git/trees/bc174772661b853851bd05c8670b0e1d7140f869"
+        },
+        "url": "https://api.github.com/repos/John99101/claude-code-project-template/git/commits/d14cfbbadc6bb0a80b4a8697a4baf1f39b61c1ab",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/147693719?v=4",
+        "events_url": "https://api.github.com/users/John99101/events{/privacy}",
+        "followers_url": "https://api.github.com/users/John99101/followers",
+        "following_url": "https://api.github.com/users/John99101/following{/other_user}",
+        "gists_url": "https://api.github.com/users/John99101/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/John99101",
+        "id": 147693719,
+        "login": "John99101",
+        "node_id": "U_kgDOCM2glw",
+        "organizations_url": "https://api.github.com/users/John99101/orgs",
+        "received_events_url": "https://api.github.com/users/John99101/received_events",
+        "repos_url": "https://api.github.com/users/John99101/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/John99101/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/John99101/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/John99101",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/John99101/claude-code-project-template/commit/d14cfbbadc6bb0a80b4a8697a4baf1f39b61c1ab",
+      "node_id": "C_kwDOVmbTotoAKGQxNGNmYmJhZGM2YmIwYTgwYjRhODY5N2E0YmFmMWYzOWI2MWMxYWI",
+      "parents": [
+        {
+          "html_url": "https://github.com/John99101/claude-code-project-template/commit/8fe497029e635a70d41707b1ebb2340fdc4abb70",
+          "sha": "8fe497029e635a70d41707b1ebb2340fdc4abb70",
+          "url": "https://api.github.com/repos/John99101/claude-code-project-template/commits/8fe497029e635a70d41707b1ebb2340fdc4abb70"
+        }
+      ],
+      "sha": "d14cfbbadc6bb0a80b4a8697a4baf1f39b61c1ab",
+      "url": "https://api.github.com/repos/John99101/claude-code-project-template/commits/d14cfbbadc6bb0a80b4a8697a4baf1f39b61c1ab"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

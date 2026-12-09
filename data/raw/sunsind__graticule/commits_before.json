@@ -1,0 +1,1558 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/168051761?v=4",
+        "events_url": "https://api.github.com/users/SunSinD/events{/privacy}",
+        "followers_url": "https://api.github.com/users/SunSinD/followers",
+        "following_url": "https://api.github.com/users/SunSinD/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SunSinD/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/SunSinD",
+        "id": 168051761,
+        "login": "SunSinD",
+        "node_id": "U_kgDOCgREMQ",
+        "organizations_url": "https://api.github.com/users/SunSinD/orgs",
+        "received_events_url": "https://api.github.com/users/SunSinD/received_events",
+        "repos_url": "https://api.github.com/users/SunSinD/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/SunSinD/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SunSinD/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/SunSinD",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/SunSinD/Graticule/commits/4276d7289f15f5f24ea8533b7ebff4d84cba904f/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T02:15:19Z",
+          "email": "168051761+SunSinD@users.noreply.github.com",
+          "name": "SunSinD"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T02:15:19Z",
+          "email": "168051761+SunSinD@users.noreply.github.com",
+          "name": "SunSinD"
+        },
+        "message": "Graticule v2.0.7: fix CSV quotes, XY precision, compare units, UART sync/baud, Bode filenames, cross-tab clear, SW scoping and launch polish",
+        "tree": {
+          "sha": "0013028b4f7c1caac18c919c71948ff4727d9a3a",
+          "url": "https://api.github.com/repos/SunSinD/Graticule/git/trees/0013028b4f7c1caac18c919c71948ff4727d9a3a"
+        },
+        "url": "https://api.github.com/repos/SunSinD/Graticule/git/commits/4276d7289f15f5f24ea8533b7ebff4d84cba904f",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/168051761?v=4",
+        "events_url": "https://api.github.com/users/SunSinD/events{/privacy}",
+        "followers_url": "https://api.github.com/users/SunSinD/followers",
+        "following_url": "https://api.github.com/users/SunSinD/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SunSinD/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/SunSinD",
+        "id": 168051761,
+        "login": "SunSinD",
+        "node_id": "U_kgDOCgREMQ",
+        "organizations_url": "https://api.github.com/users/SunSinD/orgs",
+        "received_events_url": "https://api.github.com/users/SunSinD/received_events",
+        "repos_url": "https://api.github.com/users/SunSinD/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/SunSinD/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SunSinD/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/SunSinD",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/SunSinD/Graticule/commit/4276d7289f15f5f24ea8533b7ebff4d84cba904f",
+      "node_id": "C_kwDOV3Pxo9oAKDQyNzZkNzI4OWYxNWY1ZjI0ZWE4NTMzYjdlYmZmNGQ4NGNiYTkwNGY",
+      "parents": [
+        {
+          "html_url": "https://github.com/SunSinD/Graticule/commit/d336b05270234bb50bd35b80e5c98541f854aeb0",
+          "sha": "d336b05270234bb50bd35b80e5c98541f854aeb0",
+          "url": "https://api.github.com/repos/SunSinD/Graticule/commits/d336b05270234bb50bd35b80e5c98541f854aeb0"
+        }
+      ],
+      "sha": "4276d7289f15f5f24ea8533b7ebff4d84cba904f",
+      "url": "https://api.github.com/repos/SunSinD/Graticule/commits/4276d7289f15f5f24ea8533b7ebff4d84cba904f"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/168051761?v=4",
+        "events_url": "https://api.github.com/users/SunSinD/events{/privacy}",
+        "followers_url": "https://api.github.com/users/SunSinD/followers",
+        "following_url": "https://api.github.com/users/SunSinD/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SunSinD/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/SunSinD",
+        "id": 168051761,
+        "login": "SunSinD",
+        "node_id": "U_kgDOCgREMQ",
+        "organizations_url": "https://api.github.com/users/SunSinD/orgs",
+        "received_events_url": "https://api.github.com/users/SunSinD/received_events",
+        "repos_url": "https://api.github.com/users/SunSinD/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/SunSinD/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SunSinD/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/SunSinD",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/SunSinD/Graticule/commits/d336b05270234bb50bd35b80e5c98541f854aeb0/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T14:22:49Z",
+          "email": "168051761+SunSinD@users.noreply.github.com",
+          "name": "SunSinD"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T14:22:49Z",
+          "email": "168051761+SunSinD@users.noreply.github.com",
+          "name": "SunSinD"
+        },
+        "message": "Graticule v2.0.6: fix RGB negative channels, Bode ZIP profile, non-image drop notice, Extract focus and polish",
+        "tree": {
+          "sha": "085b3f480a31c28cf2f451819ca09845b776b693",
+          "url": "https://api.github.com/repos/SunSinD/Graticule/git/trees/085b3f480a31c28cf2f451819ca09845b776b693"
+        },
+        "url": "https://api.github.com/repos/SunSinD/Graticule/git/commits/d336b05270234bb50bd35b80e5c98541f854aeb0",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/168051761?v=4",
+        "events_url": "https://api.github.com/users/SunSinD/events{/privacy}",
+        "followers_url": "https://api.github.com/users/SunSinD/followers",
+        "following_url": "https://api.github.com/users/SunSinD/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SunSinD/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/SunSinD",
+        "id": 168051761,
+        "login": "SunSinD",
+        "node_id": "U_kgDOCgREMQ",
+        "organizations_url": "https://api.github.com/users/SunSinD/orgs",
+        "received_events_url": "https://api.github.com/users/SunSinD/received_events",
+        "repos_url": "https://api.github.com/users/SunSinD/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/SunSinD/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SunSinD/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/SunSinD",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/SunSinD/Graticule/commit/d336b05270234bb50bd35b80e5c98541f854aeb0",
+      "node_id": "C_kwDOV3Pxo9oAKGQzMzZiMDUyNzAyMzRiYjUwYmQzNWI4MGU1Yzk4NTQxZjg1NGFlYjA",
+      "parents": [
+        {
+          "html_url": "https://github.com/SunSinD/Graticule/commit/25546250cdee7c8995a56345a85d960f5aafe38b",
+          "sha": "25546250cdee7c8995a56345a85d960f5aafe38b",
+          "url": "https://api.github.com/repos/SunSinD/Graticule/commits/25546250cdee7c8995a56345a85d960f5aafe38b"
+        }
+      ],
+      "sha": "d336b05270234bb50bd35b80e5c98541f854aeb0",
+      "url": "https://api.github.com/repos/SunSinD/Graticule/commits/d336b05270234bb50bd35b80e5c98541f854aeb0"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/168051761?v=4",
+        "events_url": "https://api.github.com/users/SunSinD/events{/privacy}",
+        "followers_url": "https://api.github.com/users/SunSinD/followers",
+        "following_url": "https://api.github.com/users/SunSinD/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SunSinD/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/SunSinD",
+        "id": 168051761,
+        "login": "SunSinD",
+        "node_id": "U_kgDOCgREMQ",
+        "organizations_url": "https://api.github.com/users/SunSinD/orgs",
+        "received_events_url": "https://api.github.com/users/SunSinD/received_events",
+        "repos_url": "https://api.github.com/users/SunSinD/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/SunSinD/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SunSinD/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/SunSinD",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/SunSinD/Graticule/commits/25546250cdee7c8995a56345a85d960f5aafe38b/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T12:50:30Z",
+          "email": "168051761+SunSinD@users.noreply.github.com",
+          "name": "SunSinD"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T12:50:30Z",
+          "email": "168051761+SunSinD@users.noreply.github.com",
+          "name": "SunSinD"
+        },
+        "message": "Graticule v2.0.5: fix white-background fallback, cursor zero snap, UART CSV numbers, Object URL race, a11y/i18n and CI gates",
+        "tree": {
+          "sha": "eca834a01fcc1b6ecebd3634472f7efed88d1fb9",
+          "url": "https://api.github.com/repos/SunSinD/Graticule/git/trees/eca834a01fcc1b6ecebd3634472f7efed88d1fb9"
+        },
+        "url": "https://api.github.com/repos/SunSinD/Graticule/git/commits/25546250cdee7c8995a56345a85d960f5aafe38b",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/168051761?v=4",
+        "events_url": "https://api.github.com/users/SunSinD/events{/privacy}",
+        "followers_url": "https://api.github.com/users/SunSinD/followers",
+        "following_url": "https://api.github.com/users/SunSinD/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SunSinD/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/SunSinD",
+        "id": 168051761,
+        "login": "SunSinD",
+        "node_id": "U_kgDOCgREMQ",
+        "organizations_url": "https://api.github.com/users/SunSinD/orgs",
+        "received_events_url": "https://api.github.com/users/SunSinD/received_events",
+        "repos_url": "https://api.github.com/users/SunSinD/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/SunSinD/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SunSinD/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/SunSinD",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/SunSinD/Graticule/commit/25546250cdee7c8995a56345a85d960f5aafe38b",
+      "node_id": "C_kwDOV3Pxo9oAKDI1NTQ2MjUwY2RlZTdjODk5NWE1NjM0NWE4NWQ5NjBmNWFhZmUzOGI",
+      "parents": [
+        {
+          "html_url": "https://github.com/SunSinD/Graticule/commit/e4b39e749bd96ab38900ad46c26cd0ff82bee6e0",
+          "sha": "e4b39e749bd96ab38900ad46c26cd0ff82bee6e0",
+          "url": "https://api.github.com/repos/SunSinD/Graticule/commits/e4b39e749bd96ab38900ad46c26cd0ff82bee6e0"
+        }
+      ],
+      "sha": "25546250cdee7c8995a56345a85d960f5aafe38b",
+      "url": "https://api.github.com/repos/SunSinD/Graticule/commits/25546250cdee7c8995a56345a85d960f5aafe38b"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/168051761?v=4",
+        "events_url": "https://api.github.com/users/SunSinD/events{/privacy}",
+        "followers_url": "https://api.github.com/users/SunSinD/followers",
+        "following_url": "https://api.github.com/users/SunSinD/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SunSinD/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/SunSinD",
+        "id": 168051761,
+        "login": "SunSinD",
+        "node_id": "U_kgDOCgREMQ",
+        "organizations_url": "https://api.github.com/users/SunSinD/orgs",
+        "received_events_url": "https://api.github.com/users/SunSinD/received_events",
+        "repos_url": "https://api.github.com/users/SunSinD/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/SunSinD/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SunSinD/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/SunSinD",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/SunSinD/Graticule/commits/e4b39e749bd96ab38900ad46c26cd0ff82bee6e0/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T06:09:48Z",
+          "email": "168051761+SunSinD@users.noreply.github.com",
+          "name": "SunSinD"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T06:09:48Z",
+          "email": "168051761+SunSinD@users.noreply.github.com",
+          "name": "SunSinD"
+        },
+        "message": "Graticule v2.0.4: harden history storage, offline SW updates, core extraction, exports and CLI",
+        "tree": {
+          "sha": "70b9ff7c84e77efb7cb5f6194494ba886c8fe943",
+          "url": "https://api.github.com/repos/SunSinD/Graticule/git/trees/70b9ff7c84e77efb7cb5f6194494ba886c8fe943"
+        },
+        "url": "https://api.github.com/repos/SunSinD/Graticule/git/commits/e4b39e749bd96ab38900ad46c26cd0ff82bee6e0",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/168051761?v=4",
+        "events_url": "https://api.github.com/users/SunSinD/events{/privacy}",
+        "followers_url": "https://api.github.com/users/SunSinD/followers",
+        "following_url": "https://api.github.com/users/SunSinD/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SunSinD/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/SunSinD",
+        "id": 168051761,
+        "login": "SunSinD",
+        "node_id": "U_kgDOCgREMQ",
+        "organizations_url": "https://api.github.com/users/SunSinD/orgs",
+        "received_events_url": "https://api.github.com/users/SunSinD/received_events",
+        "repos_url": "https://api.github.com/users/SunSinD/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/SunSinD/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SunSinD/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/SunSinD",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/SunSinD/Graticule/commit/e4b39e749bd96ab38900ad46c26cd0ff82bee6e0",
+      "node_id": "C_kwDOV3Pxo9oAKGU0YjM5ZTc0OWJkOTZhYjM4OTAwYWQ0NmMyNmNkMGZmODJiZWU2ZTA",
+      "parents": [
+        {
+          "html_url": "https://github.com/SunSinD/Graticule/commit/a75d846aec188b3fb5ad168c5367b534fdad876c",
+          "sha": "a75d846aec188b3fb5ad168c5367b534fdad876c",
+          "url": "https://api.github.com/repos/SunSinD/Graticule/commits/a75d846aec188b3fb5ad168c5367b534fdad876c"
+        }
+      ],
+      "sha": "e4b39e749bd96ab38900ad46c26cd0ff82bee6e0",
+      "url": "https://api.github.com/repos/SunSinD/Graticule/commits/e4b39e749bd96ab38900ad46c26cd0ff82bee6e0"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/168051761?v=4",
+        "events_url": "https://api.github.com/users/SunSinD/events{/privacy}",
+        "followers_url": "https://api.github.com/users/SunSinD/followers",
+        "following_url": "https://api.github.com/users/SunSinD/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SunSinD/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/SunSinD",
+        "id": 168051761,
+        "login": "SunSinD",
+        "node_id": "U_kgDOCgREMQ",
+        "organizations_url": "https://api.github.com/users/SunSinD/orgs",
+        "received_events_url": "https://api.github.com/users/SunSinD/received_events",
+        "repos_url": "https://api.github.com/users/SunSinD/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/SunSinD/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SunSinD/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/SunSinD",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/SunSinD/Graticule/commits/a75d846aec188b3fb5ad168c5367b534fdad876c/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T03:06:06Z",
+          "email": "168051761+SunSinD@users.noreply.github.com",
+          "name": "SunSinD"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T03:06:06Z",
+          "email": "168051761+SunSinD@users.noreply.github.com",
+          "name": "SunSinD"
+        },
+        "message": "Graticule v2.0.3: subtle offline sample button, readable phone XY/FFT plots and core edge fixes",
+        "tree": {
+          "sha": "0b36abb75ed0a5d4ed372e6f2aecdfc59d2a7617",
+          "url": "https://api.github.com/repos/SunSinD/Graticule/git/trees/0b36abb75ed0a5d4ed372e6f2aecdfc59d2a7617"
+        },
+        "url": "https://api.github.com/repos/SunSinD/Graticule/git/commits/a75d846aec188b3fb5ad168c5367b534fdad876c",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/168051761?v=4",
+        "events_url": "https://api.github.com/users/SunSinD/events{/privacy}",
+        "followers_url": "https://api.github.com/users/SunSinD/followers",
+        "following_url": "https://api.github.com/users/SunSinD/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SunSinD/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/SunSinD",
+        "id": 168051761,
+        "login": "SunSinD",
+        "node_id": "U_kgDOCgREMQ",
+        "organizations_url": "https://api.github.com/users/SunSinD/orgs",
+        "received_events_url": "https://api.github.com/users/SunSinD/received_events",
+        "repos_url": "https://api.github.com/users/SunSinD/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/SunSinD/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SunSinD/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/SunSinD",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/SunSinD/Graticule/commit/a75d846aec188b3fb5ad168c5367b534fdad876c",
+      "node_id": "C_kwDOV3Pxo9oAKGE3NWQ4NDZhZWMxODhiM2ZiNWFkMTY4YzUzNjdiNTM0ZmRhZDg3NmM",
+      "parents": [
+        {
+          "html_url": "https://github.com/SunSinD/Graticule/commit/8866b7e422245c578554bb384ac7254c32e03a82",
+          "sha": "8866b7e422245c578554bb384ac7254c32e03a82",
+          "url": "https://api.github.com/repos/SunSinD/Graticule/commits/8866b7e422245c578554bb384ac7254c32e03a82"
+        }
+      ],
+      "sha": "a75d846aec188b3fb5ad168c5367b534fdad876c",
+      "url": "https://api.github.com/repos/SunSinD/Graticule/commits/a75d846aec188b3fb5ad168c5367b534fdad876c"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/168051761?v=4",
+        "events_url": "https://api.github.com/users/SunSinD/events{/privacy}",
+        "followers_url": "https://api.github.com/users/SunSinD/followers",
+        "following_url": "https://api.github.com/users/SunSinD/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SunSinD/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/SunSinD",
+        "id": 168051761,
+        "login": "SunSinD",
+        "node_id": "U_kgDOCgREMQ",
+        "organizations_url": "https://api.github.com/users/SunSinD/orgs",
+        "received_events_url": "https://api.github.com/users/SunSinD/received_events",
+        "repos_url": "https://api.github.com/users/SunSinD/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/SunSinD/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SunSinD/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/SunSinD",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/SunSinD/Graticule/commits/8866b7e422245c578554bb384ac7254c32e03a82/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T02:39:07Z",
+          "email": "168051761+SunSinD@users.noreply.github.com",
+          "name": "SunSinD"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T02:39:07Z",
+          "email": "168051761+SunSinD@users.noreply.github.com",
+          "name": "SunSinD"
+        },
+        "message": "Graticule v2.0.2: polish XY and FFT plots, fix UART 0x55 and CSV compare headers, tighten README and update screenshots",
+        "tree": {
+          "sha": "a79b6b9507f2099b93a28358df6b1ea16f068165",
+          "url": "https://api.github.com/repos/SunSinD/Graticule/git/trees/a79b6b9507f2099b93a28358df6b1ea16f068165"
+        },
+        "url": "https://api.github.com/repos/SunSinD/Graticule/git/commits/8866b7e422245c578554bb384ac7254c32e03a82",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/168051761?v=4",
+        "events_url": "https://api.github.com/users/SunSinD/events{/privacy}",
+        "followers_url": "https://api.github.com/users/SunSinD/followers",
+        "following_url": "https://api.github.com/users/SunSinD/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SunSinD/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/SunSinD",
+        "id": 168051761,
+        "login": "SunSinD",
+        "node_id": "U_kgDOCgREMQ",
+        "organizations_url": "https://api.github.com/users/SunSinD/orgs",
+        "received_events_url": "https://api.github.com/users/SunSinD/received_events",
+        "repos_url": "https://api.github.com/users/SunSinD/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/SunSinD/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SunSinD/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/SunSinD",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/SunSinD/Graticule/commit/8866b7e422245c578554bb384ac7254c32e03a82",
+      "node_id": "C_kwDOV3Pxo9oAKDg4NjZiN2U0MjIyNDVjNTc4NTU0YmIzODRhYzcyNTRjMzJlMDNhODI",
+      "parents": [
+        {
+          "html_url": "https://github.com/SunSinD/Graticule/commit/b0567e35f00f4e41a1c0bdc759a9e85b95b73337",
+          "sha": "b0567e35f00f4e41a1c0bdc759a9e85b95b73337",
+          "url": "https://api.github.com/repos/SunSinD/Graticule/commits/b0567e35f00f4e41a1c0bdc759a9e85b95b73337"
+        }
+      ],
+      "sha": "8866b7e422245c578554bb384ac7254c32e03a82",
+      "url": "https://api.github.com/repos/SunSinD/Graticule/commits/8866b7e422245c578554bb384ac7254c32e03a82"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/168051761?v=4",
+        "events_url": "https://api.github.com/users/SunSinD/events{/privacy}",
+        "followers_url": "https://api.github.com/users/SunSinD/followers",
+        "following_url": "https://api.github.com/users/SunSinD/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SunSinD/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/SunSinD",
+        "id": 168051761,
+        "login": "SunSinD",
+        "node_id": "U_kgDOCgREMQ",
+        "organizations_url": "https://api.github.com/users/SunSinD/orgs",
+        "received_events_url": "https://api.github.com/users/SunSinD/received_events",
+        "repos_url": "https://api.github.com/users/SunSinD/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/SunSinD/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SunSinD/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/SunSinD",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/SunSinD/Graticule/commits/b0567e35f00f4e41a1c0bdc759a9e85b95b73337/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T01:28:00Z",
+          "email": "168051761+SunSinD@users.noreply.github.com",
+          "name": "SunSinD"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T01:28:00Z",
+          "email": "168051761+SunSinD@users.noreply.github.com",
+          "name": "SunSinD"
+        },
+        "message": "Graticule v2.0.1: fix FFT/XY/UART/compare edge cases, batch zip cancel/math, Bode title/zoom and mobile touch",
+        "tree": {
+          "sha": "e09b2354bca3d5b067a09ebf5681b99327e20747",
+          "url": "https://api.github.com/repos/SunSinD/Graticule/git/trees/e09b2354bca3d5b067a09ebf5681b99327e20747"
+        },
+        "url": "https://api.github.com/repos/SunSinD/Graticule/git/commits/b0567e35f00f4e41a1c0bdc759a9e85b95b73337",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/168051761?v=4",
+        "events_url": "https://api.github.com/users/SunSinD/events{/privacy}",
+        "followers_url": "https://api.github.com/users/SunSinD/followers",
+        "following_url": "https://api.github.com/users/SunSinD/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SunSinD/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/SunSinD",
+        "id": 168051761,
+        "login": "SunSinD",
+        "node_id": "U_kgDOCgREMQ",
+        "organizations_url": "https://api.github.com/users/SunSinD/orgs",
+        "received_events_url": "https://api.github.com/users/SunSinD/received_events",
+        "repos_url": "https://api.github.com/users/SunSinD/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/SunSinD/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SunSinD/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/SunSinD",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/SunSinD/Graticule/commit/b0567e35f00f4e41a1c0bdc759a9e85b95b73337",
+      "node_id": "C_kwDOV3Pxo9oAKGIwNTY3ZTM1ZjAwZjRlNDFhMWMwYmRjNzU5YTllODViOTViNzMzMzc",
+      "parents": [
+        {
+          "html_url": "https://github.com/SunSinD/Graticule/commit/1a5a7ac10cf96e2bd299177b758eefde29056325",
+          "sha": "1a5a7ac10cf96e2bd299177b758eefde29056325",
+          "url": "https://api.github.com/repos/SunSinD/Graticule/commits/1a5a7ac10cf96e2bd299177b758eefde29056325"
+        }
+      ],
+      "sha": "b0567e35f00f4e41a1c0bdc759a9e85b95b73337",
+      "url": "https://api.github.com/repos/SunSinD/Graticule/commits/b0567e35f00f4e41a1c0bdc759a9e85b95b73337"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/168051761?v=4",
+        "events_url": "https://api.github.com/users/SunSinD/events{/privacy}",
+        "followers_url": "https://api.github.com/users/SunSinD/followers",
+        "following_url": "https://api.github.com/users/SunSinD/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SunSinD/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/SunSinD",
+        "id": 168051761,
+        "login": "SunSinD",
+        "node_id": "U_kgDOCgREMQ",
+        "organizations_url": "https://api.github.com/users/SunSinD/orgs",
+        "received_events_url": "https://api.github.com/users/SunSinD/received_events",
+        "repos_url": "https://api.github.com/users/SunSinD/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/SunSinD/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SunSinD/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/SunSinD",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/SunSinD/Graticule/commits/1a5a7ac10cf96e2bd299177b758eefde29056325/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T00:45:49Z",
+          "email": "168051761+SunSinD@users.noreply.github.com",
+          "name": "SunSinD"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T00:45:49Z",
+          "email": "168051761+SunSinD@users.noreply.github.com",
+          "name": "SunSinD"
+        },
+        "message": "Graticule v2.0.0: math channel, XY mode, FFT/THD, batch zip reports, UART decode, scope CSV compare and inverted Siglent support",
+        "tree": {
+          "sha": "2475f0f9b1a837440d92a2b50c0b7d8e2fc6a728",
+          "url": "https://api.github.com/repos/SunSinD/Graticule/git/trees/2475f0f9b1a837440d92a2b50c0b7d8e2fc6a728"
+        },
+        "url": "https://api.github.com/repos/SunSinD/Graticule/git/commits/1a5a7ac10cf96e2bd299177b758eefde29056325",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/168051761?v=4",
+        "events_url": "https://api.github.com/users/SunSinD/events{/privacy}",
+        "followers_url": "https://api.github.com/users/SunSinD/followers",
+        "following_url": "https://api.github.com/users/SunSinD/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SunSinD/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/SunSinD",
+        "id": 168051761,
+        "login": "SunSinD",
+        "node_id": "U_kgDOCgREMQ",
+        "organizations_url": "https://api.github.com/users/SunSinD/orgs",
+        "received_events_url": "https://api.github.com/users/SunSinD/received_events",
+        "repos_url": "https://api.github.com/users/SunSinD/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/SunSinD/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SunSinD/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/SunSinD",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/SunSinD/Graticule/commit/1a5a7ac10cf96e2bd299177b758eefde29056325",
+      "node_id": "C_kwDOV3Pxo9oAKDFhNWE3YWMxMGNmOTZlMmJkMjk5MTc3Yjc1OGVlZmRlMjkwNTYzMjU",
+      "parents": [
+        {
+          "html_url": "https://github.com/SunSinD/Graticule/commit/6ddc50f11ea8ab6e6cf229437cf745a27ccf1257",
+          "sha": "6ddc50f11ea8ab6e6cf229437cf745a27ccf1257",
+          "url": "https://api.github.com/repos/SunSinD/Graticule/commits/6ddc50f11ea8ab6e6cf229437cf745a27ccf1257"
+        }
+      ],
+      "sha": "1a5a7ac10cf96e2bd299177b758eefde29056325",
+      "url": "https://api.github.com/repos/SunSinD/Graticule/commits/1a5a7ac10cf96e2bd299177b758eefde29056325"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/168051761?v=4",
+        "events_url": "https://api.github.com/users/SunSinD/events{/privacy}",
+        "followers_url": "https://api.github.com/users/SunSinD/followers",
+        "following_url": "https://api.github.com/users/SunSinD/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SunSinD/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/SunSinD",
+        "id": 168051761,
+        "login": "SunSinD",
+        "node_id": "U_kgDOCgREMQ",
+        "organizations_url": "https://api.github.com/users/SunSinD/orgs",
+        "received_events_url": "https://api.github.com/users/SunSinD/received_events",
+        "repos_url": "https://api.github.com/users/SunSinD/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/SunSinD/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SunSinD/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/SunSinD",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/SunSinD/Graticule/commits/6ddc50f11ea8ab6e6cf229437cf745a27ccf1257/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-22T23:35:18Z",
+          "email": "168051761+SunSinD@users.noreply.github.com",
+          "name": "SunSinD"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-22T23:35:18Z",
+          "email": "168051761+SunSinD@users.noreply.github.com",
+          "name": "SunSinD"
+        },
+        "message": "Graticule v1.1.3: resilient uploads and Bode batches, Adam7 PNG, CSV titles and cursor fixes",
+        "tree": {
+          "sha": "a89c911b5f349d93ac0bc1c7e4d2cf21c46341c9",
+          "url": "https://api.github.com/repos/SunSinD/Graticule/git/trees/a89c911b5f349d93ac0bc1c7e4d2cf21c46341c9"
+        },
+        "url": "https://api.github.com/repos/SunSinD/Graticule/git/commits/6ddc50f11ea8ab6e6cf229437cf745a27ccf1257",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/168051761?v=4",
+        "events_url": "https://api.github.com/users/SunSinD/events{/privacy}",
+        "followers_url": "https://api.github.com/users/SunSinD/followers",
+        "following_url": "https://api.github.com/users/SunSinD/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SunSinD/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/SunSinD",
+        "id": 168051761,
+        "login": "SunSinD",
+        "node_id": "U_kgDOCgREMQ",
+        "organizations_url": "https://api.github.com/users/SunSinD/orgs",
+        "received_events_url": "https://api.github.com/users/SunSinD/received_events",
+        "repos_url": "https://api.github.com/users/SunSinD/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/SunSinD/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SunSinD/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/SunSinD",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/SunSinD/Graticule/commit/6ddc50f11ea8ab6e6cf229437cf745a27ccf1257",
+      "node_id": "C_kwDOV3Pxo9oAKDZkZGM1MGYxMWVhOGFiNmU2Y2YyMjk0MzdjZjc0NWEyN2NjZjEyNTc",
+      "parents": [
+        {
+          "html_url": "https://github.com/SunSinD/Graticule/commit/e02057f51dd245eea591bec2125475421615930d",
+          "sha": "e02057f51dd245eea591bec2125475421615930d",
+          "url": "https://api.github.com/repos/SunSinD/Graticule/commits/e02057f51dd245eea591bec2125475421615930d"
+        }
+      ],
+      "sha": "6ddc50f11ea8ab6e6cf229437cf745a27ccf1257",
+      "url": "https://api.github.com/repos/SunSinD/Graticule/commits/6ddc50f11ea8ab6e6cf229437cf745a27ccf1257"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/168051761?v=4",
+        "events_url": "https://api.github.com/users/SunSinD/events{/privacy}",
+        "followers_url": "https://api.github.com/users/SunSinD/followers",
+        "following_url": "https://api.github.com/users/SunSinD/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SunSinD/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/SunSinD",
+        "id": 168051761,
+        "login": "SunSinD",
+        "node_id": "U_kgDOCgREMQ",
+        "organizations_url": "https://api.github.com/users/SunSinD/orgs",
+        "received_events_url": "https://api.github.com/users/SunSinD/received_events",
+        "repos_url": "https://api.github.com/users/SunSinD/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/SunSinD/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SunSinD/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/SunSinD",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/SunSinD/Graticule/commits/e02057f51dd245eea591bec2125475421615930d/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-22T21:44:57Z",
+          "email": "168051761+SunSinD@users.noreply.github.com",
+          "name": "SunSinD"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-22T21:44:57Z",
+          "email": "168051761+SunSinD@users.noreply.github.com",
+          "name": "SunSinD"
+        },
+        "message": "Graticule v1.1.2: fix offline PWA reload, phone cursor scroll, Bode and DSP edge cases",
+        "tree": {
+          "sha": "475093750fa63a9f97032a17a32ae0ce2b916e8d",
+          "url": "https://api.github.com/repos/SunSinD/Graticule/git/trees/475093750fa63a9f97032a17a32ae0ce2b916e8d"
+        },
+        "url": "https://api.github.com/repos/SunSinD/Graticule/git/commits/e02057f51dd245eea591bec2125475421615930d",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/168051761?v=4",
+        "events_url": "https://api.github.com/users/SunSinD/events{/privacy}",
+        "followers_url": "https://api.github.com/users/SunSinD/followers",
+        "following_url": "https://api.github.com/users/SunSinD/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SunSinD/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/SunSinD",
+        "id": 168051761,
+        "login": "SunSinD",
+        "node_id": "U_kgDOCgREMQ",
+        "organizations_url": "https://api.github.com/users/SunSinD/orgs",
+        "received_events_url": "https://api.github.com/users/SunSinD/received_events",
+        "repos_url": "https://api.github.com/users/SunSinD/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/SunSinD/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SunSinD/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/SunSinD",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/SunSinD/Graticule/commit/e02057f51dd245eea591bec2125475421615930d",
+      "node_id": "C_kwDOV3Pxo9oAKGUwMjA1N2Y1MWRkMjQ1ZWVhNTkxYmVjMjEyNTQ3NTQyMTYxNTkzMGQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/SunSinD/Graticule/commit/188284ded74d66b2216c7b9b6881cfe1f44d4377",
+          "sha": "188284ded74d66b2216c7b9b6881cfe1f44d4377",
+          "url": "https://api.github.com/repos/SunSinD/Graticule/commits/188284ded74d66b2216c7b9b6881cfe1f44d4377"
+        }
+      ],
+      "sha": "e02057f51dd245eea591bec2125475421615930d",
+      "url": "https://api.github.com/repos/SunSinD/Graticule/commits/e02057f51dd245eea591bec2125475421615930d"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/168051761?v=4",
+        "events_url": "https://api.github.com/users/SunSinD/events{/privacy}",
+        "followers_url": "https://api.github.com/users/SunSinD/followers",
+        "following_url": "https://api.github.com/users/SunSinD/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SunSinD/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/SunSinD",
+        "id": 168051761,
+        "login": "SunSinD",
+        "node_id": "U_kgDOCgREMQ",
+        "organizations_url": "https://api.github.com/users/SunSinD/orgs",
+        "received_events_url": "https://api.github.com/users/SunSinD/received_events",
+        "repos_url": "https://api.github.com/users/SunSinD/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/SunSinD/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SunSinD/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/SunSinD",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/SunSinD/Graticule/commits/188284ded74d66b2216c7b9b6881cfe1f44d4377/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-22T21:11:13Z",
+          "email": "168051761+SunSinD@users.noreply.github.com",
+          "name": "SunSinD"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-22T21:11:13Z",
+          "email": "168051761+SunSinD@users.noreply.github.com",
+          "name": "SunSinD"
+        },
+        "message": "Release v1.1.1 with mobile UI overhaul, core/Bode/escaping fixes, and full offline PWA precaching",
+        "tree": {
+          "sha": "f6f683f1c0812ad0f7939e533890f2de2ed5803e",
+          "url": "https://api.github.com/repos/SunSinD/Graticule/git/trees/f6f683f1c0812ad0f7939e533890f2de2ed5803e"
+        },
+        "url": "https://api.github.com/repos/SunSinD/Graticule/git/commits/188284ded74d66b2216c7b9b6881cfe1f44d4377",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/168051761?v=4",
+        "events_url": "https://api.github.com/users/SunSinD/events{/privacy}",
+        "followers_url": "https://api.github.com/users/SunSinD/followers",
+        "following_url": "https://api.github.com/users/SunSinD/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SunSinD/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/SunSinD",
+        "id": 168051761,
+        "login": "SunSinD",
+        "node_id": "U_kgDOCgREMQ",
+        "organizations_url": "https://api.github.com/users/SunSinD/orgs",
+        "received_events_url": "https://api.github.com/users/SunSinD/received_events",
+        "repos_url": "https://api.github.com/users/SunSinD/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/SunSinD/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SunSinD/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/SunSinD",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/SunSinD/Graticule/commit/188284ded74d66b2216c7b9b6881cfe1f44d4377",
+      "node_id": "C_kwDOV3Pxo9oAKDE4ODI4NGRlZDc0ZDY2YjIyMTZjN2I5YjY4ODFjZmUxZjQ0ZDQzNzc",
+      "parents": [
+        {
+          "html_url": "https://github.com/SunSinD/Graticule/commit/d691a2e94761a6c71e576f4094bca022fe3661e3",
+          "sha": "d691a2e94761a6c71e576f4094bca022fe3661e3",
+          "url": "https://api.github.com/repos/SunSinD/Graticule/commits/d691a2e94761a6c71e576f4094bca022fe3661e3"
+        }
+      ],
+      "sha": "188284ded74d66b2216c7b9b6881cfe1f44d4377",
+      "url": "https://api.github.com/repos/SunSinD/Graticule/commits/188284ded74d66b2216c7b9b6881cfe1f44d4377"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/168051761?v=4",
+        "events_url": "https://api.github.com/users/SunSinD/events{/privacy}",
+        "followers_url": "https://api.github.com/users/SunSinD/followers",
+        "following_url": "https://api.github.com/users/SunSinD/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SunSinD/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/SunSinD",
+        "id": 168051761,
+        "login": "SunSinD",
+        "node_id": "U_kgDOCgREMQ",
+        "organizations_url": "https://api.github.com/users/SunSinD/orgs",
+        "received_events_url": "https://api.github.com/users/SunSinD/received_events",
+        "repos_url": "https://api.github.com/users/SunSinD/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/SunSinD/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SunSinD/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/SunSinD",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/SunSinD/Graticule/commits/d691a2e94761a6c71e576f4094bca022fe3661e3/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-22T20:19:09Z",
+          "email": "168051761+SunSinD@users.noreply.github.com",
+          "name": "SunSinD"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-22T20:19:09Z",
+          "email": "168051761+SunSinD@users.noreply.github.com",
+          "name": "SunSinD"
+        },
+        "message": "Fix YAML block scalar in release workflow and CI timing threshold in Bode test",
+        "tree": {
+          "sha": "047f61ae721a48f70e37e1c12cde0200125acd3f",
+          "url": "https://api.github.com/repos/SunSinD/Graticule/git/trees/047f61ae721a48f70e37e1c12cde0200125acd3f"
+        },
+        "url": "https://api.github.com/repos/SunSinD/Graticule/git/commits/d691a2e94761a6c71e576f4094bca022fe3661e3",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/168051761?v=4",
+        "events_url": "https://api.github.com/users/SunSinD/events{/privacy}",
+        "followers_url": "https://api.github.com/users/SunSinD/followers",
+        "following_url": "https://api.github.com/users/SunSinD/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SunSinD/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/SunSinD",
+        "id": 168051761,
+        "login": "SunSinD",
+        "node_id": "U_kgDOCgREMQ",
+        "organizations_url": "https://api.github.com/users/SunSinD/orgs",
+        "received_events_url": "https://api.github.com/users/SunSinD/received_events",
+        "repos_url": "https://api.github.com/users/SunSinD/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/SunSinD/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SunSinD/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/SunSinD",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/SunSinD/Graticule/commit/d691a2e94761a6c71e576f4094bca022fe3661e3",
+      "node_id": "C_kwDOV3Pxo9oAKGQ2OTFhMmU5NDc2MWE2YzcxZTU3NmY0MDk0YmNhMDIyZmUzNjYxZTM",
+      "parents": [
+        {
+          "html_url": "https://github.com/SunSinD/Graticule/commit/081e0bc1b46c53c045f4b9e11f6d65e22fe5e0fe",
+          "sha": "081e0bc1b46c53c045f4b9e11f6d65e22fe5e0fe",
+          "url": "https://api.github.com/repos/SunSinD/Graticule/commits/081e0bc1b46c53c045f4b9e11f6d65e22fe5e0fe"
+        }
+      ],
+      "sha": "d691a2e94761a6c71e576f4094bca022fe3661e3",
+      "url": "https://api.github.com/repos/SunSinD/Graticule/commits/d691a2e94761a6c71e576f4094bca022fe3661e3"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/168051761?v=4",
+        "events_url": "https://api.github.com/users/SunSinD/events{/privacy}",
+        "followers_url": "https://api.github.com/users/SunSinD/followers",
+        "following_url": "https://api.github.com/users/SunSinD/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SunSinD/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/SunSinD",
+        "id": 168051761,
+        "login": "SunSinD",
+        "node_id": "U_kgDOCgREMQ",
+        "organizations_url": "https://api.github.com/users/SunSinD/orgs",
+        "received_events_url": "https://api.github.com/users/SunSinD/received_events",
+        "repos_url": "https://api.github.com/users/SunSinD/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/SunSinD/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SunSinD/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/SunSinD",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/SunSinD/Graticule/commits/081e0bc1b46c53c045f4b9e11f6d65e22fe5e0fe/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-22T20:16:15Z",
+          "email": "168051761+SunSinD@users.noreply.github.com",
+          "name": "SunSinD"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-22T20:16:15Z",
+          "email": "168051761+SunSinD@users.noreply.github.com",
+          "name": "SunSinD"
+        },
+        "message": "Release v1.1.0 with cursors, 4-corner deskew, edge metrics, 8 scopes, LaTeX/copy exports, and reliability fixes",
+        "tree": {
+          "sha": "9d3b68033daef59edfc419a39554834413325bde",
+          "url": "https://api.github.com/repos/SunSinD/Graticule/git/trees/9d3b68033daef59edfc419a39554834413325bde"
+        },
+        "url": "https://api.github.com/repos/SunSinD/Graticule/git/commits/081e0bc1b46c53c045f4b9e11f6d65e22fe5e0fe",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/168051761?v=4",
+        "events_url": "https://api.github.com/users/SunSinD/events{/privacy}",
+        "followers_url": "https://api.github.com/users/SunSinD/followers",
+        "following_url": "https://api.github.com/users/SunSinD/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SunSinD/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/SunSinD",
+        "id": 168051761,
+        "login": "SunSinD",
+        "node_id": "U_kgDOCgREMQ",
+        "organizations_url": "https://api.github.com/users/SunSinD/orgs",
+        "received_events_url": "https://api.github.com/users/SunSinD/received_events",
+        "repos_url": "https://api.github.com/users/SunSinD/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/SunSinD/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SunSinD/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/SunSinD",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/SunSinD/Graticule/commit/081e0bc1b46c53c045f4b9e11f6d65e22fe5e0fe",
+      "node_id": "C_kwDOV3Pxo9oAKDA4MWUwYmMxYjQ2YzUzYzA0NWY0YjllMTFmNmQ2NWUyMmZlNWUwZmU",
+      "parents": [
+        {
+          "html_url": "https://github.com/SunSinD/Graticule/commit/8a3647f8cc3525122f1d0864fa0a9acf4dcb490c",
+          "sha": "8a3647f8cc3525122f1d0864fa0a9acf4dcb490c",
+          "url": "https://api.github.com/repos/SunSinD/Graticule/commits/8a3647f8cc3525122f1d0864fa0a9acf4dcb490c"
+        }
+      ],
+      "sha": "081e0bc1b46c53c045f4b9e11f6d65e22fe5e0fe",
+      "url": "https://api.github.com/repos/SunSinD/Graticule/commits/081e0bc1b46c53c045f4b9e11f6d65e22fe5e0fe"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/168051761?v=4",
+        "events_url": "https://api.github.com/users/SunSinD/events{/privacy}",
+        "followers_url": "https://api.github.com/users/SunSinD/followers",
+        "following_url": "https://api.github.com/users/SunSinD/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SunSinD/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/SunSinD",
+        "id": 168051761,
+        "login": "SunSinD",
+        "node_id": "U_kgDOCgREMQ",
+        "organizations_url": "https://api.github.com/users/SunSinD/orgs",
+        "received_events_url": "https://api.github.com/users/SunSinD/received_events",
+        "repos_url": "https://api.github.com/users/SunSinD/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/SunSinD/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SunSinD/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/SunSinD",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/SunSinD/Graticule/commits/8a3647f8cc3525122f1d0864fa0a9acf4dcb490c/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-22T07:52:13Z",
+          "email": "168051761+SunSinD@users.noreply.github.com",
+          "name": "SunSinD"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-22T07:52:13Z",
+          "email": "168051761+SunSinD@users.noreply.github.com",
+          "name": "SunSinD"
+        },
+        "message": "Remove letterbox bars and enlarge text in Before/After preview images",
+        "tree": {
+          "sha": "683eab1f74058a6c46a0867a5b4ba082e6b64b76",
+          "url": "https://api.github.com/repos/SunSinD/Graticule/git/trees/683eab1f74058a6c46a0867a5b4ba082e6b64b76"
+        },
+        "url": "https://api.github.com/repos/SunSinD/Graticule/git/commits/8a3647f8cc3525122f1d0864fa0a9acf4dcb490c",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/168051761?v=4",
+        "events_url": "https://api.github.com/users/SunSinD/events{/privacy}",
+        "followers_url": "https://api.github.com/users/SunSinD/followers",
+        "following_url": "https://api.github.com/users/SunSinD/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SunSinD/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/SunSinD",
+        "id": 168051761,
+        "login": "SunSinD",
+        "node_id": "U_kgDOCgREMQ",
+        "organizations_url": "https://api.github.com/users/SunSinD/orgs",
+        "received_events_url": "https://api.github.com/users/SunSinD/received_events",
+        "repos_url": "https://api.github.com/users/SunSinD/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/SunSinD/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SunSinD/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/SunSinD",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/SunSinD/Graticule/commit/8a3647f8cc3525122f1d0864fa0a9acf4dcb490c",
+      "node_id": "C_kwDOV3Pxo9oAKDhhMzY0N2Y4Y2MzNTI1MTIyZjFkMDg2NGZhMGE5YWNmNGRjYjQ5MGM",
+      "parents": [
+        {
+          "html_url": "https://github.com/SunSinD/Graticule/commit/9054fe2eacb7024db30eca0ef42e3d79a9934f20",
+          "sha": "9054fe2eacb7024db30eca0ef42e3d79a9934f20",
+          "url": "https://api.github.com/repos/SunSinD/Graticule/commits/9054fe2eacb7024db30eca0ef42e3d79a9934f20"
+        }
+      ],
+      "sha": "8a3647f8cc3525122f1d0864fa0a9acf4dcb490c",
+      "url": "https://api.github.com/repos/SunSinD/Graticule/commits/8a3647f8cc3525122f1d0864fa0a9acf4dcb490c"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/168051761?v=4",
+        "events_url": "https://api.github.com/users/SunSinD/events{/privacy}",
+        "followers_url": "https://api.github.com/users/SunSinD/followers",
+        "following_url": "https://api.github.com/users/SunSinD/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SunSinD/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/SunSinD",
+        "id": 168051761,
+        "login": "SunSinD",
+        "node_id": "U_kgDOCgREMQ",
+        "organizations_url": "https://api.github.com/users/SunSinD/orgs",
+        "received_events_url": "https://api.github.com/users/SunSinD/received_events",
+        "repos_url": "https://api.github.com/users/SunSinD/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/SunSinD/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SunSinD/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/SunSinD",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/SunSinD/Graticule/commits/9054fe2eacb7024db30eca0ef42e3d79a9934f20/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-22T07:39:00Z",
+          "email": "168051761+SunSinD@users.noreply.github.com",
+          "name": "SunSinD"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-22T07:39:00Z",
+          "email": "168051761+SunSinD@users.noreply.github.com",
+          "name": "SunSinD"
+        },
+        "message": "Use dark GitHub preview images, dark on-screen plots, and mobile-only camera",
+        "tree": {
+          "sha": "18499a23df07ae0bf00929c2da99fa37f23ac461",
+          "url": "https://api.github.com/repos/SunSinD/Graticule/git/trees/18499a23df07ae0bf00929c2da99fa37f23ac461"
+        },
+        "url": "https://api.github.com/repos/SunSinD/Graticule/git/commits/9054fe2eacb7024db30eca0ef42e3d79a9934f20",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/168051761?v=4",
+        "events_url": "https://api.github.com/users/SunSinD/events{/privacy}",
+        "followers_url": "https://api.github.com/users/SunSinD/followers",
+        "following_url": "https://api.github.com/users/SunSinD/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SunSinD/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/SunSinD",
+        "id": 168051761,
+        "login": "SunSinD",
+        "node_id": "U_kgDOCgREMQ",
+        "organizations_url": "https://api.github.com/users/SunSinD/orgs",
+        "received_events_url": "https://api.github.com/users/SunSinD/received_events",
+        "repos_url": "https://api.github.com/users/SunSinD/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/SunSinD/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SunSinD/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/SunSinD",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/SunSinD/Graticule/commit/9054fe2eacb7024db30eca0ef42e3d79a9934f20",
+      "node_id": "C_kwDOV3Pxo9oAKDkwNTRmZTJlYWNiNzAyNGRiMzBlY2EwZWY0MmUzZDc5YTk5MzRmMjA",
+      "parents": [
+        {
+          "html_url": "https://github.com/SunSinD/Graticule/commit/f486ce329cf7b8077724133446e314f12c412bf5",
+          "sha": "f486ce329cf7b8077724133446e314f12c412bf5",
+          "url": "https://api.github.com/repos/SunSinD/Graticule/commits/f486ce329cf7b8077724133446e314f12c412bf5"
+        }
+      ],
+      "sha": "9054fe2eacb7024db30eca0ef42e3d79a9934f20",
+      "url": "https://api.github.com/repos/SunSinD/Graticule/commits/9054fe2eacb7024db30eca0ef42e3d79a9934f20"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/168051761?v=4",
+        "events_url": "https://api.github.com/users/SunSinD/events{/privacy}",
+        "followers_url": "https://api.github.com/users/SunSinD/followers",
+        "following_url": "https://api.github.com/users/SunSinD/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SunSinD/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/SunSinD",
+        "id": 168051761,
+        "login": "SunSinD",
+        "node_id": "U_kgDOCgREMQ",
+        "organizations_url": "https://api.github.com/users/SunSinD/orgs",
+        "received_events_url": "https://api.github.com/users/SunSinD/received_events",
+        "repos_url": "https://api.github.com/users/SunSinD/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/SunSinD/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SunSinD/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/SunSinD",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/SunSinD/Graticule/commits/f486ce329cf7b8077724133446e314f12c412bf5/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-22T07:23:05Z",
+          "email": "168051761+SunSinD@users.noreply.github.com",
+          "name": "SunSinD"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-22T07:23:05Z",
+          "email": "168051761+SunSinD@users.noreply.github.com",
+          "name": "SunSinD"
+        },
+        "message": "Prepare v1.0.0 release with manual extract, zoom, history, camera check, 6 scopes, PWA, and portable HTML",
+        "tree": {
+          "sha": "c1fb2caafc79b24a327b421f9409e3ef6fda6a2c",
+          "url": "https://api.github.com/repos/SunSinD/Graticule/git/trees/c1fb2caafc79b24a327b421f9409e3ef6fda6a2c"
+        },
+        "url": "https://api.github.com/repos/SunSinD/Graticule/git/commits/f486ce329cf7b8077724133446e314f12c412bf5",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/168051761?v=4",
+        "events_url": "https://api.github.com/users/SunSinD/events{/privacy}",
+        "followers_url": "https://api.github.com/users/SunSinD/followers",
+        "following_url": "https://api.github.com/users/SunSinD/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SunSinD/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/SunSinD",
+        "id": 168051761,
+        "login": "SunSinD",
+        "node_id": "U_kgDOCgREMQ",
+        "organizations_url": "https://api.github.com/users/SunSinD/orgs",
+        "received_events_url": "https://api.github.com/users/SunSinD/received_events",
+        "repos_url": "https://api.github.com/users/SunSinD/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/SunSinD/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SunSinD/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/SunSinD",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/SunSinD/Graticule/commit/f486ce329cf7b8077724133446e314f12c412bf5",
+      "node_id": "C_kwDOV3Pxo9oAKGY0ODZjZTMyOWNmN2I4MDc3NzI0MTMzNDQ2ZTMxNGYxMmM0MTJiZjU",
+      "parents": [
+        {
+          "html_url": "https://github.com/SunSinD/Graticule/commit/c2879fb83c3d46d3f54ce3d866d499455a2df5c3",
+          "sha": "c2879fb83c3d46d3f54ce3d866d499455a2df5c3",
+          "url": "https://api.github.com/repos/SunSinD/Graticule/commits/c2879fb83c3d46d3f54ce3d866d499455a2df5c3"
+        }
+      ],
+      "sha": "f486ce329cf7b8077724133446e314f12c412bf5",
+      "url": "https://api.github.com/repos/SunSinD/Graticule/commits/f486ce329cf7b8077724133446e314f12c412bf5"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/168051761?v=4",
+        "events_url": "https://api.github.com/users/SunSinD/events{/privacy}",
+        "followers_url": "https://api.github.com/users/SunSinD/followers",
+        "following_url": "https://api.github.com/users/SunSinD/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SunSinD/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/SunSinD",
+        "id": 168051761,
+        "login": "SunSinD",
+        "node_id": "U_kgDOCgREMQ",
+        "organizations_url": "https://api.github.com/users/SunSinD/orgs",
+        "received_events_url": "https://api.github.com/users/SunSinD/received_events",
+        "repos_url": "https://api.github.com/users/SunSinD/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/SunSinD/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SunSinD/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/SunSinD",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/SunSinD/Graticule/commits/c2879fb83c3d46d3f54ce3d866d499455a2df5c3/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-22T06:15:31Z",
+          "email": "168051761+SunSinD@users.noreply.github.com",
+          "name": "SunSinD"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-22T06:15:31Z",
+          "email": "168051761+SunSinD@users.noreply.github.com",
+          "name": "SunSinD"
+        },
+        "message": "Improve layout fit, export pinning, core hardening, and README",
+        "tree": {
+          "sha": "a1c4f9f41000b7283be928bcc786285c32641ff9",
+          "url": "https://api.github.com/repos/SunSinD/Graticule/git/trees/a1c4f9f41000b7283be928bcc786285c32641ff9"
+        },
+        "url": "https://api.github.com/repos/SunSinD/Graticule/git/commits/c2879fb83c3d46d3f54ce3d866d499455a2df5c3",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/168051761?v=4",
+        "events_url": "https://api.github.com/users/SunSinD/events{/privacy}",
+        "followers_url": "https://api.github.com/users/SunSinD/followers",
+        "following_url": "https://api.github.com/users/SunSinD/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SunSinD/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/SunSinD",
+        "id": 168051761,
+        "login": "SunSinD",
+        "node_id": "U_kgDOCgREMQ",
+        "organizations_url": "https://api.github.com/users/SunSinD/orgs",
+        "received_events_url": "https://api.github.com/users/SunSinD/received_events",
+        "repos_url": "https://api.github.com/users/SunSinD/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/SunSinD/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SunSinD/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/SunSinD",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/SunSinD/Graticule/commit/c2879fb83c3d46d3f54ce3d866d499455a2df5c3",
+      "node_id": "C_kwDOV3Pxo9oAKGMyODc5ZmI4M2MzZDQ2ZDNmNTRjZTNkODY2ZDQ5OTQ1NWEyZGY1YzM",
+      "parents": [
+        {
+          "html_url": "https://github.com/SunSinD/Graticule/commit/35115cf96694c216f295cb9892debf1c49d716b0",
+          "sha": "35115cf96694c216f295cb9892debf1c49d716b0",
+          "url": "https://api.github.com/repos/SunSinD/Graticule/commits/35115cf96694c216f295cb9892debf1c49d716b0"
+        }
+      ],
+      "sha": "c2879fb83c3d46d3f54ce3d866d499455a2df5c3",
+      "url": "https://api.github.com/repos/SunSinD/Graticule/commits/c2879fb83c3d46d3f54ce3d866d499455a2df5c3"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/168051761?v=4",
+        "events_url": "https://api.github.com/users/SunSinD/events{/privacy}",
+        "followers_url": "https://api.github.com/users/SunSinD/followers",
+        "following_url": "https://api.github.com/users/SunSinD/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SunSinD/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/SunSinD",
+        "id": 168051761,
+        "login": "SunSinD",
+        "node_id": "U_kgDOCgREMQ",
+        "organizations_url": "https://api.github.com/users/SunSinD/orgs",
+        "received_events_url": "https://api.github.com/users/SunSinD/received_events",
+        "repos_url": "https://api.github.com/users/SunSinD/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/SunSinD/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SunSinD/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/SunSinD",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/SunSinD/Graticule/commits/35115cf96694c216f295cb9892debf1c49d716b0/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-22T05:26:32Z",
+          "email": "168051761+SunSinD@users.noreply.github.com",
+          "name": "SunSinD"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-22T05:26:32Z",
+          "email": "168051761+SunSinD@users.noreply.github.com",
+          "name": "SunSinD"
+        },
+        "message": "Build Graticule core, UI, exports, Bode batch mode, CLI, and CI",
+        "tree": {
+          "sha": "43f618465387b651f8817c2109c034ad938afa58",
+          "url": "https://api.github.com/repos/SunSinD/Graticule/git/trees/43f618465387b651f8817c2109c034ad938afa58"
+        },
+        "url": "https://api.github.com/repos/SunSinD/Graticule/git/commits/35115cf96694c216f295cb9892debf1c49d716b0",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/168051761?v=4",
+        "events_url": "https://api.github.com/users/SunSinD/events{/privacy}",
+        "followers_url": "https://api.github.com/users/SunSinD/followers",
+        "following_url": "https://api.github.com/users/SunSinD/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SunSinD/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/SunSinD",
+        "id": 168051761,
+        "login": "SunSinD",
+        "node_id": "U_kgDOCgREMQ",
+        "organizations_url": "https://api.github.com/users/SunSinD/orgs",
+        "received_events_url": "https://api.github.com/users/SunSinD/received_events",
+        "repos_url": "https://api.github.com/users/SunSinD/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/SunSinD/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SunSinD/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/SunSinD",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/SunSinD/Graticule/commit/35115cf96694c216f295cb9892debf1c49d716b0",
+      "node_id": "C_kwDOV3Pxo9oAKDM1MTE1Y2Y5NjY5NGMyMTZmMjk1Y2I5ODkyZGViZjFjNDlkNzE2YjA",
+      "parents": [
+        {
+          "html_url": "https://github.com/SunSinD/Graticule/commit/d772968fa5bcb35c5a39988a9b1d5a96a505b7b9",
+          "sha": "d772968fa5bcb35c5a39988a9b1d5a96a505b7b9",
+          "url": "https://api.github.com/repos/SunSinD/Graticule/commits/d772968fa5bcb35c5a39988a9b1d5a96a505b7b9"
+        }
+      ],
+      "sha": "35115cf96694c216f295cb9892debf1c49d716b0",
+      "url": "https://api.github.com/repos/SunSinD/Graticule/commits/35115cf96694c216f295cb9892debf1c49d716b0"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/168051761?v=4",
+        "events_url": "https://api.github.com/users/SunSinD/events{/privacy}",
+        "followers_url": "https://api.github.com/users/SunSinD/followers",
+        "following_url": "https://api.github.com/users/SunSinD/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SunSinD/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/SunSinD",
+        "id": 168051761,
+        "login": "SunSinD",
+        "node_id": "U_kgDOCgREMQ",
+        "organizations_url": "https://api.github.com/users/SunSinD/orgs",
+        "received_events_url": "https://api.github.com/users/SunSinD/received_events",
+        "repos_url": "https://api.github.com/users/SunSinD/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/SunSinD/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SunSinD/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/SunSinD",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/SunSinD/Graticule/commits/d772968fa5bcb35c5a39988a9b1d5a96a505b7b9/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-22T04:39:24Z",
+          "email": "168051761+SunSinD@users.noreply.github.com",
+          "name": "SunSinD"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-22T04:39:24Z",
+          "email": "168051761+SunSinD@users.noreply.github.com",
+          "name": "SunSinD"
+        },
+        "message": "Initial commit",
+        "tree": {
+          "sha": "bb06dad83cb3ee4937762a897ca9c8f74edcd71c",
+          "url": "https://api.github.com/repos/SunSinD/Graticule/git/trees/bb06dad83cb3ee4937762a897ca9c8f74edcd71c"
+        },
+        "url": "https://api.github.com/repos/SunSinD/Graticule/git/commits/d772968fa5bcb35c5a39988a9b1d5a96a505b7b9",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/168051761?v=4",
+        "events_url": "https://api.github.com/users/SunSinD/events{/privacy}",
+        "followers_url": "https://api.github.com/users/SunSinD/followers",
+        "following_url": "https://api.github.com/users/SunSinD/following{/other_user}",
+        "gists_url": "https://api.github.com/users/SunSinD/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/SunSinD",
+        "id": 168051761,
+        "login": "SunSinD",
+        "node_id": "U_kgDOCgREMQ",
+        "organizations_url": "https://api.github.com/users/SunSinD/orgs",
+        "received_events_url": "https://api.github.com/users/SunSinD/received_events",
+        "repos_url": "https://api.github.com/users/SunSinD/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/SunSinD/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/SunSinD/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/SunSinD",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/SunSinD/Graticule/commit/d772968fa5bcb35c5a39988a9b1d5a96a505b7b9",
+      "node_id": "C_kwDOV3Pxo9oAKGQ3NzI5NjhmYTViY2IzNWM1YTM5OTg4YTliMWQ1YTk2YTUwNWI3Yjk",
+      "parents": [],
+      "sha": "d772968fa5bcb35c5a39988a9b1d5a96a505b7b9",
+      "url": "https://api.github.com/repos/SunSinD/Graticule/commits/d772968fa5bcb35c5a39988a9b1d5a96a505b7b9"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

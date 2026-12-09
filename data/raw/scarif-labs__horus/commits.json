@@ -1,0 +1,170 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/47271375?v=4",
+        "events_url": "https://api.github.com/users/merkle-groot/events{/privacy}",
+        "followers_url": "https://api.github.com/users/merkle-groot/followers",
+        "following_url": "https://api.github.com/users/merkle-groot/following{/other_user}",
+        "gists_url": "https://api.github.com/users/merkle-groot/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/merkle-groot",
+        "id": 47271375,
+        "login": "merkle-groot",
+        "node_id": "MDQ6VXNlcjQ3MjcxMzc1",
+        "organizations_url": "https://api.github.com/users/merkle-groot/orgs",
+        "received_events_url": "https://api.github.com/users/merkle-groot/received_events",
+        "repos_url": "https://api.github.com/users/merkle-groot/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/merkle-groot/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/merkle-groot/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/merkle-groot",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/scarif-labs/horus/commits/05b7f545ae2f1f0d54d948073a6d717e299056d5/comments",
+      "commit": {
+        "author": {
+          "date": "2026-12-08T10:11:44Z",
+          "email": "visheh10@gmail.com",
+          "name": "Vishnu Prakash"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-12-08T10:11:44Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Resolve the guest's DNS through Android so Private DNS applies (#337)\n\nThe guest asked the network's DNS servers directly, so Android's Private\nDNS setting, and DNS apps built on it, never applied inside Linux. Where\nthe network's own DNS is filtered, the browser worked and Horus didn't.\n\nA small DNS server on 127.0.0.1 now answers the guest's queries with\nDnsResolver on the default network (Android 10 and later), which applies\nPrivate DNS and a VPN's DNS and follows network switches by itself. An app\ncan't listen on port 53, so a new PRoot extension, --dns-redirect=PORT,\nsends the guest's queries for 127.0.0.1:53 (connect, sendto, sendmsg) to\nthe server's port, and reports port 53 as the source of its replies\n(recvfrom, recvmsg), since musl and glibc drop answers from anywhere else.\n\nAn answer too long for a UDP client first loses its additional section,\nwhere resolvers like Cloudflare's put padding; if it still doesn't fit,\nthe client is told to retry over TCP, which the server also answers.\n\nBelow Android 10, or if the server can't start, the guest keeps using the\nnetwork's servers as before.",
+        "tree": {
+          "sha": "31b258cf3db06446cbeb08bdd6f127d0fe78f30f",
+          "url": "https://api.github.com/repos/scarif-labs/horus/git/trees/31b258cf3db06446cbeb08bdd6f127d0fe78f30f"
+        },
+        "url": "https://api.github.com/repos/scarif-labs/horus/git/commits/05b7f545ae2f1f0d54d948073a6d717e299056d5",
+        "verification": {
+          "payload": "tree 31b258cf3db06446cbeb08bdd6f127d0fe78f30f\nparent 2537d3f535a95940d25c9d1ad383e03f24075dfd\nauthor Vishnu Prakash <visheh10@gmail.com> 1796724704 +0530\ncommitter GitHub <noreply@github.com> 1796724704 +0530\n\nResolve the guest's DNS through Android so Private DNS applies (#337)\n\nThe guest asked the network's DNS servers directly, so Android's Private\nDNS setting, and DNS apps built on it, never applied inside Linux. Where\nthe network's own DNS is filtered, the browser worked and Horus didn't.\n\nA small DNS server on 127.0.0.1 now answers the guest's queries with\nDnsResolver on the default network (Android 10 and later), which applies\nPrivate DNS and a VPN's DNS and follows network switches by itself. An app\ncan't listen on port 53, so a new PRoot extension, --dns-redirect=PORT,\nsends the guest's queries for 127.0.0.1:53 (connect, sendto, sendmsg) to\nthe server's port, and reports port 53 as the source of its replies\n(recvfrom, recvmsg), since musl and glibc drop answers from anywhere else.\n\nAn answer too long for a UDP client first loses its additional section,\nwhere resolvers like Cloudflare's put padding; if it still doesn't fit,\nthe client is told to retry over TCP, which the server also answers.\n\nBelow Android 10, or if the server can't start, the guest keeps using the\nnetwork's servers as before.",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrF9fgCRC1aQ7uu5UhlAAA2ZoQAJ0g3zn1s9HudbYNnQEK1e9E\nIxqcBDhI1vj4frJxeOJjdhe/ZKRdevMkaXrXCB5gne1eC3woCbTeXWBvSDEgFPkT\nLS4XNMcg4cIxdTr4T/QTYt/UdL4Ks6mrcdOXq1mtankjsSvC218oSsK9QM3FXaQf\nMFHtp1ydOSb4Yxmi7oTmdoEnzohR/ksuPMeru/jtDMA/EitPEDU+Uc/U1orNIhQB\nOP/P4SNZZns5GTjz/0cb2w5dQklE/3MBzu/qwHf7GDlLCgU6eVKwHSTJbzDVwO8A\nOQA/dvvXNo3H07FPwlehI+mFMs+Bw/Z4N0AtL8wAXIgfE3wyfZMughB6173WsmCX\nD+nH/4gSVKWjX/MBjG5BJZSevxo0S4Ikrzy5I0Up29RJOuQwWZj7FwzLD6ZMA8l2\nkSLcjd5xNStewGasQdhbFbw/3x+8bYq0w1yyNloQecuS43+D4p2ehT+VFHUFMl+p\nxw+3vg3gyGOJE0M+dbZk+AxUdqt3jRTYnB/nK9G5BXXVOqSsLEVOODooMktP2vAQ\nsqFQOmBT+p6weFNxTFXYJ10B0zVBy1sakjYRBd5o2O8PBF9WwwyO3zjzX5xe0bQw\nR2UT16MWnDxL/lJkuY3YsCv5OrVuQOwAtMIaZZgis501Cfyx+b/rAPd5LPnIYMtl\nBgSgUpuFTVmD+8x6OK9c\n=7jr8\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-12-08T10:11:45Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/scarif-labs/horus/commit/05b7f545ae2f1f0d54d948073a6d717e299056d5",
+      "node_id": "C_kwDOUmE7bdoAKDA1YjdmNTQ1YWUyZjFmMGQ1NGQ5NDgwNzNhNmQ3MTdlMjk5MDU2ZDU",
+      "parents": [
+        {
+          "html_url": "https://github.com/scarif-labs/horus/commit/2537d3f535a95940d25c9d1ad383e03f24075dfd",
+          "sha": "2537d3f535a95940d25c9d1ad383e03f24075dfd",
+          "url": "https://api.github.com/repos/scarif-labs/horus/commits/2537d3f535a95940d25c9d1ad383e03f24075dfd"
+        }
+      ],
+      "sha": "05b7f545ae2f1f0d54d948073a6d717e299056d5",
+      "url": "https://api.github.com/repos/scarif-labs/horus/commits/05b7f545ae2f1f0d54d948073a6d717e299056d5"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/195745187?v=4",
+        "events_url": "https://api.github.com/users/laheurt31u/events{/privacy}",
+        "followers_url": "https://api.github.com/users/laheurt31u/followers",
+        "following_url": "https://api.github.com/users/laheurt31u/following{/other_user}",
+        "gists_url": "https://api.github.com/users/laheurt31u/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/laheurt31u",
+        "id": 195745187,
+        "login": "laheurt31u",
+        "node_id": "U_kgDOC6rVow",
+        "organizations_url": "https://api.github.com/users/laheurt31u/orgs",
+        "received_events_url": "https://api.github.com/users/laheurt31u/received_events",
+        "repos_url": "https://api.github.com/users/laheurt31u/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/laheurt31u/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/laheurt31u/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/laheurt31u",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/scarif-labs/horus/commits/2537d3f535a95940d25c9d1ad383e03f24075dfd/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T09:17:01Z",
+          "email": "raphaellaheurte@gmail.com",
+          "name": "laheurt31u"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T09:17:01Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "Follow the default network in the guest resolver (#117)\n\nThe guest resolv.conf was written once per session launch from the active\nnetwork's DNS servers. A session started on Wi-Fi kept the router's resolver\nafter the phone switched to mobile data, so every lookup failed until a new\nsession was started.\n\nTerminalSessionService now follows the default network and rewrites the\nactive rootfs's resolver when its DNS servers change. On Android 7, where a\nnew default network only gets onAvailable, it reads the servers there. Launch\nand refresh read and write the resolver under one lock, so a launch can't\nwrite the old network's servers back after a switch. Programs that resolve\nthrough libc pick up the change on their next lookup.",
+        "tree": {
+          "sha": "29b27a9600f4570b6011d1208d8cb18c3c880686",
+          "url": "https://api.github.com/repos/scarif-labs/horus/git/trees/29b27a9600f4570b6011d1208d8cb18c3c880686"
+        },
+        "url": "https://api.github.com/repos/scarif-labs/horus/git/commits/2537d3f535a95940d25c9d1ad383e03f24075dfd",
+        "verification": {
+          "payload": "tree 29b27a9600f4570b6011d1208d8cb18c3c880686\nparent a6b373f9c52e6151f87faaad78286412e56b1aec\nauthor laheurt31u <raphaellaheurte@gmail.com> 1795684621 +0100\ncommitter GitHub <noreply@github.com> 1795684621 +0530\n\nFollow the default network in the guest resolver (#117)\n\nThe guest resolv.conf was written once per session launch from the active\nnetwork's DNS servers. A session started on Wi-Fi kept the router's resolver\nafter the phone switched to mobile data, so every lookup failed until a new\nsession was started.\n\nTerminalSessionService now follows the default network and rewrites the\nactive rootfs's resolver when its DNS servers change. On Android 7, where a\nnew default network only gets onAvailable, it reads the servers there. Launch\nand refresh read and write the resolver under one lock, so a launch can't\nwrite the old network's servers back after a switch. Programs that resolve\nthrough libc pick up the change on their next lookup.",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrB/kNCRC1aQ7uu5UhlAAAhJ4QAAU30FrQKAvPYao/mL+lFiR8\nNB9XOLp4kzQqPBi7tzVwCAiNrgvoIqcuBQUHWHU6vRS/ZoFDOUiTn0bfnCU8YDk7\nv8ZPa2Kj0oIB4m0+76VGzg3Xg+WZ0VwBbCsysVySlAbTyLCSRL7ZDovjI+6X9iTK\ndpt7SF5f50n5Xxwea491hyTMcnooibsrNDwHipUljwpw7NuqfDkYc9/LHQXWaVhL\n5WmYDVMjxuOpOAL5EEo5asT4WUf0ahGZp9qRgIEqnI8IDu9U7SoVCsm5ihML6yWj\nQmRWBYkRc9WGZK2rWRPI7VwM7fZYqDghoTA/l9DdPF5YOYZJu6lPHH0yW4gNvEZw\nLm8qqI7ksi119eQ1wDHUq7jWXeXuVLnaf2lqQpZpD20/m1ew+Gf8qYiHpz64Ttpz\na2gx6M38bZ8a/UIrY1S1O6HaNVJ0Nn0AQX37cwAwRqF+famwqFpNfvs/QFmjUYKb\nLKYmvESa0Xpn2+YS9TLGMF19q5AIYm1qrSWYsfgt/kNVtYyU+mtiN5q4nayHF/tz\nOrZaKngqswYyu5OcDFt8q7Es13wT0R0FBq8WsV782wLrpzCZ9HumUFczoJkvN7a1\neBQZBR4+jwHYIZXwYA8j/yL2oAyxNPn2M2GVzR+qjeriAXOz1CXAhh0TQxP7cpc5\nK2VPOEsaZUwPh/higfDT\n=4uEj\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-26T09:17:02Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/scarif-labs/horus/commit/2537d3f535a95940d25c9d1ad383e03f24075dfd",
+      "node_id": "C_kwDOUmE7bdoAKDI1MzdkM2Y1MzVhOTU5NDBkMjVjOWQxYWQzODNlMDNmMjQwNzVkZmQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/scarif-labs/horus/commit/a6b373f9c52e6151f87faaad78286412e56b1aec",
+          "sha": "a6b373f9c52e6151f87faaad78286412e56b1aec",
+          "url": "https://api.github.com/repos/scarif-labs/horus/commits/a6b373f9c52e6151f87faaad78286412e56b1aec"
+        }
+      ],
+      "sha": "2537d3f535a95940d25c9d1ad383e03f24075dfd",
+      "url": "https://api.github.com/repos/scarif-labs/horus/commits/2537d3f535a95940d25c9d1ad383e03f24075dfd"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

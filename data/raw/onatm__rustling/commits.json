@@ -1,0 +1,1318 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/802299?v=4",
+        "events_url": "https://api.github.com/users/onatm/events{/privacy}",
+        "followers_url": "https://api.github.com/users/onatm/followers",
+        "following_url": "https://api.github.com/users/onatm/following{/other_user}",
+        "gists_url": "https://api.github.com/users/onatm/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/onatm",
+        "id": 802299,
+        "login": "onatm",
+        "node_id": "MDQ6VXNlcjgwMjI5OQ==",
+        "organizations_url": "https://api.github.com/users/onatm/orgs",
+        "received_events_url": "https://api.github.com/users/onatm/received_events",
+        "repos_url": "https://api.github.com/users/onatm/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/onatm/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/onatm/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/onatm",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/onatm/rustling/commits/d22216b4cea4ec946c47c1f2e9247c57fcb19ca1/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T16:50:41Z",
+          "email": "onatmercan@gmail.com",
+          "name": "onatm"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T16:50:41Z",
+          "email": "onatmercan@gmail.com",
+          "name": "onatm"
+        },
+        "message": "build(cli): use manifatura 0.3.0 from crates.io",
+        "tree": {
+          "sha": "0dcfbe667b63f2fd93ffba40b85d3cec39cf2c2a",
+          "url": "https://api.github.com/repos/onatm/rustling/git/trees/0dcfbe667b63f2fd93ffba40b85d3cec39cf2c2a"
+        },
+        "url": "https://api.github.com/repos/onatm/rustling/git/commits/d22216b4cea4ec946c47c1f2e9247c57fcb19ca1",
+        "verification": {
+          "payload": "tree 0dcfbe667b63f2fd93ffba40b85d3cec39cf2c2a\nparent 0d2a200f55685ac144297ba800856de593dfd91a\nauthor onatm <onatmercan@gmail.com> 1795798241 +0000\ncommitter onatm <onatmercan@gmail.com> 1795798241 +0000\n\nbuild(cli): use manifatura 0.3.0 from crates.io\n",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\niHUEABYKAB0WIQTFhy1Lm+7Irkuaba88C0rq7hXXlAUCawm04QAKCRA8C0rq7hXX\nlIEhAQCxh8PeJDm7R4DUY5xP9LGozOhOw39XH7dx9jBi9aqFSQD/TKHI3oNwZRR3\nPmZ+5xf5IMqem7ebmYnyjhp5NYUMngQ=\n=qDJ7\n-----END PGP SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-27T16:51:21Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/802299?v=4",
+        "events_url": "https://api.github.com/users/onatm/events{/privacy}",
+        "followers_url": "https://api.github.com/users/onatm/followers",
+        "following_url": "https://api.github.com/users/onatm/following{/other_user}",
+        "gists_url": "https://api.github.com/users/onatm/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/onatm",
+        "id": 802299,
+        "login": "onatm",
+        "node_id": "MDQ6VXNlcjgwMjI5OQ==",
+        "organizations_url": "https://api.github.com/users/onatm/orgs",
+        "received_events_url": "https://api.github.com/users/onatm/received_events",
+        "repos_url": "https://api.github.com/users/onatm/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/onatm/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/onatm/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/onatm",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/onatm/rustling/commit/d22216b4cea4ec946c47c1f2e9247c57fcb19ca1",
+      "node_id": "C_kwDOV4vLLtoAKGQyMjIxNmI0Y2VhNGVjOTQ2YzQ3YzFmMmU5MjQ3YzU3ZmNiMTljYTE",
+      "parents": [
+        {
+          "html_url": "https://github.com/onatm/rustling/commit/0d2a200f55685ac144297ba800856de593dfd91a",
+          "sha": "0d2a200f55685ac144297ba800856de593dfd91a",
+          "url": "https://api.github.com/repos/onatm/rustling/commits/0d2a200f55685ac144297ba800856de593dfd91a"
+        }
+      ],
+      "sha": "d22216b4cea4ec946c47c1f2e9247c57fcb19ca1",
+      "url": "https://api.github.com/repos/onatm/rustling/commits/d22216b4cea4ec946c47c1f2e9247c57fcb19ca1"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/802299?v=4",
+        "events_url": "https://api.github.com/users/onatm/events{/privacy}",
+        "followers_url": "https://api.github.com/users/onatm/followers",
+        "following_url": "https://api.github.com/users/onatm/following{/other_user}",
+        "gists_url": "https://api.github.com/users/onatm/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/onatm",
+        "id": 802299,
+        "login": "onatm",
+        "node_id": "MDQ6VXNlcjgwMjI5OQ==",
+        "organizations_url": "https://api.github.com/users/onatm/orgs",
+        "received_events_url": "https://api.github.com/users/onatm/received_events",
+        "repos_url": "https://api.github.com/users/onatm/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/onatm/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/onatm/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/onatm",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/onatm/rustling/commits/0d2a200f55685ac144297ba800856de593dfd91a/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T15:44:42Z",
+          "email": "onatmercan@gmail.com",
+          "name": "onatm"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T15:44:42Z",
+          "email": "onatmercan@gmail.com",
+          "name": "onatm"
+        },
+        "message": "feat(cli): add an explore subagent, /explore and call trees\n\nexplore runs the chat's own agent with read, grep and glob and 20 steps,\nthe last kept for its report. The model starts it through the task tool,\nor /explore <question> starts it directly and sends its report with the\nquestion. codebase-tour hands its reading to it. Approvals name the\nsubagent, its sessions stay out of the picker, tool and subagent calls\nshow as trees, and reasoning stays whole.\n\nmanifatura comes from a path dependency on its subagents worktree until\nthe next release.",
+        "tree": {
+          "sha": "fb4e781923edd14ff4ccde5780a01873b9500a97",
+          "url": "https://api.github.com/repos/onatm/rustling/git/trees/fb4e781923edd14ff4ccde5780a01873b9500a97"
+        },
+        "url": "https://api.github.com/repos/onatm/rustling/git/commits/0d2a200f55685ac144297ba800856de593dfd91a",
+        "verification": {
+          "payload": "tree fb4e781923edd14ff4ccde5780a01873b9500a97\nparent bba70ff6d4f4f696bff00b9aff0d88d71beb26b8\nauthor onatm <onatmercan@gmail.com> 1795794282 +0000\ncommitter onatm <onatmercan@gmail.com> 1795794282 +0000\n\nfeat(cli): add an explore subagent, /explore and call trees\n\nexplore runs the chat's own agent with read, grep and glob and 20 steps,\nthe last kept for its report. The model starts it through the task tool,\nor /explore <question> starts it directly and sends its report with the\nquestion. codebase-tour hands its reading to it. Approvals name the\nsubagent, its sessions stay out of the picker, tool and subagent calls\nshow as trees, and reasoning stays whole.\n\nmanifatura comes from a path dependency on its subagents worktree until\nthe next release.\n",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\niHUEABYKAB0WIQTFhy1Lm+7Irkuaba88C0rq7hXXlAUCawmlagAKCRA8C0rq7hXX\nlK3BAP9j72qeEdmmdbTYWJ1oqT3jwZR8RE8TE+lRJ2zCwKJ3NgEAsyAdiif4nUq4\nMivgYW5VSeVXpekcseOL6K4dub75WAs=\n=TWca\n-----END PGP SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-27T16:51:21Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/802299?v=4",
+        "events_url": "https://api.github.com/users/onatm/events{/privacy}",
+        "followers_url": "https://api.github.com/users/onatm/followers",
+        "following_url": "https://api.github.com/users/onatm/following{/other_user}",
+        "gists_url": "https://api.github.com/users/onatm/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/onatm",
+        "id": 802299,
+        "login": "onatm",
+        "node_id": "MDQ6VXNlcjgwMjI5OQ==",
+        "organizations_url": "https://api.github.com/users/onatm/orgs",
+        "received_events_url": "https://api.github.com/users/onatm/received_events",
+        "repos_url": "https://api.github.com/users/onatm/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/onatm/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/onatm/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/onatm",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/onatm/rustling/commit/0d2a200f55685ac144297ba800856de593dfd91a",
+      "node_id": "C_kwDOV4vLLtoAKDBkMmEyMDBmNTU2ODVhYzE0NDI5N2JhODAwODU2ZGU1OTNkZmQ5MWE",
+      "parents": [
+        {
+          "html_url": "https://github.com/onatm/rustling/commit/bba70ff6d4f4f696bff00b9aff0d88d71beb26b8",
+          "sha": "bba70ff6d4f4f696bff00b9aff0d88d71beb26b8",
+          "url": "https://api.github.com/repos/onatm/rustling/commits/bba70ff6d4f4f696bff00b9aff0d88d71beb26b8"
+        }
+      ],
+      "sha": "0d2a200f55685ac144297ba800856de593dfd91a",
+      "url": "https://api.github.com/repos/onatm/rustling/commits/0d2a200f55685ac144297ba800856de593dfd91a"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/802299?v=4",
+        "events_url": "https://api.github.com/users/onatm/events{/privacy}",
+        "followers_url": "https://api.github.com/users/onatm/followers",
+        "following_url": "https://api.github.com/users/onatm/following{/other_user}",
+        "gists_url": "https://api.github.com/users/onatm/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/onatm",
+        "id": 802299,
+        "login": "onatm",
+        "node_id": "MDQ6VXNlcjgwMjI5OQ==",
+        "organizations_url": "https://api.github.com/users/onatm/orgs",
+        "received_events_url": "https://api.github.com/users/onatm/received_events",
+        "repos_url": "https://api.github.com/users/onatm/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/onatm/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/onatm/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/onatm",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/onatm/rustling/commits/bba70ff6d4f4f696bff00b9aff0d88d71beb26b8/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T15:44:42Z",
+          "email": "onatmercan@gmail.com",
+          "name": "onatm"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T15:44:42Z",
+          "email": "onatmercan@gmail.com",
+          "name": "onatm"
+        },
+        "message": "feat(engine): keep a reply from calling tools on request\n\nRequest::no_tool_calls bans the tokens that open a tool call, so the\nmodel answers in text while the tools stay declared and the processed\nprompt is reused. The sampler takes several banned tokens, and the\nserver maps tool_choice \"none\" onto it.",
+        "tree": {
+          "sha": "9596d13a468dba5d5f05fbdbf0f30ac06aa39d6a",
+          "url": "https://api.github.com/repos/onatm/rustling/git/trees/9596d13a468dba5d5f05fbdbf0f30ac06aa39d6a"
+        },
+        "url": "https://api.github.com/repos/onatm/rustling/git/commits/bba70ff6d4f4f696bff00b9aff0d88d71beb26b8",
+        "verification": {
+          "payload": "tree 9596d13a468dba5d5f05fbdbf0f30ac06aa39d6a\nparent 1d22f86748755be31f3df1b5d2cb6568fbfc1dad\nauthor onatm <onatmercan@gmail.com> 1795794282 +0000\ncommitter onatm <onatmercan@gmail.com> 1795794282 +0000\n\nfeat(engine): keep a reply from calling tools on request\n\nRequest::no_tool_calls bans the tokens that open a tool call, so the\nmodel answers in text while the tools stay declared and the processed\nprompt is reused. The sampler takes several banned tokens, and the\nserver maps tool_choice \"none\" onto it.\n",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\niHUEABYKAB0WIQTFhy1Lm+7Irkuaba88C0rq7hXXlAUCawmlagAKCRA8C0rq7hXX\nlOvqAPoCQ8FFvDv7JC2IfJXSUymqi2E/hgjnpZCtZN/EX84xKwEApuhyGlT3wQ7N\n21tSS+T4HHc+YdQp5gj+W5xGLIyp6wk=\n=jMZ2\n-----END PGP SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-27T16:51:21Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/802299?v=4",
+        "events_url": "https://api.github.com/users/onatm/events{/privacy}",
+        "followers_url": "https://api.github.com/users/onatm/followers",
+        "following_url": "https://api.github.com/users/onatm/following{/other_user}",
+        "gists_url": "https://api.github.com/users/onatm/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/onatm",
+        "id": 802299,
+        "login": "onatm",
+        "node_id": "MDQ6VXNlcjgwMjI5OQ==",
+        "organizations_url": "https://api.github.com/users/onatm/orgs",
+        "received_events_url": "https://api.github.com/users/onatm/received_events",
+        "repos_url": "https://api.github.com/users/onatm/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/onatm/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/onatm/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/onatm",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/onatm/rustling/commit/bba70ff6d4f4f696bff00b9aff0d88d71beb26b8",
+      "node_id": "C_kwDOV4vLLtoAKGJiYTcwZmY2ZDRmNGY2OTZiZmYwMGI5YWZmMGQ4OGQ3MWJlYjI2Yjg",
+      "parents": [
+        {
+          "html_url": "https://github.com/onatm/rustling/commit/1d22f86748755be31f3df1b5d2cb6568fbfc1dad",
+          "sha": "1d22f86748755be31f3df1b5d2cb6568fbfc1dad",
+          "url": "https://api.github.com/repos/onatm/rustling/commits/1d22f86748755be31f3df1b5d2cb6568fbfc1dad"
+        }
+      ],
+      "sha": "bba70ff6d4f4f696bff00b9aff0d88d71beb26b8",
+      "url": "https://api.github.com/repos/onatm/rustling/commits/bba70ff6d4f4f696bff00b9aff0d88d71beb26b8"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/802299?v=4",
+        "events_url": "https://api.github.com/users/onatm/events{/privacy}",
+        "followers_url": "https://api.github.com/users/onatm/followers",
+        "following_url": "https://api.github.com/users/onatm/following{/other_user}",
+        "gists_url": "https://api.github.com/users/onatm/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/onatm",
+        "id": 802299,
+        "login": "onatm",
+        "node_id": "MDQ6VXNlcjgwMjI5OQ==",
+        "organizations_url": "https://api.github.com/users/onatm/orgs",
+        "received_events_url": "https://api.github.com/users/onatm/received_events",
+        "repos_url": "https://api.github.com/users/onatm/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/onatm/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/onatm/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/onatm",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/onatm/rustling/commits/1d22f86748755be31f3df1b5d2cb6568fbfc1dad/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-27T12:20:45Z",
+          "email": "onatmercan@gmail.com",
+          "name": "onatm"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-27T13:12:52Z",
+          "email": "onatmercan@gmail.com",
+          "name": "onatm"
+        },
+        "message": "feat(cli): add skills with a built-in codebase-tour and /name commands\n\nThe chat loads its built-in skills and the project's .rustling/skills,\nlists them in the prompt and offers the skill tool without approval.\n/name [request] starts a skill, /skills lists them and /status names them.\nmanifatura goes to 0.2.0 for manifatura-skills.",
+        "tree": {
+          "sha": "ff379a25c75c850b30ed5eeb265cd4cd023df3fe",
+          "url": "https://api.github.com/repos/onatm/rustling/git/trees/ff379a25c75c850b30ed5eeb265cd4cd023df3fe"
+        },
+        "url": "https://api.github.com/repos/onatm/rustling/git/commits/1d22f86748755be31f3df1b5d2cb6568fbfc1dad",
+        "verification": {
+          "payload": "tree ff379a25c75c850b30ed5eeb265cd4cd023df3fe\nparent e4bee288fe82e0f0985bca8b5774206da8ea1bfd\nauthor onatm <onatmercan@gmail.com> 1795782045 +0000\ncommitter onatm <onatmercan@gmail.com> 1795785172 +0000\n\nfeat(cli): add skills with a built-in codebase-tour and /name commands\n\nThe chat loads its built-in skills and the project's .rustling/skills,\nlists them in the prompt and offers the skill tool without approval.\n/name [request] starts a skill, /skills lists them and /status names them.\nmanifatura goes to 0.2.0 for manifatura-skills.\n",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\niHUEABYKAB0WIQTFhy1Lm+7Irkuaba88C0rq7hXXlAUCawmB1AAKCRA8C0rq7hXX\nlF0GAP4uANQtNQGJiqJ9wWA/spT+bOsEF6S2unSXUfAQoqYsFQD+M57xvJkFztjp\nN12WoNyKBkiRRldENRMX9l/LKHIIqA4=\n=xUZW\n-----END PGP SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-27T13:16:54Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/802299?v=4",
+        "events_url": "https://api.github.com/users/onatm/events{/privacy}",
+        "followers_url": "https://api.github.com/users/onatm/followers",
+        "following_url": "https://api.github.com/users/onatm/following{/other_user}",
+        "gists_url": "https://api.github.com/users/onatm/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/onatm",
+        "id": 802299,
+        "login": "onatm",
+        "node_id": "MDQ6VXNlcjgwMjI5OQ==",
+        "organizations_url": "https://api.github.com/users/onatm/orgs",
+        "received_events_url": "https://api.github.com/users/onatm/received_events",
+        "repos_url": "https://api.github.com/users/onatm/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/onatm/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/onatm/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/onatm",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/onatm/rustling/commit/1d22f86748755be31f3df1b5d2cb6568fbfc1dad",
+      "node_id": "C_kwDOV4vLLtoAKDFkMjJmODY3NDg3NTViZTMxZjNkZjFiNWQyY2I2NTY4ZmJmYzFkYWQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/onatm/rustling/commit/e4bee288fe82e0f0985bca8b5774206da8ea1bfd",
+          "sha": "e4bee288fe82e0f0985bca8b5774206da8ea1bfd",
+          "url": "https://api.github.com/repos/onatm/rustling/commits/e4bee288fe82e0f0985bca8b5774206da8ea1bfd"
+        }
+      ],
+      "sha": "1d22f86748755be31f3df1b5d2cb6568fbfc1dad",
+      "url": "https://api.github.com/repos/onatm/rustling/commits/1d22f86748755be31f3df1b5d2cb6568fbfc1dad"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/802299?v=4",
+        "events_url": "https://api.github.com/users/onatm/events{/privacy}",
+        "followers_url": "https://api.github.com/users/onatm/followers",
+        "following_url": "https://api.github.com/users/onatm/following{/other_user}",
+        "gists_url": "https://api.github.com/users/onatm/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/onatm",
+        "id": 802299,
+        "login": "onatm",
+        "node_id": "MDQ6VXNlcjgwMjI5OQ==",
+        "organizations_url": "https://api.github.com/users/onatm/orgs",
+        "received_events_url": "https://api.github.com/users/onatm/received_events",
+        "repos_url": "https://api.github.com/users/onatm/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/onatm/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/onatm/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/onatm",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/onatm/rustling/commits/e4bee288fe82e0f0985bca8b5774206da8ea1bfd/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T15:04:26Z",
+          "email": "onatmercan@gmail.com",
+          "name": "onatm"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T15:04:26Z",
+          "email": "onatmercan@gmail.com",
+          "name": "onatm"
+        },
+        "message": "docs: move chat and coding agent guides into the agent directory",
+        "tree": {
+          "sha": "5225c86b9b230faa3ffb42303ed30798cd07a66e",
+          "url": "https://api.github.com/repos/onatm/rustling/git/trees/5225c86b9b230faa3ffb42303ed30798cd07a66e"
+        },
+        "url": "https://api.github.com/repos/onatm/rustling/git/commits/e4bee288fe82e0f0985bca8b5774206da8ea1bfd",
+        "verification": {
+          "payload": "tree 5225c86b9b230faa3ffb42303ed30798cd07a66e\nparent 4d618e6ebb45ecb15f35de3263b906b157e9d526\nauthor onatm <onatmercan@gmail.com> 1795705466 +0000\ncommitter onatm <onatmercan@gmail.com> 1795705466 +0000\n\ndocs: move chat and coding agent guides into the agent directory\n",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\niHUEABYKAB0WIQRKNRvqjlD+bUxCbXd8nR5qeG9JdwUCawhKegAKCRB8nR5qeG9J\nd+7AAQDuV3AJZMRSDxWyb8VLw2KvlbjOcrifJ/MdVkxRuVxf0QEAiTADf5VnW5/x\n7iBk2jgcnvHTYilf/80HcjDOaqsSGQo=\n=1WmS\n-----END PGP SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-26T15:05:14Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/802299?v=4",
+        "events_url": "https://api.github.com/users/onatm/events{/privacy}",
+        "followers_url": "https://api.github.com/users/onatm/followers",
+        "following_url": "https://api.github.com/users/onatm/following{/other_user}",
+        "gists_url": "https://api.github.com/users/onatm/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/onatm",
+        "id": 802299,
+        "login": "onatm",
+        "node_id": "MDQ6VXNlcjgwMjI5OQ==",
+        "organizations_url": "https://api.github.com/users/onatm/orgs",
+        "received_events_url": "https://api.github.com/users/onatm/received_events",
+        "repos_url": "https://api.github.com/users/onatm/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/onatm/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/onatm/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/onatm",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/onatm/rustling/commit/e4bee288fe82e0f0985bca8b5774206da8ea1bfd",
+      "node_id": "C_kwDOV4vLLtoAKGU0YmVlMjg4ZmU4MmUwZjA5ODViY2E4YjU3NzQyMDZkYThlYTFiZmQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/onatm/rustling/commit/4d618e6ebb45ecb15f35de3263b906b157e9d526",
+          "sha": "4d618e6ebb45ecb15f35de3263b906b157e9d526",
+          "url": "https://api.github.com/repos/onatm/rustling/commits/4d618e6ebb45ecb15f35de3263b906b157e9d526"
+        }
+      ],
+      "sha": "e4bee288fe82e0f0985bca8b5774206da8ea1bfd",
+      "url": "https://api.github.com/repos/onatm/rustling/commits/e4bee288fe82e0f0985bca8b5774206da8ea1bfd"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/802299?v=4",
+        "events_url": "https://api.github.com/users/onatm/events{/privacy}",
+        "followers_url": "https://api.github.com/users/onatm/followers",
+        "following_url": "https://api.github.com/users/onatm/following{/other_user}",
+        "gists_url": "https://api.github.com/users/onatm/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/onatm",
+        "id": 802299,
+        "login": "onatm",
+        "node_id": "MDQ6VXNlcjgwMjI5OQ==",
+        "organizations_url": "https://api.github.com/users/onatm/orgs",
+        "received_events_url": "https://api.github.com/users/onatm/received_events",
+        "repos_url": "https://api.github.com/users/onatm/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/onatm/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/onatm/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/onatm",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/onatm/rustling/commits/4d618e6ebb45ecb15f35de3263b906b157e9d526/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T15:03:07Z",
+          "email": "onatmercan@gmail.com",
+          "name": "onatm"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T15:03:07Z",
+          "email": "onatmercan@gmail.com",
+          "name": "onatm"
+        },
+        "message": "feat(cli): add an @ file picker to the chat composer",
+        "tree": {
+          "sha": "a6c88bdf9fe447cc602643d4bb83e42f006ab262",
+          "url": "https://api.github.com/repos/onatm/rustling/git/trees/a6c88bdf9fe447cc602643d4bb83e42f006ab262"
+        },
+        "url": "https://api.github.com/repos/onatm/rustling/git/commits/4d618e6ebb45ecb15f35de3263b906b157e9d526",
+        "verification": {
+          "payload": "tree a6c88bdf9fe447cc602643d4bb83e42f006ab262\nparent 8607bf3a77d0389dac64aff77b83f4000129d006\nauthor onatm <onatmercan@gmail.com> 1795705387 +0000\ncommitter onatm <onatmercan@gmail.com> 1795705387 +0000\n\nfeat(cli): add an @ file picker to the chat composer\n",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\niHUEABYKAB0WIQRKNRvqjlD+bUxCbXd8nR5qeG9JdwUCawhKKwAKCRB8nR5qeG9J\nd5NRAQChNg/rF2ZN3yFRlEKIoWEORyP4cY/HicTiKdwZPXv2wwEA37Nu/G+SbYH+\nCGZ3V/YUpYANazybi3Nmug9qwv7crgM=\n=341Y\n-----END PGP SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-26T15:05:14Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/802299?v=4",
+        "events_url": "https://api.github.com/users/onatm/events{/privacy}",
+        "followers_url": "https://api.github.com/users/onatm/followers",
+        "following_url": "https://api.github.com/users/onatm/following{/other_user}",
+        "gists_url": "https://api.github.com/users/onatm/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/onatm",
+        "id": 802299,
+        "login": "onatm",
+        "node_id": "MDQ6VXNlcjgwMjI5OQ==",
+        "organizations_url": "https://api.github.com/users/onatm/orgs",
+        "received_events_url": "https://api.github.com/users/onatm/received_events",
+        "repos_url": "https://api.github.com/users/onatm/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/onatm/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/onatm/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/onatm",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/onatm/rustling/commit/4d618e6ebb45ecb15f35de3263b906b157e9d526",
+      "node_id": "C_kwDOV4vLLtoAKDRkNjE4ZTZlYmI0NWVjYjE1ZjM1ZGUzMjYzYjkwNmIxNTdlOWQ1MjY",
+      "parents": [
+        {
+          "html_url": "https://github.com/onatm/rustling/commit/8607bf3a77d0389dac64aff77b83f4000129d006",
+          "sha": "8607bf3a77d0389dac64aff77b83f4000129d006",
+          "url": "https://api.github.com/repos/onatm/rustling/commits/8607bf3a77d0389dac64aff77b83f4000129d006"
+        }
+      ],
+      "sha": "4d618e6ebb45ecb15f35de3263b906b157e9d526",
+      "url": "https://api.github.com/repos/onatm/rustling/commits/4d618e6ebb45ecb15f35de3263b906b157e9d526"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/802299?v=4",
+        "events_url": "https://api.github.com/users/onatm/events{/privacy}",
+        "followers_url": "https://api.github.com/users/onatm/followers",
+        "following_url": "https://api.github.com/users/onatm/following{/other_user}",
+        "gists_url": "https://api.github.com/users/onatm/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/onatm",
+        "id": 802299,
+        "login": "onatm",
+        "node_id": "MDQ6VXNlcjgwMjI5OQ==",
+        "organizations_url": "https://api.github.com/users/onatm/orgs",
+        "received_events_url": "https://api.github.com/users/onatm/received_events",
+        "repos_url": "https://api.github.com/users/onatm/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/onatm/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/onatm/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/onatm",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/onatm/rustling/commits/8607bf3a77d0389dac64aff77b83f4000129d006/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T14:51:14Z",
+          "email": "onatmercan@gmail.com",
+          "name": "onatm"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T14:51:14Z",
+          "email": "onatmercan@gmail.com",
+          "name": "onatm"
+        },
+        "message": "feat(cli): show tool approvals as choices in the composer",
+        "tree": {
+          "sha": "e84e47e1472a5cdc19ec35944acbdf27db72bf42",
+          "url": "https://api.github.com/repos/onatm/rustling/git/trees/e84e47e1472a5cdc19ec35944acbdf27db72bf42"
+        },
+        "url": "https://api.github.com/repos/onatm/rustling/git/commits/8607bf3a77d0389dac64aff77b83f4000129d006",
+        "verification": {
+          "payload": "tree e84e47e1472a5cdc19ec35944acbdf27db72bf42\nparent ff2d8c29c32c94a89b276dbf9b51ac8148d55539\nauthor onatm <onatmercan@gmail.com> 1795704674 +0000\ncommitter onatm <onatmercan@gmail.com> 1795704674 +0000\n\nfeat(cli): show tool approvals as choices in the composer\n",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\niHUEABYKAB0WIQRKNRvqjlD+bUxCbXd8nR5qeG9JdwUCawhHYgAKCRB8nR5qeG9J\nd3beAQCO69/yzn6/8GaZbbrp3nv4G9/xg9PWb7+RiEEo/TUHWwEA0QOXCQ0qHW2t\nmTB/MbjEofGXzfmWTQwM0wPfNGIMsQo=\n=bKq/\n-----END PGP SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-26T15:05:14Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/802299?v=4",
+        "events_url": "https://api.github.com/users/onatm/events{/privacy}",
+        "followers_url": "https://api.github.com/users/onatm/followers",
+        "following_url": "https://api.github.com/users/onatm/following{/other_user}",
+        "gists_url": "https://api.github.com/users/onatm/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/onatm",
+        "id": 802299,
+        "login": "onatm",
+        "node_id": "MDQ6VXNlcjgwMjI5OQ==",
+        "organizations_url": "https://api.github.com/users/onatm/orgs",
+        "received_events_url": "https://api.github.com/users/onatm/received_events",
+        "repos_url": "https://api.github.com/users/onatm/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/onatm/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/onatm/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/onatm",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/onatm/rustling/commit/8607bf3a77d0389dac64aff77b83f4000129d006",
+      "node_id": "C_kwDOV4vLLtoAKDg2MDdiZjNhNzdkMDM4OWRhYzY0YWZmNzdiODNmNDAwMDEyOWQwMDY",
+      "parents": [
+        {
+          "html_url": "https://github.com/onatm/rustling/commit/ff2d8c29c32c94a89b276dbf9b51ac8148d55539",
+          "sha": "ff2d8c29c32c94a89b276dbf9b51ac8148d55539",
+          "url": "https://api.github.com/repos/onatm/rustling/commits/ff2d8c29c32c94a89b276dbf9b51ac8148d55539"
+        }
+      ],
+      "sha": "8607bf3a77d0389dac64aff77b83f4000129d006",
+      "url": "https://api.github.com/repos/onatm/rustling/commits/8607bf3a77d0389dac64aff77b83f4000129d006"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/802299?v=4",
+        "events_url": "https://api.github.com/users/onatm/events{/privacy}",
+        "followers_url": "https://api.github.com/users/onatm/followers",
+        "following_url": "https://api.github.com/users/onatm/following{/other_user}",
+        "gists_url": "https://api.github.com/users/onatm/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/onatm",
+        "id": 802299,
+        "login": "onatm",
+        "node_id": "MDQ6VXNlcjgwMjI5OQ==",
+        "organizations_url": "https://api.github.com/users/onatm/orgs",
+        "received_events_url": "https://api.github.com/users/onatm/received_events",
+        "repos_url": "https://api.github.com/users/onatm/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/onatm/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/onatm/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/onatm",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/onatm/rustling/commits/ff2d8c29c32c94a89b276dbf9b51ac8148d55539/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T14:45:49Z",
+          "email": "onatmercan@gmail.com",
+          "name": "onatm"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T14:45:49Z",
+          "email": "onatmercan@gmail.com",
+          "name": "onatm"
+        },
+        "message": "feat(cli): give the composer and sent messages matching padded prompts",
+        "tree": {
+          "sha": "6340ef659623c44cf6ccabdd62fd262873dc8579",
+          "url": "https://api.github.com/repos/onatm/rustling/git/trees/6340ef659623c44cf6ccabdd62fd262873dc8579"
+        },
+        "url": "https://api.github.com/repos/onatm/rustling/git/commits/ff2d8c29c32c94a89b276dbf9b51ac8148d55539",
+        "verification": {
+          "payload": "tree 6340ef659623c44cf6ccabdd62fd262873dc8579\nparent d2a8e646649e878bdca01c85426ee16b22d47025\nauthor onatm <onatmercan@gmail.com> 1795704349 +0000\ncommitter onatm <onatmercan@gmail.com> 1795704349 +0000\n\nfeat(cli): give the composer and sent messages matching padded prompts\n",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\niHUEABYKAB0WIQRKNRvqjlD+bUxCbXd8nR5qeG9JdwUCawhGHQAKCRB8nR5qeG9J\nd6CHAQCFZvOfZa4/vr/ZCnIz6bZOIZ6yuFmavMeQI9NPrWW5IwEA63FPsyxyLIHo\nA7hVnfo/7BMJQ+zH2ntELlqnLddjbw8=\n=KQjq\n-----END PGP SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-26T15:05:14Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/802299?v=4",
+        "events_url": "https://api.github.com/users/onatm/events{/privacy}",
+        "followers_url": "https://api.github.com/users/onatm/followers",
+        "following_url": "https://api.github.com/users/onatm/following{/other_user}",
+        "gists_url": "https://api.github.com/users/onatm/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/onatm",
+        "id": 802299,
+        "login": "onatm",
+        "node_id": "MDQ6VXNlcjgwMjI5OQ==",
+        "organizations_url": "https://api.github.com/users/onatm/orgs",
+        "received_events_url": "https://api.github.com/users/onatm/received_events",
+        "repos_url": "https://api.github.com/users/onatm/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/onatm/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/onatm/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/onatm",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/onatm/rustling/commit/ff2d8c29c32c94a89b276dbf9b51ac8148d55539",
+      "node_id": "C_kwDOV4vLLtoAKGZmMmQ4YzI5YzMyYzk0YTg5YjI3NmRiZjliNTFhYzgxNDhkNTU1Mzk",
+      "parents": [
+        {
+          "html_url": "https://github.com/onatm/rustling/commit/d2a8e646649e878bdca01c85426ee16b22d47025",
+          "sha": "d2a8e646649e878bdca01c85426ee16b22d47025",
+          "url": "https://api.github.com/repos/onatm/rustling/commits/d2a8e646649e878bdca01c85426ee16b22d47025"
+        }
+      ],
+      "sha": "ff2d8c29c32c94a89b276dbf9b51ac8148d55539",
+      "url": "https://api.github.com/repos/onatm/rustling/commits/ff2d8c29c32c94a89b276dbf9b51ac8148d55539"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/802299?v=4",
+        "events_url": "https://api.github.com/users/onatm/events{/privacy}",
+        "followers_url": "https://api.github.com/users/onatm/followers",
+        "following_url": "https://api.github.com/users/onatm/following{/other_user}",
+        "gists_url": "https://api.github.com/users/onatm/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/onatm",
+        "id": 802299,
+        "login": "onatm",
+        "node_id": "MDQ6VXNlcjgwMjI5OQ==",
+        "organizations_url": "https://api.github.com/users/onatm/orgs",
+        "received_events_url": "https://api.github.com/users/onatm/received_events",
+        "repos_url": "https://api.github.com/users/onatm/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/onatm/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/onatm/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/onatm",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/onatm/rustling/commits/d2a8e646649e878bdca01c85426ee16b22d47025/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T14:41:23Z",
+          "email": "onatmercan@gmail.com",
+          "name": "onatm"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T14:41:23Z",
+          "email": "onatmercan@gmail.com",
+          "name": "onatm"
+        },
+        "message": "fix(cli): stream thinking and replies directly into the transcript",
+        "tree": {
+          "sha": "174e7d83aa42ff9c5d91c510a453172ed58f5a8f",
+          "url": "https://api.github.com/repos/onatm/rustling/git/trees/174e7d83aa42ff9c5d91c510a453172ed58f5a8f"
+        },
+        "url": "https://api.github.com/repos/onatm/rustling/git/commits/d2a8e646649e878bdca01c85426ee16b22d47025",
+        "verification": {
+          "payload": "tree 174e7d83aa42ff9c5d91c510a453172ed58f5a8f\nparent a2745f9d5e84a110cce914e324cdc248890f4ea7\nauthor onatm <onatmercan@gmail.com> 1795704083 +0000\ncommitter onatm <onatmercan@gmail.com> 1795704083 +0000\n\nfix(cli): stream thinking and replies directly into the transcript\n",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\niHUEABYKAB0WIQRKNRvqjlD+bUxCbXd8nR5qeG9JdwUCawhFEwAKCRB8nR5qeG9J\ndyuSAP9N97PB9R9VVHoscp5q8lLSLov5p60DOxMpFYrZBgT0cQEAuw7YoZovJEJS\n9SE1f7L9gB/NlwyTUaSaDsB1PwaGLg0=\n=ac5W\n-----END PGP SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-26T15:05:14Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/802299?v=4",
+        "events_url": "https://api.github.com/users/onatm/events{/privacy}",
+        "followers_url": "https://api.github.com/users/onatm/followers",
+        "following_url": "https://api.github.com/users/onatm/following{/other_user}",
+        "gists_url": "https://api.github.com/users/onatm/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/onatm",
+        "id": 802299,
+        "login": "onatm",
+        "node_id": "MDQ6VXNlcjgwMjI5OQ==",
+        "organizations_url": "https://api.github.com/users/onatm/orgs",
+        "received_events_url": "https://api.github.com/users/onatm/received_events",
+        "repos_url": "https://api.github.com/users/onatm/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/onatm/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/onatm/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/onatm",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/onatm/rustling/commit/d2a8e646649e878bdca01c85426ee16b22d47025",
+      "node_id": "C_kwDOV4vLLtoAKGQyYThlNjQ2NjQ5ZTg3OGJkY2EwMWM4NTQyNmVlMTZiMjJkNDcwMjU",
+      "parents": [
+        {
+          "html_url": "https://github.com/onatm/rustling/commit/a2745f9d5e84a110cce914e324cdc248890f4ea7",
+          "sha": "a2745f9d5e84a110cce914e324cdc248890f4ea7",
+          "url": "https://api.github.com/repos/onatm/rustling/commits/a2745f9d5e84a110cce914e324cdc248890f4ea7"
+        }
+      ],
+      "sha": "d2a8e646649e878bdca01c85426ee16b22d47025",
+      "url": "https://api.github.com/repos/onatm/rustling/commits/d2a8e646649e878bdca01c85426ee16b22d47025"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/802299?v=4",
+        "events_url": "https://api.github.com/users/onatm/events{/privacy}",
+        "followers_url": "https://api.github.com/users/onatm/followers",
+        "following_url": "https://api.github.com/users/onatm/following{/other_user}",
+        "gists_url": "https://api.github.com/users/onatm/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/onatm",
+        "id": 802299,
+        "login": "onatm",
+        "node_id": "MDQ6VXNlcjgwMjI5OQ==",
+        "organizations_url": "https://api.github.com/users/onatm/orgs",
+        "received_events_url": "https://api.github.com/users/onatm/received_events",
+        "repos_url": "https://api.github.com/users/onatm/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/onatm/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/onatm/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/onatm",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/onatm/rustling/commits/a2745f9d5e84a110cce914e324cdc248890f4ea7/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T14:35:14Z",
+          "email": "onatmercan@gmail.com",
+          "name": "onatm"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T14:35:14Z",
+          "email": "onatmercan@gmail.com",
+          "name": "onatm"
+        },
+        "message": "feat(cli): anchor the chat composer to the bottom of the terminal",
+        "tree": {
+          "sha": "a73cf20801a3fe6e19e05f0236d1f7256bf4f479",
+          "url": "https://api.github.com/repos/onatm/rustling/git/trees/a73cf20801a3fe6e19e05f0236d1f7256bf4f479"
+        },
+        "url": "https://api.github.com/repos/onatm/rustling/git/commits/a2745f9d5e84a110cce914e324cdc248890f4ea7",
+        "verification": {
+          "payload": "tree a73cf20801a3fe6e19e05f0236d1f7256bf4f479\nparent 47768ccc85fb2ae517c3b86ee9fcd4a1771f28ef\nauthor onatm <onatmercan@gmail.com> 1795703714 +0000\ncommitter onatm <onatmercan@gmail.com> 1795703714 +0000\n\nfeat(cli): anchor the chat composer to the bottom of the terminal\n",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\niHUEABYKAB0WIQRKNRvqjlD+bUxCbXd8nR5qeG9JdwUCawhDogAKCRB8nR5qeG9J\ndzacAQCzblR9Xl/2D1NAffQeOq2Wg3sHQCL1rNIlfGWFvitbAQD9FkGCAJAtGZ2Z\n0SneCe57hycLmiYNoGrdNuz1sTIwsww=\n=hvUj\n-----END PGP SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-26T15:05:14Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/802299?v=4",
+        "events_url": "https://api.github.com/users/onatm/events{/privacy}",
+        "followers_url": "https://api.github.com/users/onatm/followers",
+        "following_url": "https://api.github.com/users/onatm/following{/other_user}",
+        "gists_url": "https://api.github.com/users/onatm/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/onatm",
+        "id": 802299,
+        "login": "onatm",
+        "node_id": "MDQ6VXNlcjgwMjI5OQ==",
+        "organizations_url": "https://api.github.com/users/onatm/orgs",
+        "received_events_url": "https://api.github.com/users/onatm/received_events",
+        "repos_url": "https://api.github.com/users/onatm/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/onatm/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/onatm/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/onatm",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/onatm/rustling/commit/a2745f9d5e84a110cce914e324cdc248890f4ea7",
+      "node_id": "C_kwDOV4vLLtoAKGEyNzQ1ZjlkNWU4NGExMTBjY2U5MTRlMzI0Y2RjMjQ4ODkwZjRlYTc",
+      "parents": [
+        {
+          "html_url": "https://github.com/onatm/rustling/commit/47768ccc85fb2ae517c3b86ee9fcd4a1771f28ef",
+          "sha": "47768ccc85fb2ae517c3b86ee9fcd4a1771f28ef",
+          "url": "https://api.github.com/repos/onatm/rustling/commits/47768ccc85fb2ae517c3b86ee9fcd4a1771f28ef"
+        }
+      ],
+      "sha": "a2745f9d5e84a110cce914e324cdc248890f4ea7",
+      "url": "https://api.github.com/repos/onatm/rustling/commits/a2745f9d5e84a110cce914e324cdc248890f4ea7"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/802299?v=4",
+        "events_url": "https://api.github.com/users/onatm/events{/privacy}",
+        "followers_url": "https://api.github.com/users/onatm/followers",
+        "following_url": "https://api.github.com/users/onatm/following{/other_user}",
+        "gists_url": "https://api.github.com/users/onatm/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/onatm",
+        "id": 802299,
+        "login": "onatm",
+        "node_id": "MDQ6VXNlcjgwMjI5OQ==",
+        "organizations_url": "https://api.github.com/users/onatm/orgs",
+        "received_events_url": "https://api.github.com/users/onatm/received_events",
+        "repos_url": "https://api.github.com/users/onatm/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/onatm/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/onatm/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/onatm",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/onatm/rustling/commits/47768ccc85fb2ae517c3b86ee9fcd4a1771f28ef/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T14:26:17Z",
+          "email": "onatmercan@gmail.com",
+          "name": "onatm"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T14:26:17Z",
+          "email": "onatmercan@gmail.com",
+          "name": "onatm"
+        },
+        "message": "feat(cli): style streamed Markdown for the chat transcript",
+        "tree": {
+          "sha": "1983e59e75182216401a3968540a812141669d8b",
+          "url": "https://api.github.com/repos/onatm/rustling/git/trees/1983e59e75182216401a3968540a812141669d8b"
+        },
+        "url": "https://api.github.com/repos/onatm/rustling/git/commits/47768ccc85fb2ae517c3b86ee9fcd4a1771f28ef",
+        "verification": {
+          "payload": "tree 1983e59e75182216401a3968540a812141669d8b\nparent bdb3559e28e451e9e26c01437d95d787fba1af0b\nauthor onatm <onatmercan@gmail.com> 1795703177 +0000\ncommitter onatm <onatmercan@gmail.com> 1795703177 +0000\n\nfeat(cli): style streamed Markdown for the chat transcript\n",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\niHUEABYKAB0WIQRKNRvqjlD+bUxCbXd8nR5qeG9JdwUCawhBiQAKCRB8nR5qeG9J\nd92cAP4tK3c3aIWNH2PX+fuX5+5j2ku/SgicHFszDrdZUFsoUwD+Ivpvg0BQ4T/3\ny9AQsbBcWT0fdRT639G+/kiXfNky6gI=\n=SwJ8\n-----END PGP SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-26T15:05:14Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/802299?v=4",
+        "events_url": "https://api.github.com/users/onatm/events{/privacy}",
+        "followers_url": "https://api.github.com/users/onatm/followers",
+        "following_url": "https://api.github.com/users/onatm/following{/other_user}",
+        "gists_url": "https://api.github.com/users/onatm/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/onatm",
+        "id": 802299,
+        "login": "onatm",
+        "node_id": "MDQ6VXNlcjgwMjI5OQ==",
+        "organizations_url": "https://api.github.com/users/onatm/orgs",
+        "received_events_url": "https://api.github.com/users/onatm/received_events",
+        "repos_url": "https://api.github.com/users/onatm/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/onatm/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/onatm/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/onatm",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/onatm/rustling/commit/47768ccc85fb2ae517c3b86ee9fcd4a1771f28ef",
+      "node_id": "C_kwDOV4vLLtoAKDQ3NzY4Y2NjODVmYjJhZTUxN2MzYjg2ZWU5ZmNkNGExNzcxZjI4ZWY",
+      "parents": [
+        {
+          "html_url": "https://github.com/onatm/rustling/commit/bdb3559e28e451e9e26c01437d95d787fba1af0b",
+          "sha": "bdb3559e28e451e9e26c01437d95d787fba1af0b",
+          "url": "https://api.github.com/repos/onatm/rustling/commits/bdb3559e28e451e9e26c01437d95d787fba1af0b"
+        }
+      ],
+      "sha": "47768ccc85fb2ae517c3b86ee9fcd4a1771f28ef",
+      "url": "https://api.github.com/repos/onatm/rustling/commits/47768ccc85fb2ae517c3b86ee9fcd4a1771f28ef"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/802299?v=4",
+        "events_url": "https://api.github.com/users/onatm/events{/privacy}",
+        "followers_url": "https://api.github.com/users/onatm/followers",
+        "following_url": "https://api.github.com/users/onatm/following{/other_user}",
+        "gists_url": "https://api.github.com/users/onatm/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/onatm",
+        "id": 802299,
+        "login": "onatm",
+        "node_id": "MDQ6VXNlcjgwMjI5OQ==",
+        "organizations_url": "https://api.github.com/users/onatm/orgs",
+        "received_events_url": "https://api.github.com/users/onatm/received_events",
+        "repos_url": "https://api.github.com/users/onatm/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/onatm/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/onatm/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/onatm",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/onatm/rustling/commits/bdb3559e28e451e9e26c01437d95d787fba1af0b/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T14:21:53Z",
+          "email": "onatmercan@gmail.com",
+          "name": "onatm"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T14:21:53Z",
+          "email": "onatmercan@gmail.com",
+          "name": "onatm"
+        },
+        "message": "feat(cli): add a keyboard picker for saved chat sessions",
+        "tree": {
+          "sha": "ceb96f4e1d37dfabb83a592caf92decd63450869",
+          "url": "https://api.github.com/repos/onatm/rustling/git/trees/ceb96f4e1d37dfabb83a592caf92decd63450869"
+        },
+        "url": "https://api.github.com/repos/onatm/rustling/git/commits/bdb3559e28e451e9e26c01437d95d787fba1af0b",
+        "verification": {
+          "payload": "tree ceb96f4e1d37dfabb83a592caf92decd63450869\nparent b91ad08876d78afa796c9ef05f149c87e001a0cf\nauthor onatm <onatmercan@gmail.com> 1795702913 +0000\ncommitter onatm <onatmercan@gmail.com> 1795702913 +0000\n\nfeat(cli): add a keyboard picker for saved chat sessions\n",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\niHUEABYKAB0WIQRKNRvqjlD+bUxCbXd8nR5qeG9JdwUCawhAgQAKCRB8nR5qeG9J\ndyR7AQCYqSKjTeD7YrOSTPnYyfKtgQewtPQpW3p7Uryw4BeXpQD/Rs3KYXjhJy6p\nWxQHG/tD0zg9cEAoHHpBQ1imwWyatQM=\n=1geo\n-----END PGP SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-26T15:05:14Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/802299?v=4",
+        "events_url": "https://api.github.com/users/onatm/events{/privacy}",
+        "followers_url": "https://api.github.com/users/onatm/followers",
+        "following_url": "https://api.github.com/users/onatm/following{/other_user}",
+        "gists_url": "https://api.github.com/users/onatm/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/onatm",
+        "id": 802299,
+        "login": "onatm",
+        "node_id": "MDQ6VXNlcjgwMjI5OQ==",
+        "organizations_url": "https://api.github.com/users/onatm/orgs",
+        "received_events_url": "https://api.github.com/users/onatm/received_events",
+        "repos_url": "https://api.github.com/users/onatm/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/onatm/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/onatm/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/onatm",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/onatm/rustling/commit/bdb3559e28e451e9e26c01437d95d787fba1af0b",
+      "node_id": "C_kwDOV4vLLtoAKGJkYjM1NTllMjhlNDUxZTllMjZjMDE0MzdkOTVkNzg3ZmJhMWFmMGI",
+      "parents": [
+        {
+          "html_url": "https://github.com/onatm/rustling/commit/b91ad08876d78afa796c9ef05f149c87e001a0cf",
+          "sha": "b91ad08876d78afa796c9ef05f149c87e001a0cf",
+          "url": "https://api.github.com/repos/onatm/rustling/commits/b91ad08876d78afa796c9ef05f149c87e001a0cf"
+        }
+      ],
+      "sha": "bdb3559e28e451e9e26c01437d95d787fba1af0b",
+      "url": "https://api.github.com/repos/onatm/rustling/commits/bdb3559e28e451e9e26c01437d95d787fba1af0b"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/802299?v=4",
+        "events_url": "https://api.github.com/users/onatm/events{/privacy}",
+        "followers_url": "https://api.github.com/users/onatm/followers",
+        "following_url": "https://api.github.com/users/onatm/following{/other_user}",
+        "gists_url": "https://api.github.com/users/onatm/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/onatm",
+        "id": 802299,
+        "login": "onatm",
+        "node_id": "MDQ6VXNlcjgwMjI5OQ==",
+        "organizations_url": "https://api.github.com/users/onatm/orgs",
+        "received_events_url": "https://api.github.com/users/onatm/received_events",
+        "repos_url": "https://api.github.com/users/onatm/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/onatm/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/onatm/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/onatm",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/onatm/rustling/commits/b91ad08876d78afa796c9ef05f149c87e001a0cf/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T14:19:50Z",
+          "email": "onatmercan@gmail.com",
+          "name": "onatm"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T14:19:50Z",
+          "email": "onatmercan@gmail.com",
+          "name": "onatm"
+        },
+        "message": "feat(cli): redesign the inline chat transcript and composer",
+        "tree": {
+          "sha": "5324418f2776fcdcb117af53a83a48602377cb0e",
+          "url": "https://api.github.com/repos/onatm/rustling/git/trees/5324418f2776fcdcb117af53a83a48602377cb0e"
+        },
+        "url": "https://api.github.com/repos/onatm/rustling/git/commits/b91ad08876d78afa796c9ef05f149c87e001a0cf",
+        "verification": {
+          "payload": "tree 5324418f2776fcdcb117af53a83a48602377cb0e\nparent 7a9bf8d077adaab88882036aafbe2b74494d5adb\nauthor onatm <onatmercan@gmail.com> 1795702790 +0000\ncommitter onatm <onatmercan@gmail.com> 1795702790 +0000\n\nfeat(cli): redesign the inline chat transcript and composer\n",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\niHUEABYKAB0WIQRKNRvqjlD+bUxCbXd8nR5qeG9JdwUCawhABgAKCRB8nR5qeG9J\nd6J3AQCcAPepjASL3bkmWBGMO+H+vT63W3nPNAIZYI8He0P6AAEAgUj/SJ39qyLL\nha0azJ3CfqWgoRFekBk0AfN0G+WXhwM=\n=Q0aF\n-----END PGP SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-26T15:05:14Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/802299?v=4",
+        "events_url": "https://api.github.com/users/onatm/events{/privacy}",
+        "followers_url": "https://api.github.com/users/onatm/followers",
+        "following_url": "https://api.github.com/users/onatm/following{/other_user}",
+        "gists_url": "https://api.github.com/users/onatm/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/onatm",
+        "id": 802299,
+        "login": "onatm",
+        "node_id": "MDQ6VXNlcjgwMjI5OQ==",
+        "organizations_url": "https://api.github.com/users/onatm/orgs",
+        "received_events_url": "https://api.github.com/users/onatm/received_events",
+        "repos_url": "https://api.github.com/users/onatm/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/onatm/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/onatm/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/onatm",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/onatm/rustling/commit/b91ad08876d78afa796c9ef05f149c87e001a0cf",
+      "node_id": "C_kwDOV4vLLtoAKGI5MWFkMDg4NzZkNzhhZmE3OTZjOWVmMDVmMTQ5Yzg3ZTAwMWEwY2Y",
+      "parents": [
+        {
+          "html_url": "https://github.com/onatm/rustling/commit/7a9bf8d077adaab88882036aafbe2b74494d5adb",
+          "sha": "7a9bf8d077adaab88882036aafbe2b74494d5adb",
+          "url": "https://api.github.com/repos/onatm/rustling/commits/7a9bf8d077adaab88882036aafbe2b74494d5adb"
+        }
+      ],
+      "sha": "b91ad08876d78afa796c9ef05f149c87e001a0cf",
+      "url": "https://api.github.com/repos/onatm/rustling/commits/b91ad08876d78afa796c9ef05f149c87e001a0cf"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/802299?v=4",
+        "events_url": "https://api.github.com/users/onatm/events{/privacy}",
+        "followers_url": "https://api.github.com/users/onatm/followers",
+        "following_url": "https://api.github.com/users/onatm/following{/other_user}",
+        "gists_url": "https://api.github.com/users/onatm/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/onatm",
+        "id": 802299,
+        "login": "onatm",
+        "node_id": "MDQ6VXNlcjgwMjI5OQ==",
+        "organizations_url": "https://api.github.com/users/onatm/orgs",
+        "received_events_url": "https://api.github.com/users/onatm/received_events",
+        "repos_url": "https://api.github.com/users/onatm/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/onatm/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/onatm/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/onatm",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/onatm/rustling/commits/7a9bf8d077adaab88882036aafbe2b74494d5adb/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T14:08:18Z",
+          "email": "onatmercan@gmail.com",
+          "name": "onatm"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T14:08:18Z",
+          "email": "onatmercan@gmail.com",
+          "name": "onatm"
+        },
+        "message": "docs: report default-model benchmarks on M4 Max",
+        "tree": {
+          "sha": "5e29b4ff72d201650fd033115caef3884d8ba9a4",
+          "url": "https://api.github.com/repos/onatm/rustling/git/trees/5e29b4ff72d201650fd033115caef3884d8ba9a4"
+        },
+        "url": "https://api.github.com/repos/onatm/rustling/git/commits/7a9bf8d077adaab88882036aafbe2b74494d5adb",
+        "verification": {
+          "payload": "tree 5e29b4ff72d201650fd033115caef3884d8ba9a4\nparent 655303d7016f1c36e7892a4d2262449ecb3735a0\nauthor onatm <onatmercan@gmail.com> 1795702098 +0000\ncommitter onatm <onatmercan@gmail.com> 1795702098 +0000\n\ndocs: report default-model benchmarks on M4 Max\n",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\niHUEABYKAB0WIQRKNRvqjlD+bUxCbXd8nR5qeG9JdwUCawg9UgAKCRB8nR5qeG9J\nd+G0AQDOCH0QdEmhlL0UU635SoTStJcTGquOK/tQwGRk/AEH9gEAseyOeAxIb2Kp\nqna+IGlHsZ1fPgeSAECFjUyzyYj+wgU=\n=IEEV\n-----END PGP SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-26T14:09:23Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/802299?v=4",
+        "events_url": "https://api.github.com/users/onatm/events{/privacy}",
+        "followers_url": "https://api.github.com/users/onatm/followers",
+        "following_url": "https://api.github.com/users/onatm/following{/other_user}",
+        "gists_url": "https://api.github.com/users/onatm/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/onatm",
+        "id": 802299,
+        "login": "onatm",
+        "node_id": "MDQ6VXNlcjgwMjI5OQ==",
+        "organizations_url": "https://api.github.com/users/onatm/orgs",
+        "received_events_url": "https://api.github.com/users/onatm/received_events",
+        "repos_url": "https://api.github.com/users/onatm/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/onatm/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/onatm/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/onatm",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/onatm/rustling/commit/7a9bf8d077adaab88882036aafbe2b74494d5adb",
+      "node_id": "C_kwDOV4vLLtoAKDdhOWJmOGQwNzdhZGFhYjg4ODgyMDM2YWFmYmUyYjc0NDk0ZDVhZGI",
+      "parents": [
+        {
+          "html_url": "https://github.com/onatm/rustling/commit/655303d7016f1c36e7892a4d2262449ecb3735a0",
+          "sha": "655303d7016f1c36e7892a4d2262449ecb3735a0",
+          "url": "https://api.github.com/repos/onatm/rustling/commits/655303d7016f1c36e7892a4d2262449ecb3735a0"
+        }
+      ],
+      "sha": "7a9bf8d077adaab88882036aafbe2b74494d5adb",
+      "url": "https://api.github.com/repos/onatm/rustling/commits/7a9bf8d077adaab88882036aafbe2b74494d5adb"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/802299?v=4",
+        "events_url": "https://api.github.com/users/onatm/events{/privacy}",
+        "followers_url": "https://api.github.com/users/onatm/followers",
+        "following_url": "https://api.github.com/users/onatm/following{/other_user}",
+        "gists_url": "https://api.github.com/users/onatm/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/onatm",
+        "id": 802299,
+        "login": "onatm",
+        "node_id": "MDQ6VXNlcjgwMjI5OQ==",
+        "organizations_url": "https://api.github.com/users/onatm/orgs",
+        "received_events_url": "https://api.github.com/users/onatm/received_events",
+        "repos_url": "https://api.github.com/users/onatm/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/onatm/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/onatm/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/onatm",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/onatm/rustling/commits/655303d7016f1c36e7892a4d2262449ecb3735a0/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T14:00:43Z",
+          "email": "onatmercan@gmail.com",
+          "name": "onatm"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T14:00:43Z",
+          "email": "onatmercan@gmail.com",
+          "name": "onatm"
+        },
+        "message": "perf: add a repeatable Metal inference benchmark",
+        "tree": {
+          "sha": "5db972cac9bba1ec10a99517c1570615bff7df20",
+          "url": "https://api.github.com/repos/onatm/rustling/git/trees/5db972cac9bba1ec10a99517c1570615bff7df20"
+        },
+        "url": "https://api.github.com/repos/onatm/rustling/git/commits/655303d7016f1c36e7892a4d2262449ecb3735a0",
+        "verification": {
+          "payload": "tree 5db972cac9bba1ec10a99517c1570615bff7df20\nparent 60ee4ab53d3e9fed26c731160f143a6d08d2b17d\nauthor onatm <onatmercan@gmail.com> 1795701643 +0000\ncommitter onatm <onatmercan@gmail.com> 1795701643 +0000\n\nperf: add a repeatable Metal inference benchmark\n",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\niHUEABYKAB0WIQRKNRvqjlD+bUxCbXd8nR5qeG9JdwUCawg7iwAKCRB8nR5qeG9J\nd3fKAP4zxXjF5K8fRTVNGZWd+FNeVqtZgapTmxkKQYIkWyA5WQD/TwxBMtVK+8xM\n61pNBKx0oF/wRLzJmcErBfYxFSF0fQY=\n=2HDt\n-----END PGP SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-26T14:09:23Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/802299?v=4",
+        "events_url": "https://api.github.com/users/onatm/events{/privacy}",
+        "followers_url": "https://api.github.com/users/onatm/followers",
+        "following_url": "https://api.github.com/users/onatm/following{/other_user}",
+        "gists_url": "https://api.github.com/users/onatm/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/onatm",
+        "id": 802299,
+        "login": "onatm",
+        "node_id": "MDQ6VXNlcjgwMjI5OQ==",
+        "organizations_url": "https://api.github.com/users/onatm/orgs",
+        "received_events_url": "https://api.github.com/users/onatm/received_events",
+        "repos_url": "https://api.github.com/users/onatm/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/onatm/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/onatm/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/onatm",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/onatm/rustling/commit/655303d7016f1c36e7892a4d2262449ecb3735a0",
+      "node_id": "C_kwDOV4vLLtoAKDY1NTMwM2Q3MDE2ZjFjMzZlNzg5MmE0ZDIyNjI0NDllY2IzNzM1YTA",
+      "parents": [
+        {
+          "html_url": "https://github.com/onatm/rustling/commit/60ee4ab53d3e9fed26c731160f143a6d08d2b17d",
+          "sha": "60ee4ab53d3e9fed26c731160f143a6d08d2b17d",
+          "url": "https://api.github.com/repos/onatm/rustling/commits/60ee4ab53d3e9fed26c731160f143a6d08d2b17d"
+        }
+      ],
+      "sha": "655303d7016f1c36e7892a4d2262449ecb3735a0",
+      "url": "https://api.github.com/repos/onatm/rustling/commits/655303d7016f1c36e7892a4d2262449ecb3735a0"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/802299?v=4",
+        "events_url": "https://api.github.com/users/onatm/events{/privacy}",
+        "followers_url": "https://api.github.com/users/onatm/followers",
+        "following_url": "https://api.github.com/users/onatm/following{/other_user}",
+        "gists_url": "https://api.github.com/users/onatm/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/onatm",
+        "id": 802299,
+        "login": "onatm",
+        "node_id": "MDQ6VXNlcjgwMjI5OQ==",
+        "organizations_url": "https://api.github.com/users/onatm/orgs",
+        "received_events_url": "https://api.github.com/users/onatm/received_events",
+        "repos_url": "https://api.github.com/users/onatm/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/onatm/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/onatm/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/onatm",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/onatm/rustling/commits/60ee4ab53d3e9fed26c731160f143a6d08d2b17d/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T13:38:21Z",
+          "email": "onatmercan@gmail.com",
+          "name": "onatm"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T13:38:21Z",
+          "email": "onatmercan@gmail.com",
+          "name": "onatm"
+        },
+        "message": "docs: add measured M4 Max performance results",
+        "tree": {
+          "sha": "2016de94b04b006850dfdd75e1ab2caa65ebeb12",
+          "url": "https://api.github.com/repos/onatm/rustling/git/trees/2016de94b04b006850dfdd75e1ab2caa65ebeb12"
+        },
+        "url": "https://api.github.com/repos/onatm/rustling/git/commits/60ee4ab53d3e9fed26c731160f143a6d08d2b17d",
+        "verification": {
+          "payload": "tree 2016de94b04b006850dfdd75e1ab2caa65ebeb12\nparent 228c4792e33a4eaf88d5902e6675f755c4ae8714\nauthor onatm <onatmercan@gmail.com> 1795700301 +0000\ncommitter onatm <onatmercan@gmail.com> 1795700301 +0000\n\ndocs: add measured M4 Max performance results\n",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\niHUEABYKAB0WIQRKNRvqjlD+bUxCbXd8nR5qeG9JdwUCawg2TQAKCRB8nR5qeG9J\ndz00AQD3//h+pivYw8fidoq+aJfODr1mz0lCYQdrHJGeprM7eQEAs866iGRqgmTg\nhjioPQM3ldu+VTO2nmArIob+J9MzRgc=\n=7/Vk\n-----END PGP SIGNATURE-----",
+          "verified": true,
+          "verified_at": "2026-11-26T14:09:23Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/802299?v=4",
+        "events_url": "https://api.github.com/users/onatm/events{/privacy}",
+        "followers_url": "https://api.github.com/users/onatm/followers",
+        "following_url": "https://api.github.com/users/onatm/following{/other_user}",
+        "gists_url": "https://api.github.com/users/onatm/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/onatm",
+        "id": 802299,
+        "login": "onatm",
+        "node_id": "MDQ6VXNlcjgwMjI5OQ==",
+        "organizations_url": "https://api.github.com/users/onatm/orgs",
+        "received_events_url": "https://api.github.com/users/onatm/received_events",
+        "repos_url": "https://api.github.com/users/onatm/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/onatm/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/onatm/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/onatm",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/onatm/rustling/commit/60ee4ab53d3e9fed26c731160f143a6d08d2b17d",
+      "node_id": "C_kwDOV4vLLtoAKDYwZWU0YWI1M2QzZTlmZWQyNmM3MzExNjBmMTQzYTZkMDhkMmIxN2Q",
+      "parents": [
+        {
+          "html_url": "https://github.com/onatm/rustling/commit/228c4792e33a4eaf88d5902e6675f755c4ae8714",
+          "sha": "228c4792e33a4eaf88d5902e6675f755c4ae8714",
+          "url": "https://api.github.com/repos/onatm/rustling/commits/228c4792e33a4eaf88d5902e6675f755c4ae8714"
+        }
+      ],
+      "sha": "60ee4ab53d3e9fed26c731160f143a6d08d2b17d",
+      "url": "https://api.github.com/repos/onatm/rustling/commits/60ee4ab53d3e9fed26c731160f143a6d08d2b17d"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

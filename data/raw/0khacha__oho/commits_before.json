@@ -1,0 +1,1640 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/145594540?v=4",
+        "events_url": "https://api.github.com/users/0khacha/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0khacha/followers",
+        "following_url": "https://api.github.com/users/0khacha/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0khacha/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0khacha",
+        "id": 145594540,
+        "login": "0khacha",
+        "node_id": "U_kgDOCK2YrA",
+        "organizations_url": "https://api.github.com/users/0khacha/orgs",
+        "received_events_url": "https://api.github.com/users/0khacha/received_events",
+        "repos_url": "https://api.github.com/users/0khacha/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0khacha/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0khacha/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0khacha",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/0khacha/oho/commits/923dcb200dfffcf031218ef9fe254ee0940cdb16/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-19T15:40:33Z",
+          "email": "meedk9@gmail.com",
+          "name": "0khacha"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-19T15:40:33Z",
+          "email": "meedk9@gmail.com",
+          "name": "0khacha"
+        },
+        "message": "Long-run resource test: 10 tabs, 60 s, CDP profiler and heap\n\nnpm run resources (not part of npm run check) measures oho's content-script and service-worker CPU with the V8 sampling profiler, JS heap per tab with and without oho, and checks that Chrome stops the idle service worker with no debugger attached. Results in tests/resources-report.md and a short README section.",
+        "tree": {
+          "sha": "e7cacdf8cd510791c71ad26b37b6772f84586e1d",
+          "url": "https://api.github.com/repos/0khacha/oho/git/trees/e7cacdf8cd510791c71ad26b37b6772f84586e1d"
+        },
+        "url": "https://api.github.com/repos/0khacha/oho/git/commits/923dcb200dfffcf031218ef9fe254ee0940cdb16",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/145594540?v=4",
+        "events_url": "https://api.github.com/users/0khacha/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0khacha/followers",
+        "following_url": "https://api.github.com/users/0khacha/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0khacha/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0khacha",
+        "id": 145594540,
+        "login": "0khacha",
+        "node_id": "U_kgDOCK2YrA",
+        "organizations_url": "https://api.github.com/users/0khacha/orgs",
+        "received_events_url": "https://api.github.com/users/0khacha/received_events",
+        "repos_url": "https://api.github.com/users/0khacha/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0khacha/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0khacha/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0khacha",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/0khacha/oho/commit/923dcb200dfffcf031218ef9fe254ee0940cdb16",
+      "node_id": "C_kwDOVzax6toAKDkyM2RjYjIwMGRmZmZjZjAzMTIxOGVmOWZlMjU0ZWUwOTQwY2RiMTY",
+      "parents": [
+        {
+          "html_url": "https://github.com/0khacha/oho/commit/ff645ee5c16b506e804a11a761fa2ad5a9fc636f",
+          "sha": "ff645ee5c16b506e804a11a761fa2ad5a9fc636f",
+          "url": "https://api.github.com/repos/0khacha/oho/commits/ff645ee5c16b506e804a11a761fa2ad5a9fc636f"
+        }
+      ],
+      "sha": "923dcb200dfffcf031218ef9fe254ee0940cdb16",
+      "url": "https://api.github.com/repos/0khacha/oho/commits/923dcb200dfffcf031218ef9fe254ee0940cdb16"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/145594540?v=4",
+        "events_url": "https://api.github.com/users/0khacha/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0khacha/followers",
+        "following_url": "https://api.github.com/users/0khacha/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0khacha/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0khacha",
+        "id": 145594540,
+        "login": "0khacha",
+        "node_id": "U_kgDOCK2YrA",
+        "organizations_url": "https://api.github.com/users/0khacha/orgs",
+        "received_events_url": "https://api.github.com/users/0khacha/received_events",
+        "repos_url": "https://api.github.com/users/0khacha/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0khacha/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0khacha/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0khacha",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/0khacha/oho/commits/ff645ee5c16b506e804a11a761fa2ad5a9fc636f/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-19T15:17:37Z",
+          "email": "meedk9@gmail.com",
+          "name": "0khacha"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-19T15:17:37Z",
+          "email": "meedk9@gmail.com",
+          "name": "0khacha"
+        },
+        "message": "Chrome Web Store assets: 128px store icon and small promo tile\n\nRendered from assets/mark.svg and assets/logo.svg by tests/store-assets.mjs (npm run store-assets).",
+        "tree": {
+          "sha": "5308765667870d2f5e0e4b7d547416d1ffc23c13",
+          "url": "https://api.github.com/repos/0khacha/oho/git/trees/5308765667870d2f5e0e4b7d547416d1ffc23c13"
+        },
+        "url": "https://api.github.com/repos/0khacha/oho/git/commits/ff645ee5c16b506e804a11a761fa2ad5a9fc636f",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/145594540?v=4",
+        "events_url": "https://api.github.com/users/0khacha/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0khacha/followers",
+        "following_url": "https://api.github.com/users/0khacha/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0khacha/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0khacha",
+        "id": 145594540,
+        "login": "0khacha",
+        "node_id": "U_kgDOCK2YrA",
+        "organizations_url": "https://api.github.com/users/0khacha/orgs",
+        "received_events_url": "https://api.github.com/users/0khacha/received_events",
+        "repos_url": "https://api.github.com/users/0khacha/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0khacha/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0khacha/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0khacha",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/0khacha/oho/commit/ff645ee5c16b506e804a11a761fa2ad5a9fc636f",
+      "node_id": "C_kwDOVzax6toAKGZmNjQ1ZWU1YzE2YjUwNmU4MDRhMTFhNzYxZmEyYWQ1YTlmYzYzNmY",
+      "parents": [
+        {
+          "html_url": "https://github.com/0khacha/oho/commit/75c4e2153fcc1fe420a06992ade3855c8afd3ffd",
+          "sha": "75c4e2153fcc1fe420a06992ade3855c8afd3ffd",
+          "url": "https://api.github.com/repos/0khacha/oho/commits/75c4e2153fcc1fe420a06992ade3855c8afd3ffd"
+        }
+      ],
+      "sha": "ff645ee5c16b506e804a11a761fa2ad5a9fc636f",
+      "url": "https://api.github.com/repos/0khacha/oho/commits/ff645ee5c16b506e804a11a761fa2ad5a9fc636f"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/145594540?v=4",
+        "events_url": "https://api.github.com/users/0khacha/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0khacha/followers",
+        "following_url": "https://api.github.com/users/0khacha/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0khacha/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0khacha",
+        "id": 145594540,
+        "login": "0khacha",
+        "node_id": "U_kgDOCK2YrA",
+        "organizations_url": "https://api.github.com/users/0khacha/orgs",
+        "received_events_url": "https://api.github.com/users/0khacha/received_events",
+        "repos_url": "https://api.github.com/users/0khacha/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0khacha/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0khacha/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0khacha",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/0khacha/oho/commits/75c4e2153fcc1fe420a06992ade3855c8afd3ffd/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-19T14:38:51Z",
+          "email": "meedk9@gmail.com",
+          "name": "0khacha"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-19T14:38:51Z",
+          "email": "meedk9@gmail.com",
+          "name": "0khacha"
+        },
+        "message": "Bench gate: median over 10 ms or a run over 15 ms fails\n\nA single run on a busy desktop can spike past 10 ms with no code change; the median is what a page typically pays. Max values are still reported. README benchmark section updated from a passing run.",
+        "tree": {
+          "sha": "5119f4efe64875d132edd2f5f65f29e8ebd6dfcc",
+          "url": "https://api.github.com/repos/0khacha/oho/git/trees/5119f4efe64875d132edd2f5f65f29e8ebd6dfcc"
+        },
+        "url": "https://api.github.com/repos/0khacha/oho/git/commits/75c4e2153fcc1fe420a06992ade3855c8afd3ffd",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/145594540?v=4",
+        "events_url": "https://api.github.com/users/0khacha/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0khacha/followers",
+        "following_url": "https://api.github.com/users/0khacha/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0khacha/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0khacha",
+        "id": 145594540,
+        "login": "0khacha",
+        "node_id": "U_kgDOCK2YrA",
+        "organizations_url": "https://api.github.com/users/0khacha/orgs",
+        "received_events_url": "https://api.github.com/users/0khacha/received_events",
+        "repos_url": "https://api.github.com/users/0khacha/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0khacha/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0khacha/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0khacha",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/0khacha/oho/commit/75c4e2153fcc1fe420a06992ade3855c8afd3ffd",
+      "node_id": "C_kwDOVzax6toAKDc1YzRlMjE1M2ZjYzFmZTQyMGEwNjk5MmFkZTM4NTVjOGFmZDNmZmQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/0khacha/oho/commit/ffff7fda668c549aab33b4ea33b7be6c052ebf02",
+          "sha": "ffff7fda668c549aab33b4ea33b7be6c052ebf02",
+          "url": "https://api.github.com/repos/0khacha/oho/commits/ffff7fda668c549aab33b4ea33b7be6c052ebf02"
+        }
+      ],
+      "sha": "75c4e2153fcc1fe420a06992ade3855c8afd3ffd",
+      "url": "https://api.github.com/repos/0khacha/oho/commits/75c4e2153fcc1fe420a06992ade3855c8afd3ffd"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/145594540?v=4",
+        "events_url": "https://api.github.com/users/0khacha/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0khacha/followers",
+        "following_url": "https://api.github.com/users/0khacha/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0khacha/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0khacha",
+        "id": 145594540,
+        "login": "0khacha",
+        "node_id": "U_kgDOCK2YrA",
+        "organizations_url": "https://api.github.com/users/0khacha/orgs",
+        "received_events_url": "https://api.github.com/users/0khacha/received_events",
+        "repos_url": "https://api.github.com/users/0khacha/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0khacha/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0khacha/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0khacha",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/0khacha/oho/commits/ffff7fda668c549aab33b4ea33b7be6c052ebf02/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-19T14:18:12Z",
+          "email": "meedk9@gmail.com",
+          "name": "0khacha"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-19T14:18:12Z",
+          "email": "meedk9@gmail.com",
+          "name": "0khacha"
+        },
+        "message": "Reproducible Firefox build; drop two outdated limitations\n\nShipped text files are copied with LF line endings and .gitattributes keeps checkouts LF, so a build from oho-source.zip is byte-identical on any OS. Reviewer notes carry the new sha256. The EU and Firefox-popup limitations were checked and no longer apply.",
+        "tree": {
+          "sha": "60b44f1828f6068d3abea2479cff431ba247b291",
+          "url": "https://api.github.com/repos/0khacha/oho/git/trees/60b44f1828f6068d3abea2479cff431ba247b291"
+        },
+        "url": "https://api.github.com/repos/0khacha/oho/git/commits/ffff7fda668c549aab33b4ea33b7be6c052ebf02",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/145594540?v=4",
+        "events_url": "https://api.github.com/users/0khacha/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0khacha/followers",
+        "following_url": "https://api.github.com/users/0khacha/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0khacha/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0khacha",
+        "id": 145594540,
+        "login": "0khacha",
+        "node_id": "U_kgDOCK2YrA",
+        "organizations_url": "https://api.github.com/users/0khacha/orgs",
+        "received_events_url": "https://api.github.com/users/0khacha/received_events",
+        "repos_url": "https://api.github.com/users/0khacha/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0khacha/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0khacha/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0khacha",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/0khacha/oho/commit/ffff7fda668c549aab33b4ea33b7be6c052ebf02",
+      "node_id": "C_kwDOVzax6toAKGZmZmY3ZmRhNjY4YzU0OWFhYjMzYjRlYTMzYjdiZTZjMDUyZWJmMDI",
+      "parents": [
+        {
+          "html_url": "https://github.com/0khacha/oho/commit/63f1bee9ea05c1c617835e07cd1fe36aa950de9a",
+          "sha": "63f1bee9ea05c1c617835e07cd1fe36aa950de9a",
+          "url": "https://api.github.com/repos/0khacha/oho/commits/63f1bee9ea05c1c617835e07cd1fe36aa950de9a"
+        }
+      ],
+      "sha": "ffff7fda668c549aab33b4ea33b7be6c052ebf02",
+      "url": "https://api.github.com/repos/0khacha/oho/commits/ffff7fda668c549aab33b4ea33b7be6c052ebf02"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/145594540?v=4",
+        "events_url": "https://api.github.com/users/0khacha/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0khacha/followers",
+        "following_url": "https://api.github.com/users/0khacha/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0khacha/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0khacha",
+        "id": 145594540,
+        "login": "0khacha",
+        "node_id": "U_kgDOCK2YrA",
+        "organizations_url": "https://api.github.com/users/0khacha/orgs",
+        "received_events_url": "https://api.github.com/users/0khacha/received_events",
+        "repos_url": "https://api.github.com/users/0khacha/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0khacha/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0khacha/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0khacha",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/0khacha/oho/commits/63f1bee9ea05c1c617835e07cd1fe36aa950de9a/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-19T13:42:28Z",
+          "email": "meedk9@gmail.com",
+          "name": "0khacha"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-19T13:42:28Z",
+          "email": "meedk9@gmail.com",
+          "name": "0khacha"
+        },
+        "message": "Prepare the Firefox build for AMO: 0.1.1, source zip, reviewer notes\n\nnpm run source-zip packs the committed source (git archive, LF line endings) into oho-source.zip. store/amo-reviewer-notes.md gives the exact rebuild steps and the expected sha256 of oho-firefox.zip.",
+        "tree": {
+          "sha": "07063047922e33ad2c837b39af489684437851ce",
+          "url": "https://api.github.com/repos/0khacha/oho/git/trees/07063047922e33ad2c837b39af489684437851ce"
+        },
+        "url": "https://api.github.com/repos/0khacha/oho/git/commits/63f1bee9ea05c1c617835e07cd1fe36aa950de9a",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/145594540?v=4",
+        "events_url": "https://api.github.com/users/0khacha/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0khacha/followers",
+        "following_url": "https://api.github.com/users/0khacha/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0khacha/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0khacha",
+        "id": 145594540,
+        "login": "0khacha",
+        "node_id": "U_kgDOCK2YrA",
+        "organizations_url": "https://api.github.com/users/0khacha/orgs",
+        "received_events_url": "https://api.github.com/users/0khacha/received_events",
+        "repos_url": "https://api.github.com/users/0khacha/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0khacha/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0khacha/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0khacha",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/0khacha/oho/commit/63f1bee9ea05c1c617835e07cd1fe36aa950de9a",
+      "node_id": "C_kwDOVzax6toAKDYzZjFiZWU5ZWEwNWMxYzYxNzgzNWUwN2NkMWZlMzZhYTk1MGRlOWE",
+      "parents": [
+        {
+          "html_url": "https://github.com/0khacha/oho/commit/ba2f192cebcb87865306ed56eb1d28cd7add274f",
+          "sha": "ba2f192cebcb87865306ed56eb1d28cd7add274f",
+          "url": "https://api.github.com/repos/0khacha/oho/commits/ba2f192cebcb87865306ed56eb1d28cd7add274f"
+        }
+      ],
+      "sha": "63f1bee9ea05c1c617835e07cd1fe36aa950de9a",
+      "url": "https://api.github.com/repos/0khacha/oho/commits/63f1bee9ea05c1c617835e07cd1fe36aa950de9a"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/145594540?v=4",
+        "events_url": "https://api.github.com/users/0khacha/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0khacha/followers",
+        "following_url": "https://api.github.com/users/0khacha/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0khacha/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0khacha",
+        "id": 145594540,
+        "login": "0khacha",
+        "node_id": "U_kgDOCK2YrA",
+        "organizations_url": "https://api.github.com/users/0khacha/orgs",
+        "received_events_url": "https://api.github.com/users/0khacha/received_events",
+        "repos_url": "https://api.github.com/users/0khacha/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0khacha/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0khacha/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0khacha",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/0khacha/oho/commits/ba2f192cebcb87865306ed56eb1d28cd7add274f/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-19T13:34:05Z",
+          "email": "meedk9@gmail.com",
+          "name": "0khacha"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-19T13:34:05Z",
+          "email": "meedk9@gmail.com",
+          "name": "0khacha"
+        },
+        "message": "Remove location details from docs and live-test data\n\nReports are named report-non-eu.* (the default label); docs say the live results come from a non-EU location. Country-specific sites dropped from the discovery candidates and their raw probe results.",
+        "tree": {
+          "sha": "921e3905e433222d0e42fcba964e6e518779b63b",
+          "url": "https://api.github.com/repos/0khacha/oho/git/trees/921e3905e433222d0e42fcba964e6e518779b63b"
+        },
+        "url": "https://api.github.com/repos/0khacha/oho/git/commits/ba2f192cebcb87865306ed56eb1d28cd7add274f",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/145594540?v=4",
+        "events_url": "https://api.github.com/users/0khacha/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0khacha/followers",
+        "following_url": "https://api.github.com/users/0khacha/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0khacha/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0khacha",
+        "id": 145594540,
+        "login": "0khacha",
+        "node_id": "U_kgDOCK2YrA",
+        "organizations_url": "https://api.github.com/users/0khacha/orgs",
+        "received_events_url": "https://api.github.com/users/0khacha/received_events",
+        "repos_url": "https://api.github.com/users/0khacha/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0khacha/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0khacha/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0khacha",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/0khacha/oho/commit/ba2f192cebcb87865306ed56eb1d28cd7add274f",
+      "node_id": "C_kwDOVzax6toAKGJhMmYxOTJjZWJjYjg3ODY1MzA2ZWQ1NmViMWQyOGNkN2FkZDI3NGY",
+      "parents": [
+        {
+          "html_url": "https://github.com/0khacha/oho/commit/9be0f18c50f268a0a62a3fed1b6e54fd0dc57aa7",
+          "sha": "9be0f18c50f268a0a62a3fed1b6e54fd0dc57aa7",
+          "url": "https://api.github.com/repos/0khacha/oho/commits/9be0f18c50f268a0a62a3fed1b6e54fd0dc57aa7"
+        }
+      ],
+      "sha": "ba2f192cebcb87865306ed56eb1d28cd7add274f",
+      "url": "https://api.github.com/repos/0khacha/oho/commits/ba2f192cebcb87865306ed56eb1d28cd7add274f"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/145594540?v=4",
+        "events_url": "https://api.github.com/users/0khacha/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0khacha/followers",
+        "following_url": "https://api.github.com/users/0khacha/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0khacha/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0khacha",
+        "id": 145594540,
+        "login": "0khacha",
+        "node_id": "U_kgDOCK2YrA",
+        "organizations_url": "https://api.github.com/users/0khacha/orgs",
+        "received_events_url": "https://api.github.com/users/0khacha/received_events",
+        "repos_url": "https://api.github.com/users/0khacha/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0khacha/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0khacha/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0khacha",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/0khacha/oho/commits/9be0f18c50f268a0a62a3fed1b6e54fd0dc57aa7/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-19T13:13:51Z",
+          "email": "meedk9@gmail.com",
+          "name": "0khacha"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-19T13:13:51Z",
+          "email": "meedk9@gmail.com",
+          "name": "0khacha"
+        },
+        "message": "Release 0.1.0\n\nVersion 0.1.0 in package.json (both manifests are generated from it) and CHANGELOG.md.",
+        "tree": {
+          "sha": "d57f79aceb9d4c27cd0d3de83f6136111edbeb85",
+          "url": "https://api.github.com/repos/0khacha/oho/git/trees/d57f79aceb9d4c27cd0d3de83f6136111edbeb85"
+        },
+        "url": "https://api.github.com/repos/0khacha/oho/git/commits/9be0f18c50f268a0a62a3fed1b6e54fd0dc57aa7",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/145594540?v=4",
+        "events_url": "https://api.github.com/users/0khacha/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0khacha/followers",
+        "following_url": "https://api.github.com/users/0khacha/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0khacha/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0khacha",
+        "id": 145594540,
+        "login": "0khacha",
+        "node_id": "U_kgDOCK2YrA",
+        "organizations_url": "https://api.github.com/users/0khacha/orgs",
+        "received_events_url": "https://api.github.com/users/0khacha/received_events",
+        "repos_url": "https://api.github.com/users/0khacha/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0khacha/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0khacha/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0khacha",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/0khacha/oho/commit/9be0f18c50f268a0a62a3fed1b6e54fd0dc57aa7",
+      "node_id": "C_kwDOVzax6toAKDliZTBmMThjNTBmMjY4YTBhNjJhM2ZlZDFiNmU1NGZkMGRjNTdhYTc",
+      "parents": [
+        {
+          "html_url": "https://github.com/0khacha/oho/commit/54030c1da1e27dd371a3902c31b0286c9506140b",
+          "sha": "54030c1da1e27dd371a3902c31b0286c9506140b",
+          "url": "https://api.github.com/repos/0khacha/oho/commits/54030c1da1e27dd371a3902c31b0286c9506140b"
+        }
+      ],
+      "sha": "9be0f18c50f268a0a62a3fed1b6e54fd0dc57aa7",
+      "url": "https://api.github.com/repos/0khacha/oho/commits/9be0f18c50f268a0a62a3fed1b6e54fd0dc57aa7"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/145594540?v=4",
+        "events_url": "https://api.github.com/users/0khacha/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0khacha/followers",
+        "following_url": "https://api.github.com/users/0khacha/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0khacha/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0khacha",
+        "id": 145594540,
+        "login": "0khacha",
+        "node_id": "U_kgDOCK2YrA",
+        "organizations_url": "https://api.github.com/users/0khacha/orgs",
+        "received_events_url": "https://api.github.com/users/0khacha/received_events",
+        "repos_url": "https://api.github.com/users/0khacha/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0khacha/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0khacha/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0khacha",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/0khacha/oho/commits/54030c1da1e27dd371a3902c31b0286c9506140b/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-19T13:13:51Z",
+          "email": "meedk9@gmail.com",
+          "name": "0khacha"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-19T13:13:51Z",
+          "email": "meedk9@gmail.com",
+          "name": "0khacha"
+        },
+        "message": "Final cleanup before 0.1.0\n\n- Live checks for the two unverified rejects: flysas.com (_consent) and\n  fitx.de (mandatory.* + consentGranted), both site-built banners with no\n  CMP. 3 of 3 solo reruns each verified.\n- tests/live/run.ts --log: per-frame decision log (debug build) in\n  results/<site>/oho.log; always on for MISS retries. --only runs write\n  report-only.* instead of overwriting the full report.\n- Sourcepoint: the top frame waits for the CMP frame's report before\n  hiding the container (slow privacy manager seen on finn.no); frame\n  reports from a previous page in the tab are ignored. Fixture\n  sourcepoint-slowpm + e2e test.\n- Performance: candidate query cut to 7 selectors (2.8 -> 1.9 ms cold\n  on 25k nodes); a gate-refused reject button is no longer re-polled\n  (iubenda-paywall 5.7 -> 2.9 ms); cheaper page-usable check.\n- Live runner: the generic banner probe ignores cookie words that only\n  appear in links (xataka.com's full-screen menu).\n- README trimmed to the user-facing parts; developer reference moved to\n  CONTRIBUTING.md.",
+        "tree": {
+          "sha": "373d20236d9c2003917a4397d4d8fb66a98c79e5",
+          "url": "https://api.github.com/repos/0khacha/oho/git/trees/373d20236d9c2003917a4397d4d8fb66a98c79e5"
+        },
+        "url": "https://api.github.com/repos/0khacha/oho/git/commits/54030c1da1e27dd371a3902c31b0286c9506140b",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/145594540?v=4",
+        "events_url": "https://api.github.com/users/0khacha/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0khacha/followers",
+        "following_url": "https://api.github.com/users/0khacha/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0khacha/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0khacha",
+        "id": 145594540,
+        "login": "0khacha",
+        "node_id": "U_kgDOCK2YrA",
+        "organizations_url": "https://api.github.com/users/0khacha/orgs",
+        "received_events_url": "https://api.github.com/users/0khacha/received_events",
+        "repos_url": "https://api.github.com/users/0khacha/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0khacha/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0khacha/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0khacha",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/0khacha/oho/commit/54030c1da1e27dd371a3902c31b0286c9506140b",
+      "node_id": "C_kwDOVzax6toAKDU0MDMwYzFkYTFlMjdkZDM3MWEzOTAyYzMxYjAyODZjOTUwNjE0MGI",
+      "parents": [
+        {
+          "html_url": "https://github.com/0khacha/oho/commit/91fcc93fcdcc892e8ce0b5f18156f1d0b911ee33",
+          "sha": "91fcc93fcdcc892e8ce0b5f18156f1d0b911ee33",
+          "url": "https://api.github.com/repos/0khacha/oho/commits/91fcc93fcdcc892e8ce0b5f18156f1d0b911ee33"
+        }
+      ],
+      "sha": "54030c1da1e27dd371a3902c31b0286c9506140b",
+      "url": "https://api.github.com/repos/0khacha/oho/commits/54030c1da1e27dd371a3902c31b0286c9506140b"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/145594540?v=4",
+        "events_url": "https://api.github.com/users/0khacha/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0khacha/followers",
+        "following_url": "https://api.github.com/users/0khacha/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0khacha/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0khacha",
+        "id": 145594540,
+        "login": "0khacha",
+        "node_id": "U_kgDOCK2YrA",
+        "organizations_url": "https://api.github.com/users/0khacha/orgs",
+        "received_events_url": "https://api.github.com/users/0khacha/received_events",
+        "repos_url": "https://api.github.com/users/0khacha/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0khacha/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0khacha/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0khacha",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/0khacha/oho/commits/91fcc93fcdcc892e8ce0b5f18156f1d0b911ee33/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-19T02:39:53Z",
+          "email": "meedk9@gmail.com",
+          "name": "0khacha"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-19T02:39:53Z",
+          "email": "meedk9@gmail.com",
+          "name": "0khacha"
+        },
+        "message": "Remove the demo GIF; neutral naming for live reports\n\n- delete assets/demo.gif and the GIF encoder; tests/screenshots.mjs (npm run\n  screenshots) now only generates the 1280x800 store screenshots\n- live reports: report.md / report.json by default, report-eu.* with --proxy\n- drop location-specific wording and locale codes from the README and live tooling",
+        "tree": {
+          "sha": "baa77c6b3fc759c5963c52173443d0609434b3e0",
+          "url": "https://api.github.com/repos/0khacha/oho/git/trees/baa77c6b3fc759c5963c52173443d0609434b3e0"
+        },
+        "url": "https://api.github.com/repos/0khacha/oho/git/commits/91fcc93fcdcc892e8ce0b5f18156f1d0b911ee33",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/145594540?v=4",
+        "events_url": "https://api.github.com/users/0khacha/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0khacha/followers",
+        "following_url": "https://api.github.com/users/0khacha/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0khacha/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0khacha",
+        "id": 145594540,
+        "login": "0khacha",
+        "node_id": "U_kgDOCK2YrA",
+        "organizations_url": "https://api.github.com/users/0khacha/orgs",
+        "received_events_url": "https://api.github.com/users/0khacha/received_events",
+        "repos_url": "https://api.github.com/users/0khacha/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0khacha/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0khacha/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0khacha",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/0khacha/oho/commit/91fcc93fcdcc892e8ce0b5f18156f1d0b911ee33",
+      "node_id": "C_kwDOVzax6toAKDkxZmNjOTNmY2RjYzg5MmU4Y2UwYjVmMTgxNTZmMWQwYjkxMWVlMzM",
+      "parents": [
+        {
+          "html_url": "https://github.com/0khacha/oho/commit/0faaf9d1d5f62603338837279e643dbc9b47d0f4",
+          "sha": "0faaf9d1d5f62603338837279e643dbc9b47d0f4",
+          "url": "https://api.github.com/repos/0khacha/oho/commits/0faaf9d1d5f62603338837279e643dbc9b47d0f4"
+        }
+      ],
+      "sha": "91fcc93fcdcc892e8ce0b5f18156f1d0b911ee33",
+      "url": "https://api.github.com/repos/0khacha/oho/commits/91fcc93fcdcc892e8ce0b5f18156f1d0b911ee33"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/145594540?v=4",
+        "events_url": "https://api.github.com/users/0khacha/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0khacha/followers",
+        "following_url": "https://api.github.com/users/0khacha/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0khacha/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0khacha",
+        "id": 145594540,
+        "login": "0khacha",
+        "node_id": "U_kgDOCK2YrA",
+        "organizations_url": "https://api.github.com/users/0khacha/orgs",
+        "received_events_url": "https://api.github.com/users/0khacha/received_events",
+        "repos_url": "https://api.github.com/users/0khacha/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0khacha/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0khacha/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0khacha",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/0khacha/oho/commits/0faaf9d1d5f62603338837279e643dbc9b47d0f4/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-19T02:34:04Z",
+          "email": "meedk9@gmail.com",
+          "name": "0khacha"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-19T02:34:04Z",
+          "email": "meedk9@gmail.com",
+          "name": "0khacha"
+        },
+        "message": "Ignore the inspect.ts screenshot",
+        "tree": {
+          "sha": "4d77d4132fb6ec4d9d4ba62ffd23a86957e0ce9e",
+          "url": "https://api.github.com/repos/0khacha/oho/git/trees/4d77d4132fb6ec4d9d4ba62ffd23a86957e0ce9e"
+        },
+        "url": "https://api.github.com/repos/0khacha/oho/git/commits/0faaf9d1d5f62603338837279e643dbc9b47d0f4",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/145594540?v=4",
+        "events_url": "https://api.github.com/users/0khacha/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0khacha/followers",
+        "following_url": "https://api.github.com/users/0khacha/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0khacha/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0khacha",
+        "id": 145594540,
+        "login": "0khacha",
+        "node_id": "U_kgDOCK2YrA",
+        "organizations_url": "https://api.github.com/users/0khacha/orgs",
+        "received_events_url": "https://api.github.com/users/0khacha/received_events",
+        "repos_url": "https://api.github.com/users/0khacha/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0khacha/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0khacha/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0khacha",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/0khacha/oho/commit/0faaf9d1d5f62603338837279e643dbc9b47d0f4",
+      "node_id": "C_kwDOVzax6toAKDBmYWFmOWQxZDVmNjI2MDMzMzg4MzcyNzllNjQzZGJjOWI0N2QwZjQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/0khacha/oho/commit/9d3909092bbaa73e092654b15c72190a12be99c0",
+          "sha": "9d3909092bbaa73e092654b15c72190a12be99c0",
+          "url": "https://api.github.com/repos/0khacha/oho/commits/9d3909092bbaa73e092654b15c72190a12be99c0"
+        }
+      ],
+      "sha": "0faaf9d1d5f62603338837279e643dbc9b47d0f4",
+      "url": "https://api.github.com/repos/0khacha/oho/commits/0faaf9d1d5f62603338837279e643dbc9b47d0f4"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/145594540?v=4",
+        "events_url": "https://api.github.com/users/0khacha/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0khacha/followers",
+        "following_url": "https://api.github.com/users/0khacha/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0khacha/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0khacha",
+        "id": 145594540,
+        "login": "0khacha",
+        "node_id": "U_kgDOCK2YrA",
+        "organizations_url": "https://api.github.com/users/0khacha/orgs",
+        "received_events_url": "https://api.github.com/users/0khacha/received_events",
+        "repos_url": "https://api.github.com/users/0khacha/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0khacha/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0khacha/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0khacha",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/0khacha/oho/commits/9d3909092bbaa73e092654b15c72190a12be99c0/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-19T02:33:55Z",
+          "email": "meedk9@gmail.com",
+          "name": "0khacha"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-19T02:33:55Z",
+          "email": "meedk9@gmail.com",
+          "name": "0khacha"
+        },
+        "message": "Store prep: privacy policy, Chrome and AMO listings, 1280x800 screenshots, Firefox check\n\n- PRIVACY.md: no data collected, zero network requests, every stored key and why\n- store/chrome-listing.md: name, short description (127 chars), full text,\n  single purpose, permission justifications, data-usage answers\n- store/firefox-listing.md: same for AMO, with reviewer notes (MAIN-world bridge)\n- store/screenshots: before, after, popup (generated by tests/record-demo.mjs)\n- tests/firefox-check.mjs (npm run check:firefox): installs dist/firefox as a\n  temporary add-on in Playwright's Firefox over RDP; OneTrust, Cookiebot\n  (multi-step) and an unknown French banner are rejected. The popup cannot be\n  opened there (moz-extension:// navigation is refused) and is reported as skipped.",
+        "tree": {
+          "sha": "734008bbb38845fb3c326d57d4ab8e8e935db688",
+          "url": "https://api.github.com/repos/0khacha/oho/git/trees/734008bbb38845fb3c326d57d4ab8e8e935db688"
+        },
+        "url": "https://api.github.com/repos/0khacha/oho/git/commits/9d3909092bbaa73e092654b15c72190a12be99c0",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/145594540?v=4",
+        "events_url": "https://api.github.com/users/0khacha/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0khacha/followers",
+        "following_url": "https://api.github.com/users/0khacha/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0khacha/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0khacha",
+        "id": 145594540,
+        "login": "0khacha",
+        "node_id": "U_kgDOCK2YrA",
+        "organizations_url": "https://api.github.com/users/0khacha/orgs",
+        "received_events_url": "https://api.github.com/users/0khacha/received_events",
+        "repos_url": "https://api.github.com/users/0khacha/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0khacha/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0khacha/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0khacha",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/0khacha/oho/commit/9d3909092bbaa73e092654b15c72190a12be99c0",
+      "node_id": "C_kwDOVzax6toAKDlkMzkwOTA5MmJiYWE3M2UwOTI2NTRiMTVjNzIxOTBhMTJiZTk5YzA",
+      "parents": [
+        {
+          "html_url": "https://github.com/0khacha/oho/commit/fce3cda8ad1948e2c6090a24d7d89ea7d48878f3",
+          "sha": "fce3cda8ad1948e2c6090a24d7d89ea7d48878f3",
+          "url": "https://api.github.com/repos/0khacha/oho/commits/fce3cda8ad1948e2c6090a24d7d89ea7d48878f3"
+        }
+      ],
+      "sha": "9d3909092bbaa73e092654b15c72190a12be99c0",
+      "url": "https://api.github.com/repos/0khacha/oho/commits/9d3909092bbaa73e092654b15c72190a12be99c0"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/145594540?v=4",
+        "events_url": "https://api.github.com/users/0khacha/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0khacha/followers",
+        "following_url": "https://api.github.com/users/0khacha/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0khacha/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0khacha",
+        "id": 145594540,
+        "login": "0khacha",
+        "node_id": "U_kgDOCK2YrA",
+        "organizations_url": "https://api.github.com/users/0khacha/orgs",
+        "received_events_url": "https://api.github.com/users/0khacha/received_events",
+        "repos_url": "https://api.github.com/users/0khacha/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0khacha/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0khacha/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0khacha",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/0khacha/oho/commits/fce3cda8ad1948e2c6090a24d7d89ea7d48878f3/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-19T02:32:50Z",
+          "email": "meedk9@gmail.com",
+          "name": "0khacha"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-19T02:32:50Z",
+          "email": "meedk9@gmail.com",
+          "name": "0khacha"
+        },
+        "message": "README: name and meaning first, demo GIF, live headline per region, exact numbers\n\n- top: 'oho (Tamazight for \"no\")', tagline, assets/demo.gif (213 KB, recorded\n  with Playwright on 3 fixtures: OneTrust, unknown FR, unknown AR)\n- live headline computed from report-non-eu (tests/live/summary.mjs): 38 of 38\n  banners handled (31 rejected, 29 verified in CMP storage; 1 hidden; 6 walls\n  left alone), 0 accept clicks; the 5 solo retries are stated; EU: not run\n- numbers match the tables (sizes, 45 tests, 35 bench fixtures, max 9.6 ms)\n- unproven claims removed; walls, page-usable check, new rule fields documented\n- scripts/gif.mjs: dependency-free PNG decoder + GIF encoder (dev only)",
+        "tree": {
+          "sha": "1b291cdefcefc76533c673667a92edba12c3d880",
+          "url": "https://api.github.com/repos/0khacha/oho/git/trees/1b291cdefcefc76533c673667a92edba12c3d880"
+        },
+        "url": "https://api.github.com/repos/0khacha/oho/git/commits/fce3cda8ad1948e2c6090a24d7d89ea7d48878f3",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/145594540?v=4",
+        "events_url": "https://api.github.com/users/0khacha/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0khacha/followers",
+        "following_url": "https://api.github.com/users/0khacha/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0khacha/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0khacha",
+        "id": 145594540,
+        "login": "0khacha",
+        "node_id": "U_kgDOCK2YrA",
+        "organizations_url": "https://api.github.com/users/0khacha/orgs",
+        "received_events_url": "https://api.github.com/users/0khacha/received_events",
+        "repos_url": "https://api.github.com/users/0khacha/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0khacha/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0khacha/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0khacha",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/0khacha/oho/commit/fce3cda8ad1948e2c6090a24d7d89ea7d48878f3",
+      "node_id": "C_kwDOVzax6toAKGZjZTNjZGE4YWQxOTQ4ZTJjNjA5MGEyNGQ3ZDg5ZWE3ZDQ4ODc4ZjM",
+      "parents": [
+        {
+          "html_url": "https://github.com/0khacha/oho/commit/6416198b817af1e64919ee7e4e72aa1cc591d296",
+          "sha": "6416198b817af1e64919ee7e4e72aa1cc591d296",
+          "url": "https://api.github.com/repos/0khacha/oho/commits/6416198b817af1e64919ee7e4e72aa1cc591d296"
+        }
+      ],
+      "sha": "fce3cda8ad1948e2c6090a24d7d89ea7d48878f3",
+      "url": "https://api.github.com/repos/0khacha/oho/commits/fce3cda8ad1948e2c6090a24d7d89ea7d48878f3"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/145594540?v=4",
+        "events_url": "https://api.github.com/users/0khacha/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0khacha/followers",
+        "following_url": "https://api.github.com/users/0khacha/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0khacha/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0khacha",
+        "id": 145594540,
+        "login": "0khacha",
+        "node_id": "U_kgDOCK2YrA",
+        "organizations_url": "https://api.github.com/users/0khacha/orgs",
+        "received_events_url": "https://api.github.com/users/0khacha/received_events",
+        "repos_url": "https://api.github.com/users/0khacha/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0khacha/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0khacha/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0khacha",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/0khacha/oho/commits/6416198b817af1e64919ee7e4e72aa1cc591d296/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-19T01:57:31Z",
+          "email": "meedk9@gmail.com",
+          "name": "0khacha"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-19T01:57:31Z",
+          "email": "meedk9@gmail.com",
+          "name": "0khacha"
+        },
+        "message": "Walls: wait for a paid option that fades in; link-buttons count as choices\n\nLive finding (full non-EU run): kicker.de and lemonde.fr were hidden instead of\nbeing left alone. The 'subscribe' option fades in after the layer appears, so\nan instant check saw a plain notice; and kicker's choices are <a> link-buttons,\nwhich the inline-link rule (for bild.de's 'fuer Utiq jetzt ablehnen') ignored.\n\n- payPending(): a paid option not visible yet -> retry with a full rescan\n  (up to 3 times, every 700 ms) before deciding\n- a link is 'inline' only if it is display:inline with text around it\n- fixture paywall-fadein reproduces kicker.de (both states covered)\n- live probe: only CMP overlays count as 'covered' (an Adnami ad takeover on\n  borsen.dk / jyllands-posten.dk is not oho's business)\n- tests/live/summary.mjs: README headline computed from a report",
+        "tree": {
+          "sha": "0345ea97fe5f9bad920cc797de0203505e6c9bd5",
+          "url": "https://api.github.com/repos/0khacha/oho/git/trees/0345ea97fe5f9bad920cc797de0203505e6c9bd5"
+        },
+        "url": "https://api.github.com/repos/0khacha/oho/git/commits/6416198b817af1e64919ee7e4e72aa1cc591d296",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/145594540?v=4",
+        "events_url": "https://api.github.com/users/0khacha/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0khacha/followers",
+        "following_url": "https://api.github.com/users/0khacha/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0khacha/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0khacha",
+        "id": 145594540,
+        "login": "0khacha",
+        "node_id": "U_kgDOCK2YrA",
+        "organizations_url": "https://api.github.com/users/0khacha/orgs",
+        "received_events_url": "https://api.github.com/users/0khacha/received_events",
+        "repos_url": "https://api.github.com/users/0khacha/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0khacha/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0khacha/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0khacha",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/0khacha/oho/commit/6416198b817af1e64919ee7e4e72aa1cc591d296",
+      "node_id": "C_kwDOVzax6toAKDY0MTYxOThiODE3YWYxZTY0OTE5ZWU3ZTRlNzJhYTFjYzU5MWQyOTY",
+      "parents": [
+        {
+          "html_url": "https://github.com/0khacha/oho/commit/ed554cc7072bd3419835102931844e8e24ff66f8",
+          "sha": "ed554cc7072bd3419835102931844e8e24ff66f8",
+          "url": "https://api.github.com/repos/0khacha/oho/commits/ed554cc7072bd3419835102931844e8e24ff66f8"
+        }
+      ],
+      "sha": "6416198b817af1e64919ee7e4e72aa1cc591d296",
+      "url": "https://api.github.com/repos/0khacha/oho/commits/6416198b817af1e64919ee7e4e72aa1cc591d296"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/145594540?v=4",
+        "events_url": "https://api.github.com/users/0khacha/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0khacha/followers",
+        "following_url": "https://api.github.com/users/0khacha/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0khacha/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0khacha",
+        "id": 145594540,
+        "login": "0khacha",
+        "node_id": "U_kgDOCK2YrA",
+        "organizations_url": "https://api.github.com/users/0khacha/orgs",
+        "received_events_url": "https://api.github.com/users/0khacha/received_events",
+        "repos_url": "https://api.github.com/users/0khacha/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0khacha/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0khacha/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0khacha",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/0khacha/oho/commits/ed554cc7072bd3419835102931844e8e24ff66f8/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-19T00:48:20Z",
+          "email": "meedk9@gmail.com",
+          "name": "0khacha"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-19T00:48:20Z",
+          "email": "meedk9@gmail.com",
+          "name": "0khacha"
+        },
+        "message": "Drop activeTab: host access already covers it; document every permission\n\n- manifests now request only 'storage' + http/https host access\n- e2e: the extension still reads the current tab URL (popup 'Disable on <site>')\n  and the manifest lists exactly ['storage']\n- README: permission table with a one-line justification each\n- live runner writes report-<label>.md/json (non-eu by default, eu with --proxy);\n  the existing report becomes report-non-eu",
+        "tree": {
+          "sha": "a199e0716b756b82ee890f01ad4aea3fc7f42c6d",
+          "url": "https://api.github.com/repos/0khacha/oho/git/trees/a199e0716b756b82ee890f01ad4aea3fc7f42c6d"
+        },
+        "url": "https://api.github.com/repos/0khacha/oho/git/commits/ed554cc7072bd3419835102931844e8e24ff66f8",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/145594540?v=4",
+        "events_url": "https://api.github.com/users/0khacha/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0khacha/followers",
+        "following_url": "https://api.github.com/users/0khacha/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0khacha/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0khacha",
+        "id": 145594540,
+        "login": "0khacha",
+        "node_id": "U_kgDOCK2YrA",
+        "organizations_url": "https://api.github.com/users/0khacha/orgs",
+        "received_events_url": "https://api.github.com/users/0khacha/received_events",
+        "repos_url": "https://api.github.com/users/0khacha/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0khacha/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0khacha/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0khacha",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/0khacha/oho/commit/ed554cc7072bd3419835102931844e8e24ff66f8",
+      "node_id": "C_kwDOVzax6toAKGVkNTU0Y2M3MDcyYmQzNDE5ODM1MTAyOTMxODQ0ZThlMjRmZjY2Zjg",
+      "parents": [
+        {
+          "html_url": "https://github.com/0khacha/oho/commit/ded14c1d50ac4d05170db08343fcf2964edae0e7",
+          "sha": "ded14c1d50ac4d05170db08343fcf2964edae0e7",
+          "url": "https://api.github.com/repos/0khacha/oho/commits/ded14c1d50ac4d05170db08343fcf2964edae0e7"
+        }
+      ],
+      "sha": "ed554cc7072bd3419835102931844e8e24ff66f8",
+      "url": "https://api.github.com/repos/0khacha/oho/commits/ed554cc7072bd3419835102931844e8e24ff66f8"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/145594540?v=4",
+        "events_url": "https://api.github.com/users/0khacha/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0khacha/followers",
+        "following_url": "https://api.github.com/users/0khacha/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0khacha/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0khacha",
+        "id": 145594540,
+        "login": "0khacha",
+        "node_id": "U_kgDOCK2YrA",
+        "organizations_url": "https://api.github.com/users/0khacha/orgs",
+        "received_events_url": "https://api.github.com/users/0khacha/received_events",
+        "repos_url": "https://api.github.com/users/0khacha/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0khacha/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0khacha/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0khacha",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/0khacha/oho/commits/ded14c1d50ac4d05170db08343fcf2964edae0e7/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-19T00:29:05Z",
+          "email": "meedk9@gmail.com",
+          "name": "0khacha"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-19T00:29:05Z",
+          "email": "meedk9@gmail.com",
+          "name": "0khacha"
+        },
+        "message": "Pay-or-accept walls: left alone by default, hiding is opt-in\n\nA wall is a banner whose only alternative to accepting is paying\n(subscribe / PUR-Abo / a price) with no free refusal. Notices with no refuse\nbutton at all (ibm.com, xataka.com) are not walls and are still hidden.\n\n- new setting 'Hide pay-or-accept walls' (oho_settings.hideWalls, off)\n- off: page untouched, outcome 'wall' stored per tab (not counted), popup\n  says 'Pay-or-accept wall: no free way to refuse'; on: hide + restore scroll\n- rule path, heuristic path, and Sourcepoint's cross-origin frame (the frame\n  reports the wall; the top-frame container rule asks before hiding)\n- frame waits for buttons to fade in; inline per-partner links ('fuer Utiq\n  jetzt ablehnen' on bild.de) don't count as a free refusal\n- live runner reports WALL; debug build flag (--debug) logs decisions\n- e2e: three wall fixtures, both setting states; notices still hidden\nLive: kicker, marca, repubblica, lemonde, tagesspiegel, bild -> WALL.",
+        "tree": {
+          "sha": "0292c89376ea5e377bdc3d4fcb5c5a582683e216",
+          "url": "https://api.github.com/repos/0khacha/oho/git/trees/0292c89376ea5e377bdc3d4fcb5c5a582683e216"
+        },
+        "url": "https://api.github.com/repos/0khacha/oho/git/commits/ded14c1d50ac4d05170db08343fcf2964edae0e7",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/145594540?v=4",
+        "events_url": "https://api.github.com/users/0khacha/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0khacha/followers",
+        "following_url": "https://api.github.com/users/0khacha/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0khacha/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0khacha",
+        "id": 145594540,
+        "login": "0khacha",
+        "node_id": "U_kgDOCK2YrA",
+        "organizations_url": "https://api.github.com/users/0khacha/orgs",
+        "received_events_url": "https://api.github.com/users/0khacha/received_events",
+        "repos_url": "https://api.github.com/users/0khacha/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0khacha/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0khacha/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0khacha",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/0khacha/oho/commit/ded14c1d50ac4d05170db08343fcf2964edae0e7",
+      "node_id": "C_kwDOVzax6toAKGRlZDE0YzFkNTBhYzRkMDUxNzBkYjA4MzQzZmNmMjk2NGVkYWUwZTc",
+      "parents": [
+        {
+          "html_url": "https://github.com/0khacha/oho/commit/a012f81782dcc20ed7b5f964a0f9c67b5cc62dc9",
+          "sha": "a012f81782dcc20ed7b5f964a0f9c67b5cc62dc9",
+          "url": "https://api.github.com/repos/0khacha/oho/commits/a012f81782dcc20ed7b5f964a0f9c67b5cc62dc9"
+        }
+      ],
+      "sha": "ded14c1d50ac4d05170db08343fcf2964edae0e7",
+      "url": "https://api.github.com/repos/0khacha/oho/commits/ded14c1d50ac4d05170db08343fcf2964edae0e7"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/145594540?v=4",
+        "events_url": "https://api.github.com/users/0khacha/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0khacha/followers",
+        "following_url": "https://api.github.com/users/0khacha/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0khacha/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0khacha",
+        "id": 145594540,
+        "login": "0khacha",
+        "node_id": "U_kgDOCK2YrA",
+        "organizations_url": "https://api.github.com/users/0khacha/orgs",
+        "received_events_url": "https://api.github.com/users/0khacha/received_events",
+        "repos_url": "https://api.github.com/users/0khacha/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0khacha/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0khacha/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0khacha",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/0khacha/oho/commits/a012f81782dcc20ed7b5f964a0f9c67b5cc62dc9/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-18T23:41:31Z",
+          "email": "meedk9@gmail.com",
+          "name": "0khacha"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-18T23:41:31Z",
+          "email": "meedk9@gmail.com",
+          "name": "0khacha"
+        },
+        "message": "Live runner: investigate the 4 MISSes; retry a MISS once alone, add timing diagnostics\n\nRerun at concurrency 1: dba.dk 3/3 PASS, usercentrics.com 2/2 PASS (+1 dropped\nconnection), finn.no 4/6 PASS (the instrumented miss: Sourcepoint never rendered\nits banner in the oho pass), bild.de 5/6 HIDDEN (1 uninstrumented miss).\n\n- a MISS is retried once, alone, before it is reported\n- record when the banner first appeared; if oho acted after the 15 s window,\n  say so; 'banner never shown in the oho pass' is NOT SHOWN, not MISS\n- also adds the WALL result used by the next commit",
+        "tree": {
+          "sha": "84736239ce3e48a4155af8966d65a2d3096179e3",
+          "url": "https://api.github.com/repos/0khacha/oho/git/trees/84736239ce3e48a4155af8966d65a2d3096179e3"
+        },
+        "url": "https://api.github.com/repos/0khacha/oho/git/commits/a012f81782dcc20ed7b5f964a0f9c67b5cc62dc9",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/145594540?v=4",
+        "events_url": "https://api.github.com/users/0khacha/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0khacha/followers",
+        "following_url": "https://api.github.com/users/0khacha/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0khacha/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0khacha",
+        "id": 145594540,
+        "login": "0khacha",
+        "node_id": "U_kgDOCK2YrA",
+        "organizations_url": "https://api.github.com/users/0khacha/orgs",
+        "received_events_url": "https://api.github.com/users/0khacha/received_events",
+        "repos_url": "https://api.github.com/users/0khacha/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0khacha/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0khacha/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0khacha",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/0khacha/oho/commit/a012f81782dcc20ed7b5f964a0f9c67b5cc62dc9",
+      "node_id": "C_kwDOVzax6toAKGEwMTJmODE3ODJkY2MyMGVkN2I1Zjk2NGEwZjljNjdiNWNjNjJkYzk",
+      "parents": [
+        {
+          "html_url": "https://github.com/0khacha/oho/commit/8ad853b425f1d7f39404cd221303c552b15d5f9c",
+          "sha": "8ad853b425f1d7f39404cd221303c552b15d5f9c",
+          "url": "https://api.github.com/repos/0khacha/oho/commits/8ad853b425f1d7f39404cd221303c552b15d5f9c"
+        }
+      ],
+      "sha": "a012f81782dcc20ed7b5f964a0f9c67b5cc62dc9",
+      "url": "https://api.github.com/repos/0khacha/oho/commits/a012f81782dcc20ed7b5f964a0f9c67b5cc62dc9"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/145594540?v=4",
+        "events_url": "https://api.github.com/users/0khacha/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0khacha/followers",
+        "following_url": "https://api.github.com/users/0khacha/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0khacha/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0khacha",
+        "id": 145594540,
+        "login": "0khacha",
+        "node_id": "U_kgDOCK2YrA",
+        "organizations_url": "https://api.github.com/users/0khacha/orgs",
+        "received_events_url": "https://api.github.com/users/0khacha/received_events",
+        "repos_url": "https://api.github.com/users/0khacha/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0khacha/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0khacha/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0khacha",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/0khacha/oho/commits/8ad853b425f1d7f39404cd221303c552b15d5f9c/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-18T22:27:02Z",
+          "email": "meedk9@gmail.com",
+          "name": "0khacha"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-18T22:27:02Z",
+          "email": "meedk9@gmail.com",
+          "name": "0khacha"
+        },
+        "message": "Fix TrustArc shadow-DOM preference centre (redhat.com); always leave the page usable\n\nTrustArc's new preference centre renders inside the open shadow root of\ndiv.truste_popframe, and its 'Refuser tout' control is not displayed in the\ndesktop layout. The flow never matched it, fell back to hiding, and left the\nseparate .truste_cm_outerdiv backdrop covering the page with nothing saved.\n\n- flow steps can target an element inside a shadow root ('shadow')\n- TrustArc flow: More options -> Refuser tout (hidden control) -> Fermer\n- every rule path ends with a page-usable check: clear leftover CMP\n  overlays/backdrops and a stale scroll lock, unless a site dialog owns it\n- fixtures + e2e for the redhat markup and for a site dialog after refusal",
+        "tree": {
+          "sha": "1f469e851b418d7c87b1d64d663bad353c52d9f9",
+          "url": "https://api.github.com/repos/0khacha/oho/git/trees/1f469e851b418d7c87b1d64d663bad353c52d9f9"
+        },
+        "url": "https://api.github.com/repos/0khacha/oho/git/commits/8ad853b425f1d7f39404cd221303c552b15d5f9c",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/145594540?v=4",
+        "events_url": "https://api.github.com/users/0khacha/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0khacha/followers",
+        "following_url": "https://api.github.com/users/0khacha/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0khacha/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0khacha",
+        "id": 145594540,
+        "login": "0khacha",
+        "node_id": "U_kgDOCK2YrA",
+        "organizations_url": "https://api.github.com/users/0khacha/orgs",
+        "received_events_url": "https://api.github.com/users/0khacha/received_events",
+        "repos_url": "https://api.github.com/users/0khacha/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0khacha/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0khacha/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0khacha",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/0khacha/oho/commit/8ad853b425f1d7f39404cd221303c552b15d5f9c",
+      "node_id": "C_kwDOVzax6toAKDhhZDg1M2I0MjVmMWQ3ZjM5NDA0Y2QyMjEzMDNjNTUyYjE1ZDVmOWM",
+      "parents": [
+        {
+          "html_url": "https://github.com/0khacha/oho/commit/e9878a0d7f5879b5365f7611eb2311bf935f88e9",
+          "sha": "e9878a0d7f5879b5365f7611eb2311bf935f88e9",
+          "url": "https://api.github.com/repos/0khacha/oho/commits/e9878a0d7f5879b5365f7611eb2311bf935f88e9"
+        }
+      ],
+      "sha": "8ad853b425f1d7f39404cd221303c552b15d5f9c",
+      "url": "https://api.github.com/repos/0khacha/oho/commits/8ad853b425f1d7f39404cd221303c552b15d5f9c"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/145594540?v=4",
+        "events_url": "https://api.github.com/users/0khacha/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0khacha/followers",
+        "following_url": "https://api.github.com/users/0khacha/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0khacha/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0khacha",
+        "id": 145594540,
+        "login": "0khacha",
+        "node_id": "U_kgDOCK2YrA",
+        "organizations_url": "https://api.github.com/users/0khacha/orgs",
+        "received_events_url": "https://api.github.com/users/0khacha/received_events",
+        "repos_url": "https://api.github.com/users/0khacha/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0khacha/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0khacha/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0khacha",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/0khacha/oho/commits/e9878a0d7f5879b5365f7611eb2311bf935f88e9/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-18T21:17:33Z",
+          "email": "meedk9@gmail.com",
+          "name": "0khacha"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-18T21:17:33Z",
+          "email": "meedk9@gmail.com",
+          "name": "0khacha"
+        },
+        "message": "Extension icons follow assets/mark.svg exactly; Firefox uses the SVG icon",
+        "tree": {
+          "sha": "c111631d1e9acf8f1ac4cbba0830b44444f766f1",
+          "url": "https://api.github.com/repos/0khacha/oho/git/trees/c111631d1e9acf8f1ac4cbba0830b44444f766f1"
+        },
+        "url": "https://api.github.com/repos/0khacha/oho/git/commits/e9878a0d7f5879b5365f7611eb2311bf935f88e9",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/145594540?v=4",
+        "events_url": "https://api.github.com/users/0khacha/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0khacha/followers",
+        "following_url": "https://api.github.com/users/0khacha/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0khacha/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0khacha",
+        "id": 145594540,
+        "login": "0khacha",
+        "node_id": "U_kgDOCK2YrA",
+        "organizations_url": "https://api.github.com/users/0khacha/orgs",
+        "received_events_url": "https://api.github.com/users/0khacha/received_events",
+        "repos_url": "https://api.github.com/users/0khacha/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0khacha/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0khacha/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0khacha",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/0khacha/oho/commit/e9878a0d7f5879b5365f7611eb2311bf935f88e9",
+      "node_id": "C_kwDOVzax6toAKGU5ODc4YTBkN2Y1ODc5YjUzNjVmNzYxMWViMjMxMWJmOTM1Zjg4ZTk",
+      "parents": [
+        {
+          "html_url": "https://github.com/0khacha/oho/commit/bf48687fca3153b31489545b135a90daeed9d9fa",
+          "sha": "bf48687fca3153b31489545b135a90daeed9d9fa",
+          "url": "https://api.github.com/repos/0khacha/oho/commits/bf48687fca3153b31489545b135a90daeed9d9fa"
+        }
+      ],
+      "sha": "e9878a0d7f5879b5365f7611eb2311bf935f88e9",
+      "url": "https://api.github.com/repos/0khacha/oho/commits/e9878a0d7f5879b5365f7611eb2311bf935f88e9"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/145594540?v=4",
+        "events_url": "https://api.github.com/users/0khacha/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0khacha/followers",
+        "following_url": "https://api.github.com/users/0khacha/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0khacha/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0khacha",
+        "id": 145594540,
+        "login": "0khacha",
+        "node_id": "U_kgDOCK2YrA",
+        "organizations_url": "https://api.github.com/users/0khacha/orgs",
+        "received_events_url": "https://api.github.com/users/0khacha/received_events",
+        "repos_url": "https://api.github.com/users/0khacha/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0khacha/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0khacha/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0khacha",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/0khacha/oho/commits/bf48687fca3153b31489545b135a90daeed9d9fa/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-18T21:11:28Z",
+          "email": "meedk9@gmail.com",
+          "name": "0khacha"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-18T21:11:28Z",
+          "email": "meedk9@gmail.com",
+          "name": "0khacha"
+        },
+        "message": "Add minimalist logo; refresh README for live-tested release",
+        "tree": {
+          "sha": "bf8bbefa08e257fde2673eca7d7308cb55b7ef6e",
+          "url": "https://api.github.com/repos/0khacha/oho/git/trees/bf8bbefa08e257fde2673eca7d7308cb55b7ef6e"
+        },
+        "url": "https://api.github.com/repos/0khacha/oho/git/commits/bf48687fca3153b31489545b135a90daeed9d9fa",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/145594540?v=4",
+        "events_url": "https://api.github.com/users/0khacha/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0khacha/followers",
+        "following_url": "https://api.github.com/users/0khacha/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0khacha/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0khacha",
+        "id": 145594540,
+        "login": "0khacha",
+        "node_id": "U_kgDOCK2YrA",
+        "organizations_url": "https://api.github.com/users/0khacha/orgs",
+        "received_events_url": "https://api.github.com/users/0khacha/received_events",
+        "repos_url": "https://api.github.com/users/0khacha/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0khacha/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0khacha/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0khacha",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/0khacha/oho/commit/bf48687fca3153b31489545b135a90daeed9d9fa",
+      "node_id": "C_kwDOVzax6toAKGJmNDg2ODdmY2EzMTUzYjMxNDg5NTQ1YjEzNWE5MGRhZWVkOWQ5ZmE",
+      "parents": [
+        {
+          "html_url": "https://github.com/0khacha/oho/commit/e5d993ec5be6fc6d175c0e124a49d1cf8733a3c3",
+          "sha": "e5d993ec5be6fc6d175c0e124a49d1cf8733a3c3",
+          "url": "https://api.github.com/repos/0khacha/oho/commits/e5d993ec5be6fc6d175c0e124a49d1cf8733a3c3"
+        }
+      ],
+      "sha": "bf48687fca3153b31489545b135a90daeed9d9fa",
+      "url": "https://api.github.com/repos/0khacha/oho/commits/bf48687fca3153b31489545b135a90daeed9d9fa"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/145594540?v=4",
+        "events_url": "https://api.github.com/users/0khacha/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0khacha/followers",
+        "following_url": "https://api.github.com/users/0khacha/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0khacha/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0khacha",
+        "id": 145594540,
+        "login": "0khacha",
+        "node_id": "U_kgDOCK2YrA",
+        "organizations_url": "https://api.github.com/users/0khacha/orgs",
+        "received_events_url": "https://api.github.com/users/0khacha/received_events",
+        "repos_url": "https://api.github.com/users/0khacha/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0khacha/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0khacha/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0khacha",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/0khacha/oho/commits/e5d993ec5be6fc6d175c0e124a49d1cf8733a3c3/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-18T19:46:57Z",
+          "email": "meedk9@gmail.com",
+          "name": "0khacha"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-18T19:46:57Z",
+          "email": "meedk9@gmail.com",
+          "name": "0khacha"
+        },
+        "message": "oho: MV3 cookie-banner rejecter with live-site verification\n\nRule engine for 10 CMPs, heuristic + logistic-regression fallback, popup,\nPlaywright e2e + benchmark, live-site harness (tests/live), Firefox build\nlinted with web-ext.",
+        "tree": {
+          "sha": "6f5f8b608306c766d3f35d5a9a699d63c83ac4b6",
+          "url": "https://api.github.com/repos/0khacha/oho/git/trees/6f5f8b608306c766d3f35d5a9a699d63c83ac4b6"
+        },
+        "url": "https://api.github.com/repos/0khacha/oho/git/commits/e5d993ec5be6fc6d175c0e124a49d1cf8733a3c3",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/145594540?v=4",
+        "events_url": "https://api.github.com/users/0khacha/events{/privacy}",
+        "followers_url": "https://api.github.com/users/0khacha/followers",
+        "following_url": "https://api.github.com/users/0khacha/following{/other_user}",
+        "gists_url": "https://api.github.com/users/0khacha/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/0khacha",
+        "id": 145594540,
+        "login": "0khacha",
+        "node_id": "U_kgDOCK2YrA",
+        "organizations_url": "https://api.github.com/users/0khacha/orgs",
+        "received_events_url": "https://api.github.com/users/0khacha/received_events",
+        "repos_url": "https://api.github.com/users/0khacha/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/0khacha/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/0khacha/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/0khacha",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/0khacha/oho/commit/e5d993ec5be6fc6d175c0e124a49d1cf8733a3c3",
+      "node_id": "C_kwDOVzax6toAKGU1ZDk5M2VjNWJlNmZjNmQxNzVjMGUxMjRhNDlkMWNmODczM2EzYzM",
+      "parents": [],
+      "sha": "e5d993ec5be6fc6d175c0e124a49d1cf8733a3c3",
+      "url": "https://api.github.com/repos/0khacha/oho/commits/e5d993ec5be6fc6d175c0e124a49d1cf8733a3c3"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

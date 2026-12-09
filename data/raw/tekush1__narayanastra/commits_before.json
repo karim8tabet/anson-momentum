@@ -1,0 +1,492 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/94213230?v=4",
+        "events_url": "https://api.github.com/users/Tekush1/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Tekush1/followers",
+        "following_url": "https://api.github.com/users/Tekush1/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Tekush1/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Tekush1",
+        "id": 94213230,
+        "login": "Tekush1",
+        "node_id": "U_kgDOBZ2Ubg",
+        "organizations_url": "https://api.github.com/users/Tekush1/orgs",
+        "received_events_url": "https://api.github.com/users/Tekush1/received_events",
+        "repos_url": "https://api.github.com/users/Tekush1/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Tekush1/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Tekush1/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Tekush1",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Tekush1/narayanastra/commits/fb1afd16daa01e2a9d159c3e89443f6909d823de/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T02:23:03Z",
+          "email": "94213230+Tekush1@users.noreply.github.com",
+          "name": "Tekush1"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T02:23:03Z",
+          "email": "94213230+Tekush1@users.noreply.github.com",
+          "name": "Tekush1"
+        },
+        "message": "refactor: tidy source code comments\n\nDescribe current behaviour in doc comments instead of earlier\nimplementation details.",
+        "tree": {
+          "sha": "078c5b7e647753f754dbe032e01dd94c131bcf93",
+          "url": "https://api.github.com/repos/Tekush1/narayanastra/git/trees/078c5b7e647753f754dbe032e01dd94c131bcf93"
+        },
+        "url": "https://api.github.com/repos/Tekush1/narayanastra/git/commits/fb1afd16daa01e2a9d159c3e89443f6909d823de",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/94213230?v=4",
+        "events_url": "https://api.github.com/users/Tekush1/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Tekush1/followers",
+        "following_url": "https://api.github.com/users/Tekush1/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Tekush1/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Tekush1",
+        "id": 94213230,
+        "login": "Tekush1",
+        "node_id": "U_kgDOBZ2Ubg",
+        "organizations_url": "https://api.github.com/users/Tekush1/orgs",
+        "received_events_url": "https://api.github.com/users/Tekush1/received_events",
+        "repos_url": "https://api.github.com/users/Tekush1/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Tekush1/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Tekush1/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Tekush1",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Tekush1/narayanastra/commit/fb1afd16daa01e2a9d159c3e89443f6909d823de",
+      "node_id": "C_kwDOV3-PDNoAKGZiMWFmZDE2ZGFhMDFlMmE5ZDE1OWMzZTg5NDQzZjY5MDlkODIzZGU",
+      "parents": [
+        {
+          "html_url": "https://github.com/Tekush1/narayanastra/commit/2dcdce39d22fdafc028129bc185e4b07093e7413",
+          "sha": "2dcdce39d22fdafc028129bc185e4b07093e7413",
+          "url": "https://api.github.com/repos/Tekush1/narayanastra/commits/2dcdce39d22fdafc028129bc185e4b07093e7413"
+        }
+      ],
+      "sha": "fb1afd16daa01e2a9d159c3e89443f6909d823de",
+      "url": "https://api.github.com/repos/Tekush1/narayanastra/commits/fb1afd16daa01e2a9d159c3e89443f6909d823de"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/94213230?v=4",
+        "events_url": "https://api.github.com/users/Tekush1/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Tekush1/followers",
+        "following_url": "https://api.github.com/users/Tekush1/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Tekush1/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Tekush1",
+        "id": 94213230,
+        "login": "Tekush1",
+        "node_id": "U_kgDOBZ2Ubg",
+        "organizations_url": "https://api.github.com/users/Tekush1/orgs",
+        "received_events_url": "https://api.github.com/users/Tekush1/received_events",
+        "repos_url": "https://api.github.com/users/Tekush1/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Tekush1/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Tekush1/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Tekush1",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Tekush1/narayanastra/commits/2dcdce39d22fdafc028129bc185e4b07093e7413/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T01:37:08Z",
+          "email": "94213230+Tekush1@users.noreply.github.com",
+          "name": "Tekush1"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T01:37:08Z",
+          "email": "94213230+Tekush1@users.noreply.github.com",
+          "name": "Tekush1"
+        },
+        "message": "docs: simplify project branding\n\nUse a neutral project description in the banner, CLI help, HTML report,\nCargo metadata and README.",
+        "tree": {
+          "sha": "b548bf65669658137adef3a036ec651a75cd02d4",
+          "url": "https://api.github.com/repos/Tekush1/narayanastra/git/trees/b548bf65669658137adef3a036ec651a75cd02d4"
+        },
+        "url": "https://api.github.com/repos/Tekush1/narayanastra/git/commits/2dcdce39d22fdafc028129bc185e4b07093e7413",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/94213230?v=4",
+        "events_url": "https://api.github.com/users/Tekush1/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Tekush1/followers",
+        "following_url": "https://api.github.com/users/Tekush1/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Tekush1/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Tekush1",
+        "id": 94213230,
+        "login": "Tekush1",
+        "node_id": "U_kgDOBZ2Ubg",
+        "organizations_url": "https://api.github.com/users/Tekush1/orgs",
+        "received_events_url": "https://api.github.com/users/Tekush1/received_events",
+        "repos_url": "https://api.github.com/users/Tekush1/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Tekush1/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Tekush1/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Tekush1",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Tekush1/narayanastra/commit/2dcdce39d22fdafc028129bc185e4b07093e7413",
+      "node_id": "C_kwDOV3-PDNoAKDJkY2RjZTM5ZDIyZmRhZmMwMjgxMjliYzE4NWU0YjA3MDkzZTc0MTM",
+      "parents": [
+        {
+          "html_url": "https://github.com/Tekush1/narayanastra/commit/db70488b3ed43e2ccb27d24c037c43e572838bb9",
+          "sha": "db70488b3ed43e2ccb27d24c037c43e572838bb9",
+          "url": "https://api.github.com/repos/Tekush1/narayanastra/commits/db70488b3ed43e2ccb27d24c037c43e572838bb9"
+        }
+      ],
+      "sha": "2dcdce39d22fdafc028129bc185e4b07093e7413",
+      "url": "https://api.github.com/repos/Tekush1/narayanastra/commits/2dcdce39d22fdafc028129bc185e4b07093e7413"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/94213230?v=4",
+        "events_url": "https://api.github.com/users/Tekush1/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Tekush1/followers",
+        "following_url": "https://api.github.com/users/Tekush1/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Tekush1/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Tekush1",
+        "id": 94213230,
+        "login": "Tekush1",
+        "node_id": "U_kgDOBZ2Ubg",
+        "organizations_url": "https://api.github.com/users/Tekush1/orgs",
+        "received_events_url": "https://api.github.com/users/Tekush1/received_events",
+        "repos_url": "https://api.github.com/users/Tekush1/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Tekush1/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Tekush1/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Tekush1",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Tekush1/narayanastra/commits/db70488b3ed43e2ccb27d24c037c43e572838bb9/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T00:36:26Z",
+          "email": "94213230+Tekush1@users.noreply.github.com",
+          "name": "Tekush1"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T00:36:26Z",
+          "email": "94213230+Tekush1@users.noreply.github.com",
+          "name": "Tekush1"
+        },
+        "message": "fix(container): skip host-namespace checks inside a container\n\nWhen the scanner itself runs inside a container, PID 1 belongs to that\ncontainer rather than the host, so namespace comparisons against it are\nnot meaningful. Detect this case (own and PID 1 cgroups, /.dockerenv,\n/run/.containerenv), skip host comparisons with an informational note and\nnever evaluate the scanner's own container. ns_inode() now rejects empty\nor malformed values.",
+        "tree": {
+          "sha": "1b1b4cc9b6fe706532a9442054b728d29e06c575",
+          "url": "https://api.github.com/repos/Tekush1/narayanastra/git/trees/1b1b4cc9b6fe706532a9442054b728d29e06c575"
+        },
+        "url": "https://api.github.com/repos/Tekush1/narayanastra/git/commits/db70488b3ed43e2ccb27d24c037c43e572838bb9",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/94213230?v=4",
+        "events_url": "https://api.github.com/users/Tekush1/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Tekush1/followers",
+        "following_url": "https://api.github.com/users/Tekush1/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Tekush1/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Tekush1",
+        "id": 94213230,
+        "login": "Tekush1",
+        "node_id": "U_kgDOBZ2Ubg",
+        "organizations_url": "https://api.github.com/users/Tekush1/orgs",
+        "received_events_url": "https://api.github.com/users/Tekush1/received_events",
+        "repos_url": "https://api.github.com/users/Tekush1/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Tekush1/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Tekush1/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Tekush1",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Tekush1/narayanastra/commit/db70488b3ed43e2ccb27d24c037c43e572838bb9",
+      "node_id": "C_kwDOV3-PDNoAKGRiNzA0ODhiM2VkNDNlMmNjYjI3ZDI0YzAzN2M0M2U1NzI4MzhiYjk",
+      "parents": [
+        {
+          "html_url": "https://github.com/Tekush1/narayanastra/commit/0d36619289331209a5e3d7ecf3b404c0dc3f2afc",
+          "sha": "0d36619289331209a5e3d7ecf3b404c0dc3f2afc",
+          "url": "https://api.github.com/repos/Tekush1/narayanastra/commits/0d36619289331209a5e3d7ecf3b404c0dc3f2afc"
+        }
+      ],
+      "sha": "db70488b3ed43e2ccb27d24c037c43e572838bb9",
+      "url": "https://api.github.com/repos/Tekush1/narayanastra/commits/db70488b3ed43e2ccb27d24c037c43e572838bb9"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/94213230?v=4",
+        "events_url": "https://api.github.com/users/Tekush1/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Tekush1/followers",
+        "following_url": "https://api.github.com/users/Tekush1/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Tekush1/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Tekush1",
+        "id": 94213230,
+        "login": "Tekush1",
+        "node_id": "U_kgDOBZ2Ubg",
+        "organizations_url": "https://api.github.com/users/Tekush1/orgs",
+        "received_events_url": "https://api.github.com/users/Tekush1/received_events",
+        "repos_url": "https://api.github.com/users/Tekush1/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Tekush1/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Tekush1/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Tekush1",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Tekush1/narayanastra/commits/0d36619289331209a5e3d7ecf3b404c0dc3f2afc/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T00:19:47Z",
+          "email": "94213230+Tekush1@users.noreply.github.com",
+          "name": "Tekush1"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T00:19:47Z",
+          "email": "94213230+Tekush1@users.noreply.github.com",
+          "name": "Tekush1"
+        },
+        "message": "ci: add GitHub Actions workflow and 2.0 README\n\n- fmt, clippy, tests, smoke scan and Windows type-check on every push\n- Static musl (x86_64, aarch64) and Windows release builds on tags\n- README rewritten for the 2.0 feature set",
+        "tree": {
+          "sha": "5bf77dac8d578ad5b93f7123dff2d1ae332f75db",
+          "url": "https://api.github.com/repos/Tekush1/narayanastra/git/trees/5bf77dac8d578ad5b93f7123dff2d1ae332f75db"
+        },
+        "url": "https://api.github.com/repos/Tekush1/narayanastra/git/commits/0d36619289331209a5e3d7ecf3b404c0dc3f2afc",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/94213230?v=4",
+        "events_url": "https://api.github.com/users/Tekush1/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Tekush1/followers",
+        "following_url": "https://api.github.com/users/Tekush1/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Tekush1/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Tekush1",
+        "id": 94213230,
+        "login": "Tekush1",
+        "node_id": "U_kgDOBZ2Ubg",
+        "organizations_url": "https://api.github.com/users/Tekush1/orgs",
+        "received_events_url": "https://api.github.com/users/Tekush1/received_events",
+        "repos_url": "https://api.github.com/users/Tekush1/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Tekush1/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Tekush1/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Tekush1",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Tekush1/narayanastra/commit/0d36619289331209a5e3d7ecf3b404c0dc3f2afc",
+      "node_id": "C_kwDOV3-PDNoAKDBkMzY2MTkyODkzMzEyMDlhNWUzZDdlY2YzYjQwNGMwZGMzZjJhZmM",
+      "parents": [
+        {
+          "html_url": "https://github.com/Tekush1/narayanastra/commit/694e0a644ba87f7b614335cd22cf0a9dd2b5d224",
+          "sha": "694e0a644ba87f7b614335cd22cf0a9dd2b5d224",
+          "url": "https://api.github.com/repos/Tekush1/narayanastra/commits/694e0a644ba87f7b614335cd22cf0a9dd2b5d224"
+        }
+      ],
+      "sha": "0d36619289331209a5e3d7ecf3b404c0dc3f2afc",
+      "url": "https://api.github.com/repos/Tekush1/narayanastra/commits/0d36619289331209a5e3d7ecf3b404c0dc3f2afc"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/94213230?v=4",
+        "events_url": "https://api.github.com/users/Tekush1/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Tekush1/followers",
+        "following_url": "https://api.github.com/users/Tekush1/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Tekush1/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Tekush1",
+        "id": 94213230,
+        "login": "Tekush1",
+        "node_id": "U_kgDOBZ2Ubg",
+        "organizations_url": "https://api.github.com/users/Tekush1/orgs",
+        "received_events_url": "https://api.github.com/users/Tekush1/received_events",
+        "repos_url": "https://api.github.com/users/Tekush1/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Tekush1/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Tekush1/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Tekush1",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Tekush1/narayanastra/commits/694e0a644ba87f7b614335cd22cf0a9dd2b5d224/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T00:19:47Z",
+          "email": "94213230+Tekush1@users.noreply.github.com",
+          "name": "Tekush1"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T00:19:47Z",
+          "email": "94213230+Tekush1@users.noreply.github.com",
+          "name": "Tekush1"
+        },
+        "message": "feat!: release Narayanastra 2.0\n\nSecurity hardening\n- Replace external utilities (ps, ss, find, lsattr, crontab, last) with\n  native /proc, netlink sock_diag, ioctl and utmp readers\n- List /proc via raw getdents64 so LD_PRELOAD directory hooks cannot\n  filter results\n- Run remaining tools by absolute path from root-owned binaries with a\n  clean environment, timeouts and concurrent output draining\n- UTF-8 safe truncation; report crashed modules as incomplete scans\n- Treat offline disks as untrusted input (re-rooted symlinks, bounded reads)\n- Write reports with O_EXCL|O_NOFOLLOW into a new private directory\n\nDetection improvements\n- Hidden processes via PID brute force; hidden modules via sysfs/kallsyms\n- Bidirectional socket cross-view (TCP/UDP, IPv4/IPv6) and bind() probe\n- Regex-based reverse-shell and shell-history patterns\n- Correct /proc/PID/maps parsing for deleted and memfd mappings\n- Per-region JIT handling for RWX memory\n- Native dpkg verification (diversions, conffiles) plus rpm, pacman, apk\n- IPv6 and CIDR threat-feed matching\n- --full enables the deep checks\n- Package- and context-aware false-positive reduction\n\nNew features\n- Modules: PERSIST, IOURING, EBPF, KHOOKS, CONTAINER\n- In-memory initramfs parsing and compressed kernel module scanning\n- baseline save/diff with HMAC signing; live vs offline crossdiff\n- CLI options: --container, --modules, --collect, --webhook, --hashdb, --feed\n- text/JSON/NDJSON/SARIF/HTML reports, MITRE ATT&CK mapping, exit codes\n- Windows: absolute PowerShell path, task author spoofing and driver\n  signature checks\n- Unit test suite",
+        "tree": {
+          "sha": "056ecefa3e5385737c04ee3f22901c096f493757",
+          "url": "https://api.github.com/repos/Tekush1/narayanastra/git/trees/056ecefa3e5385737c04ee3f22901c096f493757"
+        },
+        "url": "https://api.github.com/repos/Tekush1/narayanastra/git/commits/694e0a644ba87f7b614335cd22cf0a9dd2b5d224",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/94213230?v=4",
+        "events_url": "https://api.github.com/users/Tekush1/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Tekush1/followers",
+        "following_url": "https://api.github.com/users/Tekush1/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Tekush1/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Tekush1",
+        "id": 94213230,
+        "login": "Tekush1",
+        "node_id": "U_kgDOBZ2Ubg",
+        "organizations_url": "https://api.github.com/users/Tekush1/orgs",
+        "received_events_url": "https://api.github.com/users/Tekush1/received_events",
+        "repos_url": "https://api.github.com/users/Tekush1/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Tekush1/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Tekush1/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Tekush1",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Tekush1/narayanastra/commit/694e0a644ba87f7b614335cd22cf0a9dd2b5d224",
+      "node_id": "C_kwDOV3-PDNoAKDY5NGUwYTY0NGJhODdmN2I2MTQzMzVjZDIyY2YwYTlkZDJiNWQyMjQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/Tekush1/narayanastra/commit/6d38d647bb1fd0f610e7887872665733387f4e77",
+          "sha": "6d38d647bb1fd0f610e7887872665733387f4e77",
+          "url": "https://api.github.com/repos/Tekush1/narayanastra/commits/6d38d647bb1fd0f610e7887872665733387f4e77"
+        }
+      ],
+      "sha": "694e0a644ba87f7b614335cd22cf0a9dd2b5d224",
+      "url": "https://api.github.com/repos/Tekush1/narayanastra/commits/694e0a644ba87f7b614335cd22cf0a9dd2b5d224"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/94213230?v=4",
+        "events_url": "https://api.github.com/users/Tekush1/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Tekush1/followers",
+        "following_url": "https://api.github.com/users/Tekush1/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Tekush1/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Tekush1",
+        "id": 94213230,
+        "login": "Tekush1",
+        "node_id": "U_kgDOBZ2Ubg",
+        "organizations_url": "https://api.github.com/users/Tekush1/orgs",
+        "received_events_url": "https://api.github.com/users/Tekush1/received_events",
+        "repos_url": "https://api.github.com/users/Tekush1/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Tekush1/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Tekush1/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Tekush1",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/Tekush1/narayanastra/commits/6d38d647bb1fd0f610e7887872665733387f4e77/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-22T21:53:27Z",
+          "email": "94213230+Tekush1@users.noreply.github.com",
+          "name": "Tekush1"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-22T21:53:27Z",
+          "email": "94213230+Tekush1@users.noreply.github.com",
+          "name": "Tekush1"
+        },
+        "message": "feat: initial release of Narayanastra\n\nPost-compromise rootkit and backdoor scanner for Linux and Windows with\nparallel detection modules, live streaming output and text/JSON reports.",
+        "tree": {
+          "sha": "7242b45f5f708d9e0c7178a59dc0a27e6084d708",
+          "url": "https://api.github.com/repos/Tekush1/narayanastra/git/trees/7242b45f5f708d9e0c7178a59dc0a27e6084d708"
+        },
+        "url": "https://api.github.com/repos/Tekush1/narayanastra/git/commits/6d38d647bb1fd0f610e7887872665733387f4e77",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/94213230?v=4",
+        "events_url": "https://api.github.com/users/Tekush1/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Tekush1/followers",
+        "following_url": "https://api.github.com/users/Tekush1/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Tekush1/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Tekush1",
+        "id": 94213230,
+        "login": "Tekush1",
+        "node_id": "U_kgDOBZ2Ubg",
+        "organizations_url": "https://api.github.com/users/Tekush1/orgs",
+        "received_events_url": "https://api.github.com/users/Tekush1/received_events",
+        "repos_url": "https://api.github.com/users/Tekush1/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Tekush1/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Tekush1/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Tekush1",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/Tekush1/narayanastra/commit/6d38d647bb1fd0f610e7887872665733387f4e77",
+      "node_id": "C_kwDOV3-PDNoAKDZkMzhkNjQ3YmIxZmQwZjYxMGU3ODg3ODcyNjY1NzMzMzg3ZjRlNzc",
+      "parents": [],
+      "sha": "6d38d647bb1fd0f610e7887872665733387f4e77",
+      "url": "https://api.github.com/repos/Tekush1/narayanastra/commits/6d38d647bb1fd0f610e7887872665733387f4e77"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

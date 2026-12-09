@@ -1,0 +1,3444 @@
+{
+  "body": [
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/325939276?v=4",
+        "events_url": "https://api.github.com/users/Ritual-Dev-Git/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Ritual-Dev-Git/followers",
+        "following_url": "https://api.github.com/users/Ritual-Dev-Git/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Ritual-Dev-Git/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Ritual-Dev-Git",
+        "id": 325939276,
+        "login": "Ritual-Dev-Git",
+        "node_id": "U_kgDOE21wTA",
+        "organizations_url": "https://api.github.com/users/Ritual-Dev-Git/orgs",
+        "received_events_url": "https://api.github.com/users/Ritual-Dev-Git/received_events",
+        "repos_url": "https://api.github.com/users/Ritual-Dev-Git/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Ritual-Dev-Git/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Ritual-Dev-Git/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Ritual-Dev-Git",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/69bfedd1e7ad5d11c2542333073ea5071eda8109/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T16:47:34Z",
+          "email": "developer@ritualdev.in",
+          "name": "RitualDev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T16:47:34Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "feat(engines): Phase 5 long-tail ecosystems (Haskell, R, Perl, Lua), custom plugins & lazy loading (#9)\n\nCo-authored-by: divyanshujethi <divyanshujethi@gmail.com>",
+        "tree": {
+          "sha": "a3d0d69528dee8f2bfa546ec29abf8b138fb56fd",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/trees/a3d0d69528dee8f2bfa546ec29abf8b138fb56fd"
+        },
+        "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/commits/69bfedd1e7ad5d11c2542333073ea5071eda8109",
+        "verification": {
+          "payload": "tree a3d0d69528dee8f2bfa546ec29abf8b138fb56fd\nparent 9bf74f57d9977ae2f34efa2c6e804512f3e3fd39\nauthor RitualDev <developer@ritualdev.in> 1795711654 +0530\ncommitter GitHub <noreply@github.com> 1795711654 +0530\n\nfeat(engines): Phase 5 long-tail ecosystems (Haskell, R, Perl, Lua), custom plugins & lazy loading (#9)\n\nCo-authored-by: divyanshujethi <divyanshujethi@gmail.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCGKmCRC1aQ7uu5UhlAAAQfgQADr2he/r3eBqYRuf0SeUpu4N\nc2O5/VUSEi0xmOB0mV50t7HPv6mkKYBDxSD9XyBLCwIx8Qjrpz1L7ZpldEsAqet0\nLv9t/0sPXpZ/6AOEi4bhXHB9k7BoCAlpCG0OLQ8nR6Dg4qyc/AHfQKKHFVRheZ6I\ntyLTR5iQtzmiC9Cu/2iUb0jy56gqzBVFLbFpAYI7zLhwTeb1N08pkdyaSptkJWbH\nFxdGUpjITPM1nxfxkq/oBdjx7fuC8oy1DlMu3tdL2SuowNLmZBCkUMeStezFK9QE\nNyOFr/GFIK/3/r0MsuWfpOtoC18H42yx+u/E9WnFiTXEy2TfI8BCnTBgTshT3y7X\n6CJRRzLMoPdAXTKJsaJ3X+OFLm4cJqeo1PhQVMgMNSugKIUEZEko06+R46a9FlvN\nAn34OfARmLel10yfVBoqK1hyF0RXYFb6xMxy+4Mmf9Uq6OUCOaG6Cr52Fw9NTfid\n+prMPMRY7LnuZPYr69oPESLVM4iJyxPzDP8FHX/jiV6cCr/KKYYwu4S0km71gwJL\njSWLC01OPPkf/s42XhU2Q761H8TxIzTeDnWGweggjjQuW3fcYlFAnD3DLooyR2qH\n7Ornui44+6TKrmM6iuKu/oGBFGJVYUnRPpsUKbfl1Ges8yhzxnElt7mfox/5/FPD\niaqQ94WBy7yXyCvWIyFm\n=LOUK\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-26T16:47:34Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/RitualDev-Lab/poly/commit/69bfedd1e7ad5d11c2542333073ea5071eda8109",
+      "node_id": "C_kwDOVv1ifdoAKDY5YmZlZGQxZTdhZDVkMTFjMjU0MjMzMzA3M2VhNTA3MWVkYTgxMDk",
+      "parents": [
+        {
+          "html_url": "https://github.com/RitualDev-Lab/poly/commit/9bf74f57d9977ae2f34efa2c6e804512f3e3fd39",
+          "sha": "9bf74f57d9977ae2f34efa2c6e804512f3e3fd39",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/9bf74f57d9977ae2f34efa2c6e804512f3e3fd39"
+        }
+      ],
+      "sha": "69bfedd1e7ad5d11c2542333073ea5071eda8109",
+      "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/69bfedd1e7ad5d11c2542333073ea5071eda8109"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/325939276?v=4",
+        "events_url": "https://api.github.com/users/Ritual-Dev-Git/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Ritual-Dev-Git/followers",
+        "following_url": "https://api.github.com/users/Ritual-Dev-Git/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Ritual-Dev-Git/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Ritual-Dev-Git",
+        "id": 325939276,
+        "login": "Ritual-Dev-Git",
+        "node_id": "U_kgDOE21wTA",
+        "organizations_url": "https://api.github.com/users/Ritual-Dev-Git/orgs",
+        "received_events_url": "https://api.github.com/users/Ritual-Dev-Git/received_events",
+        "repos_url": "https://api.github.com/users/Ritual-Dev-Git/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Ritual-Dev-Git/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Ritual-Dev-Git/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Ritual-Dev-Git",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/9bf74f57d9977ae2f34efa2c6e804512f3e3fd39/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T16:33:04Z",
+          "email": "developer@ritualdev.in",
+          "name": "RitualDev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T16:33:04Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "feat(engines): Phase 4 Tier 2 manifest-rewriting ecosystems (JVM, Elixir, Apple/Swift) (#8)\n\nCo-authored-by: divyanshujethi <divyanshujethi@gmail.com>",
+        "tree": {
+          "sha": "880045797d6b781acdcc3baf4d7ae363768d4f49",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/trees/880045797d6b781acdcc3baf4d7ae363768d4f49"
+        },
+        "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/commits/9bf74f57d9977ae2f34efa2c6e804512f3e3fd39",
+        "verification": {
+          "payload": "tree 880045797d6b781acdcc3baf4d7ae363768d4f49\nparent 13ef5689aae698259bde83e68efdefb01b62f1d7\nauthor RitualDev <developer@ritualdev.in> 1795710784 +0530\ncommitter GitHub <noreply@github.com> 1795710784 +0530\n\nfeat(engines): Phase 4 Tier 2 manifest-rewriting ecosystems (JVM, Elixir, Apple/Swift) (#8)\n\nCo-authored-by: divyanshujethi <divyanshujethi@gmail.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCF9BCRC1aQ7uu5UhlAAAP2wQABIk8Cev1dMu/ibJwiBiuIJM\nKoopXIt/uS5Tp4ymx+2c5Qej4Ff3Ig41fOofkI2+wnlffebRHvJPeiGTkIR2b6e+\n0xTaN86HhHHDH/Cc1J6KK/f6iMjf4WdGo9yzbkVOyFVKzhDUQt78BmWM3fHuxLAp\nwZd2qHMUlbt1pSHJoXy4VY9UOLbUgKnsNsmA3E0uHDSjRGl2j+AUcYLYBXIR/49H\neaTQ54L+UABTinK1ECTL1YbB3WR87LWeh2qlDstSAqJgaThnkC1YQFwg7swObiYs\nbctpORCxDMGZcQs7eDZKXVPuMxqImgM3G0eGEspYKeLNFBDULvOV/+M/fQilWtZu\nqDo/rradaKrk2DHWAk5dJYtsHBIp/LS46qcaohdhMCms5G49na031U1zhIE2pB9p\nFBGkPsY4OCWlnVAUrbz067ImmbN6ro9oKonJrZZkyOlyW52PQ4wSTdq5r/9wkuES\nxXXro3gzGFcmCyuyXDseHfWcRdKQF380TS9w+s2LOf5r9ivql2swy4g4pdM3XNng\ny4z5YX2AtyrpP2/5TVVEU/Sd5VYXFmWQNA7C0tNZIfujjDF6nWHmwMzSLWRIRxBh\ntFw8o98POOuIBcfZN5rquEEg1cqcm6VwUlcj7OfzPYXVmzV5w0p9KUBxTiynKa+B\ne4PY0CTNOaJlj51pNcl0\n=83z2\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-26T16:33:05Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/RitualDev-Lab/poly/commit/9bf74f57d9977ae2f34efa2c6e804512f3e3fd39",
+      "node_id": "C_kwDOVv1ifdoAKDliZjc0ZjU3ZDk5NzdhZTJmMzRlZmEyYzZlODA0NTEyZjNlM2ZkMzk",
+      "parents": [
+        {
+          "html_url": "https://github.com/RitualDev-Lab/poly/commit/13ef5689aae698259bde83e68efdefb01b62f1d7",
+          "sha": "13ef5689aae698259bde83e68efdefb01b62f1d7",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/13ef5689aae698259bde83e68efdefb01b62f1d7"
+        }
+      ],
+      "sha": "9bf74f57d9977ae2f34efa2c6e804512f3e3fd39",
+      "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/9bf74f57d9977ae2f34efa2c6e804512f3e3fd39"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/325939276?v=4",
+        "events_url": "https://api.github.com/users/Ritual-Dev-Git/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Ritual-Dev-Git/followers",
+        "following_url": "https://api.github.com/users/Ritual-Dev-Git/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Ritual-Dev-Git/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Ritual-Dev-Git",
+        "id": 325939276,
+        "login": "Ritual-Dev-Git",
+        "node_id": "U_kgDOE21wTA",
+        "organizations_url": "https://api.github.com/users/Ritual-Dev-Git/orgs",
+        "received_events_url": "https://api.github.com/users/Ritual-Dev-Git/received_events",
+        "repos_url": "https://api.github.com/users/Ritual-Dev-Git/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Ritual-Dev-Git/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Ritual-Dev-Git/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Ritual-Dev-Git",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/13ef5689aae698259bde83e68efdefb01b62f1d7/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T16:20:09Z",
+          "email": "developer@ritualdev.in",
+          "name": "RitualDev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T16:20:09Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "feat(engines): Phase 3 native C/C++ (Conan, vcpkg, Meson) & Julia Pkg.jl ecosystems (#7)\n\nCo-authored-by: divyanshujethi <divyanshujethi@gmail.com>",
+        "tree": {
+          "sha": "7c8dfe04543469a67c9aff6cde2173ff6010d191",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/trees/7c8dfe04543469a67c9aff6cde2173ff6010d191"
+        },
+        "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/commits/13ef5689aae698259bde83e68efdefb01b62f1d7",
+        "verification": {
+          "payload": "tree 7c8dfe04543469a67c9aff6cde2173ff6010d191\nparent 9b9d83b4e643201727bea0cf14fde888ec74fdf0\nauthor RitualDev <developer@ritualdev.in> 1795710009 +0530\ncommitter GitHub <noreply@github.com> 1795710009 +0530\n\nfeat(engines): Phase 3 native C/C++ (Conan, vcpkg, Meson) & Julia Pkg.jl ecosystems (#7)\n\nCo-authored-by: divyanshujethi <divyanshujethi@gmail.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCFw5CRC1aQ7uu5UhlAAAwf0QAKM3BexZ6IQbC0IyOacqQkQ4\nZ8bmMpmR8ilhvlQEdR2szbdeg9AlgU2vK2SOMzVoW8qY060iGoBnOSMh2uoJrI3x\n5bWktztegCK5HBj9mgrePrVCwXqNylGl47uYZqthXgN+aVdi8jyd//GONl3DmsDR\nKWlVQzuSoYS1uhywj9GkZA/t32Qd2XIkCR21N399ceaOtRSi9YBG/+IQTYUvWzXx\nUVxa411D63prVGneqk1sxKQapIqNKOnXNvtedDTaMZmBPydYfPtjj4JpDY5QVoD8\nbywzwHbw79M4gS9HmCvzOXopKnMAUgVmt8NZaHCm/nAcWxmap7ml1BYH+HdI/rwU\nCUCUzYFd41OtpoWlKqKQK81DZZtmXQWAKIj/PmThgS6/ary+NZ6Du7D2gwyFn/T/\nwEUiJb9DQQZ8qOXMqONPvkby/eC9XHUb3ZfYU7nIfBl3WB8gI5BbgDJvCS5UNRo8\n54j7coksM1J9G9WHEmqk0URkV/oOs8n0/rvELmkYBuGANt8jw9Ou1d0x9wf3nq9b\n0Uic22Yc4Fyg77lCn/KO8UArz8xOrcaSNcBaKAs9uvYciR0aYIrUweFvHlu7mn9c\nJm8sMSqUqCRF2+/qfSXrZrgvO7xuNB21DHMpEnjI/RBV7Balpry/Cz6Ls0F1GYlf\nhG87VtCC2bv3Ch2Zy9nw\n=ET2i\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-26T16:20:09Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/RitualDev-Lab/poly/commit/13ef5689aae698259bde83e68efdefb01b62f1d7",
+      "node_id": "C_kwDOVv1ifdoAKDEzZWY1Njg5YWFlNjk4MjU5YmRlODNlNjhlZmRlZmIwMWI2MmYxZDc",
+      "parents": [
+        {
+          "html_url": "https://github.com/RitualDev-Lab/poly/commit/9b9d83b4e643201727bea0cf14fde888ec74fdf0",
+          "sha": "9b9d83b4e643201727bea0cf14fde888ec74fdf0",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/9b9d83b4e643201727bea0cf14fde888ec74fdf0"
+        }
+      ],
+      "sha": "13ef5689aae698259bde83e68efdefb01b62f1d7",
+      "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/13ef5689aae698259bde83e68efdefb01b62f1d7"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/325939276?v=4",
+        "events_url": "https://api.github.com/users/Ritual-Dev-Git/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Ritual-Dev-Git/followers",
+        "following_url": "https://api.github.com/users/Ritual-Dev-Git/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Ritual-Dev-Git/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Ritual-Dev-Git",
+        "id": 325939276,
+        "login": "Ritual-Dev-Git",
+        "node_id": "U_kgDOE21wTA",
+        "organizations_url": "https://api.github.com/users/Ritual-Dev-Git/orgs",
+        "received_events_url": "https://api.github.com/users/Ritual-Dev-Git/received_events",
+        "repos_url": "https://api.github.com/users/Ritual-Dev-Git/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Ritual-Dev-Git/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Ritual-Dev-Git/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Ritual-Dev-Git",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/9b9d83b4e643201727bea0cf14fde888ec74fdf0/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T16:08:56Z",
+          "email": "developer@ritualdev.in",
+          "name": "RitualDev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T16:08:56Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "feat(engines): Phase 2 Tier 1 backend & mobile ecosystems (NuGet, Composer, RubyGems, Pub) (#6)\n\nCo-authored-by: divyanshujethi <divyanshujethi@gmail.com>",
+        "tree": {
+          "sha": "adb520a7f388beda0ca20e38a1bb603cdec456de",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/trees/adb520a7f388beda0ca20e38a1bb603cdec456de"
+        },
+        "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/commits/9b9d83b4e643201727bea0cf14fde888ec74fdf0",
+        "verification": {
+          "payload": "tree adb520a7f388beda0ca20e38a1bb603cdec456de\nparent 162b2d5f5715a68121fc65d9b2131910799614b1\nauthor RitualDev <developer@ritualdev.in> 1795709336 +0530\ncommitter GitHub <noreply@github.com> 1795709336 +0530\n\nfeat(engines): Phase 2 Tier 1 backend & mobile ecosystems (NuGet, Composer, RubyGems, Pub) (#6)\n\nCo-authored-by: divyanshujethi <divyanshujethi@gmail.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCFmYCRC1aQ7uu5UhlAAAGF4QAGDF3ynIoGAcomQycCzJrNCx\nR78+gwar05NZjfTZtFmx0jJwLRBq6jBhzZZ+ReSvy54AcLUfLzNtrxW4+HqKw0yF\nQiHXHvG64CdsxGqsHSNG0xTCet/xNuSYA2DDAYuGnGOBImmmU/iThCa2PSLWG2vF\nkZkxOu67ql+PBGH+CtgBZAQ5Sm9KleqW+Ujjb6CWB6OZSpbXbVcAxpACzxD1QbdD\n6EFbpKCjUd6ejodZojmmelqeltC9/aSb2lOuoLj56dJMmetMQDfH8m+jtCxOHkVc\nd3EE2EBLVoY08QViM7JTeWta880dAiZu4m1+Q7BHXYrVh45P5cqU+1LtJRHxokz0\n++x3EDZHyM6Axa6pvJCjmRpzFBPuZtkZeQg7/ihe3q854C6k2+i82XcutZHqOPwA\naNKB0N2Dg/8+/QBcdsevA1oBGGrPjHQF+tawMUKkYClqqd0QUoLwn5/jHgeG3psN\nVVz/m/U1hFEEAsuzpqUEwE/CJUtsrUUYgGVXNL2EUYpCYSkLoQbDd8h4aCMVtrdl\nY9924B5C6x6XAW+P+m2oRmSvk86DC3YfL05W2vcCrhiKIhQZhAcjJB6eGshLg1za\nyAhewXndgyJxedUGyG6n/uRKFoi77wMS9N4M6jBsKYi2BveLhZbOxSzbTkx06aD0\nYuz+L8wmZ7aIT0aDBJBm\n=y4sR\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-26T16:08:56Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/RitualDev-Lab/poly/commit/9b9d83b4e643201727bea0cf14fde888ec74fdf0",
+      "node_id": "C_kwDOVv1ifdoAKDliOWQ4M2I0ZTY0MzIwMTcyN2JlYTBjZjE0ZmRlODg4ZWM3NGZkZjA",
+      "parents": [
+        {
+          "html_url": "https://github.com/RitualDev-Lab/poly/commit/162b2d5f5715a68121fc65d9b2131910799614b1",
+          "sha": "162b2d5f5715a68121fc65d9b2131910799614b1",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/162b2d5f5715a68121fc65d9b2131910799614b1"
+        }
+      ],
+      "sha": "9b9d83b4e643201727bea0cf14fde888ec74fdf0",
+      "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/9b9d83b4e643201727bea0cf14fde888ec74fdf0"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/325939276?v=4",
+        "events_url": "https://api.github.com/users/Ritual-Dev-Git/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Ritual-Dev-Git/followers",
+        "following_url": "https://api.github.com/users/Ritual-Dev-Git/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Ritual-Dev-Git/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Ritual-Dev-Git",
+        "id": 325939276,
+        "login": "Ritual-Dev-Git",
+        "node_id": "U_kgDOE21wTA",
+        "organizations_url": "https://api.github.com/users/Ritual-Dev-Git/orgs",
+        "received_events_url": "https://api.github.com/users/Ritual-Dev-Git/received_events",
+        "repos_url": "https://api.github.com/users/Ritual-Dev-Git/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Ritual-Dev-Git/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Ritual-Dev-Git/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Ritual-Dev-Git",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/162b2d5f5715a68121fc65d9b2131910799614b1/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-26T16:00:50Z",
+          "email": "developer@ritualdev.in",
+          "name": "RitualDev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-26T16:00:50Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "feat(engines): Phase 1 declarative EngineRegistry, glob detector & Deno/JSR, Pipenv, Conda support (#5)\n\nCo-authored-by: divyanshujethi <divyanshujethi@gmail.com>",
+        "tree": {
+          "sha": "f721cf6e44c49693f9cc0f45228bd46c308ccf9b",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/trees/f721cf6e44c49693f9cc0f45228bd46c308ccf9b"
+        },
+        "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/commits/162b2d5f5715a68121fc65d9b2131910799614b1",
+        "verification": {
+          "payload": "tree f721cf6e44c49693f9cc0f45228bd46c308ccf9b\nparent 1fc2082b22d08a7b4636ebc0c5c578b1eac6bf6e\nauthor RitualDev <developer@ritualdev.in> 1795708850 +0530\ncommitter GitHub <noreply@github.com> 1795708850 +0530\n\nfeat(engines): Phase 1 declarative EngineRegistry, glob detector & Deno/JSR, Pipenv, Conda support (#5)\n\nCo-authored-by: divyanshujethi <divyanshujethi@gmail.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCFeyCRC1aQ7uu5UhlAAA0bwQAGLzfxGhHbb5MnVBIq4Kl6wR\nnfEw76OvoF03KPLEYZNm0gfjHTVca8ouNaNvF4aPE300qj6wkpHhgJzqFDmlEOMc\nMVgtIovX9PwFgDaDByxlkL7vMKD69izR7K6kaJhyDLyIbds+3WSsYfws7kpBB/6q\neP0QyfDg8fRDKmZfnlHH52qOmD5GhPaucmhGIsyA+OfWfpYbu7FMzcZtVcykOpIS\nXjtr++Id+XIuOHq8h7yOGFu/AnreXZefMi9M5668K0nb29i/Gd8TXl+GofBbVbG8\nqk892pdTg/p0q92DgIiKMAIn3sa108r4+A1LY0Cijj/MWp3NpB6av8DZNWSDvBHB\n7fgCPP8OsJry34raRSutYBPbrOnfiMgu3kxxVrlUI2aQmRzwMOiYrhRW0CQQgAH2\nHUJ5joJmXSNsP1FqEBWjkyQFzVfNMrOnJVFOzARR85PoOc8Lv5HnOLQkR2+zbEZd\nhZQ88TimUx+bVppZM/TZTk2rpMbvHjdq6gLMpd+oUkjUpS4srDz/gqIwixzUsyZY\nyD/dbCGHu1vBlG2wIY9aLecLCrexyHbR/iaoRY+Ktyc8/wDWzmDt1zHg9/Pori+0\nvZoFjWK+DyZxfEuE5LqGJNuC2fKOAku6PgLridYsDaDIMPMGmg1/DLUpEWaQfThd\ntEYEnm6b75yg8WjnZN5p\n=SKG+\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-26T16:00:51Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/RitualDev-Lab/poly/commit/162b2d5f5715a68121fc65d9b2131910799614b1",
+      "node_id": "C_kwDOVv1ifdoAKDE2MmIyZDVmNTcxNWE2ODEyMWZjNjVkOWIyMTMxOTEwNzk5NjE0YjE",
+      "parents": [
+        {
+          "html_url": "https://github.com/RitualDev-Lab/poly/commit/1fc2082b22d08a7b4636ebc0c5c578b1eac6bf6e",
+          "sha": "1fc2082b22d08a7b4636ebc0c5c578b1eac6bf6e",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/1fc2082b22d08a7b4636ebc0c5c578b1eac6bf6e"
+        }
+      ],
+      "sha": "162b2d5f5715a68121fc65d9b2131910799614b1",
+      "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/162b2d5f5715a68121fc65d9b2131910799614b1"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/325939276?v=4",
+        "events_url": "https://api.github.com/users/Ritual-Dev-Git/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Ritual-Dev-Git/followers",
+        "following_url": "https://api.github.com/users/Ritual-Dev-Git/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Ritual-Dev-Git/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Ritual-Dev-Git",
+        "id": 325939276,
+        "login": "Ritual-Dev-Git",
+        "node_id": "U_kgDOE21wTA",
+        "organizations_url": "https://api.github.com/users/Ritual-Dev-Git/orgs",
+        "received_events_url": "https://api.github.com/users/Ritual-Dev-Git/received_events",
+        "repos_url": "https://api.github.com/users/Ritual-Dev-Git/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Ritual-Dev-Git/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Ritual-Dev-Git/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Ritual-Dev-Git",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/1fc2082b22d08a7b4636ebc0c5c578b1eac6bf6e/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-25T08:45:43Z",
+          "email": "developer@ritualdev.in",
+          "name": "RitualDev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-25T08:45:43Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "feat(phase5): add Python py.typed marker and Trove classifiers (#4)\n\nCo-authored-by: divyanshujethi <divyanshujethi@gmail.com>",
+        "tree": {
+          "sha": "36bf07c8fcf37a3942ea9b8d722e92e4ccb75217",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/trees/36bf07c8fcf37a3942ea9b8d722e92e4ccb75217"
+        },
+        "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/commits/1fc2082b22d08a7b4636ebc0c5c578b1eac6bf6e",
+        "verification": {
+          "payload": "tree 36bf07c8fcf37a3942ea9b8d722e92e4ccb75217\nparent 802d19dcccd180542c03adcfd19a473a876476cb\nauthor RitualDev <developer@ritualdev.in> 1795596343 +0530\ncommitter GitHub <noreply@github.com> 1795596343 +0530\n\nfeat(phase5): add Python py.typed marker and Trove classifiers (#4)\n\nCo-authored-by: divyanshujethi <divyanshujethi@gmail.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBqA3CRC1aQ7uu5UhlAAAL/4QACqjgnKEI+Ekqoe6gb2jqfRX\nLRklfysSc4Q465f6dfJjNabAbcTnbGS3nhQgMlIjzgFocjGMRpEUOpxiCV6k9tni\nRwbdkSB6I0shPBUnh/57X5yxemjzH+/qNW4ik3yFAlYMunxlpd+fepOFUlViKUht\nLe2UZKDNg5WwAd/WRVS/1o0ayCECH+g6c2JAqyjwJazcjq2/LGxkLpEO0WEtlUXg\n9YHzvHcu0fdXo6GpNUi9FZzzdVc9Eu3R56JHdTJ+p+j1kxP5dN+7NWwLRcpvFAz2\nGNTbiprH3vshkoDq7FLmB88hnZG6PbsREzvEKzAGa16WaP3wBzezsx1u2hm8G9AC\n1EEYr17f7lEQXtg8r8aEFGbwhWCOM33jUzp+FdrkKmyVmz2aCBtfiOSfbsgOuQKz\nkcJr5+loOtgxXMEknUVyePCTmgdsSvGTTXHy6A1e7tJiFMzJpzpWTlM4q4LjBifJ\nSzMuUm/N74esti2cGY84jMiC4oB8TXcomzAXLjBkTvooXLnPKxpHh3XmNI6iTfoW\nuaOJxNolkyIwRVSNhADGhmX5Vxe1mKMWkpLO0sYxv7Vg8PLC2ayxy7e5m6APVFo8\nUl7yaadENN6oRrC2Dzjxy6HBMLc3vcaA+6TvmcPScnFTvUo4MnfOSalTk7j7Sru1\nLIS8RDSIVjKuM2NC58jr\n=DpiA\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-25T08:45:44Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/RitualDev-Lab/poly/commit/1fc2082b22d08a7b4636ebc0c5c578b1eac6bf6e",
+      "node_id": "C_kwDOVv1ifdoAKDFmYzIwODJiMjJkMDhhN2I0NjM2ZWJjMGM1YzU3OGIxZWFjNmJmNmU",
+      "parents": [
+        {
+          "html_url": "https://github.com/RitualDev-Lab/poly/commit/802d19dcccd180542c03adcfd19a473a876476cb",
+          "sha": "802d19dcccd180542c03adcfd19a473a876476cb",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/802d19dcccd180542c03adcfd19a473a876476cb"
+        }
+      ],
+      "sha": "1fc2082b22d08a7b4636ebc0c5c578b1eac6bf6e",
+      "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/1fc2082b22d08a7b4636ebc0c5c578b1eac6bf6e"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/325939276?v=4",
+        "events_url": "https://api.github.com/users/Ritual-Dev-Git/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Ritual-Dev-Git/followers",
+        "following_url": "https://api.github.com/users/Ritual-Dev-Git/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Ritual-Dev-Git/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Ritual-Dev-Git",
+        "id": 325939276,
+        "login": "Ritual-Dev-Git",
+        "node_id": "U_kgDOE21wTA",
+        "organizations_url": "https://api.github.com/users/Ritual-Dev-Git/orgs",
+        "received_events_url": "https://api.github.com/users/Ritual-Dev-Git/received_events",
+        "repos_url": "https://api.github.com/users/Ritual-Dev-Git/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Ritual-Dev-Git/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Ritual-Dev-Git/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Ritual-Dev-Git",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/802d19dcccd180542c03adcfd19a473a876476cb/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-25T08:11:33Z",
+          "email": "developer@ritualdev.in",
+          "name": "RitualDev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-25T08:11:33Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "docs(phase3): add Built with Poly badge, comparison matrix, and CHANGELOG (#3)\n\nCo-authored-by: divyanshujethi <divyanshujethi@gmail.com>",
+        "tree": {
+          "sha": "54237f7c4e01c9c13ab2665c28a87a1e9ea813da",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/trees/54237f7c4e01c9c13ab2665c28a87a1e9ea813da"
+        },
+        "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/commits/802d19dcccd180542c03adcfd19a473a876476cb",
+        "verification": {
+          "payload": "tree 54237f7c4e01c9c13ab2665c28a87a1e9ea813da\nparent effb6081fa8a02b1805ecefc6c7de6251b570023\nauthor RitualDev <developer@ritualdev.in> 1795594293 +0530\ncommitter GitHub <noreply@github.com> 1795594293 +0530\n\ndocs(phase3): add Built with Poly badge, comparison matrix, and CHANGELOG (#3)\n\nCo-authored-by: divyanshujethi <divyanshujethi@gmail.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBpg1CRC1aQ7uu5UhlAAA70EQAE0ULtVb7DrNsH0YYBHWNnwx\nKNc2IqbHNPFNcFiI5ti0A9wOnbxyQ4TMpoJz2APtNN1KN/ge8ZonsXsvCKyLV4Ip\nSF63Q335aQdsWGmJxmUxefDw22MX5w2ru9G1g8vvDDXOeI9PMtzmv+DKXQ7gBt/R\nLqqvznarmKk7wZ2AKPVH3cZwEaPCWsJaL2tFLGE8wGRqyX3u+YxE8mMv4PCwPA7r\nprAmem2Zqz4CiIGKPF37CKCFtT8BGmdVD1xoyyNHW8z7VJaHZwajtGXdzA2z8uzi\n4Gbtbz3pUeIaF8HuPLOV4KeP5MZhU5aTSaq8s3/d2cOlWyxsuhyc6ZG6m9M5Ihra\nRUzAnK4fnHJoZhdHRslvBmDgWiEH5UvsUthIPlncIqyQVaGVEUy6XPcjXTfTshi8\nhxyckZ28W9BxabUqkR1xr/2pPIJr0YZa4WBVda9t6ah+3/aaRfFsotnvSDE1zQs7\njmb17bDxeN+0bfmFXnTC9xP5JI/5qGMSCAmJJvOfYwwLnfTdLQ/PexZ4toZ8Yjd1\nSlod2bP3Fl+Y90g07NLjRVGEI4oJtB73blnA9c5Ady1+EDabZmBwD3mmRq5Be+8N\neSXuFzyYQFiWW5V2rp3Eu5aHQo53WVOxKM+nw9F2MtjD7mwRhjBxEsGghjSkfR8c\nYkHiEjp92bPkTdEj3ztk\n=WiVc\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-25T08:11:33Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/RitualDev-Lab/poly/commit/802d19dcccd180542c03adcfd19a473a876476cb",
+      "node_id": "C_kwDOVv1ifdoAKDgwMmQxOWRjY2NkMTgwNTQyYzAzYWRjZmQxOWE0NzNhODc2NDc2Y2I",
+      "parents": [
+        {
+          "html_url": "https://github.com/RitualDev-Lab/poly/commit/effb6081fa8a02b1805ecefc6c7de6251b570023",
+          "sha": "effb6081fa8a02b1805ecefc6c7de6251b570023",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/effb6081fa8a02b1805ecefc6c7de6251b570023"
+        }
+      ],
+      "sha": "802d19dcccd180542c03adcfd19a473a876476cb",
+      "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/802d19dcccd180542c03adcfd19a473a876476cb"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/325939276?v=4",
+        "events_url": "https://api.github.com/users/Ritual-Dev-Git/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Ritual-Dev-Git/followers",
+        "following_url": "https://api.github.com/users/Ritual-Dev-Git/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Ritual-Dev-Git/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Ritual-Dev-Git",
+        "id": 325939276,
+        "login": "Ritual-Dev-Git",
+        "node_id": "U_kgDOE21wTA",
+        "organizations_url": "https://api.github.com/users/Ritual-Dev-Git/orgs",
+        "received_events_url": "https://api.github.com/users/Ritual-Dev-Git/received_events",
+        "repos_url": "https://api.github.com/users/Ritual-Dev-Git/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Ritual-Dev-Git/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Ritual-Dev-Git/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Ritual-Dev-Git",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/effb6081fa8a02b1805ecefc6c7de6251b570023/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-25T07:49:59Z",
+          "email": "developer@ritualdev.in",
+          "name": "RitualDev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-25T07:49:59Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "feat(packaging): add Winget v0.6.2 manifests and conda-forge recipe for poly-build (#2)\n\nCo-authored-by: divyanshujethi <divyanshujethi@gmail.com>",
+        "tree": {
+          "sha": "56505836f6e50b21728992d88a1dc12154539111",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/trees/56505836f6e50b21728992d88a1dc12154539111"
+        },
+        "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/commits/effb6081fa8a02b1805ecefc6c7de6251b570023",
+        "verification": {
+          "payload": "tree 56505836f6e50b21728992d88a1dc12154539111\nparent 06412cd054b4aaa46f110e7f3c9588cc3ad7281b\nauthor RitualDev <developer@ritualdev.in> 1795592999 +0530\ncommitter GitHub <noreply@github.com> 1795592999 +0530\n\nfeat(packaging): add Winget v0.6.2 manifests and conda-forge recipe for poly-build (#2)\n\nCo-authored-by: divyanshujethi <divyanshujethi@gmail.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBpMnCRC1aQ7uu5UhlAAA1yoQAD/2voLdkVeY55sYmowvXV8+\nG+bRevjODYVfoa8w0mwSNIoxS9iNzwIskGbjAW/l0frx9AZ32P2OvlEwnVPM9Lyj\n2OF72SB1DBwgAPxK9BfTKJOdIGJCdcuOtD4b4A4AXwFVbbLhgAaSIYfMni3b30Fo\njX6hoS2lEZO54IbvVZQQcqA7ru2dxQmBnSrE2iG75YY2wk4Qm2ayio6N99pPguQD\nbeBFqXyt94Wb5lp6js+XI3CMuYzsIWzCQ7Y7MvxnLrbUaLAOYflPK1u2wWkPV7DS\nQoVZ4yV/jdmhcfiXSE7399WjB2UQonYF7OnbE4rLw5pSiZt6L+jC4jXeMSM6uB89\niQs/E/Dwejf0R6lCOAIJ0g6CtI2B1WMHugPbcnkVuUVigKi7/WxMuxOEAG9JV3Ws\nmaWMbDrmjqTLp3xYYHAjv3mDxTQXuOtUPe22i5u1v3E60wLhdeedI8umjLXtWI4r\n2546qtf4H908VDWvSM0uMIeBNArRFXJbtmCiOpKL5S7fCRwawd+bzaWcIpa+WQ6b\nmgeHcBKEx+vfwHjIYvixhBJmMi1f3VVvg2SjwnrJxOG2HEFPxRRO8rEEVQTUZCKi\nEyrtrvDbTjmth2e7scv9GrtY7QcKVNLC93ULmtkkYcyLXzpAXLIdnfS4ZSPJGXcY\nGMvd3vzdVrqkvL/JDxs1\n=ADog\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-25T07:49:59Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/RitualDev-Lab/poly/commit/effb6081fa8a02b1805ecefc6c7de6251b570023",
+      "node_id": "C_kwDOVv1ifdoAKGVmZmI2MDgxZmE4YTAyYjE4MDVlY2VmYzZjN2RlNjI1MWI1NzAwMjM",
+      "parents": [
+        {
+          "html_url": "https://github.com/RitualDev-Lab/poly/commit/06412cd054b4aaa46f110e7f3c9588cc3ad7281b",
+          "sha": "06412cd054b4aaa46f110e7f3c9588cc3ad7281b",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/06412cd054b4aaa46f110e7f3c9588cc3ad7281b"
+        }
+      ],
+      "sha": "effb6081fa8a02b1805ecefc6c7de6251b570023",
+      "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/effb6081fa8a02b1805ecefc6c7de6251b570023"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/325939276?v=4",
+        "events_url": "https://api.github.com/users/Ritual-Dev-Git/events{/privacy}",
+        "followers_url": "https://api.github.com/users/Ritual-Dev-Git/followers",
+        "following_url": "https://api.github.com/users/Ritual-Dev-Git/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Ritual-Dev-Git/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/Ritual-Dev-Git",
+        "id": 325939276,
+        "login": "Ritual-Dev-Git",
+        "node_id": "U_kgDOE21wTA",
+        "organizations_url": "https://api.github.com/users/Ritual-Dev-Git/orgs",
+        "received_events_url": "https://api.github.com/users/Ritual-Dev-Git/received_events",
+        "repos_url": "https://api.github.com/users/Ritual-Dev-Git/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/Ritual-Dev-Git/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Ritual-Dev-Git/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/Ritual-Dev-Git",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/06412cd054b4aaa46f110e7f3c9588cc3ad7281b/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T19:33:01Z",
+          "email": "developer@ritualdev.in",
+          "name": "RitualDev"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T19:33:01Z",
+          "email": "noreply@github.com",
+          "name": "GitHub"
+        },
+        "message": "fix(ci): drop macos-latest runner and isolate branch env vars in test (#1)\n\n* fix(ci): remove macos-latest matrix leg to prevent 15m runner hangs\n\n* fix(tests): clear GITHUB_HEAD_REF and CI env vars before branch detection assertion\n\n---------\n\nCo-authored-by: divyanshujethi <divyanshujethi@gmail.com>",
+        "tree": {
+          "sha": "75ce6178898f4ba5f1706bf116dbc11d68668bd8",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/trees/75ce6178898f4ba5f1706bf116dbc11d68668bd8"
+        },
+        "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/commits/06412cd054b4aaa46f110e7f3c9588cc3ad7281b",
+        "verification": {
+          "payload": "tree 75ce6178898f4ba5f1706bf116dbc11d68668bd8\nparent 570c2e75431272fa9cc4c272955a2a79337c0f61\nauthor RitualDev <developer@ritualdev.in> 1795548781 +0530\ncommitter GitHub <noreply@github.com> 1795548781 +0530\n\nfix(ci): drop macos-latest runner and isolate branch env vars in test (#1)\n\n* fix(ci): remove macos-latest matrix leg to prevent 15m runner hangs\n\n* fix(tests): clear GITHUB_HEAD_REF and CI env vars before branch detection assertion\n\n---------\n\nCo-authored-by: divyanshujethi <divyanshujethi@gmail.com>",
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBeZtCRC1aQ7uu5UhlAAAYHoQABryYNCFqOEDrs9v9UbqQo15\n+M5mLO0aNL1QOwg2S7Z8ClYAVgNw4O7Srev0W7aWrnapEOtQdzPIc8uPiI370fke\npe3cMuvU4G2QyeBI+PbttR1R+MfG13Z3ZJGmyn+eg1QUcjD8mxbZrF4ytKaEiK6F\n0MWcTipbn+BUrWE0C5/M7xWzsnQ09OiEg0tOmqoDr1NeCVtS8v7s4n70+K19SyzE\nrzpLXFvG3bqRoHH29MHdDu/QjpRa8iIVYicJpEES7FBlV5ziwdwuIualDmTfeSDe\nR7VWFwxpVFtqSk4sWoCCZgzBK6Jtzqe36JCZml6/KAHPkw9eiIRAaKg4+S2kgMKo\nostDnNQixIKNrBv1pSLHAlsil6x08ajMdySsUwUsGkYy/w10THoHch5glblntgbv\nYJY7LfMlRW6Y3dLfQYnKhKQ6TAREOZn+aexrzJw21ubzY/WlrEcHLoKpLbJwFQ30\nbOkJJcHBfOkAoZ21fm+lK0XSU9u99fnfILqeMguo8wsgxCzZlHr2N4QyqM3LuF9m\nNvSYgaheNGxcC+HVqVdn7EuZTlnqUaxRbHgTLxO8Tk+hSCnmMY+oiZooz2wDkyvv\nmwjyYAZWbKU6KrkhURZngiG0FZuZBDmc28/Vg7LsblcPqvUmOGrSDzlfs2ZNLL5m\nva7Tgr8ATUpqp625NXjK\n=xArj\n-----END PGP SIGNATURE-----\n",
+          "verified": true,
+          "verified_at": "2026-11-24T19:33:02Z"
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/web-flow",
+        "id": 19864447,
+        "login": "web-flow",
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/web-flow",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/RitualDev-Lab/poly/commit/06412cd054b4aaa46f110e7f3c9588cc3ad7281b",
+      "node_id": "C_kwDOVv1ifdoAKDA2NDEyY2QwNTRiNGFhYTQ2ZjExMGU3ZjNjOTU4OGNjM2FkNzI4MWI",
+      "parents": [
+        {
+          "html_url": "https://github.com/RitualDev-Lab/poly/commit/570c2e75431272fa9cc4c272955a2a79337c0f61",
+          "sha": "570c2e75431272fa9cc4c272955a2a79337c0f61",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/570c2e75431272fa9cc4c272955a2a79337c0f61"
+        }
+      ],
+      "sha": "06412cd054b4aaa46f110e7f3c9588cc3ad7281b",
+      "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/06412cd054b4aaa46f110e7f3c9588cc3ad7281b"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/570c2e75431272fa9cc4c272955a2a79337c0f61/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T16:33:02Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T16:33:02Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "message": "chore(release): bump @ritualdev-lab/poly to 0.6.2 to align with PyPI poly-build",
+        "tree": {
+          "sha": "36b9afaf7191c2da0f655f14922792c124a93399",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/trees/36b9afaf7191c2da0f655f14922792c124a93399"
+        },
+        "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/commits/570c2e75431272fa9cc4c272955a2a79337c0f61",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/RitualDev-Lab/poly/commit/570c2e75431272fa9cc4c272955a2a79337c0f61",
+      "node_id": "C_kwDOVv1ifdoAKDU3MGMyZTc1NDMxMjcyZmE5Y2M0YzI3Mjk1NWEyYTc5MzM3YzBmNjE",
+      "parents": [
+        {
+          "html_url": "https://github.com/RitualDev-Lab/poly/commit/f077b29237dd2855c2f52025b144bcd03e8b2e96",
+          "sha": "f077b29237dd2855c2f52025b144bcd03e8b2e96",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/f077b29237dd2855c2f52025b144bcd03e8b2e96"
+        }
+      ],
+      "sha": "570c2e75431272fa9cc4c272955a2a79337c0f61",
+      "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/570c2e75431272fa9cc4c272955a2a79337c0f61"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/f077b29237dd2855c2f52025b144bcd03e8b2e96/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-24T09:03:54Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-24T09:03:54Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "message": "feat(pypi): add poly-build Python distribution package and PyPI publishing workflow",
+        "tree": {
+          "sha": "4249d6655faa14166520ec743b13708c81d732b7",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/trees/4249d6655faa14166520ec743b13708c81d732b7"
+        },
+        "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/commits/f077b29237dd2855c2f52025b144bcd03e8b2e96",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/RitualDev-Lab/poly/commit/f077b29237dd2855c2f52025b144bcd03e8b2e96",
+      "node_id": "C_kwDOVv1ifdoAKGYwNzdiMjkyMzdkZDI4NTVjMmY1MjAyNWIxNDRiY2QwM2U4YjJlOTY",
+      "parents": [
+        {
+          "html_url": "https://github.com/RitualDev-Lab/poly/commit/1e5e7ff65fed51aaa1c736b4be320ca82405d3eb",
+          "sha": "1e5e7ff65fed51aaa1c736b4be320ca82405d3eb",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/1e5e7ff65fed51aaa1c736b4be320ca82405d3eb"
+        }
+      ],
+      "sha": "f077b29237dd2855c2f52025b144bcd03e8b2e96",
+      "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/f077b29237dd2855c2f52025b144bcd03e8b2e96"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/1e5e7ff65fed51aaa1c736b4be320ca82405d3eb/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T17:20:38Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T17:20:38Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "message": "chore(release): bump version to 0.6.1",
+        "tree": {
+          "sha": "dc53cbb3fd5a0ab39650a8429eb6af711c2fbceb",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/trees/dc53cbb3fd5a0ab39650a8429eb6af711c2fbceb"
+        },
+        "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/commits/1e5e7ff65fed51aaa1c736b4be320ca82405d3eb",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/RitualDev-Lab/poly/commit/1e5e7ff65fed51aaa1c736b4be320ca82405d3eb",
+      "node_id": "C_kwDOVv1ifdoAKDFlNWU3ZmY2NWZlZDUxYWFhMWM3MzZiNGJlMzIwY2E4MjQwNWQzZWI",
+      "parents": [
+        {
+          "html_url": "https://github.com/RitualDev-Lab/poly/commit/6bdf5c0f28cd90ba25584044d4b09d3f381ed5ef",
+          "sha": "6bdf5c0f28cd90ba25584044d4b09d3f381ed5ef",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/6bdf5c0f28cd90ba25584044d4b09d3f381ed5ef"
+        }
+      ],
+      "sha": "1e5e7ff65fed51aaa1c736b4be320ca82405d3eb",
+      "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/1e5e7ff65fed51aaa1c736b4be320ca82405d3eb"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/6bdf5c0f28cd90ba25584044d4b09d3f381ed5ef/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T16:26:08Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T16:26:08Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "message": "feat(workspace): implement affected-only task and test execution with downstream dependency graph",
+        "tree": {
+          "sha": "186b1f58899105a773aa835971235d52898398df",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/trees/186b1f58899105a773aa835971235d52898398df"
+        },
+        "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/commits/6bdf5c0f28cd90ba25584044d4b09d3f381ed5ef",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/RitualDev-Lab/poly/commit/6bdf5c0f28cd90ba25584044d4b09d3f381ed5ef",
+      "node_id": "C_kwDOVv1ifdoAKDZiZGY1YzBmMjhjZDkwYmEyNTU4NDA0NGQ0YjA5ZDNmMzgxZWQ1ZWY",
+      "parents": [
+        {
+          "html_url": "https://github.com/RitualDev-Lab/poly/commit/c61dd26ec087d31f6fbe9635f0a30eac09db69e8",
+          "sha": "c61dd26ec087d31f6fbe9635f0a30eac09db69e8",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/c61dd26ec087d31f6fbe9635f0a30eac09db69e8"
+        }
+      ],
+      "sha": "6bdf5c0f28cd90ba25584044d4b09d3f381ed5ef",
+      "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/6bdf5c0f28cd90ba25584044d4b09d3f381ed5ef"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/c61dd26ec087d31f6fbe9635f0a30eac09db69e8/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T15:18:30Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T15:18:30Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "message": "feat(try): implement poly try ephemeral runner and interactive cloud login",
+        "tree": {
+          "sha": "888a9e068ec43dff47568c914479fe5630f6e570",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/trees/888a9e068ec43dff47568c914479fe5630f6e570"
+        },
+        "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/commits/c61dd26ec087d31f6fbe9635f0a30eac09db69e8",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/RitualDev-Lab/poly/commit/c61dd26ec087d31f6fbe9635f0a30eac09db69e8",
+      "node_id": "C_kwDOVv1ifdoAKGM2MWRkMjZlYzA4N2QzMWY2ZmJlOTYzNWYwYTMwZWFjMDlkYjY5ZTg",
+      "parents": [
+        {
+          "html_url": "https://github.com/RitualDev-Lab/poly/commit/8f264a4f77d341c3beb2deec057fe959a254152d",
+          "sha": "8f264a4f77d341c3beb2deec057fe959a254152d",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/8f264a4f77d341c3beb2deec057fe959a254152d"
+        }
+      ],
+      "sha": "c61dd26ec087d31f6fbe9635f0a30eac09db69e8",
+      "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/c61dd26ec087d31f6fbe9635f0a30eac09db69e8"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/8f264a4f77d341c3beb2deec057fe959a254152d/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T15:07:35Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T15:07:35Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "message": "feat(security): implement live pre-flight registry supply-chain and license firewall",
+        "tree": {
+          "sha": "87e51e33a944f80f36864a5a0ecf3db21e0ddefb",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/trees/87e51e33a944f80f36864a5a0ecf3db21e0ddefb"
+        },
+        "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/commits/8f264a4f77d341c3beb2deec057fe959a254152d",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/RitualDev-Lab/poly/commit/8f264a4f77d341c3beb2deec057fe959a254152d",
+      "node_id": "C_kwDOVv1ifdoAKDhmMjY0YTRmNzdkMzQxYzNiZWIyZGVlYzA1N2ZlOTU5YTI1NDE1MmQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/RitualDev-Lab/poly/commit/8f05c8efb0d905b9091b56c72913e8041d86a8e4",
+          "sha": "8f05c8efb0d905b9091b56c72913e8041d86a8e4",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/8f05c8efb0d905b9091b56c72913e8041d86a8e4"
+        }
+      ],
+      "sha": "8f264a4f77d341c3beb2deec057fe959a254152d",
+      "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/8f264a4f77d341c3beb2deec057fe959a254152d"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/8f05c8efb0d905b9091b56c72913e8041d86a8e4/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T14:40:29Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T14:40:29Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "message": "ci: add automated npm publish workflow for releases",
+        "tree": {
+          "sha": "3483fb856aaead9c05c83cd53c62fbdf8ed0e0b1",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/trees/3483fb856aaead9c05c83cd53c62fbdf8ed0e0b1"
+        },
+        "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/commits/8f05c8efb0d905b9091b56c72913e8041d86a8e4",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/RitualDev-Lab/poly/commit/8f05c8efb0d905b9091b56c72913e8041d86a8e4",
+      "node_id": "C_kwDOVv1ifdoAKDhmMDVjOGVmYjBkOTA1YjkwOTFiNTZjNzI5MTNlODA0MWQ4NmE4ZTQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/RitualDev-Lab/poly/commit/e18f651ee739423b795b3658d9de59feff43065e",
+          "sha": "e18f651ee739423b795b3658d9de59feff43065e",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/e18f651ee739423b795b3658d9de59feff43065e"
+        }
+      ],
+      "sha": "8f05c8efb0d905b9091b56c72913e8041d86a8e4",
+      "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/8f05c8efb0d905b9091b56c72913e8041d86a8e4"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/e18f651ee739423b795b3658d9de59feff43065e/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T14:31:56Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T14:31:56Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "message": "feat(ai-agent): implement --agent mode, token-efficient JSON, and supply-chain lifecycle script sandbox",
+        "tree": {
+          "sha": "b4bb5489e025566bd507440a4d19dda9e9bb2bb9",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/trees/b4bb5489e025566bd507440a4d19dda9e9bb2bb9"
+        },
+        "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/commits/e18f651ee739423b795b3658d9de59feff43065e",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/RitualDev-Lab/poly/commit/e18f651ee739423b795b3658d9de59feff43065e",
+      "node_id": "C_kwDOVv1ifdoAKGUxOGY2NTFlZTczOTQyM2I3OTViMzY1OGQ5ZGU1OWZlZmY0MzA2NWU",
+      "parents": [
+        {
+          "html_url": "https://github.com/RitualDev-Lab/poly/commit/f2ec3fac61d3ba75c74648303178710e51c504d3",
+          "sha": "f2ec3fac61d3ba75c74648303178710e51c504d3",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/f2ec3fac61d3ba75c74648303178710e51c504d3"
+        }
+      ],
+      "sha": "e18f651ee739423b795b3658d9de59feff43065e",
+      "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/e18f651ee739423b795b3658d9de59feff43065e"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/f2ec3fac61d3ba75c74648303178710e51c504d3/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T14:12:56Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T14:12:56Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "message": "feat(dev-matrix): implement Cross-Service Dev Matrix with colored log streaming and graceful SIGINT cleanup (Pillar 5)",
+        "tree": {
+          "sha": "7bb1b5cfd540b2b6b785bb09ef567b5d96ec92b3",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/trees/7bb1b5cfd540b2b6b785bb09ef567b5d96ec92b3"
+        },
+        "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/commits/f2ec3fac61d3ba75c74648303178710e51c504d3",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/RitualDev-Lab/poly/commit/f2ec3fac61d3ba75c74648303178710e51c504d3",
+      "node_id": "C_kwDOVv1ifdoAKGYyZWMzZmFjNjFkM2JhNzVjNzQ2NDgzMDMxNzg3MTBlNTFjNTA0ZDM",
+      "parents": [
+        {
+          "html_url": "https://github.com/RitualDev-Lab/poly/commit/975e4555ca7cac18ba64530302d0c9db98921d68",
+          "sha": "975e4555ca7cac18ba64530302d0c9db98921d68",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/975e4555ca7cac18ba64530302d0c9db98921d68"
+        }
+      ],
+      "sha": "f2ec3fac61d3ba75c74648303178710e51c504d3",
+      "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/f2ec3fac61d3ba75c74648303178710e51c504d3"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/975e4555ca7cac18ba64530302d0c9db98921d68/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T14:03:15Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T14:03:15Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "message": "feat(outdated-completion): add cross-ecosystem outdated scanner, guided upgrader, and native shell auto-completion (Pillars 3 & 4) (v0.6.0)",
+        "tree": {
+          "sha": "b48153c6da018547a6c3abafea678fa9a6d7778b",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/trees/b48153c6da018547a6c3abafea678fa9a6d7778b"
+        },
+        "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/commits/975e4555ca7cac18ba64530302d0c9db98921d68",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/RitualDev-Lab/poly/commit/975e4555ca7cac18ba64530302d0c9db98921d68",
+      "node_id": "C_kwDOVv1ifdoAKDk3NWU0NTU1Y2E3Y2FjMThiYTY0NTMwMzAyZDBjOWRiOTg5MjFkNjg",
+      "parents": [
+        {
+          "html_url": "https://github.com/RitualDev-Lab/poly/commit/23403d724b6c368eff045b9abbc11e3b2f95e053",
+          "sha": "23403d724b6c368eff045b9abbc11e3b2f95e053",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/23403d724b6c368eff045b9abbc11e3b2f95e053"
+        }
+      ],
+      "sha": "975e4555ca7cac18ba64530302d0c9db98921d68",
+      "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/975e4555ca7cac18ba64530302d0c9db98921d68"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/23403d724b6c368eff045b9abbc11e3b2f95e053/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T13:47:42Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T13:47:42Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "message": "feat(ai-agent): add 1-click MCP install, token-efficient --json mode, and prompt directives (Pillar 2)",
+        "tree": {
+          "sha": "3ba72c900e680ad0793ed37bda96da6dcd66a30e",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/trees/3ba72c900e680ad0793ed37bda96da6dcd66a30e"
+        },
+        "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/commits/23403d724b6c368eff045b9abbc11e3b2f95e053",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/RitualDev-Lab/poly/commit/23403d724b6c368eff045b9abbc11e3b2f95e053",
+      "node_id": "C_kwDOVv1ifdoAKDIzNDAzZDcyNGI2YzM2OGVmZjA0NWI5YWJiYzExZTNiMmY5NWUwNTM",
+      "parents": [
+        {
+          "html_url": "https://github.com/RitualDev-Lab/poly/commit/cdece411e7c9642929f1dec1796dbfde60d4a074",
+          "sha": "cdece411e7c9642929f1dec1796dbfde60d4a074",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/cdece411e7c9642929f1dec1796dbfde60d4a074"
+        }
+      ],
+      "sha": "23403d724b6c368eff045b9abbc11e3b2f95e053",
+      "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/23403d724b6c368eff045b9abbc11e3b2f95e053"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/cdece411e7c9642929f1dec1796dbfde60d4a074/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T13:31:02Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T13:31:02Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "message": "docs: add standalone native binary, homebrew, scoop, and curl install methods",
+        "tree": {
+          "sha": "8fb491a8156e1030996755bb992b31bd7bd7b0f8",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/trees/8fb491a8156e1030996755bb992b31bd7bd7b0f8"
+        },
+        "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/commits/cdece411e7c9642929f1dec1796dbfde60d4a074",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/RitualDev-Lab/poly/commit/cdece411e7c9642929f1dec1796dbfde60d4a074",
+      "node_id": "C_kwDOVv1ifdoAKGNkZWNlNDExZTdjOTY0MjkyOWYxZGVjMTc5NmRiZmRlNjBkNGEwNzQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/RitualDev-Lab/poly/commit/88bf4c34fa51124ec8f7a1f458826bf167805279",
+          "sha": "88bf4c34fa51124ec8f7a1f458826bf167805279",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/88bf4c34fa51124ec8f7a1f458826bf167805279"
+        }
+      ],
+      "sha": "cdece411e7c9642929f1dec1796dbfde60d4a074",
+      "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/cdece411e7c9642929f1dec1796dbfde60d4a074"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/88bf4c34fa51124ec8f7a1f458826bf167805279/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T13:26:20Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T13:26:20Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "message": "ci(release): add automated multi-arch native binary release workflow",
+        "tree": {
+          "sha": "9ff2e29cbd97e98ea771c75d2f77a0b66aad3f63",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/trees/9ff2e29cbd97e98ea771c75d2f77a0b66aad3f63"
+        },
+        "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/commits/88bf4c34fa51124ec8f7a1f458826bf167805279",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/RitualDev-Lab/poly/commit/88bf4c34fa51124ec8f7a1f458826bf167805279",
+      "node_id": "C_kwDOVv1ifdoAKDg4YmY0YzM0ZmE1MTEyNGVjOGY3YTFmNDU4ODI2YmYxNjc4MDUyNzk",
+      "parents": [
+        {
+          "html_url": "https://github.com/RitualDev-Lab/poly/commit/47ab3e88e38b31f2804e4146a61e1aa6c7c3dfdf",
+          "sha": "47ab3e88e38b31f2804e4146a61e1aa6c7c3dfdf",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/47ab3e88e38b31f2804e4146a61e1aa6c7c3dfdf"
+        }
+      ],
+      "sha": "88bf4c34fa51124ec8f7a1f458826bf167805279",
+      "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/88bf4c34fa51124ec8f7a1f458826bf167805279"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/47ab3e88e38b31f2804e4146a61e1aa6c7c3dfdf/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T13:22:29Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T13:22:29Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "message": "chore(release): bump version to 0.5.1",
+        "tree": {
+          "sha": "aff8464b1df411c69a020c42ca64179287cc8513",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/trees/aff8464b1df411c69a020c42ca64179287cc8513"
+        },
+        "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/commits/47ab3e88e38b31f2804e4146a61e1aa6c7c3dfdf",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/RitualDev-Lab/poly/commit/47ab3e88e38b31f2804e4146a61e1aa6c7c3dfdf",
+      "node_id": "C_kwDOVv1ifdoAKDQ3YWIzZTg4ZTM4YjMxZjI4MDRlNDE0NmE2MWUxYWE2YzdjM2RmZGY",
+      "parents": [
+        {
+          "html_url": "https://github.com/RitualDev-Lab/poly/commit/582908e524b97e61fb86bd1102e5d9a336d3332d",
+          "sha": "582908e524b97e61fb86bd1102e5d9a336d3332d",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/582908e524b97e61fb86bd1102e5d9a336d3332d"
+        }
+      ],
+      "sha": "47ab3e88e38b31f2804e4146a61e1aa6c7c3dfdf",
+      "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/47ab3e88e38b31f2804e4146a61e1aa6c7c3dfdf"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/582908e524b97e61fb86bd1102e5d9a336d3332d/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-23T13:01:50Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-23T13:01:50Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "message": "fix(metadata): update homepage and web documentation URLs to poly.ritualdev.in",
+        "tree": {
+          "sha": "9c9a5c42c58d0023f5c1988bc3aa0ed4156df847",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/trees/9c9a5c42c58d0023f5c1988bc3aa0ed4156df847"
+        },
+        "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/commits/582908e524b97e61fb86bd1102e5d9a336d3332d",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/RitualDev-Lab/poly/commit/582908e524b97e61fb86bd1102e5d9a336d3332d",
+      "node_id": "C_kwDOVv1ifdoAKDU4MjkwOGU1MjRiOTdlNjFmYjg2YmQxMTAyZTVkOWEzMzZkMzMzMmQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/RitualDev-Lab/poly/commit/fcac389eb595f4828bbbe665a88c2b8937b46f0f",
+          "sha": "fcac389eb595f4828bbbe665a88c2b8937b46f0f",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/fcac389eb595f4828bbbe665a88c2b8937b46f0f"
+        }
+      ],
+      "sha": "582908e524b97e61fb86bd1102e5d9a336d3332d",
+      "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/582908e524b97e61fb86bd1102e5d9a336d3332d"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/fcac389eb595f4828bbbe665a88c2b8937b46f0f/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-17T07:23:32Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-17T07:23:32Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "message": "chore(funding): add dodo payments and ritualdev sponsor links and FUNDING.yml",
+        "tree": {
+          "sha": "c42db00ce7f7484359925a12077cafef1a0e87ea",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/trees/c42db00ce7f7484359925a12077cafef1a0e87ea"
+        },
+        "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/commits/fcac389eb595f4828bbbe665a88c2b8937b46f0f",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/RitualDev-Lab/poly/commit/fcac389eb595f4828bbbe665a88c2b8937b46f0f",
+      "node_id": "C_kwDOVv1ifdoAKGZjYWMzODllYjU5NWY0ODI4YmJiZTY2NWE4OGMyYjg5MzdiNDZmMGY",
+      "parents": [
+        {
+          "html_url": "https://github.com/RitualDev-Lab/poly/commit/d43f80d33bd3158e1fe96b9e44d19705468c64a2",
+          "sha": "d43f80d33bd3158e1fe96b9e44d19705468c64a2",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/d43f80d33bd3158e1fe96b9e44d19705468c64a2"
+        }
+      ],
+      "sha": "fcac389eb595f4828bbbe665a88c2b8937b46f0f",
+      "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/fcac389eb595f4828bbbe665a88c2b8937b46f0f"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/d43f80d33bd3158e1fe96b9e44d19705468c64a2/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-17T07:10:25Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-17T07:10:25Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "message": "chore(governance): add code of conduct, contributing, security, a11y, and issue templates",
+        "tree": {
+          "sha": "c55aefbb8fdc78e9981c66d1c1e5ff8529c27c17",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/trees/c55aefbb8fdc78e9981c66d1c1e5ff8529c27c17"
+        },
+        "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/commits/d43f80d33bd3158e1fe96b9e44d19705468c64a2",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/RitualDev-Lab/poly/commit/d43f80d33bd3158e1fe96b9e44d19705468c64a2",
+      "node_id": "C_kwDOVv1ifdoAKGQ0M2Y4MGQzM2JkMzE1OGUxZmU5NmI5ZTQ0ZDE5NzA1NDY4YzY0YTI",
+      "parents": [
+        {
+          "html_url": "https://github.com/RitualDev-Lab/poly/commit/613d3791785b93c032f5f0d3caaec726e1f18f99",
+          "sha": "613d3791785b93c032f5f0d3caaec726e1f18f99",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/613d3791785b93c032f5f0d3caaec726e1f18f99"
+        }
+      ],
+      "sha": "d43f80d33bd3158e1fe96b9e44d19705468c64a2",
+      "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/d43f80d33bd3158e1fe96b9e44d19705468c64a2"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/613d3791785b93c032f5f0d3caaec726e1f18f99/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-17T06:46:10Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-17T06:46:10Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "message": "feat(cloud): add native poly login, poly cache status, and poly cache purge integration",
+        "tree": {
+          "sha": "f53d6a0cc9313ebba9fe798179ee74b711225dd6",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/trees/f53d6a0cc9313ebba9fe798179ee74b711225dd6"
+        },
+        "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/commits/613d3791785b93c032f5f0d3caaec726e1f18f99",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/RitualDev-Lab/poly/commit/613d3791785b93c032f5f0d3caaec726e1f18f99",
+      "node_id": "C_kwDOVv1ifdoAKDYxM2QzNzkxNzg1YjkzYzAzMmY1ZjBkM2NhYWVjNzI2ZTFmMThmOTk",
+      "parents": [
+        {
+          "html_url": "https://github.com/RitualDev-Lab/poly/commit/4899cbf0008b9d4cd7154f9d49713dbc043739f5",
+          "sha": "4899cbf0008b9d4cd7154f9d49713dbc043739f5",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/4899cbf0008b9d4cd7154f9d49713dbc043739f5"
+        }
+      ],
+      "sha": "613d3791785b93c032f5f0d3caaec726e1f18f99",
+      "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/613d3791785b93c032f5f0d3caaec726e1f18f99"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/4899cbf0008b9d4cd7154f9d49713dbc043739f5/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-16T05:18:44Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-16T05:18:44Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "message": "feat(compliance): add SLSA v1.0 in-toto cryptographic attestation & policy gates (v0.5.0)",
+        "tree": {
+          "sha": "9c1834a6beebdeeebf11be1d0bd6e22f374c3560",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/trees/9c1834a6beebdeeebf11be1d0bd6e22f374c3560"
+        },
+        "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/commits/4899cbf0008b9d4cd7154f9d49713dbc043739f5",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/RitualDev-Lab/poly/commit/4899cbf0008b9d4cd7154f9d49713dbc043739f5",
+      "node_id": "C_kwDOVv1ifdoAKDQ4OTljYmYwMDA4YjlkNGNkNzE1NGY5ZDQ5NzEzZGJjMDQzNzM5ZjU",
+      "parents": [
+        {
+          "html_url": "https://github.com/RitualDev-Lab/poly/commit/b234955e9933623d89d275ebde864c9f2633040e",
+          "sha": "b234955e9933623d89d275ebde864c9f2633040e",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/b234955e9933623d89d275ebde864c9f2633040e"
+        }
+      ],
+      "sha": "4899cbf0008b9d4cd7154f9d49713dbc043739f5",
+      "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/4899cbf0008b9d4cd7154f9d49713dbc043739f5"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/b234955e9933623d89d275ebde864c9f2633040e/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-16T05:05:20Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-16T05:05:20Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "message": "docs: add vscode-poly extension link to README",
+        "tree": {
+          "sha": "d4c2d3016b7b99e8b2a9bbb1493f7ccf207296e9",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/trees/d4c2d3016b7b99e8b2a9bbb1493f7ccf207296e9"
+        },
+        "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/commits/b234955e9933623d89d275ebde864c9f2633040e",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/RitualDev-Lab/poly/commit/b234955e9933623d89d275ebde864c9f2633040e",
+      "node_id": "C_kwDOVv1ifdoAKGIyMzQ5NTVlOTkzMzYyM2Q4OWQyNzVlYmRlODY0YzlmMjYzMzA0MGU",
+      "parents": [
+        {
+          "html_url": "https://github.com/RitualDev-Lab/poly/commit/375834a48659fc62f4e470fcdddae0a41311a7f9",
+          "sha": "375834a48659fc62f4e470fcdddae0a41311a7f9",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/375834a48659fc62f4e470fcdddae0a41311a7f9"
+        }
+      ],
+      "sha": "b234955e9933623d89d275ebde864c9f2633040e",
+      "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/b234955e9933623d89d275ebde864c9f2633040e"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/375834a48659fc62f4e470fcdddae0a41311a7f9/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-16T04:47:49Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-16T04:47:49Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "message": "docs: add web platform and poly-web links to README",
+        "tree": {
+          "sha": "3606c36562d2d77793449f1c5aeed6ac52201311",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/trees/3606c36562d2d77793449f1c5aeed6ac52201311"
+        },
+        "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/commits/375834a48659fc62f4e470fcdddae0a41311a7f9",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/RitualDev-Lab/poly/commit/375834a48659fc62f4e470fcdddae0a41311a7f9",
+      "node_id": "C_kwDOVv1ifdoAKDM3NTgzNGE0ODY1OWZjNjJmNGU0NzBmY2RkZGFlMGE0MTMxMWE3Zjk",
+      "parents": [
+        {
+          "html_url": "https://github.com/RitualDev-Lab/poly/commit/4e88d7b23646a002ed34e5485f038b62f46aba6f",
+          "sha": "4e88d7b23646a002ed34e5485f038b62f46aba6f",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/4e88d7b23646a002ed34e5485f038b62f46aba6f"
+        }
+      ],
+      "sha": "375834a48659fc62f4e470fcdddae0a41311a7f9",
+      "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/375834a48659fc62f4e470fcdddae0a41311a7f9"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/4e88d7b23646a002ed34e5485f038b62f46aba6f/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-16T04:35:44Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-16T04:35:44Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "message": "feat(docker): add polyglot multi-stage Docker and devcontainer generator (v0.4.0)",
+        "tree": {
+          "sha": "b015e0810e3e556208525574acf0369b7eb4d570",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/trees/b015e0810e3e556208525574acf0369b7eb4d570"
+        },
+        "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/commits/4e88d7b23646a002ed34e5485f038b62f46aba6f",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/RitualDev-Lab/poly/commit/4e88d7b23646a002ed34e5485f038b62f46aba6f",
+      "node_id": "C_kwDOVv1ifdoAKDRlODhkN2IyMzY0NmEwMDJlZDM0ZTU0ODVmMDM4YjYyZjQ2YWJhNmY",
+      "parents": [
+        {
+          "html_url": "https://github.com/RitualDev-Lab/poly/commit/18a27f598d8742b8c7325846d8e0e74e6818a2f7",
+          "sha": "18a27f598d8742b8c7325846d8e0e74e6818a2f7",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/18a27f598d8742b8c7325846d8e0e74e6818a2f7"
+        }
+      ],
+      "sha": "4e88d7b23646a002ed34e5485f038b62f46aba6f",
+      "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/4e88d7b23646a002ed34e5485f038b62f46aba6f"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/18a27f598d8742b8c7325846d8e0e74e6818a2f7/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-16T04:26:51Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-16T04:26:51Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "message": "feat(doctor): add comprehensive system health & toolchain diagnostic suite (v0.3.0)",
+        "tree": {
+          "sha": "0b345628cedf4b13c121b94388bc2b40a042dcd7",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/trees/0b345628cedf4b13c121b94388bc2b40a042dcd7"
+        },
+        "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/commits/18a27f598d8742b8c7325846d8e0e74e6818a2f7",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/RitualDev-Lab/poly/commit/18a27f598d8742b8c7325846d8e0e74e6818a2f7",
+      "node_id": "C_kwDOVv1ifdoAKDE4YTI3ZjU5OGQ4NzQyYjhjNzMyNTg0NmQ4ZTBlNzRlNjgxOGEyZjc",
+      "parents": [
+        {
+          "html_url": "https://github.com/RitualDev-Lab/poly/commit/a876a262fc1008c49b690532ffda1a47c7344f9b",
+          "sha": "a876a262fc1008c49b690532ffda1a47c7344f9b",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/a876a262fc1008c49b690532ffda1a47c7344f9b"
+        }
+      ],
+      "sha": "18a27f598d8742b8c7325846d8e0e74e6818a2f7",
+      "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/18a27f598d8742b8c7325846d8e0e74e6818a2f7"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/a876a262fc1008c49b690532ffda1a47c7344f9b/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-16T04:13:45Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-16T04:13:45Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "message": "feat(fix,update): add automated security auto-heal and cross-stack updates (v0.2.0)",
+        "tree": {
+          "sha": "a28caa6512b5a85f718bbb76c684583413d74a9d",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/trees/a28caa6512b5a85f718bbb76c684583413d74a9d"
+        },
+        "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/commits/a876a262fc1008c49b690532ffda1a47c7344f9b",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/RitualDev-Lab/poly/commit/a876a262fc1008c49b690532ffda1a47c7344f9b",
+      "node_id": "C_kwDOVv1ifdoAKGE4NzZhMjYyZmMxMDA4YzQ5YjY5MDUzMmZmZGExYTQ3YzczNDRmOWI",
+      "parents": [
+        {
+          "html_url": "https://github.com/RitualDev-Lab/poly/commit/cabce8573712e42d214366f6255eea49854726df",
+          "sha": "cabce8573712e42d214366f6255eea49854726df",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/cabce8573712e42d214366f6255eea49854726df"
+        }
+      ],
+      "sha": "a876a262fc1008c49b690532ffda1a47c7344f9b",
+      "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/a876a262fc1008c49b690532ffda1a47c7344f9b"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/cabce8573712e42d214366f6255eea49854726df/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-16T04:02:41Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-16T04:02:41Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "message": "chore(release): publish @ritualdev-lab/poly@0.1.0 and document setup-poly GitHub Action",
+        "tree": {
+          "sha": "5a39560c440ef47b8ed3922bc7bebf7711ff996f",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/trees/5a39560c440ef47b8ed3922bc7bebf7711ff996f"
+        },
+        "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/commits/cabce8573712e42d214366f6255eea49854726df",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/RitualDev-Lab/poly/commit/cabce8573712e42d214366f6255eea49854726df",
+      "node_id": "C_kwDOVv1ifdoAKGNhYmNlODU3MzcxMmU0MmQyMTQzNjZmNjI1NWVlYTQ5ODU0NzI2ZGY",
+      "parents": [
+        {
+          "html_url": "https://github.com/RitualDev-Lab/poly/commit/8106b489e2607773722ed917343b036cfa83e3ad",
+          "sha": "8106b489e2607773722ed917343b036cfa83e3ad",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/8106b489e2607773722ed917343b036cfa83e3ad"
+        }
+      ],
+      "sha": "cabce8573712e42d214366f6255eea49854726df",
+      "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/cabce8573712e42d214366f6255eea49854726df"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/8106b489e2607773722ed917343b036cfa83e3ad/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-16T03:00:56Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-16T03:00:56Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "message": "feat(mcp): implement AI coding agent mesh and Model Context Protocol server (Phase 5)",
+        "tree": {
+          "sha": "cf94136df456fbbbb246f15a8012c30406d0c7e5",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/trees/cf94136df456fbbbb246f15a8012c30406d0c7e5"
+        },
+        "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/commits/8106b489e2607773722ed917343b036cfa83e3ad",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/RitualDev-Lab/poly/commit/8106b489e2607773722ed917343b036cfa83e3ad",
+      "node_id": "C_kwDOVv1ifdoAKDgxMDZiNDg5ZTI2MDc3NzM3MjJlZDkxNzM0M2IwMzZjZmE4M2UzYWQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/RitualDev-Lab/poly/commit/ab1834144fee53fd77e2546e9e84f6c3c2ba1ce3",
+          "sha": "ab1834144fee53fd77e2546e9e84f6c3c2ba1ce3",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/ab1834144fee53fd77e2546e9e84f6c3c2ba1ce3"
+        }
+      ],
+      "sha": "8106b489e2607773722ed917343b036cfa83e3ad",
+      "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/8106b489e2607773722ed917343b036cfa83e3ad"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/ab1834144fee53fd77e2546e9e84f6c3c2ba1ce3/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-16T02:51:21Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-16T02:51:21Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "message": "feat(cache,registry): implement distributed CI remote cache and air-gapped registry routing (Phase 4)",
+        "tree": {
+          "sha": "3840ff72173b585ec8103e75b532067ece26dfeb",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/trees/3840ff72173b585ec8103e75b532067ece26dfeb"
+        },
+        "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/commits/ab1834144fee53fd77e2546e9e84f6c3c2ba1ce3",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/RitualDev-Lab/poly/commit/ab1834144fee53fd77e2546e9e84f6c3c2ba1ce3",
+      "node_id": "C_kwDOVv1ifdoAKGFiMTgzNDE0NGZlZTUzZmQ3N2UyNTQ2ZTllODRmNmMzYzJiYTFjZTM",
+      "parents": [
+        {
+          "html_url": "https://github.com/RitualDev-Lab/poly/commit/fcd633252205404360e4d9a01ae76ce5f2c9d7dd",
+          "sha": "fcd633252205404360e4d9a01ae76ce5f2c9d7dd",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/fcd633252205404360e4d9a01ae76ce5f2c9d7dd"
+        }
+      ],
+      "sha": "ab1834144fee53fd77e2546e9e84f6c3c2ba1ce3",
+      "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/ab1834144fee53fd77e2546e9e84f6c3c2ba1ce3"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/fcd633252205404360e4d9a01ae76ce5f2c9d7dd/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-16T02:40:43Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-16T02:40:43Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "message": "feat(compliance): add cross-stack OSV audit, license guardrails, and CycloneDX/SPDX SBOM generation (Phase 3)",
+        "tree": {
+          "sha": "be6382d8f82afbabefd5ae65aaa7f5dd719b00ec",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/trees/be6382d8f82afbabefd5ae65aaa7f5dd719b00ec"
+        },
+        "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/commits/fcd633252205404360e4d9a01ae76ce5f2c9d7dd",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/RitualDev-Lab/poly/commit/fcd633252205404360e4d9a01ae76ce5f2c9d7dd",
+      "node_id": "C_kwDOVv1ifdoAKGZjZDYzMzI1MjIwNTQwNDM2MGU0ZDlhMDFhZTc2Y2U1ZjJjOWQ3ZGQ",
+      "parents": [
+        {
+          "html_url": "https://github.com/RitualDev-Lab/poly/commit/07eac8e197ed528ec5dbe8eabedb7c7af90241ce",
+          "sha": "07eac8e197ed528ec5dbe8eabedb7c7af90241ce",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/07eac8e197ed528ec5dbe8eabedb7c7af90241ce"
+        }
+      ],
+      "sha": "fcd633252205404360e4d9a01ae76ce5f2c9d7dd",
+      "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/fcd633252205404360e4d9a01ae76ce5f2c9d7dd"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/07eac8e197ed528ec5dbe8eabedb7c7af90241ce/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-16T02:35:35Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-16T02:35:35Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "message": "fix(ci): normalize LF line endings across Windows runners via .gitattributes and autocrlf config",
+        "tree": {
+          "sha": "e8a814da69c1fd4d3ec91d0b4c4567a0ae67a848",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/trees/e8a814da69c1fd4d3ec91d0b4c4567a0ae67a848"
+        },
+        "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/commits/07eac8e197ed528ec5dbe8eabedb7c7af90241ce",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/RitualDev-Lab/poly/commit/07eac8e197ed528ec5dbe8eabedb7c7af90241ce",
+      "node_id": "C_kwDOVv1ifdoAKDA3ZWFjOGUxOTdlZDUyOGVjNWRiZThlYWJlZGI3YzdhZjkwMjQxY2U",
+      "parents": [
+        {
+          "html_url": "https://github.com/RitualDev-Lab/poly/commit/387fde5dd894512293f9f09dc7d681f522603140",
+          "sha": "387fde5dd894512293f9f09dc7d681f522603140",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/387fde5dd894512293f9f09dc7d681f522603140"
+        }
+      ],
+      "sha": "07eac8e197ed528ec5dbe8eabedb7c7af90241ce",
+      "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/07eac8e197ed528ec5dbe8eabedb7c7af90241ce"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/387fde5dd894512293f9f09dc7d681f522603140/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-16T02:32:55Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-16T02:32:55Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "message": "fix(ci): use universal tsx --test runner across all OS platforms",
+        "tree": {
+          "sha": "1162233d6f3f0daa2ead7c1cb34ca7c28f50ded1",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/trees/1162233d6f3f0daa2ead7c1cb34ca7c28f50ded1"
+        },
+        "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/commits/387fde5dd894512293f9f09dc7d681f522603140",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/RitualDev-Lab/poly/commit/387fde5dd894512293f9f09dc7d681f522603140",
+      "node_id": "C_kwDOVv1ifdoAKDM4N2ZkZTVkZDg5NDUxMjI5M2Y5ZjA5ZGM3ZDY4MWY1MjI2MDMxNDA",
+      "parents": [
+        {
+          "html_url": "https://github.com/RitualDev-Lab/poly/commit/e8bf48f3a87b8354eb6b6d693813951ed0b2835f",
+          "sha": "e8bf48f3a87b8354eb6b6d693813951ed0b2835f",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/e8bf48f3a87b8354eb6b6d693813951ed0b2835f"
+        }
+      ],
+      "sha": "387fde5dd894512293f9f09dc7d681f522603140",
+      "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/387fde5dd894512293f9f09dc7d681f522603140"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/e8bf48f3a87b8354eb6b6d693813951ed0b2835f/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-16T02:30:49Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-16T02:30:49Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "message": "test(ci): ensure isolated temporary directory in dispatcher test for Linux/macOS",
+        "tree": {
+          "sha": "7b60f180dbe0728ed74af7d74cd9656f24d5389e",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/trees/7b60f180dbe0728ed74af7d74cd9656f24d5389e"
+        },
+        "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/commits/e8bf48f3a87b8354eb6b6d693813951ed0b2835f",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/RitualDev-Lab/poly/commit/e8bf48f3a87b8354eb6b6d693813951ed0b2835f",
+      "node_id": "C_kwDOVv1ifdoAKGU4YmY0OGYzYTg3YjgzNTRlYjZiNmQ2OTM4MTM5NTFlZDBiMjgzNWY",
+      "parents": [
+        {
+          "html_url": "https://github.com/RitualDev-Lab/poly/commit/25c0ad0c2cf6865080e11d101bc8d32903711fa3",
+          "sha": "25c0ad0c2cf6865080e11d101bc8d32903711fa3",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/25c0ad0c2cf6865080e11d101bc8d32903711fa3"
+        }
+      ],
+      "sha": "e8bf48f3a87b8354eb6b6d693813951ed0b2835f",
+      "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/e8bf48f3a87b8354eb6b6d693813951ed0b2835f"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/25c0ad0c2cf6865080e11d101bc8d32903711fa3/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-16T02:29:36Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-16T02:29:36Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "message": "feat(workspace): add polyglot workspace orchestration, composite poly.lock, and task runner (Phase 2)",
+        "tree": {
+          "sha": "fe55c760a5f3859b3c68f76c12b77506482e4cd1",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/trees/fe55c760a5f3859b3c68f76c12b77506482e4cd1"
+        },
+        "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/commits/25c0ad0c2cf6865080e11d101bc8d32903711fa3",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/RitualDev-Lab/poly/commit/25c0ad0c2cf6865080e11d101bc8d32903711fa3",
+      "node_id": "C_kwDOVv1ifdoAKDI1YzBhZDBjMmNmNjg2NTA4MGUxMWQxMDFiYzhkMzI5MDM3MTFmYTM",
+      "parents": [
+        {
+          "html_url": "https://github.com/RitualDev-Lab/poly/commit/5a9c5fd740edabb22963b213ce7b04db429431d9",
+          "sha": "5a9c5fd740edabb22963b213ce7b04db429431d9",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/5a9c5fd740edabb22963b213ce7b04db429431d9"
+        }
+      ],
+      "sha": "25c0ad0c2cf6865080e11d101bc8d32903711fa3",
+      "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/25c0ad0c2cf6865080e11d101bc8d32903711fa3"
+    },
+    {
+      "author": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "comments_url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/5a9c5fd740edabb22963b213ce7b04db429431d9/comments",
+      "commit": {
+        "author": {
+          "date": "2026-11-16T02:23:39Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "comment_count": 0,
+        "committer": {
+          "date": "2026-11-16T02:23:39Z",
+          "email": "divyanshujethi@gmail.com",
+          "name": "divyanshujethi"
+        },
+        "message": "feat(core): initial release of poly v0.1.0 (Phase 1)",
+        "tree": {
+          "sha": "c435430f838610847b2014a49de29817fb7d9457",
+          "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/trees/c435430f838610847b2014a49de29817fb7d9457"
+        },
+        "url": "https://api.github.com/repos/RitualDev-Lab/poly/git/commits/5a9c5fd740edabb22963b213ce7b04db429431d9",
+        "verification": {
+          "payload": null,
+          "reason": "unsigned",
+          "signature": null,
+          "verified": false,
+          "verified_at": null
+        }
+      },
+      "committer": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/67845323?v=4",
+        "events_url": "https://api.github.com/users/divyanshujethi/events{/privacy}",
+        "followers_url": "https://api.github.com/users/divyanshujethi/followers",
+        "following_url": "https://api.github.com/users/divyanshujethi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/divyanshujethi/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/divyanshujethi",
+        "id": 67845323,
+        "login": "divyanshujethi",
+        "node_id": "MDQ6VXNlcjY3ODQ1MzIz",
+        "organizations_url": "https://api.github.com/users/divyanshujethi/orgs",
+        "received_events_url": "https://api.github.com/users/divyanshujethi/received_events",
+        "repos_url": "https://api.github.com/users/divyanshujethi/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/divyanshujethi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/divyanshujethi/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/divyanshujethi",
+        "user_view_type": "public"
+      },
+      "html_url": "https://github.com/RitualDev-Lab/poly/commit/5a9c5fd740edabb22963b213ce7b04db429431d9",
+      "node_id": "C_kwDOVv1ifdoAKDVhOWM1ZmQ3NDBlZGFiYjIyOTYzYjIxM2NlN2IwNGRiNDI5NDMxZDk",
+      "parents": [],
+      "sha": "5a9c5fd740edabb22963b213ce7b04db429431d9",
+      "url": "https://api.github.com/repos/RitualDev-Lab/poly/commits/5a9c5fd740edabb22963b213ce7b04db429431d9"
+    }
+  ],
+  "status": 200,
+  "truncated": false
+}

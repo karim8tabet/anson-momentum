@@ -103,9 +103,14 @@ def judge(
         if (
             cached.get("model") == model
             and cached.get("prompt_sha256") == digest
-            and cached["result"] != FALLBACK  # failed answers are re-asked
+            # Failed answers are re-asked, but only if there is a key to ask with.
+            and (cached["result"] != FALLBACK or not api_key)
         ):
             return cached["result"]
+    if not api_key:
+        raise RuntimeError(
+            f"GROQ_API_KEY is needed to judge {row['repo']} (no saved answer)."
+        )
     attempts: list[str] = []
     result = dict(FALLBACK)
     attempt = rate_waits = 0

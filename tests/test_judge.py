@@ -48,3 +48,34 @@ def test_validate_allows_numbers_from_system_prompt():
     )
     assert validate(text, "no numbers here") is None
     assert validate(text, SYSTEM_PROMPT + " no numbers here") is not None
+
+
+def test_judge_uses_cache_without_key_and_needs_key_otherwise(tmp_path, monkeypatch):
+    import hashlib
+
+    import pytest
+
+    from src import judge as j
+
+    monkeypatch.setattr(j, "LLM_DIR", tmp_path)
+    row = {"repo": "a/b", "horizon_days": 9}
+    prompt = j.build_prompt(row, "", [])
+    cached = {
+        "description": "d",
+        "verdict": "inflated",
+        "rationale": "r",
+        "confidence": "low",
+    }
+    (tmp_path / "a__b.json").write_text(
+        json.dumps(
+            {
+                "model": "m",
+                "prompt_sha256": hashlib.sha256(prompt.encode("utf-8")).hexdigest(),
+                "result": cached,
+            }
+        ),
+        encoding="utf-8",
+    )
+    assert j.judge(row, "", [], "", "m") == cached
+    with pytest.raises(RuntimeError, match="GROQ_API_KEY"):
+        j.judge({"repo": "c/d", "horizon_days": 9}, "", [], "", "m")

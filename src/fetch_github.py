@@ -21,15 +21,13 @@ from src.config import (
 from src.signals import parse_ts
 
 
-def make_session(token: str) -> requests.Session:
+def make_session(token: str | None) -> requests.Session:
     session = requests.Session()
     session.headers.update(
-        {
-            "Authorization": f"Bearer {token}",
-            "X-GitHub-Api-Version": "2022-11-28",
-            "User-Agent": "momentum-assessment",
-        }
+        {"X-GitHub-Api-Version": "2022-11-28", "User-Agent": "momentum-assessment"}
     )
+    if token:  # not needed when every response is already cached in data/
+        session.headers["Authorization"] = f"Bearer {token}"
     return session
 
 

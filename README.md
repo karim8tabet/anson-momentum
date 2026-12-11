@@ -28,8 +28,8 @@ Copy-Item .env.example .env   # then fill in GITHUB_TOKEN and GROQ_API_KEY
 
 **Reproducibility.** Every API response is cached under `data/` (committed), along with
 the data pull time (`data/pull_meta.json`) and every LLM prompt and response
-(`data/llm/`). Rerunning `run.py` reproduces the outputs exactly without network access.
-Delete `data/` to pull fresh data.
+(`data/llm/`). Rerunning `run.py` reproduces the outputs exactly, with no network access and
+no API keys needed. Keys are only needed to pull fresh data: delete `data/` and run again.
 
 ## What it does
 

@@ -42,12 +42,12 @@ def main() -> int:
     load_dotenv()
     token = os.getenv("GITHUB_TOKEN")
     api_key = os.getenv("GROQ_API_KEY")
-    if not token:
-        print("GITHUB_TOKEN is required.", file=sys.stderr)
-        return 2
-    if not api_key and not args.skip_llm:
-        print("GROQ_API_KEY is required unless --skip-llm is set.", file=sys.stderr)
-        return 2
+    if not token or not api_key:
+        print(
+            "Note: no GITHUB_TOKEN or GROQ_API_KEY set. Saved data in data/ will be used,"
+            " and the run stops if anything new has to be fetched.",
+            file=sys.stderr,
+        )
     DATA_DIR.mkdir(exist_ok=True)
     meta_path = DATA_DIR / "pull_meta.json"
     if meta_path.exists():

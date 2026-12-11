@@ -5,7 +5,7 @@ and tries to tell apart the ones that people actually started using from the one
 a good launch day.
 
 The results are in `ranked_assessment.md` (also as `ranked_assessment.csv`, with every number).
-The one-page memo is `memo.md`. `docs/walkthrough.md` explains the code in more detail.
+The one-page memo is `memo.md`.
 
 
 ## How to run it

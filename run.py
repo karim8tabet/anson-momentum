@@ -106,7 +106,7 @@ def main() -> int:
     score_rows(rows)
     for row in rows:
         row["quadrant"] = quadrant(row)
-        row["code_label"] = code_label(row["quadrant"])
+        row["judgment"] = code_label(row["quadrant"])
     print("Judging repositories")
     for row, record in zip(rows, records):
         if row["status"] == "unavailable":
@@ -140,7 +140,7 @@ def main() -> int:
                 "confidence": final_confidence(judged["confidence"], evidence_cap(row)),
             }
         )
-        row["needs_review"] = needs_review(row["code_label"], row["llm_verdict"])
+        row["needs_review"] = needs_review(row["judgment"], row["llm_verdict"])
     rows = order(rows)
     output_meta = {
         **meta,

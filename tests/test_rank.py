@@ -53,7 +53,7 @@ def test_write_outputs(tmp_path):
             "topics": [],
             "description": "d",
             "quadrant": "Small launch, no outside use",
-            "code_label": "neither",
+            "judgment": "no momentum",
             "llm_verdict": "unclear",
             "confidence": "low",
             "rationale": "r",
@@ -64,7 +64,7 @@ def test_write_outputs(tmp_path):
             "status": "unavailable",
             "topics": [],
             "quadrant": "Deleted or private",
-            "code_label": "unavailable",
+            "judgment": "unavailable",
             "llm_verdict": "unavailable",
             "confidence": "low",
         },
@@ -84,6 +84,14 @@ def test_write_outputs(tmp_path):
         tmp_path / "o.csv",
     )
     assert len((tmp_path / "o.csv").read_text(encoding="utf-8").splitlines()) == 3
-    assert "a/b" in (tmp_path / "o.md").read_text(encoding="utf-8") and "z/b" in (
-        tmp_path / "o.md"
-    ).read_text(encoding="utf-8")
+    md = (tmp_path / "o.md").read_text(encoding="utf-8")
+    assert "a/b" in md and "z/b" in md
+    assert "| Judgment |" in md and "Judgment: no momentum" in md
+
+
+def test_small_launch_without_use_is_no_momentum():
+    from src.rank import code_label
+
+    assert code_label("Small launch, no outside use") == "no momentum"
+    assert needs_review("no momentum", "genuine")
+    assert not needs_review("no momentum", "inflated")

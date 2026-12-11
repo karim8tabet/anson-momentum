@@ -44,9 +44,12 @@ Groq API key. To run the tests, install `requirements-dev.txt` and run `pytest`.
 7. Puts each project in one of four groups: big launch and used by outsiders, big launch with
    little outside use, small launch but used by outsiders, small launch with no outside use. A
    launch only counts as big with at least 50 HN points, and a project only counts as used with
-   at least 3 different outside people.
-8. Asks an LLM for a short description of each project and its own verdict, then writes the
-   ranked list. Projects are ranked by how much they were used.
+   at least 3 different outside people. The group gives the final judgment: used by outsiders is
+   genuine, a big launch with little outside use is inflated, and a small launch with no outside
+   use is no momentum (there was little attention to inflate).
+8. Asks an LLM for a short description of each project and its own verdict, which is shown as a
+   second opinion beside the judgment. Then it writes the ranked list. Projects are ranked by how
+   much they were used.
 
 
 ## Where I used the LLM and where I used plain code

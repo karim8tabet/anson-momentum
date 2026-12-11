@@ -19,7 +19,7 @@ CSV_COLUMNS = [
     "cohort",
     "description",
     "quadrant",
-    "code_label",
+    "judgment",
     "llm_verdict",
     "confidence",
     "needs_review",
@@ -112,7 +112,7 @@ def code_label(value: str) -> str:
         "Big launch, used by outsiders": "genuine",
         "Small launch, used by outsiders": "genuine",
         "Big launch, little outside use": "inflated",
-        "Small launch, no outside use": "neither",
+        "Small launch, no outside use": "no momentum",
         "Deleted or private": "unavailable",
     }[value]
 
@@ -141,7 +141,7 @@ def needs_review(label: str, verdict: str) -> bool:
     return (
         label in {"genuine", "inflated"}
         and verdict != label
-        or label == "neither"
+        or label == "no momentum"
         and verdict == "genuine"
     )
 
@@ -195,12 +195,12 @@ def write_outputs(
         )
     lines += [
         "",
-        "| Rank | Repo | HN | Cohort | Category | LLM verdict | Confidence | Review | Attention | Substance | Pts | ★ first 2d | ★ decay | Outside people | Outside contributors |",
-        "|---:|---|---|---|---|---|---|---|---:|---:|---:|---:|---:|---:|---:|",
+        "| Rank | Repo | HN | Cohort | Judgment | Category | AI second opinion | Confidence | Review | Attention | Substance | Pts | ★ first 2d | ★ decay | Outside people | Outside contributors |",
+        "|---:|---|---|---|---|---|---|---|---|---:|---:|---:|---:|---:|---:|---:|",
     ]
     for r in rows:
         lines.append(
-            f"| {r.get('rank')} | [{r['repo']}](https://github.com/{r['repo']}) | [HN]({r.get('hn_url', '')}) | {r.get('cohort', '')} | {r.get('quadrant', '')} | {r.get('llm_verdict', '')} | {r.get('confidence', '')} | {'⚑' if r.get('needs_review') else ''} | {r.get('attention', '')} | {r.get('substance', '')} | {r.get('hn_points', '')} | {r.get('stars_early', '')} | {r.get('star_decay', '')} | {r.get('outside_people', '')} | {r.get('outside_contributors', '')} |"
+            f"| {r.get('rank')} | [{r['repo']}](https://github.com/{r['repo']}) | [HN]({r.get('hn_url', '')}) | {r.get('cohort', '')} | {r.get('judgment', '')} | {r.get('quadrant', '')} | {r.get('llm_verdict', '')} | {r.get('confidence', '')} | {'⚑' if r.get('needs_review') else ''} | {r.get('attention', '')} | {r.get('substance', '')} | {r.get('hn_points', '')} | {r.get('stars_early', '')} | {r.get('star_decay', '')} | {r.get('outside_people', '')} | {r.get('outside_contributors', '')} |"
         )
     for r in rows:
         lines += [
@@ -209,7 +209,9 @@ def write_outputs(
             "",
             f"{r.get('description', '')}",
             "",
-            f"Verdict: {r.get('llm_verdict', '')} ({r.get('confidence', '')})",
+            f"Judgment: {r.get('judgment', '')} ({r.get('quadrant', '')}). Confidence: {r.get('confidence', '')}.",
+            "",
+            f"AI second opinion: {r.get('llm_verdict', '')}",
             "",
             str(r.get("rationale", "")),
         ]
